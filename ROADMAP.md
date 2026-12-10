@@ -5,7 +5,7 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 ## In corso
 
 - [ ] **Rilettura e fonti delle voci**, un capitolo alla volta (9 blocchi). Per ogni voce: verificare date e fatti su fonti affidabili, correggere, aggiungere 2 fonti e il segno "verificata".
-  - [x] Cap. 1 Le origini · [x] 2 · [x] 3 · [x] 4 · [x] 5 · [x] 6 · [x] 7 (tutti 10 dic 2026) · [x] 8 · [x] 9 (tutti 10 dic 2026) Ciò che siamo oggi
+  - [x] Cap. 1 Le origini · [x] 2 · [x] 3 · [x] 4 · [x] 5 · [x] 6 · [x] 7 (tutti 10 dic 2026) · [x] 8 · [x] 9 Ciò che siamo oggi
 
 ## Prossimi passi
 
