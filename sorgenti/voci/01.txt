@@ -135,6 +135,9 @@ Dentro le case ci sono pitture murali, rilievi e soprattutto corna di uro, il gr
 
 ### 15
 W: Ruota
+F: Scientific American: perché ci volle tanto per inventare la ruota | https://www.scientificamerican.com/article/why-it-took-so-long-to-inv/
+F: History of Information: la prima immagine di un carro a ruote (vaso di Bronocice) | https://historyofinformation.com/detail.php?id=3062
+V: 2026-12-10
 La ruota compare intorno al 3500 a.C. quasi contemporaneamente in Mesopotamia, nel Caucaso e in Europa centrale. Le prime sono dischi pieni di legno, montati su carri trainati da buoi; la ruota da vasaio, per modellare la ceramica, è forse ancora più antica.
 
 Sembra un'invenzione ovvia, ma non lo è: richiede un asse ben calibrato, legno lavorato con precisione, animali da tiro e strade percorribili. Infatti le civiltà americane, pur conoscendo la ruota nei giocattoli, non la usarono per i trasporti, perché non avevano grandi animali da traino. Più tardi arrivano le ruote a raggi, leggere e veloci, che rendono possibili i carri da guerra.
@@ -150,108 +153,162 @@ Nel 1991 due escursionisti trovano sul ghiacciaio del Similaun, al confine tra I
 
 ### 17
 W: Uruk
+F: Metropolitan Museum: le origini della scrittura | https://www.metmuseum.org/essays/the-origins-of-writing
+F: British Museum (Google Arts & Culture): la prima scrittura, razioni di birra | https://artsandculture.google.com/asset/the-first-writing-counting-beer-for-the-workers/fgF9ioy89DC2Uw
+V: 2026-12-10
 Intorno al 3200 a.C., a Uruk, nel sud della Mesopotamia, compaiono le prime tavolette d'argilla scritte. Non contengono poesie né leggi, ma conti: sacchi d'orzo, capi di bestiame, razioni per i lavoratori del tempio. La scrittura nasce come strumento di amministrazione per gestire grandi quantità di beni.
 
 All'inizio i segni sono piccoli disegni; col tempo diventano tratti a forma di cuneo impressi con uno stilo di canna: la scrittura cuneiforme, usata per tremila anni da lingue diverse. Quasi contemporaneamente nasce la scrittura in Egitto, e più tardi, in modo indipendente, in Cina e in Mesoamerica. Con la scrittura comincia, per convenzione, la storia.
 
 ### 18
+W: Newgrange
+F: Britannica: Newgrange | https://www.britannica.com/topic/Newgrange
+F: Museo nazionale d'Irlanda: il solstizio d'inverno a Newgrange | https://museum.ie/en-IE/Collections-Research/Irish-Antiquities-Division-Collections/Irish-Antiquities-Articles/The-Winter-solstice-at-Newgrange
+V: 2026-12-10
+Newgrange, in Irlanda, è un grande tumulo costruito intorno al 3200 a.C., più antico delle piramidi di Giza e di Stonehenge. Al suo interno un corridoio di pietra di circa 19 metri porta a una camera a croce dove erano deposti i resti dei morti.
+
+Sopra l'ingresso c'è una piccola apertura: all'alba del solstizio d'inverno, per circa 17 minuti, il sole vi entra e illumina il fondo della camera. La pietra davanti all'ingresso è scolpita con spirali, tra cui una famosa tripla spirale. Il monumento unisce la morte e il ritorno della luce nel giorno più buio dell'anno: la spirale diventerà uno dei segni più usati dell'arte celtica.
+
+### 19
 W: Dingir
+F: Wikipedia (inglese): Dingir | https://en.wikipedia.org/wiki/Dingir
+F: ORACC, Università della Pennsylvania: il dio An/Anu | https://oracc.museum.upenn.edu/amgg/listofdeities/an/
+V: 2026-12-10
 Tra i primi segni della scrittura sumerica c'è una stella a otto punte. Si legge an, "cielo", e dingir, "dio": era il determinativo che si scriveva davanti ai nomi delle divinità per indicare che si trattava di un dio.
 
 È un caso esemplare di come un'immagine diventa un concetto. La stella è ciò che sta in alto, luminosa e irraggiungibile; da qui il passaggio a "divino". Nella stessa area la stella a otto punte sarà l'emblema di Inanna-Ishtar, la dea legata al pianeta Venere, e il motivo della stella come segno del sacro attraverserà molte culture fino ai nostri giorni.
 
-### 19
+### 20
 W: Narmer
+F: Ministero egiziano del turismo e delle antichità: la Tavolozza di Narmer | https://egymonuments.gov.eg/collections/narmer-palette-1/
+F: National Geographic: chi fu il primo faraone | https://www.nationalgeographic.com/history/history-magazine/article/who-was-egypts-first-pharaoh
+V: 2026-12-10
 Intorno al 3100 a.C. l'Alto e il Basso Egitto, cioè la valle e il delta del Nilo, vengono riuniti sotto un solo re. La tradizione lo chiama Menes; i reperti archeologici indicano il nome di Narmer. Comincia la storia dei faraoni, che durerà quasi tremila anni.
 
 Il documento più famoso è la Tavolozza di Narmer, una lastra di pietra scolpita: su un lato il re porta la corona bianca dell'Alto Egitto e colpisce un nemico, sull'altro porta la corona rossa del Basso Egitto. Già qui ci sono le regole dell'arte egizia: il re più grande degli altri, le figure di profilo con il busto di fronte, la scena divisa in registri.
 
-### 20
-W: Newgrange
-Newgrange, in Irlanda, è un grande tumulo costruito intorno al 3100 a.C., più antico delle piramidi di Giza e di Stonehenge. Al suo interno un corridoio di pietra di circa 19 metri porta a una camera a croce dove erano deposti i resti dei morti.
-
-Sopra l'ingresso c'è una piccola apertura: all'alba del solstizio d'inverno, per circa un quarto d'ora, il sole vi entra e illumina il fondo della camera. La pietra davanti all'ingresso è scolpita con spirali, tra cui una famosa tripla spirale. Il monumento unisce la morte e il ritorno della luce nel giorno più buio dell'anno: la spirale diventerà uno dei segni più usati dell'arte celtica.
-
 ### 21
 W: Stendardo di Ur
+F: British Museum: lo Stendardo di Ur | https://www.britishmuseum.org/collection/object/W_1928-1010-3
+F: National Geographic: le tombe reali di Ur | https://www.nationalgeographic.com/history/world-history-magazine/article/mesopotamia-ur-royal-tombs
+V: 2026-12-10
 Negli anni Venti l'archeologo Leonard Woolley scava a Ur, in Mesopotamia, le tombe reali del 2600-2400 a.C. circa. Trova gioielli d'oro e lapislazzuli, strumenti musicali e, in alcune tombe, decine di servitori sepolti con il loro signore.
 
 Tra gli oggetti c'è lo Stendardo di Ur, una cassetta decorata a mosaico, oggi al British Museum. Su un lato c'è la guerra, con carri che travolgono i nemici e prigionieri; sull'altro la pace, con un banchetto e animali portati in tributo. È uno dei primi esempi di arte che racconta il potere: la società è già divisa tra re, soldati, servitori e sconfitti.
 
 ### 22
 W: Civiltà della valle dell'Indo
+F: World History Encyclopedia: la civiltà della valle dell'Indo | https://www.worldhistory.org/Indus_Valley_Civilization/
+F: EBSCO Research Starters: la civiltà della valle dell'Indo | https://www.ebsco.com/research-starters/history/indus-valley-civilization
+V: 2026-12-10
 Tra il 2600 e il 1900 a.C., lungo l'Indo, nell'attuale Pakistan e nel nord-ovest dell'India, fiorisce una delle tre grandi civiltà antiche insieme a Mesopotamia ed Egitto. Le sue città principali, Harappa e Mohenjo-daro, avevano strade a griglia, case in mattoni cotti, pozzi e un sistema di fognature.
 
 È la grande sconosciuta della storia antica: la sua scrittura, su migliaia di piccoli sigilli, non è ancora stata decifrata. Non ha lasciato palazzi sontuosi né tombe di re, e questo fa pensare a una società meno gerarchica di altre. Dopo il 1900 a.C. le città si spopolano, probabilmente per cambiamenti del clima e dei fiumi.
 
 ### 23
 W: Piramide di Cheope
+F: Britannica: la Grande Piramide di Giza | https://britannica.com/place/Great-Pyramid-of-Giza
+F: History.com: quanto tempo servì per costruire la Grande Piramide | https://www.history.com/articles/how-long-did-it-take-to-build-the-great-pyramid
+V: 2026-12-10
 La Grande Piramide di Giza fu costruita per il faraone Cheope (Khufu) intorno al 2560 a.C. Alta in origine circa 146 metri, è stata per quasi quattromila anni la costruzione più alta del mondo ed è l'unica delle sette meraviglie antiche ancora in piedi.
 
-Non la costruirono schiavi, come si credeva, ma squadre di lavoratori organizzati, nutriti e alloggiati vicino al cantiere, per decenni. Servirono milioni di blocchi di pietra, rampe, slitte e una gestione impressionante del lavoro. La piramide era la tomba del re e una macchina per la sua vita eterna: la forma richiama i raggi del sole e il primo monticello di terra emerso dalle acque.
+Non la costruirono schiavi, come si credeva, ma squadre di lavoratori organizzati, nutriti e alloggiati vicino al cantiere, per circa vent'anni. Servirono milioni di blocchi di pietra, rampe, slitte e una gestione impressionante del lavoro. La piramide era la tomba del re e una macchina per la sua vita eterna: la forma richiama i raggi del sole e il primo monticello di terra emerso dalle acque.
 
 ### 24
 W: Sargon di Akkad
+F: Britannica: Sargon | https://www.britannica.com/biography/Sargon
+F: World History Encyclopedia: la leggenda di Sargon di Akkad | https://www.worldhistory.org/article/746/the-legend-of-sargon-of-akkad/
+V: 2026-12-10
 Intorno al 2300 a.C. Sargon, un uomo di origini oscure divenuto re della città di Akkad, conquista le città-stato sumere e porta il suo dominio dal Golfo Persico fino alla Siria. È considerato il fondatore del primo impero della storia, cioè di uno Stato che governa popoli e città diverse da un unico centro.
 
 La leggenda racconta che da neonato fu messo in una cesta di giunchi e affidato al fiume, come più tardi Mosè. Sargon ha lasciato un modello: un esercito permanente, governatori fedeli al re, una lingua dell'amministrazione, l'accadico, che diventerà per secoli la lingua internazionale del Vicino Oriente.
 
 ### 25
 W: Codice di Hammurabi
-Hammurabi, re di Babilonia nel XVIII secolo a.C., fa incidere su una stele di basalto nero alta oltre due metri circa 280 norme su commercio, famiglia, eredità, lavoro, furti e ferite. La stele, oggi al Louvre, mostra in alto il re davanti al dio Shamash, dio del sole e della giustizia.
+F: Museo del Louvre: il Codice di Hammurabi | https://www.louvre.fr/en/the-code-of-hammurabi
+F: CDLI, Università di Oxford: Codex Hammurapi | https://cdli.ox.ac.uk/wiki/codex_hammurapi
+V: 2026-12-10
+Hammurabi, re di Babilonia nel XVIII secolo a.C., fa incidere su una stele di basalto nero alta oltre due metri 282 norme su commercio, famiglia, eredità, lavoro, furti e ferite. La stele, oggi al Louvre, mostra in alto il re davanti al dio Shamash, dio del sole e della giustizia.
 
 Non è il primo codice della storia, ma il più completo dell'antichità che ci sia arrivato. Contiene il principio "occhio per occhio" e pene diverse a seconda che il colpevole o la vittima siano uomini liberi, dipendenti o schiavi. L'idea centrale è nuova e durerà: le regole sono scritte, pubbliche e valgono per tutti, anche se non nello stesso modo.
 
 ### 26
 W: Epopea di Gilgamesh
+F: Britannica: l'Epopea di Gilgamesh | https://www.britannica.com/topic/Epic-of-Gilgamesh
+F: British Museum: la Tavoletta del diluvio | https://www.britishmuseum.org/collection/object/W_K-3375
+V: 2026-12-10
 L'epopea di Gilgamesh è il più antico grande poema che conosciamo. Nasce da racconti sumerici sul re di Uruk e prende forma nel II millennio a.C. in lingua accadica; la versione più completa, su dodici tavolette, viene dalla biblioteca di Assurbanipal a Ninive.
 
 Gilgamesh è un re potente e arrogante che trova un amico, Enkidu, e con lui affronta mostri. Quando Enkidu muore, Gilgamesh parte alla ricerca dell'immortalità e scopre che non può ottenerla. Nel poema c'è anche il racconto di un diluvio universale molto simile a quello di Noè. È la prima grande storia sull'amicizia, sulla paura della morte e sul limite umano.
 
 ### 27
 W: Civiltà micenea
+F: World History Encyclopedia: la civiltà micenea | https://www.worldhistory.org/Mycenaean_Civilization/
+F: Britannica: i testi in Lineare B | https://britannica.com/topic/Aegean-civilization/The-Linear-B-texts
+V: 2026-12-10
 Tra il 1600 e il 1200 a.C. in Grecia fioriscono regni guerrieri con centri fortificati come Micene, Pilo e Tirinto: è la civiltà micenea, che Omero ricorderà come il mondo degli eroi della guerra di Troia. I Micenei scrivevano una forma antica di greco con la scrittura detta Lineare B.
 
 Prima di loro, a Creta, la civiltà minoica aveva costruito palazzi come quello di Cnosso, pieni di affreschi colorati, legati al mito del Minotauro. Verso il 1450 a.C. i palazzi cretesi vengono distrutti o occupati, probabilmente proprio dai Micenei. Due secoli dopo crolla anche il mondo miceneo, insieme a molte altre civiltà del Mediterraneo.
 
 ### 28
 W: Nuraghe
+F: UNESCO: Su Nuraxi di Barumini | https://whc.unesco.org/en/list/833/
+F: Ministero della Cultura: area archeologica Su Nuraxi | https://cultura.gov.it/luogo/area-archeologica-su-nuraxi
+V: 2026-12-10
 Tra il 1600 e il 1100 a.C. circa, in Sardegna, si costruiscono migliaia di nuraghi: torri tronco-coniche di grandi pietre messe a secco, senza malta, a volte unite in complessi con mura e villaggi intorno. Ne restano oltre settemila, il più famoso è Su Nuraxi di Barumini, patrimonio dell'UNESCO.
 
 Non sappiamo con certezza a cosa servissero: residenze di capi, fortezze, luoghi di controllo del territorio, probabilmente più cose insieme. La civiltà nuragica ha lasciato anche i bronzetti, piccole statue di guerrieri e offerenti, e i Giganti di Mont'e Prama. È una delle culture più originali dell'Europa dell'età del bronzo.
 
 ### 29
 W: Dinastia Shang
+F: Metropolitan Museum: Shang e Zhou, l'età del bronzo in Cina | https://www.metmuseum.org/en/essays/shang-and-zhou-dynasties-the-bronze-age-of-china
+F: Britannica: i bronzi della dinastia Shang | https://www.britannica.com/art/Chinese-bronzes/The-Shang-dynasty-c-1600-1046-bce
+V: 2026-12-10
 La dinastia Shang governa la valle del Fiume Giallo, in Cina, dal 1600 circa al 1046 a.C. È la prima dinastia cinese attestata da documenti scritti: le iscrizioni sulle ossa oracolari, gusci di tartaruga e scapole di bue su cui si scrivevano domande agli antenati, poi scaldate fino a creparsi per leggere la risposta.
 
-Quei caratteri sono gli antenati diretti della scrittura cinese di oggi: per questo la Cina è la civiltà con la tradizione scritta più continua del mondo. Gli Shang erano anche maestri del bronzo: grandi vasi rituali decorati con il motivo del taotie, una maschera animale. La loro capitale era Anyang.
+Quei caratteri sono gli antenati diretti della scrittura cinese di oggi: per questo la Cina è la civiltà con la tradizione scritta più continua del mondo. Gli Shang erano anche maestri del bronzo: grandi vasi rituali decorati con il motivo del taotie, una maschera animale. La loro ultima capitale, dal 1250 a.C. circa, era vicino all'odierna Anyang.
 
 ### 30
 W: Libro dei morti
+F: British Museum: il Libro dei Morti di Nestanebetisheru, la pesatura del cuore | https://www.britishmuseum.org/collection/object/Y_EA10554-80
+F: Fitzwilliam Museum, Cambridge: il Libro dei Morti | https://fitzmuseum.cam.ac.uk/explore-our-collection/highlights/E921904
+V: 2026-12-10
 Dal XVI secolo a.C. gli Egizi mettono nelle tombe rotoli di papiro con formule e immagini per guidare il defunto nell'aldilà. Noi li chiamiamo Libro dei Morti; gli Egizi li chiamavano "formule per uscire al giorno".
 
-La scena più famosa è la pesatura del cuore. Nella sala del giudizio il cuore del morto viene messo su una bilancia, sull'altro piatto c'è la piuma di Maat, dea della verità e dell'ordine. Se il cuore è leggero, il defunto entra nel regno di Osiride; se è pesante di colpe, lo divora un mostro, Ammit. È una delle prime immagini di un giudizio morale dopo la morte.
+La scena più famosa è la pesatura del cuore. Nella sala del giudizio il cuore del morto viene messo su una bilancia, sull'altro piatto c'è la piuma di Maat, dea della verità e dell'ordine. Se il cuore è in equilibrio con la piuma, il defunto entra nel regno di Osiride; se è appesantito dalle colpe, lo divora Ammit, un mostro metà coccodrillo, metà leone e metà ippopotamo. È una delle prime immagini di un giudizio morale dopo la morte.
 
 ### 31
 W: Età del ferro
-Il ferro si lavora già nel II millennio a.C., soprattutto in Anatolia, dove gli Ittiti ne fanno oggetti preziosi. Ma lavorarlo è difficile: bisogna raggiungere temperature alte, battere il metallo ancora caldo, e solo con la tempra diventa più duro del bronzo.
+F: Erb-Satullo, Journal of Archaeological Research 2019: la diffusione del ferro nel Vicino Oriente | https://link.springer.com/article/10.1007/s10814-019-09129-6
+F: Wikipedia (inglese): metallurgia del ferro | https://en.wikipedia.org/wiki/Ferrous_metallurgy
+V: 2026-12-10
+Il ferro si lavora già nel II millennio a.C., soprattutto in Anatolia, dove gli Ittiti ne fanno oggetti preziosi. Ma lavorarlo è difficile: bisogna raggiungere temperature alte, battere il metallo ancora caldo, e diventa più duro del bronzo solo se si arricchisce di carbonio e poi si tempra: così nasce l'acciaio.
 
 Dopo il 1200 a.C., con il crollo delle grandi reti di scambio che portavano rame e stagno, il ferro si diffonde in tutto il Mediterraneo e il Vicino Oriente. Ha un grande vantaggio: il minerale si trova quasi ovunque. Armi e attrezzi di ferro diventano più comuni ed economici, e cambiano sia l'agricoltura sia la guerra. Comincia l'età del ferro.
 
 ### 32
 W: Uroboro
-Su uno dei sacrari dorati che avvolgevano il sarcofago di Tutankhamon, morto intorno al 1323 a.C., è raffigurata una figura avvolta da due serpenti che si mordono la coda. È la più antica immagine conosciuta dell'uroboro.
+F: Wikipedia (inglese): Uroboro | https://en.wikipedia.org/wiki/Ouroboros
+F: Wikipedia (inglese): il Libro enigmatico dell'oltretomba | https://en.wikipedia.org/wiki/Enigmatic_Book_of_the_Netherworld
+V: 2026-12-10
+Su uno dei sacrari dorati che avvolgevano il sarcofago di Tutankhamon, morto intorno al 1323 a.C., è raffigurata una grande figura mummiforme: un serpente che si morde la coda le circonda la testa, un altro i piedi. È la più antica immagine conosciuta dell'uroboro.
 
 Nel contesto egizio il serpente che si chiude in cerchio è legato al dio del sole e al suo viaggio notturno nell'oltretomba: il tempo che finisce e ricomincia. Nei secoli il simbolo passa ai Greci, agli gnostici e agli alchimisti, che lo usano per dire "uno è il tutto", fino agli usi moderni come segno dell'eterno ritorno e dei cicli della natura.
 
 ### 33
 W: Porta dei Leoni
+F: Wikipedia (inglese): la Porta dei Leoni | https://en.wikipedia.org/wiki/Lion_Gate
+F: Smarthistory: la Porta dei Leoni di Micene | https://smarthistory.org/?p=4927
+V: 2026-12-10
 Intorno al 1250 a.C. la cittadella di Micene riceve un nuovo ingresso monumentale. Sopra l'architrave, in un triangolo di pietra, sono scolpiti due leoni, o leonesse, ritti sulle zampe posteriori ai lati di una colonna. Le teste, forse in un altro materiale, sono andate perdute.
 
-È la più antica scultura monumentale d'Europa ancora al suo posto. I due animali fanno da guardiani: chi entra passa sotto la protezione del re e degli dèi. Lo schema dei due animali affrontati ai lati di un albero o di una colonna viene dal Vicino Oriente e avrà una lunghissima fortuna, fino agli stemmi araldici del Medioevo.
+È l'unica scultura monumentale micenea giunta fino a noi, la più grande dell'Egeo nell'età del bronzo, ed è rimasta sempre al suo posto. I due animali fanno da guardiani: chi entra passa sotto la protezione del re e degli dèi. Lo schema dei due animali affrontati ai lati di un albero o di una colonna viene dal Vicino Oriente e avrà una lunghissima fortuna, fino agli stemmi araldici del Medioevo.
 
 ### 34
 W: Collasso dell'età del bronzo
+F: World History Encyclopedia: il collasso dell'età del bronzo | https://www.worldhistory.org/Bronze_Age_Collapse/
+F: Kaniewski et al., PLOS One 2013: le radici ambientali della crisi | https://pmc.ncbi.nlm.nih.gov/articles/PMC3743901
+V: 2026-12-10
 Intorno al 1200 a.C. il mondo del Mediterraneo orientale crolla in pochi decenni. L'impero ittita scompare, i palazzi micenei vengono distrutti, città come Ugarit sono incendiate, l'Egitto respinge a fatica i misteriosi "Popoli del mare". Le cause sono probabilmente molte insieme: siccità, carestie, terremoti, rivolte, migrazioni, la rottura dei commerci.
 
 Ne nasce un'età più povera ma nuova, con il ferro, l'alfabeto fenicio, i piccoli regni di Israele e dei Filistei. Nello stesso periodo, dall'altra parte del mondo, sulla costa del Golfo del Messico, fioriscono gli Olmechi, prima grande civiltà della Mesoamerica, famosi per le loro gigantesche teste di pietra.

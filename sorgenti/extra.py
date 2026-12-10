@@ -73,7 +73,7 @@ for r in [
 (-35000,-35000,"35.000-40.000 anni fa","Le prime statuette femminili, le \"Veneri\"","Y","eu","Europa","summa I"),
 (-9500,-8000,"9500-8000 a.C.","Göbekli Tepe: pilastri-corpo e bestiario scolpito","Y","mo","Anatolia","summa I"),
 (-7400,-6200,"circa 7400-6200 a.C.","Çatalhöyük: toro, corna e avvoltoi nelle case","Y","mo","Anatolia","summa I"),
-(-3100,-3100,"circa 3100 a.C.","Newgrange: la spirale e il sole del solstizio","Y","eu","Irlanda","summa I"),
+(-3200,-3200,"circa 3200 a.C.","Newgrange: la spirale e il sole del solstizio","Y","eu","Irlanda","summa I"),
 (-3200,-3200,"circa 3200 a.C.","La stella a otto punte significa \"dio\" in cuneiforme","Y","mo","Mesopotamia","summa II"),
 (-1550,-1550,"dal XVI secolo a.C.","Il Libro dei Morti e il giudizio dell'anima","Y","af","Egitto","summa II"),
 (-1325,-1325,"XIV secolo a.C.","Il primo uroboro, nella tomba di Tutankhamon","Y","af","Egitto","summa II"),
