@@ -1,98 +1,146 @@
 ### 151
 W: Philosophiae Naturalis Principia Mathematica
+F: Britannica: Principia | https://www.britannica.com/topic/Principia
+F: Britannica: History of science, Newton | https://www.britannica.com/science/history-of-science/Newton
+V: 2026-12-10
 Nel 1687 Isaac Newton pubblica i Philosophiae naturalis principia mathematica, "I principi matematici della filosofia naturale". Vi espone le tre leggi del moto e la legge di gravitazione universale: ogni corpo attrae ogni altro corpo con una forza che dipende dalle masse e diminuisce con il quadrato della distanza.
 
 Per la prima volta la stessa legge spiega la caduta di una mela, le maree, il moto della Luna e le orbite dei pianeti: il cielo e la Terra obbediscono alle stesse regole matematiche. È il culmine della rivoluzione scientifica cominciata con Copernico. La fisica di Newton resterà la base della scienza per oltre due secoli, fino a Einstein.
 
 ### 152
 W: Due trattati sul governo
-Nel 1689, subito dopo la Gloriosa rivoluzione che ha cacciato il re Giacomo II e rafforzato il Parlamento inglese, il filosofo John Locke pubblica i Due trattati sul governo. Sostiene che ogni persona ha per natura diritti che nessuno può toglierle: la vita, la libertà e la proprietà.
+F: Britannica: Two Treatises of Government | https://www.britannica.com/topic/Two-Treatises-of-Government
+F: Stanford Encyclopedia of Philosophy: Locke's Political Philosophy | https://plato.stanford.edu/entries/locke-political/
+V: 2026-12-10
+Nel 1689, subito dopo la Gloriosa rivoluzione che ha cacciato il re Giacomo II e rafforzato il Parlamento inglese, il filosofo John Locke pubblica, anonimi, i Due trattati sul governo (sul frontespizio la data è 1690). Sostiene che ogni persona ha per natura diritti che nessuno può toglierle: la vita, la libertà e la proprietà.
 
 Il governo nasce da un accordo tra i cittadini per proteggere questi diritti; se il sovrano li viola, il popolo ha il diritto di resistere e di cambiarlo. Nello stesso anno Locke pubblica anche una Lettera sulla tolleranza religiosa. Le sue idee sono alla base del liberalismo e ispireranno direttamente la Dichiarazione d'indipendenza americana.
 
 ### 153
 W: Massoneria
+F: United Grand Lodge of England: History of Freemasonry | https://www.ugle.org.uk/discover-freemasonry/history-freemasonry
+F: Britannica: Clement XII | https://www.britannica.com/biography/Clement-XII
+V: 2026-12-10
 Il 24 giugno 1717, giorno di san Giovanni, quattro logge di Londra si riuniscono in una taverna e fondano la Gran Loggia di Londra e Westminster. È considerata la nascita della massoneria moderna, detta speculativa, distinta da quella operativa, cioè dalle antiche corporazioni dei muratori costruttori di cattedrali da cui prende simboli e linguaggio.
 
 I massoni usano come simboli gli strumenti del cantiere, la squadra, il compasso, il grembiule, la pietra grezza da levigare, per parlare del miglioramento morale di sé. Nel Settecento le logge si diffondono in tutta Europa e in America, frequentate da molti illuministi, e diventano luoghi di discussione libera. La Chiesa cattolica le condanna dal 1738.
 
 ### 154
 W: Lo spirito delle leggi
+F: Britannica: The Spirit of Laws | https://www.britannica.com/topic/The-Spirit-of-Laws
+F: Britannica: Separation of powers | https://www.britannica.com/topic/separation-of-powers
+V: 2026-12-10
 Nel 1748 il barone di Montesquieu, magistrato e filosofo francese, pubblica Lo spirito delle leggi, frutto di vent'anni di studio delle leggi di molti paesi. Sostiene che le leggi dipendono dal clima, dalla geografia, dalla religione, dai costumi di ogni popolo.
 
 L'idea più famosa è la separazione dei poteri: per evitare la tirannia, il potere di fare le leggi (legislativo), di applicarle (esecutivo) e di giudicare (giudiziario) devono essere in mani diverse e controllarsi a vicenda. Montesquieu prende come modello l'Inghilterra. Il principio è stato adottato dalla Costituzione americana e da quasi tutte le costituzioni democratiche.
 
 ### 155
 W: Classicismo (musica)
+F: Britannica: Classical music | https://www.britannica.com/art/classical-music
+F: Britannica: Symphony, mature Classical period | https://www.britannica.com/art/symphony-music/The-mature-Classical-period
+V: 2026-12-10
 Tra il 1750 e il 1820 circa la musica europea vive l'età classica, con centro a Vienna. Si preferiscono melodie chiare, forme equilibrate e ben costruite. Si affermano la sonata, il quartetto d'archi, la sinfonia per orchestra, e il pianoforte sostituisce a poco a poco il clavicembalo.
 
 I tre grandi sono Joseph Haydn, "padre" della sinfonia e del quartetto; Wolfgang Amadeus Mozart, bambino prodigio, autore di capolavori in ogni genere, dalle sinfonie alle opere come Don Giovanni e il Flauto magico; Ludwig van Beethoven, che porta la forma classica ai limiti e apre la strada al Romanticismo con opere come la Nona sinfonia.
 
 ### 156
 W: Dei delitti e delle pene
+F: Britannica: Cesare Beccaria | https://www.britannica.com/biography/Cesare-Beccaria
+F: Treccani: Pena di morte | https://www.treccani.it/enciclopedia/pena-di-morte_(Il-Libro-dell'Anno)/
+V: 2026-12-10
 Nel 1762 Jean-Jacques Rousseau pubblica Il contratto sociale, che comincia con una frase famosa: "L'uomo è nato libero e ovunque è in catene". Sostiene che un governo è legittimo solo se esprime la volontà generale del popolo, che è sovrano. Le sue idee influenzeranno la Rivoluzione francese.
 
 Nel 1764 il giovane milanese Cesare Beccaria pubblica Dei delitti e delle pene. Propone una giustizia razionale: pene proporzionate al reato, certe e rapide più che crudeli, l'abolizione della tortura e della pena di morte, che giudica inutile e ingiusta. Il libro viene tradotto e letto in tutta Europa; nel 1786 il Granducato di Toscana è il primo Stato ad abolire la pena di morte.
 
 ### 157
 W: James Watt
+F: Science Museum: James Watt and the separate condenser | https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/
+F: Britannica: James Watt | https://www.britannica.com/summary/James-Watt
+V: 2026-12-10
 Nel 1769 l'ingegnere scozzese James Watt brevetta un miglioramento decisivo della macchina a vapore usata per pompare l'acqua dalle miniere: un condensatore separato, che evita di raffreddare e riscaldare il cilindro a ogni ciclo e riduce enormemente il consumo di carbone.
 
 Con il socio Matthew Boulton, Watt sviluppa poi macchine capaci di produrre un moto rotatorio, utili per far girare telai e macchinari. La macchina a vapore libera le fabbriche dalla dipendenza dai fiumi e diventa il motore della rivoluzione industriale, prima in Inghilterra e poi nel mondo. In suo onore l'unità di misura della potenza si chiama watt.
 
 ### 158
 W: Dichiarazione d'indipendenza degli Stati Uniti d'America
+F: National Archives: Declaration of Independence | https://www.archives.gov/milestone-documents/declaration-of-independence
+F: Britannica: Declaration of Independence | https://www.britannica.com/topic/Declaration-of-Independence
+V: 2026-12-10
 Il 4 luglio 1776 tredici colonie britanniche dell'America del Nord, in guerra con la madrepatria da oltre un anno per questioni di tasse e di rappresentanza, approvano a Filadelfia la Dichiarazione d'indipendenza, scritta soprattutto da Thomas Jefferson.
 
 Il testo afferma che tutti gli uomini sono creati uguali e hanno diritti inalienabili, tra cui la vita, la libertà e la ricerca della felicità, e che i governi esistono per garantirli. La guerra, vinta con l'aiuto della Francia, finisce nel 1783. Nel 1787 la Costituzione fonda gli Stati Uniti, la prima grande repubblica moderna. Ma la schiavitù resta, e durerà fino al 1865.
 
 ### 159
 W: Antoine Lavoisier
+F: Science History Institute: Antoine-Laurent Lavoisier | https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/
+F: Britannica: Antoine Lavoisier | https://www.britannica.com/biography/Antoine-Lavoisier
+V: 2026-12-10
 Nella seconda metà del Settecento il chimico francese Antoine Lavoisier, usando bilance molto precise, dimostra che nelle reazioni chimiche la massa totale non cambia: "nulla si crea, nulla si distrugge, tutto si trasforma". Spiega la combustione come combinazione con un gas che chiama ossigeno, smentendo la teoria del flogisto.
 
 Nel 1789 pubblica il Trattato elementare di chimica, in cui definisce gli elementi come sostanze che non si possono scomporre e introduce, con altri, una nomenclatura chimica razionale che usiamo ancora. È considerato il padre della chimica moderna. Fu ghigliottinato nel 1794, durante il Terrore, perché era stato esattore delle tasse.
 
 ### 160
 W: Critica della ragion pura
+F: Britannica: Kant, the three Critiques | https://www.britannica.com/biography/Immanuel-Kant/Period-of-the-three-Critiques
+F: Stanford Encyclopedia of Philosophy: Kant | https://plato.stanford.edu/entries/kant/
+V: 2026-12-10
 Nel 1781 Immanuel Kant, professore a Königsberg, pubblica la Critica della ragion pura, frutto di oltre dieci anni di lavoro. Si chiede che cosa possiamo conoscere e come. La sua risposta è una "rivoluzione copernicana" in filosofia: non è la mente che si adegua agli oggetti, ma gli oggetti, per essere conosciuti, devono adattarsi alle forme della nostra mente, come lo spazio, il tempo e la causalità.
 
 Così possiamo conoscere i fenomeni, cioè le cose come ci appaiono, ma non le cose come sono in sé, né dimostrare con la ragione l'esistenza di Dio o l'immortalità dell'anima. Seguiranno la Critica della ragion pratica, sulla morale, e la Critica del giudizio, sul bello.
 
 ### 161
 W: Amore e Psiche (Canova)
+F: Louvre: Bringing marble to life (Canova) | https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/bringing-marble-to-life
+F: Wikipedia: Psyche Revived by Cupid's Kiss | https://en.wikipedia.org/wiki/Psyche_Revived_by_Cupid%27s_Kiss
+V: 2026-12-10
 Tra il 1787 e il 1793 lo scultore veneto Antonio Canova realizza a Roma Amore e Psiche, oggi al Louvre. Racconta il momento della favola antica di Apuleio in cui Amore, il dio Eros, risveglia con un bacio la giovane Psiche, caduta in un sonno mortale.
 
 Le due figure si incrociano formando una X, con le ali di Amore aperte verso l'alto: un movimento delicato, sospeso, prima del bacio. Il marmo levigato sembra pelle. Canova è il grande maestro del Neoclassicismo, lo stile ispirato all'arte greca e romana che domina l'Europa tra fine Settecento e inizio Ottocento, con il suo ideale di bellezza calma e nobile.
 
 ### 162
 W: Rivoluzione francese
+F: Britannica: French Revolution, events of 1789 | https://www.britannica.com/event/French-Revolution/Events-of-1789
+F: Britannica: Declaration of the Rights of Man | https://www.britannica.com/topic/Declaration-of-the-Rights-of-Man-and-of-the-Citizen
+V: 2026-12-10
 Nel 1789 la Francia è in crisi: lo Stato è indebitato, il pane è caro, i privilegi di nobiltà e clero sono sempre meno tollerati. Il re Luigi XVI convoca gli Stati generali; i rappresentanti del Terzo Stato si proclamano Assemblea nazionale. Il 14 luglio il popolo di Parigi assalta la Bastiglia.
 
 In agosto l'Assemblea abolisce i privilegi feudali e approva la Dichiarazione dei diritti dell'uomo e del cittadino. Negli anni seguenti la monarchia cade, il re viene giustiziato nel 1793, la Francia diventa repubblica e combatte contro mezza Europa. Libertà, uguaglianza, fraternità, sovranità della nazione: la Rivoluzione cambia il linguaggio della politica in tutto il mondo.
 
 ### 163
 W: Morte di Marat
-Nel 1793, con la Francia in guerra e minacciata da rivolte interne, il governo rivoluzionario guidato dal Comitato di salute pubblica di Robespierre instaura il Terrore: tribunali speciali e ghigliottina contro i sospetti nemici della Rivoluzione. In circa un anno vengono giustiziate migliaia di persone, e molte altre muoiono in prigione o nelle repressioni. Finirà nel luglio 1794 con la caduta e l'esecuzione dello stesso Robespierre.
+F: Britannica: Reign of Terror | https://www.britannica.com/event/Reign-of-Terror
+F: Smarthistory: David, The Death of Marat | https://smarthistory.org/jacques-louis-david-the-death-of-marat/
+V: 2026-12-10
+Nel 1793, con la Francia in guerra e minacciata da rivolte interne, il governo rivoluzionario guidato dal Comitato di salute pubblica di Robespierre instaura il Terrore: tribunali speciali e ghigliottina contro i sospetti nemici della Rivoluzione. Secondo le stime riportate da Britannica, in circa dieci mesi le condanne a morte eseguite sono circa 17.000, e molte altre persone muoiono in prigione o senza processo. Finirà nel luglio 1794 con la caduta e l'esecuzione dello stesso Robespierre.
 
 Nel luglio 1793 il giornalista radicale Jean-Paul Marat viene ucciso nella vasca da bagno da Charlotte Corday. Il pittore Jacques-Louis David, amico di Marat e deputato, lo ritrae morto come un martire laico, quasi come un Cristo deposto: è uno dei primi grandi esempi di arte di propaganda politica.
 
 ### 164
 W: Edward Jenner
+F: WHO: History of smallpox vaccination | https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination
+F: Britannica: Edward Jenner | https://www.britannica.com/biography/Edward-Jenner
+V: 2026-12-10
 Nel 1796 il medico inglese Edward Jenner osserva che le mungitrici che si erano ammalate di vaiolo bovino, una malattia leggera, non prendevano il vaiolo umano, uno dei mali più mortali del tempo. Preleva del materiale da una pustola di una mungitrice e lo inocula a un bambino di otto anni, James Phipps; poi gli inocula il vaiolo vero, e il bambino non si ammala.
 
 È il primo vaccino: la parola viene dal latino vacca. Il metodo si diffonde rapidamente in tutto il mondo. Quasi due secoli dopo, nel 1980, grazie a una campagna mondiale di vaccinazione, il vaiolo diventerà la prima malattia umana completamente eradicata.
 
 ### 165
 W: Pila di Volta
+F: Royal Society: lettera di Volta a Banks, 20 marzo 1800 | https://makingscience.royalsociety.org/items/l-and-p_11_137
+F: Britannica: Voltaic pile | https://www.britannica.com/technology/voltaic-pile
+V: 2026-12-10
 Nel 1800 il fisico comasco Alessandro Volta, professore a Pavia, annuncia in una lettera alla Royal Society di Londra la sua invenzione: una colonna di dischi di rame e di zinco alternati, separati da panni imbevuti di acqua salata, che produce una corrente elettrica continua. È la pila.
 
 Volta la inventa per dimostrare, in una disputa con Luigi Galvani, che l'elettricità non viene dagli animali ma dal contatto tra metalli diversi. Per la prima volta si ha a disposizione una corrente costante: in pochi anni la pila permette di scoprire nuovi elementi chimici e di studiare l'elettromagnetismo. L'unità di misura della tensione elettrica si chiama volt.
 
 ### 166
 W: Rivoluzione haitiana
-Il 2 dicembre 1804, nella cattedrale di Notre-Dame, Napoleone Bonaparte, già primo console, si incorona imperatore dei Francesi alla presenza del papa, prendendo lui stesso la corona dalle sue mani. Negli anni seguenti conquista gran parte dell'Europa, diffondendo il suo Codice civile e le idee della Rivoluzione, ma anche guerre e occupazioni.
+F: Fondation Napoléon: the coronation of Napoleon I | https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-the-coronation-of-napoleon-i/
+F: Britannica: Haitian Revolution | https://www.britannica.com/topic/Haitian-Revolution
+V: 2026-12-10
+Il 2 dicembre 1804, nella cattedrale di Notre-Dame, Napoleone Bonaparte, già primo console, si incorona imperatore dei Francesi alla presenza di papa Pio VII: è lui stesso, e non il papa, a porsi la corona sul capo. Negli anni seguenti conquista gran parte dell'Europa, diffondendo il suo Codice civile e le idee della Rivoluzione, ma anche guerre e occupazioni.
 
-Nello stesso anno, il 1° gennaio 1804, Haiti proclama la sua indipendenza dalla Francia, dopo una rivolta di schiavi cominciata nel 1791 e guidata da Toussaint Louverture e poi da Jean-Jacques Dessalines. È la prima repubblica nera della storia, il primo paese ad abolire definitivamente la schiavitù, e il secondo Stato indipendente delle Americhe.
+Nello stesso anno, il 1° gennaio 1804, Haiti proclama la sua indipendenza dalla Francia, dopo una rivolta di schiavi cominciata nel 1791 e guidata da Toussaint Louverture e poi da Jean-Jacques Dessalines. È il primo Stato nato da una rivolta di schiavi e il secondo Stato indipendente delle Americhe, dopo gli Stati Uniti.
 
 ### 167
 W: Faust (Goethe)

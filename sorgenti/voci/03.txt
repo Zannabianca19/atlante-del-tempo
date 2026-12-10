@@ -361,6 +361,9 @@ Intorno al 1600 William Shakespeare scrive Amleto, la sua tragedia più lunga e 
 
 ### 136
 W: Musica barocca
+F: Britannica: Opera, Monteverdi | https://www.britannica.com/art/opera-music/Civic-humanism
+F: Britannica: Western music (periodi) | https://www.britannica.com/art/Western-music
+V: 2026-12-10
 Tra il 1600 e il 1750 circa la musica europea vive l'età barocca. Nasce a Firenze l'opera lirica; Claudio Monteverdi, con l'Orfeo del 1607, ne scrive il primo capolavoro. Si afferma il basso continuo, una linea grave che sostiene l'armonia, e nascono nuove forme strumentali come il concerto e la sonata.
 
 Antonio Vivaldi, a Venezia, scrive centinaia di concerti, tra cui le Quattro stagioni; Johann Sebastian Bach, in Germania, porta al massimo la scrittura a più voci, il contrappunto, con opere come le Passioni e il Clavicembalo ben temperato. Anche Händel, con il Messiah, è un protagonista. La morte di Bach, nel 1750, chiude convenzionalmente l'epoca.
@@ -457,24 +460,36 @@ Il marmo sembra diventare stoffa, carne, nuvola. Una finestra nascosta fa scende
 
 ### 147
 W: Leviatano (Hobbes)
+F: Britannica: Leviathan | https://www.britannica.com/topic/Leviathan-by-Hobbes
+F: Stanford Encyclopedia of Philosophy: Hobbes | https://plato.stanford.edu/entries/hobbes/
+V: 2026-12-10
 Nel 1651 il filosofo inglese Thomas Hobbes, che ha vissuto gli orrori della guerra civile inglese, pubblica il Leviatano. Sostiene che, senza uno Stato, gli uomini vivrebbero in uno stato di natura in cui ognuno è nemico dell'altro: "guerra di tutti contro tutti", e una vita "solitaria, povera, sgradevole, brutale e breve".
 
-Per uscirne, gli individui fanno un patto: cedono i loro diritti a un sovrano, che garantisce pace e sicurezza. Il nome del libro viene da un mostro biblico, e la famosa copertina mostra un gigante coronato il cui corpo è composto da migliaia di persone. È una delle opere fondatrici della teoria moderna dello Stato.
+Per uscirne, gli individui fanno un patto: cedono i loro diritti a un sovrano, che garantisce pace e sicurezza. Il nome del libro viene da un mostro biblico, e la famosa copertina mostra un gigante coronato il cui corpo è composto da centinaia di piccole figure umane. È una delle opere fondatrici della teoria moderna dello Stato.
 
 ### 148
 W: La lattaia (Vermeer)
+F: Rijksmuseum: The Milkmaid | https://www.rijksmuseum.nl/en/collection/SK-A-2344
+F: Rijksmuseum: Johannes Vermeer | https://www.rijksmuseum.nl/en/collection/node/Johannes-Vermeer--5eb6c8bfe50817180452a6fcfb20510d
+V: 2026-12-10
 Intorno al 1660 Jan Vermeer, pittore di Delft, dipinge La lattaia: una domestica, in una cucina silenziosa, versa con attenzione il latte da una brocca in una ciotola. Sul tavolo ci sono pane e un cesto, sulla parete un chiodo, una piastrella rotta.
 
 Non succede nulla, ma tutto è perfetto: la luce che entra dalla finestra a sinistra, i colori, il giallo e il blu, i puntini luminosi sul pane. Vermeer, che ha lasciato solo una trentina di quadri, è il grande pittore della vita quotidiana della ricca Olanda del Seicento. Dimenticato per due secoli, è stato riscoperto nell'Ottocento. Il dipinto è al Rijksmuseum di Amsterdam.
 
 ### 149
 W: Reggia di Versailles
+F: Château de Versailles: Louis XIV | https://en.chateauversailles.fr/discover/history/great-characters/louis-xiv
+F: Britannica: Palace of Versailles | https://www.britannica.com/topic/Palace-of-Versailles
+V: 2026-12-10
 Nel 1682 Luigi XIV, il "re Sole", trasferisce stabilmente la corte e il governo di Francia nella reggia di Versailles, trasformata dal vecchio padiglione di caccia del padre in un palazzo immenso, con la Galleria degli specchi e giardini geometrici disegnati da André Le Nôtre.
 
 Versailles è uno strumento di potere: obbliga migliaia di nobili a vivere a corte, sotto gli occhi del re, in un sistema rigidissimo di cerimonie, dal risveglio del sovrano alla sua cena. Così la nobiltà perde forza politica e il re diventa assoluto. Il modello è imitato da molti sovrani europei, da Caserta a Schönbrunn.
 
 ### 150
 W: Battaglia di Vienna
+F: Britannica: Siege of Vienna | https://www.britannica.com/event/Siege-of-Vienna-1683
+F: Britannica: Turkish War | https://www.britannica.com/topic/Turkish-War
+V: 2026-12-10
 Nel 1683 un enorme esercito ottomano guidato dal gran visir Kara Mustafa assedia Vienna, capitale degli Asburgo, per due mesi. Il 12 settembre arriva un esercito di soccorso guidato dal re di Polonia Giovanni III Sobieski, che con una grande carica di cavalleria rompe l'assedio.
 
 È l'ultima grande avanzata ottomana in Europa. Nei decenni successivi gli Asburgo riconquistano l'Ungheria e i Balcani settentrionali; con la pace di Carlowitz del 1699 l'impero ottomano perde per la prima volta grandi territori. Dall'assedio nascono anche leggende, come quella del caffè, che si diffonderebbe a Vienna dai sacchi lasciati dai Turchi.
