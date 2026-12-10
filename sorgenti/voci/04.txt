@@ -536,9 +536,12 @@ L'episodio più famoso è quello della madeleine: il sapore di un dolcetto inzup
 
 ### 211
 W: Prima guerra mondiale
-Il 28 giugno 1914 a Sarajevo un giovane nazionalista bosniaco uccide l'erede al trono austro-ungarico, Francesco Ferdinando. In poche settimane il sistema delle alleanze trascina in guerra le grandi potenze: Germania e Austria-Ungheria contro Francia, Russia e Gran Bretagna. L'Italia entra in guerra nel 1915, gli Stati Uniti nel 1917.
+F: Britannica: World War I, killed, wounded and missing | https://www.britannica.com/event/World-War-I/Killed-wounded-and-missing
+F: Britannica: How many people died during World War I? | https://www.britannica.com/question/How-many-people-died-during-World-War-I
+V: 2026-12-10
+Il 28 giugno 1914 a Sarajevo un giovane nazionalista serbo-bosniaco, Gavrilo Princip, uccide l'erede al trono austro-ungarico, Francesco Ferdinando. In poche settimane il sistema delle alleanze trascina in guerra le grandi potenze: Germania e Austria-Ungheria contro Francia, Russia e Gran Bretagna. L'Italia entra in guerra nel 1915, gli Stati Uniti nel 1917.
 
-È una guerra nuova e terribile: trincee, mitragliatrici, gas, carri armati, aerei. Muoiono circa dieci milioni di soldati e milioni di civili. Nel 1918 crollano quattro imperi: tedesco, austro-ungarico, russo e ottomano. I trattati di pace ridisegnano l'Europa e il Medio Oriente, ma lasciano rancori che porteranno a una nuova guerra.
+È una guerra nuova e terribile: trincee, mitragliatrici, gas, carri armati, aerei. Secondo le stime riportate da Britannica muoiono circa 8,5 milioni di soldati e forse fino a 13 milioni di civili, per fame, malattie, combattimenti e massacri. Nel 1918 crollano quattro imperi: tedesco, austro-ungarico, russo e ottomano. I trattati di pace ridisegnano l'Europa e il Medio Oriente, ma lasciano rancori che porteranno a una nuova guerra.
 
 ### 212
 W: Ferdinand de Saussure
@@ -614,9 +617,12 @@ La spiegazione è che l'universo stesso si sta espandendo: lo aveva previsto poc
 
 ### 224
 W: Holodomor
+F: Britannica: Holodomor | https://www.britannica.com/event/Holodomor
+F: Britannica: Ukraine, the famine of 1932-33 | https://www.britannica.com/place/Ukraine/The-famine-of-1932-33-Holodomor
+V: 2026-12-10
 Tra il 1932 e il 1933 l'Unione Sovietica è colpita da una terribile carestia, conseguenza della collettivizzazione forzata delle campagne voluta da Stalin e delle requisizioni di grano imposte anche quando i contadini non avevano più da mangiare. Muoiono di fame milioni di persone, soprattutto in Ucraina e in Kazakistan.
 
-In Ucraina la carestia è chiamata Holodomor, "sterminio per fame". Il regime impedì ai contadini affamati di spostarsi in cerca di cibo e negò per decenni l'esistenza della carestia. Le stime parlano di circa 3,5-5 milioni di morti in Ucraina. Molti paesi la riconoscono come genocidio; il tema resta discusso tra gli storici e politicamente molto sensibile.
+In Ucraina la carestia è chiamata Holodomor, "sterminio per fame". Il regime impedì ai contadini affamati di spostarsi in cerca di cibo e negò per decenni l'esistenza della carestia. Secondo le stime riportate da Britannica, dei circa cinque milioni di morti in tutta l'Unione Sovietica quasi quattro milioni sono ucraini. Molti paesi la riconoscono come genocidio; il tema resta discusso tra gli storici e politicamente molto sensibile.
 
 ### 225
 W: Legge dei pieni poteri
