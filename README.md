@@ -20,6 +20,8 @@ Il sito è un'unica pagina `sito/index.html` con le immagini in `sito/img/`. Non
 | `tappe.js` | i 21 periodi di "Ripercorri gli anni" |
 | `read.json` | i testi del compendio (prologo, 9 capitoli, epilogo, 21 percorsi) |
 | `summa.json` | i 9 volumi della Summa del simbolismo |
+| `voci/*.txt` | le spiegazioni delle 278 voci, una per ogni data |
+| `voci.py` | crea una pagina per ogni voce in `sito/voce/` |
 | `site.json` | testi brevi delle sezioni (capitoli, venti vite, fili) |
 | `site.tpl.html` | il modello della pagina: grafica e struttura |
 | `app.js`, `site.js`, `vtime.js`, `reader.js`, `fb.js` | il funzionamento: linea del tempo, viaggio negli anni, pagine di lettura, segnalazioni |
@@ -45,6 +47,10 @@ Ogni evento è una riga così:
 ```
 
 Le corsie sono `S` storia e potere, `A` arte e architettura, `P` idee, fedi e parole, `T` scienza e scoperte, `Y` simboli. Gli anni prima di Cristo sono numeri negativi (`-753` è il 753 a.C.).
+
+### Come si modifica una voce
+
+Ogni voce in `sorgenti/voci/*.txt` comincia con `### numero`, poi una riga `W: titolo della voce su Wikipedia`, poi i paragrafi separati da una riga vuota. Il numero è la posizione della data in ordine cronologico. Dopo la modifica basta lanciare `python3 build.py`.
 
 ## Segnalazioni e correzioni
 

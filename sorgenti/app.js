@@ -72,7 +72,7 @@ function card(){
  const e=E[sel],w=where(e.d),ci=capOf(e.m);
  c.style.setProperty('--c',`var(--${e.l})`);
  c.innerHTML=`<p class="when">${esc(e.q)}</p><h2>${esc(e.t)}</h2><div class="meta"><span class="lab">${esc(LN[e.l])}</span><span>${esc(e.a)}</span><span>Epoca: capitolo ${ci+1}, ${esc(CAP[ci][2])}</span></div>
- <ul class="links">${w.map(x=>`<li><a href="${x[2]}" target="_blank" rel="noopener">${esc(x[0])}${x[1]?': '+esc(x[1]):''} ↗</a><small>${x[2]===TAB.a?'scheda Approfondimenti':'scheda Il racconto'}</small></li>`).join('')}<li><a href="${TAB.c}" target="_blank" rel="noopener">Cronologia generale ↗</a><small>tutte le date in tabella</small></li></ul>`;
+ ${window.VSL&&VSL[e.i]?`<a class="vlink" href="voce/${VSL[e.i]}.html">Leggi la voce completa →</a>`:''}<ul class="links">${w.map(x=>`<li><a href="${x[2]}" target="_blank" rel="noopener">${esc(x[0])}${x[1]?': '+esc(x[1]):''} ↗</a><small>${x[2]===TAB.a?'scheda Approfondimenti':'scheda Il racconto'}</small></li>`).join('')}<li><a href="${TAB.c}" target="_blank" rel="noopener">Cronologia generale ↗</a><small>tutte le date in tabella</small></li></ul>`;
  const fu=f(e.m),near=E.filter(o=>o.i!==e.i&&o.l!==e.l).map(o=>[o,Math.abs(f(o.m)-fu)]).filter(p=>p[1]<0.09).sort((a,b)=>a[1]-b[1]).slice(0,7).map(p=>p[0]).sort((a,b)=>a.s-b.s);
  $('same').innerHTML=near.length?near.map(row).join(''):'<p class="empty">Nella cronologia non ci sono altre date vicine.</p>';
 }
@@ -96,7 +96,7 @@ $('lanechips').onclick=ev=>{const b=ev.target.closest('.chip');if(!b)return;cons
 $('areachips').onclick=ev=>{const b=ev.target.closest('.chip');if(!b)return;const k=b.dataset.a;onA.has(k)?onA.delete(k):onA.add(k);b.setAttribute('aria-pressed',onA.has(k));save();draw()};
 $('q').oninput=ev=>{q=norm(ev.target.value.trim());draw()};
 $('q').onkeydown=ev=>{if(ev.key==='Enter'){const m=E.filter(e=>pass(e)&&hit(e));if(m.length&&q){const a=f(m[0].s),b=f(m[m.length-1].e),p=Math.max((b-a)*.08,.02);go(a-p,b+p);if(m.length===1)pick(m[0].i)}}};
-document.addEventListener('click',ev=>{if(moved)return;const b=ev.target.closest('.ev,.li');if(b){pick(+b.dataset.i,b.classList.contains('li'));if(b.classList.contains('li')&&b.closest('#vis,#same'))tl.scrollIntoView({block:'nearest',behavior:'smooth'})}const c=ev.target.closest('.era');if(c)toCap(+c.dataset.c)});
+document.addEventListener('click',ev=>{if(moved)return;const b=ev.target.closest('.ev,.li');if(b){const i=+b.dataset.i;if(window.VSL&&VSL[i]){location.href='voce/'+VSL[i]+'.html';return}pick(i,b.classList.contains('li'))}const c=ev.target.closest('.era');if(c)toCap(+c.dataset.c)});
 const P=new Map();let moved=false,startX=0,startV=null,pinch=null;
 tl.addEventListener('pointerdown',ev=>{P.set(ev.pointerId,ev.clientX);moved=false;startX=ev.clientX;startV=[...v];cancelAnimationFrame(anim);if(P.size===2){const xs=[...P.values()];pinch={d:Math.abs(xs[0]-xs[1])||1,c:(xs[0]+xs[1])/2-tl.getBoundingClientRect().left,v:[...v]}}});
 tl.addEventListener('pointermove',ev=>{if(!P.has(ev.pointerId))return;P.set(ev.pointerId,ev.clientX);
@@ -109,7 +109,8 @@ tl.addEventListener('wheel',ev=>{const r=tl.getBoundingClientRect();if(Math.abs(
 tl.addEventListener('keydown',ev=>{const sp=v[1]-v[0];if(ev.key==='ArrowLeft'){set(v[0]-sp*.15,v[1]-sp*.15);ev.preventDefault()}else if(ev.key==='ArrowRight'){set(v[0]+sp*.15,v[1]+sp*.15);ev.preventDefault()}else if(ev.key==='+'||ev.key==='=')zoom(.7);else if(ev.key==='-')zoom(1/.7)});
 const ro=new ResizeObserver(()=>draw());ro.observe(tl);
 const fromHash=()=>{const m=location.hash.match(/^#capitolo-(\d)$/);if(m){const i=+m[1]-1,c=CAP[i];if(c){const a=f(c[0]),b=f(c[1]),p=(b-a)*.04;v=[a-p,b+p]}}};
-fromHash();window.addEventListener('hashchange',()=>{fromHash();draw()});
+const fromVoce=()=>{const m=location.hash.match(/^#voce-(.+)$/);if(m&&window.VSL){const i=VSL.indexOf(decodeURIComponent(m[1]));if(i>=0){pick(i,true);setTimeout(()=>tl.scrollIntoView({block:'center'}),60)}}};
+fromHash();window.addEventListener('hashchange',()=>{fromHash();fromVoce();draw()});setTimeout(fromVoce,0);
 card();draw();
 document.fonts?.ready.then(draw);
 }

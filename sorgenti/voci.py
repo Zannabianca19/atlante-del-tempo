@@ -1,0 +1,151 @@
+# Genera una pagina per ogni data della linea del tempo: ../sito/voce/<slug>.html
+# Testi in voci/*.txt (blocchi "### n", riga "W: titolo Wikipedia", poi paragrafi).
+import json, re, os, glob, html, math, unicodedata, urllib.parse
+
+H = html.escape
+base = json.loads(open('data.js').read()[len('const EV='):].rstrip().rstrip(';'))
+EV = sorted(base + json.load(open('extra.json')), key=lambda e: (e[0], e[1]))
+LANE = {'S': 'Storia e potere', 'A': 'Arte e architettura', 'P': 'Idee, fedi e parole', 'T': 'Scienza e scoperte', 'Y': 'Simboli'}
+CAP = [[-3.3e6, -3500, 'Le origini'], [-3500, -800, 'Le prime civiltà'], [-800, 30, "L'età assiale e il mondo classico"], [30, 1450, 'Il millennio delle fedi'], [1450, 1650, 'Il mondo si allarga'], [1650, 1815, 'La ragione e le rivoluzioni'], [1815, 1914, 'Il secolo delle macchine e delle nazioni'], [1914, 1991, 'Il secolo breve'], [1991, 2026, 'Ciò che siamo oggi']]
+PERC = ['Religioni', 'Miti', 'Filosofia', 'Musica', 'Scienza', "Come si guarda un'opera d'arte", 'Letteratura', "L'Italia in breve", 'Geografia', 'Le donne nella storia', 'La vita quotidiana', 'La lingua italiana', 'Architettura e città', 'Fotografia e cinema', "L'arte del mondo", 'Denaro, commercio e crisi', 'La tecnica', 'Le idee politiche', 'La medicina', 'Il mondo islamico e gli Ottomani', 'Il mondo islamico e gli Ottomani']
+RN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX']
+SUMMA = {}
+try:
+    s = json.load(open('summa.json'))
+    for i in range(9):
+        SUMMA[i + 1] = s.get('summa-%d' % (i + 1), {}).get('t', '')
+except Exception:
+    pass
+COMP = 'https://claude.ai/artifact/JDcLJRC67oojRRnjmNW1Tu'
+
+def slug(t):
+    t = unicodedata.normalize('NFD', t.lower()).encode('ascii', 'ignore').decode()
+    t = re.sub(r'[^a-z0-9]+', '-', t).strip('-')
+    return t[:70].rstrip('-')
+
+# testi
+TX = {}
+for p in sorted(glob.glob('voci/*.txt')):
+    for blk in re.split(r'^### ', open(p).read(), flags=re.M)[1:]:
+        lines = blk.strip().split('\n')
+        n = int(lines[0]); w = ''
+        rest = lines[1:]
+        if rest and rest[0].startswith('W: '):
+            w = rest[0][3:].strip(); rest = rest[1:]
+        paras = [x.strip() for x in '\n'.join(rest).split('\n\n') if x.strip()]
+        TX[n] = (w, paras)
+missing = [i for i in range(len(EV)) if i not in TX]
+assert not missing, 'mancano testi: %s' % missing
+
+N, K = 2026, 150
+f = lambda y: -math.log(N + K - y)
+def capof(m):
+    for i, c in enumerate(CAP):
+        if m < c[1] or i == 8:
+            return i
+SL = []
+seen = {}
+for e in EV:
+    s = slug(e[3]) or 'voce'
+    if s in seen:
+        seen[s] += 1; s = '%s-%d' % (s, seen[s])
+    else:
+        seen[s] = 1
+    SL.append(s)
+
+def links(d):
+    out = []
+    for m in re.findall(r'cap\.\s*(\d)', d):
+        n = int(m); out.append(('Capitolo %d' % n, CAP[n - 1][2], '../index.html#leggi-cap-%d' % n))
+    m = re.search(r'perc\.?\s*([\d\s,e]+)', d)
+    if m:
+        for n in re.findall(r'\d+', m.group(1)):
+            n = int(n); out.append(('Percorso %d' % n, PERC[n - 1] if n <= len(PERC) else '', '../index.html#leggi-perc-%d' % n))
+    m = re.search(r'summa\s+(.+)', d)
+    if m:
+        for r in re.split(r'[\s,e]+', m.group(1)):
+            if r in RN:
+                n = RN.index(r) + 1; out.append(('Summa dei simboli, volume %s' % r, SUMMA.get(n, ''), '../index.html#leggi-summa-%d' % n))
+    if re.search(r'approfond', d, re.I):
+        out.append(('Approfondimenti', 'nel compendio originale', COMP))
+    return out
+
+CSS = """:root{color-scheme:dark;--bg:#0a0f24;--ink:#efe8da;--mute:#a9adbf;--rule:#252d52;--band:#111938;--band2:#18214a;--S:#86a0ff;--A:#ff8d70;--P:#f0c25a;--T:#55d6bb;--Y:#c9a4ff;--dawn:#ffc77a}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:radial-gradient(1200px 500px at 70% -10%,#1a2350 0,transparent 70%),var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;min-height:100vh}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:18px;padding:12px clamp(16px,4vw,40px);background:rgba(10,15,36,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule);font-size:14px}
+.top .brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:21px;font-weight:700;text-decoration:none}
+.top nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}.top nav a{color:var(--mute);text-decoration:none}.top nav a:hover{color:var(--ink)}
+main{max-width:760px;margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,32px) 40px}
+.kick{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:13px;color:var(--mute);margin-bottom:14px}
+.lab{color:var(--c);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+.lab:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:7px;box-shadow:0 0 10px var(--c)}
+.when{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(22px,3vw,28px);color:var(--dawn);margin:0 0 4px}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(36px,6vw,58px);line-height:1.02;letter-spacing:-.01em;margin:0 0 22px}
+.bar{height:3px;width:90px;background:var(--c);border-radius:2px;margin:0 0 28px;box-shadow:0 0 18px var(--c)}
+.txt{font-family:Spectral,Georgia,serif;font-size:19px;line-height:1.7}
+.txt p{margin:0 0 1.1em}.txt p:first-child:first-letter{font-family:"Cormorant Garamond",Georgia,serif;float:left;font-size:3.4em;line-height:.85;padding:.06em .08em 0 0;color:var(--c)}
+section{margin-top:44px;padding-top:24px;border-top:1px solid var(--rule)}
+h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:26px;margin:0 0 14px}
+ul.ln{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+ul.ln a{display:flex;gap:12px;align-items:baseline;padding:12px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--band);text-decoration:none;transition:.15s}
+ul.ln a:hover{border-color:var(--c,var(--dawn));background:var(--band2)}
+ul.ln b{font-weight:600}ul.ln small{color:var(--mute);margin-left:auto;text-align:right;font-size:13px}
+ul.same a{--c:var(--x)}ul.same .d{color:var(--dawn);font-family:"Cormorant Garamond",Georgia,serif;font-size:17px;min-width:118px}
+ul.same .dot{width:8px;height:8px;border-radius:50%;background:var(--x);flex:none;align-self:center}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:44px}
+.pn a{padding:14px 16px;border:1px solid var(--rule);border-radius:12px;text-decoration:none;background:var(--band)}.pn a:hover{border-color:var(--dawn)}
+.pn small{display:block;color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.08em}.pn .r{text-align:right;grid-column:2}
+.foot{margin-top:40px;display:flex;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--mute)}
+.btn{display:inline-block;padding:10px 16px;border-radius:999px;border:1px solid var(--rule);text-decoration:none;color:var(--ink);background:var(--band)}
+.btn.main{background:var(--dawn);color:#1b1408;border-color:var(--dawn);font-weight:600}
+@media(max-width:560px){.top{gap:10px}.top .brand{white-space:nowrap;font-size:19px}.top nav{gap:12px;flex-wrap:nowrap;font-size:13px}.top nav a.hm{display:none}ul.same .d{min-width:86px;font-size:15px}ul.ln a{flex-wrap:wrap}ul.ln small{margin-left:0;text-align:left;width:100%}.pn{grid-template-columns:1fr}.pn .r{grid-column:1}}
+"""
+FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Spectral:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap">'
+
+def head(title, desc, url):
+    return f'''<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{H(title)}</title><meta name="description" content="{H(desc)}">
+<meta property="og:title" content="{H(title)}"><meta property="og:description" content="{H(desc)}"><meta property="og:type" content="article">
+{FONTS}<style>{CSS}</style></head><body>
+<header class="top"><a class="brand" href="../index.html">Atlante del tempo</a><nav><a href="../index.html#linea">Linea del tempo</a><a class="hm" href="../index.html#viaggio">Viaggio nel tempo</a><a href="index.html">Tutte le voci</a></nav></header>'''
+
+os.makedirs('../sito/voce', exist_ok=True)
+for old in glob.glob('../sito/voce/*.html'):
+    os.remove(old)
+idx = []
+for i, e in enumerate(EV):
+    s, en, q, t, l, ar, al, d = e
+    w, paras = TX[i]
+    m = (s + en) / 2; fu = f(m); ci = capof(m)
+    near = sorted([(abs(f((o[0] + o[1]) / 2) - fu), j) for j, o in enumerate(EV) if j != i and o[4] != l])
+    near = sorted([j for dd, j in near if dd < 0.09][:7], key=lambda j: EV[j][0])
+    lk = links(d)
+    lk.append(('Capitolo %d del racconto' % (ci + 1), CAP[ci][2] + ': l\'epoca di questa voce', '../index.html#leggi-cap-%d' % (ci + 1))) if not any(x[2].endswith('cap-%d' % (ci + 1)) for x in lk) else None
+    wk = 'https://it.wikipedia.org/w/index.php?search=' + urllib.parse.quote(w or t)
+    desc = re.sub(r'\s+', ' ', paras[0])[:155].rsplit(' ', 1)[0] + '…'
+    pg = head(f'{t} ({q}) · Atlante del tempo', desc, SL[i])
+    pg += f'''<main style="--c:var(--{l})"><div class="kick"><span class="lab">{H(LANE[l])}</span><span>{H(al)}</span><span>Capitolo {ci+1}: {H(CAP[ci][2])}</span></div>
+<p class="when">{H(q)}</p><h1>{H(t)}</h1><div class="bar"></div>
+<div class="txt">{''.join('<p>%s</p>' % H(p) for p in paras)}</div>
+<section><h2>Per saperne di più</h2><ul class="ln">{''.join(f'<li><a href="{H(x[2])}"><b>{H(x[0])}</b><small>{H(x[1])}</small></a></li>' for x in lk)}
+<li><a href="{H(wk)}" target="_blank" rel="noopener"><b>Wikipedia ↗</b><small>{H(w or t)}</small></a></li></ul></section>
+<section><h2>Nello stesso tempo</h2>{'<ul class="ln same">' + ''.join(f'<li><a href="{SL[j]}.html" style="--x:var(--{EV[j][4]})"><span class="dot"></span><span class="d">{H(EV[j][2])}</span><b>{H(EV[j][3])}</b></a></li>' for j in near) + '</ul>' if near else '<p style="color:var(--mute)">Nella cronologia non ci sono altre date vicine.</p>'}</section>
+<nav class="pn">{f'<a href="{SL[i-1]}.html"><small>← Prima</small>{H(EV[i-1][3])}</a>' if i else ''}{f'<a class="r" href="{SL[i+1]}.html"><small>Dopo →</small>{H(EV[i+1][3])}</a>' if i + 1 < len(EV) else ''}</nav>
+<div class="foot"><a class="btn main" href="../index.html#voce-{SL[i]}">Vedi sulla linea del tempo</a><a class="btn" href="../index.html#segnala-{SL[i]}">Segnala un errore o una correzione</a></div>
+</main></body></html>'''
+    open('../sito/voce/%s.html' % SL[i], 'w').write(pg)
+    idx.append((i, SL[i]))
+
+# indice di tutte le voci
+pg = head('Tutte le voci · Atlante del tempo', 'Tutte le date della linea del tempo, ognuna con la sua spiegazione.', 'index')
+pg += '<main style="max-width:900px"><p class="when">%d voci</p><h1>Tutte le voci</h1><div class="bar" style="--c:var(--dawn)"></div>' % len(EV)
+for ci, c in enumerate(CAP):
+    items = [i for i in range(len(EV)) if capof((EV[i][0] + EV[i][1]) / 2) == ci]
+    if not items: continue
+    pg += f'<section><h2>{ci+1}. {H(c[2])}</h2><ul class="ln same">' + ''.join(f'<li><a href="{SL[i]}.html" style="--x:var(--{EV[i][4]})"><span class="dot"></span><span class="d">{H(EV[i][2])}</span><b>{H(EV[i][3])}</b></a></li>' for i in items) + '</ul></section>'
+pg += '</main></body></html>'
+open('../sito/voce/index.html', 'w').write(pg)
+json.dump(SL, open('slugs.json', 'w'))
+print('Voci generate:', len(EV))

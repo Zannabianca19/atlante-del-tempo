@@ -2,9 +2,12 @@
 const $=id=>document.getElementById(id);
 const m=$('fbm'),msg=$('fbmsg');let db=null,user=null;
 (async()=>{try{if(window.claude&&window.claude.use){db=await window.claude.use("db");user=await window.claude.use("user")}}catch(e){}})();
-const where=()=>{const h=location.hash.slice(1);if(h.startsWith('leggi-')&&READ[h.slice(6)]){const d=READ[h.slice(6)];return d.lab+': '+d.t}const sel=document.querySelector('#card h3');const vt=document.querySelector('#vhead h3');return sel&&sel.textContent&&!/Tocca un punto/.test(sel.textContent)?'Linea del tempo: '+sel.textContent:(vt?'Viaggio nel tempo: '+vt.textContent:'Pagina principale')};
-$('fbb').onclick=()=>{msg.textContent='';$('fbctx').textContent='Riguarda: '+where();m.hidden=false;$('fbx').focus()};
-const close=()=>{m.hidden=true};$('fbc').onclick=close;m.addEventListener('click',e=>{if(e.target===m)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden)close()});
+let vsel='';
+const where=()=>{if(vsel)return vsel;const h=location.hash.slice(1);if(h.startsWith('leggi-')&&READ[h.slice(6)]){const d=READ[h.slice(6)];return d.lab+': '+d.t}const sel=document.querySelector('#card h3');const vt=document.querySelector('#vhead h3');return sel&&sel.textContent&&!/Tocca un punto/.test(sel.textContent)?'Linea del tempo: '+sel.textContent:(vt?'Viaggio nel tempo: '+vt.textContent:'Pagina principale')};
+const open=()=>{msg.textContent='';$('fbctx').textContent='Riguarda: '+where();m.hidden=false;$('fbx').focus()};
+const fromH=()=>{const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith('segnala-')&&window.VSL){const i=VSL.indexOf(h.slice(8));if(i>=0){vsel='Voce: '+EV[i][3]+' ('+EV[i][2]+')';open()}}};window.addEventListener('hashchange',fromH);setTimeout(fromH,0);
+$('fbb').onclick=()=>{vsel='';msg.textContent='';$('fbctx').textContent='Riguarda: '+where();m.hidden=false;$('fbx').focus()};
+const close=()=>{m.hidden=true;if(vsel){vsel='';try{history.replaceState(null,'',location.pathname)}catch(e){}}};$('fbc').onclick=close;m.addEventListener('click',e=>{if(e.target===m)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden)close()});
 $('fbf').addEventListener('submit',async e=>{e.preventDefault();
  const it={dove:where(),tipo:$('fbk').value,testo:$('fbx').value.trim().slice(0,4000),fonte:$('fbs').value.trim().slice(0,500),nome:$('fbn').value.trim().slice(0,80),quando:new Date().toISOString()};
  if(!it.testo)return;

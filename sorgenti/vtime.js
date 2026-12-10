@@ -21,7 +21,7 @@ rail.onclick=e=>{const b=e.target.closest('[data-t]');if(b)show(+b.dataset.t)};
 document.getElementById('vprev').onclick=()=>show(cur-1);document.getElementById('vnext').onclick=()=>show(cur+1);
 document.getElementById('viaggio').addEventListener('keydown',e=>{if(e.target.matches('input,textarea'))return;if(e.key==='ArrowLeft'){show(cur-1);e.preventDefault()}if(e.key==='ArrowRight'){show(cur+1);e.preventDefault()}});
 document.getElementById('viaggio').addEventListener('click',e=>{
- const it=e.target.closest('.it');if(it){window.tlPick&&window.tlPick(+it.dataset.i);document.getElementById('linea').scrollIntoView({behavior:'smooth'});return}
+ const it=e.target.closest('.it');if(it){if(window.VSL&&VSL[+it.dataset.i]){location.href='voce/'+VSL[+it.dataset.i]+'.html';return}window.tlPick&&window.tlPick(+it.dataset.i);document.getElementById('linea').scrollIntoView({behavior:'smooth'});return}
  if(e.target.id==='vzoom'){const t=TAPPE[cur];window.tlRange&&window.tlRange(t[0],t[1]);document.getElementById('linea').scrollIntoView({behavior:'smooth'})}});
 show(cur,false);
 }
