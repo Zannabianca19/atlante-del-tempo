@@ -5,12 +5,12 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 ## In corso
 
 - [ ] **Rilettura e fonti delle voci**, un capitolo alla volta (9 blocchi). Per ogni voce: verificare date e fatti su fonti affidabili, correggere, aggiungere 2 fonti e il segno "verificata".
-  - [ ] Cap. 1 Le origini · [ ] 2 · [ ] 3 · [ ] 4 · [ ] 5 · [ ] 6 · [ ] 7 · [ ] 8 · [ ] 9 Ciò che siamo oggi
+  - [x] Cap. 1 Le origini (10 dic 2026) · [ ] 2 · [ ] 3 · [ ] 4 · [ ] 5 · [ ] 6 · [ ] 7 · [ ] 8 · [ ] 9 Ciò che siamo oggi
 
 ## Prossimi passi
 
 1. **Chiavi stabili per le voci**: dare a ogni data un identificativo fisso (lo slug) dentro `data.js`/`extra.json` e nei file delle voci, al posto del numero di posizione. Va fatto prima di aggiungere nuove date.
-2. **Fonti nelle pagine delle voci**: una sezione "Fonti" e il segno "verificata" con la data del controllo.
+2. ~~**Fonti nelle pagine delle voci**~~: fatto (righe `F:` e `V:` nei file delle voci). Resta da aggiungerle via via, capitolo per capitolo.
 3. **Modulo segnalazioni sul sito pubblico**: account Formspree (o simile) di Stefano, invio all'email senza mostrarla, protezione anti-spam.
 4. **Versione inglese, "Atlas of Time"**: prima l'interfaccia, il viaggio negli anni, le date e le voci; poi i capitoli uno alla volta.
 5. **Nuovi approfondimenti**: preistoria, Africa, Americhe prima del 1500, Asia orientale, Oceania. Più date fuori dall'Europa.
@@ -25,6 +25,8 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 - **Come accettare contributi esterni**: solo segnalazioni oppure anche proposte di testo.
 
 ## Fatto
+
+- 2026-12-10 · Capitolo 1 riletto: 16 voci verificate (le 15 de "Le origini" più Ötzi), 12 correzioni, 2 fonti per voce, sezione "Fonti" e segno "verificata" nelle pagine
 
 - 2026-12-10 · Sito notturno con linea del tempo, viaggio negli anni, racconto, percorsi, venti vite, Summa dei simboli
 - 2026-12-10 · Summa del simbolismo resa oggettiva (non più centrata sul leone)

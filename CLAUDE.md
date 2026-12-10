@@ -30,7 +30,7 @@ ROADMAP.md            lavori fatti, in corso, da fare
 In `sorgenti/`:
 
 - `data.js` (182 date della Cronologia) + `extra.json` (96 date aggiunte). Formato: `[inizio, fine, "data leggibile", "titolo", corsia, "aree", "etichetta area", "dove approfondire"]`. Corsie: S storia, A arte, P idee, T scienza, Y simboli. Anni a.C. negativi.
-- `voci/*.txt`: le spiegazioni delle voci. Blocchi `### n` (n = posizione in ordine cronologico, ordinando per inizio e fine), riga `W: titolo Wikipedia`, poi paragrafi separati da una riga vuota. **Attenzione**: se si aggiunge una data, i numeri delle voci successive cambiano. Prima di aggiungere date bisogna passare a chiavi stabili (vedi ROADMAP).
+- `voci/*.txt`: le spiegazioni delle voci. Blocchi `### n` (n = posizione in ordine cronologico, ordinando per inizio e fine), riga `W: titolo Wikipedia`, poi eventuali righe `F: titolo della fonte | url` e `V: AAAA-MM-GG` (data della verifica), poi paragrafi separati da una riga vuota. Se si cambia il titolo di una data, il vecchio indirizzo va aggiunto ad `ALIAS` in `voci.py` (crea un rimando). **Attenzione**: se si aggiunge una data, i numeri delle voci successive cambiano. Prima di aggiungere date bisogna passare a chiavi stabili (vedi ROADMAP).
 - `voci.py`: genera `sito/voce/` e `slugs.json`. Viene chiamato da `build.py`.
 - `build.py`: unisce template, dati e script in `sito/index.html`. Applica anche delle sostituzioni testuali su `app.js`: se si modifica `app.js`, controllare che le stringhe cercate da `build.py` esistano ancora.
 - `site.tpl.html`: grafica e struttura (tema notturno: --bg #0a0f24, --dawn #ffc77a; font Cormorant Garamond, Spectral, Inter).

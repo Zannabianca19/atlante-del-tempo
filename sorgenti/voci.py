@@ -25,6 +25,12 @@ def slug(t):
 
 # testi
 TX = {}
+FONTI = {}
+MESI = ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre']
+def datait(d):
+    y, m, g = d.split('-'); return '%d %s %s' % (int(g), MESI[int(m) - 1], y)
+# vecchi indirizzi di voci rinominate: vecchio slug -> titolo attuale
+ALIAS = {'l-uomo-leone-prima-figura-immaginaria': "L'uomo-leone, la più antica scultura di un essere immaginario"}
 for p in sorted(glob.glob('voci/*.txt')):
     for blk in re.split(r'^### ', open(p).read(), flags=re.M)[1:]:
         lines = blk.strip().split('\n')
@@ -32,8 +38,12 @@ for p in sorted(glob.glob('voci/*.txt')):
         rest = lines[1:]
         if rest and rest[0].startswith('W: '):
             w = rest[0][3:].strip(); rest = rest[1:]
+        fonti = [tuple(x.strip() for x in r[3:].rsplit(' | ', 1)) for r in rest if r.startswith('F: ')]
+        ver = ([r[3:].strip() for r in rest if r.startswith('V: ')] or [''])[0]
+        rest = [r for r in rest if not r.startswith(('F: ', 'V: '))]
         paras = [x.strip() for x in '\n'.join(rest).split('\n\n') if x.strip()]
         TX[n] = (w, paras)
+        FONTI[n] = (fonti, ver)
 missing = [i for i in range(len(EV)) if i not in TX]
 assert not missing, 'mancano testi: %s' % missing
 
@@ -83,6 +93,7 @@ main{max-width:760px;margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,3
 .lab:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:7px;box-shadow:0 0 10px var(--c)}
 .when{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(22px,3vw,28px);color:var(--dawn);margin:0 0 4px}
 h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(36px,6vw,58px);line-height:1.02;letter-spacing:-.01em;margin:0 0 22px}
+.fonti ul{margin:0;padding-left:18px;color:var(--mute);font-size:14.5px}.fonti li{margin:6px 0}.fonti a{color:var(--ink);text-decoration-color:var(--rule);text-underline-offset:3px;overflow-wrap:anywhere}.fonti a:hover{text-decoration-color:var(--dawn)}.ver{display:inline-block;margin:0 0 14px;padding:4px 12px;border:1px solid #2f6d5f;border-radius:20px;color:var(--T);font-size:13.5px;background:rgba(85,214,187,.07)}
 .bar{height:3px;width:90px;background:var(--c);border-radius:2px;margin:0 0 28px;box-shadow:0 0 18px var(--c)}
 .txt{font-family:Spectral,Georgia,serif;font-size:19px;line-height:1.7}
 .txt p{margin:0 0 1.1em}.txt p:first-child:first-letter{font-family:"Cormorant Garamond",Georgia,serif;float:left;font-size:3.4em;line-height:.85;padding:.06em .08em 0 0;color:var(--c)}
@@ -112,6 +123,17 @@ def head(title, desc, url):
 <header class="top"><a class="brand" href="../index.html">Atlante del tempo</a><nav><a href="../index.html#linea">Linea del tempo</a><a class="hm" href="../index.html#viaggio">Viaggio nel tempo</a><a href="index.html">Tutte le voci</a></nav></header>'''
 
 os.makedirs('../sito/voce', exist_ok=True)
+def fonti_html(i):
+    fonti, ver = FONTI.get(i, ([], ''))
+    if not fonti and not ver:
+        return ''
+    out = '<section class="fonti"><h2>Fonti</h2>'
+    if ver:
+        out += '<p class="ver">✓ Voce verificata il %s</p>' % H(datait(ver))
+    if fonti:
+        out += '<ul>' + ''.join('<li><a href="%s" target="_blank" rel="noopener">%s ↗</a></li>' % (H(u), H(t)) for t, u in fonti) + '</ul>'
+    return out + '</section>'
+
 for old in glob.glob('../sito/voce/*.html'):
     os.remove(old)
 idx = []
@@ -128,7 +150,7 @@ for i, e in enumerate(EV):
     pg = head(f'{t} ({q}) · Atlante del tempo', desc, SL[i])
     pg += f'''<main style="--c:var(--{l})"><div class="kick"><span class="lab">{H(LANE[l])}</span><span>{H(al)}</span><span>Capitolo {ci+1}: {H(CAP[ci][2])}</span></div>
 <p class="when">{H(q)}</p><h1>{H(t)}</h1><div class="bar"></div>
-<div class="txt">{''.join('<p>%s</p>' % H(p) for p in paras)}</div>
+<div class="txt">{''.join('<p>%s</p>' % H(p) for p in paras)}</div>{fonti_html(i)}
 <section><h2>Per saperne di più</h2><ul class="ln">{''.join(f'<li><a href="{H(x[2])}"><b>{H(x[0])}</b><small>{H(x[1])}</small></a></li>' for x in lk)}
 <li><a href="{H(wk)}" target="_blank" rel="noopener"><b>Wikipedia ↗</b><small>{H(w or t)}</small></a></li></ul></section>
 <section><h2>Nello stesso tempo</h2>{'<ul class="ln same">' + ''.join(f'<li><a href="{SL[j]}.html" style="--x:var(--{EV[j][4]})"><span class="dot"></span><span class="d">{H(EV[j][2])}</span><b>{H(EV[j][3])}</b></a></li>' for j in near) + '</ul>' if near else '<p style="color:var(--mute)">Nella cronologia non ci sono altre date vicine.</p>'}</section>
@@ -147,5 +169,8 @@ for ci, c in enumerate(CAP):
     pg += f'<section><h2>{ci+1}. {H(c[2])}</h2><ul class="ln same">' + ''.join(f'<li><a href="{SL[i]}.html" style="--x:var(--{EV[i][4]})"><span class="dot"></span><span class="d">{H(EV[i][2])}</span><b>{H(EV[i][3])}</b></a></li>' for i in items) + '</ul></section>'
 pg += '</main></body></html>'
 open('../sito/voce/index.html', 'w').write(pg)
+for old, tit in ALIAS.items():
+    new = SL[[e[3] for e in EV].index(tit)]
+    open('../sito/voce/%s.html' % old, 'w').write('<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=%s.html"><link rel="canonical" href="%s.html"><title>Atlante del tempo</title></head><body><a href="%s.html">Questa voce si è spostata: vai alla nuova pagina</a></body></html>' % (new, new, new))
 json.dump(SL, open('slugs.json', 'w'))
 print('Voci generate:', len(EV))
