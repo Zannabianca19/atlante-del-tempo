@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlante del tempo</title>
+<link rel="artifact-thumbnail" href="thumb.png">
+<meta name="claude:search" content="Atlante del tempo: sito notturno e illustrato di un compendio di cultura generale, Da ciò che eravamo a ciò che siamo: la storia dell'umanità dalle origini a oggi. Si apre con un cielo stellato in cui ogni stella è una data e un orizzonte di monumenti, poi presenta i nove capitoli, una linea del tempo interattiva da scorrere e ingrandire, venti percorsi tematici, venti vite e i cinque fili del racconto. Un viaggio nel tempo per periodi mostra insieme storia, arte, idee, scienza e simboli. Ogni capitolo e percorso si legge per intero in una pagina di lettura con indice, schede evidenziate e navigazione tra le pagine. Timeline, storia illustrata, atlante storico.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Spectral:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE an evening at the museum: hushed, deep, precise
+   IDEA a planetarium dome of history: every date a star, the horizon a skyline of what we built, night turning to dawn
+   PICTURE hero sky with 182 real dates as stars over monuments placed at their time; then the zoomable timeline
+   COLOUR lapis night ground, warm parchment ink; pigments lapis, red ochre, gold ochre, verdigris for the four themes; dawn apricot as accent
+   TYPE Cormorant Garamond for titles and numerals, Spectral for reading text, Inter for labels and controls
+   LAYOUT laptop: title on open sky above the illustrated horizon, then full-width bands; phone: same order stacked, horizon cropped to the present */
+:root{color-scheme:dark;--bg:#0a0f24;--bg2:#0e1530;--ink:#efe8da;--mute:#a9adbf;--rule:#252d52;--band:#111938;--band2:#18214a;--S:#86a0ff;--A:#ff8d70;--P:#f0c25a;--T:#55d6bb;--Y:#c9a4ff;--dawn:#ffc77a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.disp{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:-.01em;line-height:1.05;margin:0}
+.read{font-family:Spectral,Georgia,serif;font-size:17px;line-height:1.65}
+a{color:var(--dawn)}
+button,input{font:inherit;color:inherit}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.kicker{font-size:15px;color:var(--mute);margin:0 0 10px}
+.h2{font-size:clamp(36px,5vw,56px);margin-bottom:14px;text-wrap:balance}
+.intro{max-width:64ch;color:var(--mute);margin:0 0 36px}
+:focus-visible{outline:2px solid var(--dawn);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.nav .wrap{display:flex;align-items:center;gap:6px 22px;min-height:56px;overflow-x:auto;scrollbar-width:none;padding-inline:max(5vw,16px)}
+.nav .wrap::-webkit-scrollbar{display:none}
+.nav .home{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:21px;color:var(--ink);text-decoration:none;white-space:nowrap;margin-right:auto}
+.nav a{flex:none}
+.nav a.l{color:var(--mute);text-decoration:none;font-size:15px;white-space:nowrap;padding:14px 0}
+.nav a.l:hover{color:var(--ink)}
+.nav a.ext{color:var(--dawn);white-space:nowrap;font-size:15px;text-decoration:none}
+@media (max-width:760px){.nav .home{display:none}.nav .wrap{max-width:none}}
+</style>
+<nav class="nav" aria-label="Sezioni">
+ <div class="wrap">
+  <a class="home" href="#inizio">Atlante del tempo</a>
+  <a class="l" href="#viaggio">Viaggio nel tempo</a>
+  <a class="l" href="#racconto">Il racconto</a>
+  <a class="l" href="#linea">Linea del tempo</a>
+  <a class="l" href="#percorsi">Percorsi</a>
+  <a class="l" href="#vite">Venti vite</a>
+  <a class="l" href="#summa">Summa dei simboli</a>
+  <a class="l" href="#fili">I cinque fili</a>
+  <a class="ext" href="https://claude.ai/artifact/JDcLJRC67oojRRnjmNW1Tu" target="_blank" rel="noopener">Compendio ↗</a>
+ </div>
+</nav>
+{{READER}}
+
+<style>
+.hero{background:#0a0f24;padding-top:clamp(40px,6vw,88px)}
+.hero .txt{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 56px;align-items:end;padding-inline:max(5vw,16px);max-width:calc(1240px + 10vw);margin:0 auto}
+.hero h1{font-size:clamp(46px,7.4vw,104px);line-height:.98;text-wrap:balance}
+.hero h1 em{font-style:italic;font-weight:600;color:var(--dawn)}
+.hero .lead{font-family:Spectral,Georgia,serif;font-size:clamp(17px,1.5vw,19px);color:#d9d3c6;margin:0 0 22px;max-width:46ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.cta a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;text-decoration:none;font-weight:600;white-space:nowrap}
+.cta .p{background:var(--dawn);color:#1a1020}
+.cta .s{border:1px solid #3a4475;color:var(--ink)}
+.cta a:hover{filter:brightness(1.08)}
+.skybox{position:relative;height:clamp(300px,40vw,560px);margin-top:clamp(8px,2vw,24px)}
+.skybox svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sky text{font:14px Inter,system-ui,sans-serif;fill:#a9adbf}
+.legend{position:absolute;left:max(5vw,16px);top:4px;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:#cfd2df;max-width:60%}
+.legend span{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.legend i{width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule);background:#070a1a}
+.stats div{padding:20px max(2vw,12px);border-right:1px solid var(--rule)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(34px,4vw,48px);line-height:1;color:var(--dawn)}
+.stats span{font-size:14px;color:var(--mute)}
+@media (max-width:760px){.hero .txt{grid-template-columns:minmax(0,1fr)}.legend{display:none}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--rule)}}
+</style>
+<header class="hero homeonly" id="inizio">
+ <div class="txt">
+  <p class="kicker" style="color:var(--dawn);font-size:16px;margin-bottom:14px">Atlante del tempo</p>
+  <h1>Da ciò che eravamo <em>a ciò che siamo</em></h1>
+  <div>
+   <p class="lead">{{PRO}}</p>
+   <div class="cta"><a class="p" href="#racconto">Inizia il racconto</a><a class="s" href="#viaggio">Viaggia nel tempo</a></div>
+  </div>
+ </div>
+ <div class="skybox">
+  {{HERO}}
+  <div class="legend" aria-hidden="true"><span style="--c:var(--S)"><i></i>Storia e potere</span><span style="--c:var(--A)"><i></i>Arte e architettura</span><span style="--c:var(--P)"><i></i>Idee, fedi e parole</span><span style="--c:var(--T)"><i></i>Scienza e scoperte</span></div>
+ </div>
+ <div class="stats">
+  <div><b>9</b><span>capitoli, dalle origini a oggi</span></div>
+  <div><b>278</b><span>date su cinque fasce, dalle origini a oggi</span></div>
+  <div><b>2</b><span>libri: il racconto e la Summa dei simboli</span></div>
+  <div><b>{{HOURS}}</b><span>ore di lettura in tutto il compendio</span></div>
+ </div>
+</header>
+
+{{VTIME}}
+
+<style>
+.quote{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(26px,3.2vw,38px);line-height:1.2;font-weight:600;max-width:40ch;margin:0 0 48px;text-wrap:balance}
+.quote span{color:var(--dawn)}
+.caps{border-top:1px solid var(--rule)}
+.cap{display:grid;grid-template-columns:110px minmax(0,1.5fr) minmax(0,1fr);gap:14px 40px;padding:34px 0;border-bottom:1px solid var(--rule)}
+.cap .num{font-family:"Cormorant Garamond",Georgia,serif;font-size:88px;line-height:.8;color:var(--dawn);font-weight:600}
+.cap h3{font-size:clamp(30px,3vw,38px);margin-bottom:6px}
+.cap .span{font-size:14px;color:var(--mute);margin:0 0 12px}
+.track{position:relative;height:6px;border-radius:3px;background:var(--band2);margin:0 0 16px;max-width:520px}
+.track i{position:absolute;top:0;bottom:0;border-radius:3px;background:linear-gradient(90deg,var(--S),var(--dawn))}
+.cap p.read{margin:0 0 14px}
+.cap .acts{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px}
+.cap .acts a,.cap .acts button{color:var(--dawn);background:none;border:0;padding:6px 0;cursor:pointer;text-decoration:none;font-weight:600}
+.cap .acts a:hover,.cap .acts button:hover{text-decoration:underline}
+.cap ul{list-style:none;margin:0;padding:0;align-self:start}
+.cap li{padding:8px 0;border-bottom:1px solid var(--rule);font-size:15px;color:#d6d0c3}
+.cap li:last-child{border-bottom:0}
+.cap .rt{font-size:13px;color:var(--mute);margin-top:10px}
+@media (max-width:900px){.cap{grid-template-columns:72px minmax(0,1fr)}.cap .num{font-size:64px}.cap ul{grid-column:2}}
+@media (max-width:520px){.cap{grid-template-columns:minmax(0,1fr)}.cap ul{grid-column:auto}}
+</style>
+<section class="band homeonly" id="racconto">
+ <div class="wrap">
+  <p class="kicker">Parte prima</p>
+  <h2 class="h2">Il racconto in nove capitoli</h2>
+  <p class="quote">Non un manuale diviso per materie, ma <span>un unico filo</span>: guerre, cattedrali, religioni, quadri, macchine e idee, nati insieme.</p>
+  <div class="cta" style="margin:-20px 0 40px"><a class="s" href="#leggi-prologo">Leggi il Prologo</a><a class="s" href="#leggi-epilogo">Leggi l'Epilogo</a></div>
+  <div class="caps" id="caps"></div>
+ </div>
+</section>
+
+<style>
+.tlband{background:var(--bg2);border-block:1px solid var(--rule)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-bottom:10px}
+.ctl .grp{display:flex;flex-wrap:wrap;gap:6px}
+.btn{min-height:42px;min-width:42px;padding:0 14px;border:1px solid var(--rule);background:var(--bg);border-radius:8px;cursor:pointer;font-weight:500}
+.btn:hover{border-color:var(--mute)}
+.chip{min-height:38px;padding:0 13px;border-radius:999px;border:1px solid var(--rule);background:var(--bg);cursor:pointer;display:inline-flex;align-items:center;gap:7px;font-size:14px}
+.chip i{width:10px;height:10px;border-radius:50%;background:var(--c,var(--mute))}
+.chip[aria-pressed=false]{opacity:.45}
+.chip[aria-pressed=false] i{background:transparent;border:1.5px solid var(--c,var(--mute))}
+.area .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#q{min-height:42px;width:min(280px,100%);font-size:16px;padding:0 12px;border:1px solid var(--rule);border-radius:8px;background:var(--bg)}
+#hits{font-size:14px;color:var(--mute);white-space:nowrap}
+.spacer{flex:1}
+.tl{position:relative;border:1px solid var(--rule);border-radius:12px;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab;background:var(--bg)}
+.tl.drag{cursor:grabbing}
+.eras{position:relative;height:40px;border-bottom:1px solid var(--rule)}
+.era{position:absolute;top:0;height:40px;border:0;border-right:1px solid var(--bg);background:var(--band2);font-size:13px;font-weight:600;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding:0 8px;cursor:pointer;text-align:left;color:var(--ink)}
+.era:nth-child(even){background:var(--band)}
+.era:hover{background:#26305e}
+.axis{position:relative;height:26px;border-bottom:1px solid var(--rule)}
+.tick{position:absolute;top:5px;font-size:12px;color:var(--mute);transform:translateX(-50%);white-space:nowrap;font-variant-numeric:tabular-nums}
+.grid{position:absolute;top:66px;bottom:0;width:1px;background:var(--rule)}
+.shade{position:absolute;top:66px;bottom:0;background:var(--band);opacity:.5}
+.lanes{position:relative}
+.lane{position:relative;border-bottom:1px solid var(--rule)}
+.lane:last-child{border-bottom:0}
+.lname{position:absolute;left:8px;top:4px;font-size:12px;font-weight:600;color:var(--c);background:color-mix(in srgb,var(--bg) 88%,transparent);padding:0 6px;border-radius:4px;z-index:2;pointer-events:none}
+.ev{position:absolute;height:24px;display:flex;align-items:center;gap:6px;border:0;background:none;padding:0;cursor:pointer;color:var(--ink);font-size:13px;white-space:nowrap}
+.ev b{flex:none;height:10px;border-radius:6px;background:var(--c);box-shadow:0 0 0 2px var(--bg),0 0 10px color-mix(in srgb,var(--c) 60%,transparent)}
+.ev span{overflow:hidden;text-overflow:ellipsis}
+.ev:hover span{text-decoration:underline}
+.ev.dim{opacity:.16}
+.ev.sel b{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink)}
+.ev.sel span{font-weight:600}
+.hint{font-size:14px;color:var(--mute);margin-top:10px;max-width:90ch}
+.below{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,3vw,48px);align-items:start;margin-top:40px}
+@media (max-width:760px){.below{grid-template-columns:minmax(0,1fr)}.btn{padding:0 10px}}
+.card{border-top:3px solid var(--c,var(--ink));padding-top:16px}
+.when{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(34px,4vw,46px);line-height:1;margin:0}
+.card h3{font-family:Spectral,Georgia,serif;font-weight:500;font-size:24px;line-height:1.25;margin:8px 0 10px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute);margin-bottom:14px}
+.meta .lab{color:var(--c);font-weight:600}
+.links{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.links li{border-bottom:1px solid var(--rule);padding:10px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.links a{font-weight:600;text-decoration:none}
+.links a:hover{text-decoration:underline}
+.links small{color:var(--mute);font-size:13px}
+.side h4,.list h4{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;margin:0 0 4px}
+p.sub{margin:0 0 10px;font-size:14px;color:var(--mute)}
+.li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--rule);background:none;padding:9px 0;cursor:pointer;font-size:15px;line-height:1.35}
+.li:hover .t{text-decoration:underline}
+.li .d{font-family:Spectral,Georgia,serif;color:var(--mute)}
+.li .t::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c);margin-right:8px;vertical-align:1px}
+.li.sel{background:var(--band)}
+.empty{color:var(--mute);font-size:15px;padding:10px 0}
+.list{margin-top:44px}
+</style>
+<section class="band tlband homeonly" id="linea">
+ <div class="wrap">
+  <p class="kicker">Tutte le date della Cronologia</p>
+  <h2 class="h2">La linea del tempo</h2>
+  <p class="intro">Trascina per spostarti, usa la rotella, le dita o i pulsanti per ingrandire, tocca una data per aprirne la scheda. Le quattro fasce scorrono insieme: così si vede che cosa accadeva nello stesso momento in mondi diversi.</p>
+  <div class="ctl">
+   <div class="grp" role="group" aria-label="Zoom">
+    <button class="btn" id="out" aria-label="Riduci">−</button>
+    <button class="btn" id="in" aria-label="Ingrandisci">+</button>
+    <button class="btn" id="all">Tutto</button>
+    <button class="btn" id="prev" aria-label="Periodo precedente">‹</button>
+    <button class="btn" id="next" aria-label="Periodo successivo">›</button>
+   </div>
+   <input id="q" type="search" placeholder="Cerca: Giotto, peste, Cina…" aria-label="Cerca un evento" autocomplete="off">
+   <span id="hits"></span>
+  </div>
+  <div class="ctl">
+   <div class="grp" id="lanechips" role="group" aria-label="Temi"></div>
+   <span class="spacer"></span>
+   <div class="grp area" id="areachips" role="group" aria-label="Aree del mondo"></div>
+  </div>
+  <div class="tl" id="tl" tabindex="0" aria-label="Linea del tempo: frecce per spostarsi, più e meno per lo zoom">
+   <div class="eras" id="eras"></div>
+   <div class="axis" id="axis"></div>
+   <div id="bg"></div>
+   <div class="lanes" id="lanes"></div>
+  </div>
+  <p class="hint">La scala è compressa come la memoria: i millenni lontani occupano poco spazio, gli ultimi secoli molto di più. Ingrandendo, ogni tratto torna quasi proporzionale.</p>
+  <div class="below">
+   <article class="card" id="card" aria-live="polite"></article>
+   <aside class="side"><h4>Nello stesso tempo</h4><p class="sub">Che cosa accadeva altrove, più o meno negli stessi anni.</p><div id="same"></div></aside>
+  </div>
+  <div class="list"><h4 id="lt">In questa finestra</h4><p class="sub" id="ls"></p><div id="vis" style="columns:2 420px;column-gap:40px"></div></div>
+ </div>
+</section>
+
+<style>
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:12px;overflow:hidden}
+.pc{background:var(--bg);padding:22px 22px 20px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:8px;min-height:230px;position:relative;transition:background .2s}
+.pc:hover{background:var(--band)}
+.pc .n{font-family:"Cormorant Garamond",Georgia,serif;font-size:44px;line-height:.9;color:var(--c)}
+.pc h3{font-size:25px}
+.pc p{font-family:Spectral,Georgia,serif;font-size:15px;line-height:1.5;color:#cdc7ba;margin:0;flex:1}
+.pc .f{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.pc .f b{color:var(--c);font-weight:600}
+.pfilt{display:flex;flex-wrap:wrap;gap:6px;margin:-12px 0 22px}
+</style>
+<section class="band homeonly" id="percorsi">
+ <div class="wrap">
+  <p class="kicker">Parte seconda</p>
+  <h2 class="h2">Venti percorsi tematici</h2>
+  <p class="intro">Il racconto segue l'ordine del tempo; i percorsi lo attraversano per temi. Ognuno riprende un filo dalle origini a oggi, con rimandi ai capitoli. Il colore indica la fascia della linea del tempo a cui appartiene.</p>
+  <div class="pfilt" id="pfilt"></div>
+  <div class="pgrid" id="pgrid"></div>
+ </div>
+</section>
+
+<style>
+.vband{background:var(--bg2);border-block:1px solid var(--rule)}
+.vgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.vscale{position:relative;height:22px;margin-left:11.5em;font-size:12px;color:var(--mute)}
+.vscale span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.vr{display:grid;grid-template-columns:11em minmax(0,1fr);gap:0 .5em;align-items:center;width:100%;border:0;background:none;padding:5px 0;cursor:pointer;text-align:left;border-radius:6px}
+.vr:hover{background:var(--band)}
+.vr .nm{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:6px}
+.vr .tk{position:relative;height:20px}
+.vr .tk u{position:absolute;top:0;bottom:0;width:1px;background:var(--rule)}
+.vr .tk i{position:absolute;top:5px;height:10px;border-radius:5px;background:var(--dawn);min-width:8px;opacity:.75}
+.vr.on{background:var(--band)}
+.vr.on .nm{font-weight:600;color:var(--dawn)}
+.vr.on .tk i{opacity:1;box-shadow:0 0 12px var(--dawn)}
+.vcard{position:sticky;top:84px;border-top:3px solid var(--dawn);padding-top:18px}
+.vcard .y{color:var(--mute);margin:6px 0 14px}
+.vcard h3{font-size:clamp(38px,4vw,52px)}
+.vcard p.read{margin:0 0 18px}
+@media (max-width:860px){.vgrid{grid-template-columns:minmax(0,1fr)}.vcard{position:static;order:-1}}
+@media (max-width:520px){.vr,.vscale{grid-template-columns:8em minmax(0,1fr)}.vscale{margin-left:8.5em}}
+</style>
+<section class="band vband homeonly" id="vite">
+ <div class="wrap">
+  <p class="kicker">Percorso 21</p>
+  <h2 class="h2">Venti vite</h2>
+  <p class="intro">La storia è fatta di forze lente, ma anche di persone. Ogni barra è una vita, sulla stessa scala dal 600 a.C. al 1960: tocca un nome per sapere perché conta ancora.</p>
+  <div class="vgrid">
+   <div><div class="vscale" id="vscale"></div><div id="vlist"></div></div>
+   <article class="vcard" id="vcard" aria-live="polite"></article>
+  </div>
+ </div>
+</section>
+
+{{SUMMASEC}}
+
+<style>
+.threads{width:100%;height:120px;display:block;margin:10px 0 30px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px 32px}
+.fi{border-top:3px solid var(--c);padding-top:14px}
+.fi .n{font-family:"Cormorant Garamond",Georgia,serif;font-size:20px;color:var(--c)}
+.fi h3{font-size:27px;margin:4px 0 10px}
+.fi p{font-family:Spectral,Georgia,serif;font-size:15.5px;line-height:1.6;color:#d6d0c3;margin:0}
+</style>
+<section class="band homeonly" id="fili">
+ <div class="wrap">
+  <p class="kicker">Epilogo</p>
+  <h2 class="h2">I cinque fili del racconto</h2>
+  <p class="intro">Guardata da lontano, tutta la storia umana si può leggere come l'intreccio di pochi grandi fili. Riconoscerli aiuta a capire qualsiasi epoca, e a guardare il presente sapendo da dove viene.</p>
+  <svg class="threads" id="threads" aria-hidden="true"></svg>
+  <div class="fgrid" id="fgrid"></div>
+ </div>
+</section>
+
+<style>
+.end{background:linear-gradient(180deg,var(--bg) 0%,#2a2350 55%,#6b3f55 100%);text-align:left}
+.end .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px 64px;align-items:end}
+.end h2{font-size:clamp(34px,4.4vw,54px);text-wrap:balance}
+.end ol{margin:0;padding:0;list-style:none;counter-reset:c}
+.end li{counter-increment:c;padding:12px 0 12px 44px;position:relative;border-bottom:1px solid rgba(255,255,255,.14);font-family:Spectral,Georgia,serif}
+.end li::before{content:counter(c);position:absolute;left:0;top:6px;font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;color:var(--dawn)}
+.end li b{font-family:Inter,sans-serif;font-weight:600}
+.foot{font-size:14px;color:#cfc6cf;padding-top:40px;margin-top:56px;border-top:1px solid rgba(255,255,255,.14)}
+.foot a{color:var(--ink)}
+@media (max-width:760px){.end .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band end">
+ <div class="wrap">
+  <div>
+   <p class="kicker" style="color:#d9cfe0">Come continuare</p>
+   <h2>Siamo gli eredi di tutte queste generazioni e gli antenati di quelle che verranno.</h2>
+   <div class="cta" style="margin-top:26px"><a class="p" href="https://claude.ai/artifact/JDcLJRC67oojRRnjmNW1Tu" target="_blank" rel="noopener">Apri il compendio completo ↗</a></div>
+  </div>
+  <ol>
+   <li><b>Vedere le opere dal vivo.</b> Un museo, una chiesa, un sito archeologico insegnano più di cento pagine.</li>
+   <li><b>Leggere i classici, poco alla volta.</b> Un canto di Dante, un dialogo di Platone, una novella di Boccaccio bastano per sentirne la voce.</li>
+   <li><b>Collegare sempre.</b> Davanti a un quadro o a una notizia, chiediti in quale capitolo di questa storia si colloca.</li>
+  </ol>
+ </div>
+ <div class="wrap foot"><p style="margin:0 0 10px"><b style="color:var(--ink)">Aggiornamenti.</b> 10 dicembre 2026: nascono il sito, il viaggio nel tempo con 21 periodi, la linea del tempo con 278 date su cinque fasce, le pagine di lettura del compendio con 118 immagini e i nove volumi della Summa. Il sito cresce nel tempo: ogni segnalazione dei lettori viene letta e, se corretta, entra nell'aggiornamento successivo.</p>Testi, date e percorsi vengono dal compendio <a href="https://claude.ai/artifact/JDcLJRC67oojRRnjmNW1Tu" target="_blank" rel="noopener">Da ciò che eravamo a ciò che siamo</a>. Il testo di ogni pagina è quello del documento; i grafici interattivi e gli approfondimenti restano nel compendio. Aggiornato il 10 dicembre 2026.</div>
+</footer>
+{{FB}}
+
+<script>
+{{EV}}
+const SITE={{SITE}};
+</script>
+<script>
+{{APP}}
+</script>
+<script>
+const READ={{READ}};
+</script>
+<script>
+{{SITEJS}}
+</script>
+<script>
+{{VTIMEJS}}
+</script>
+<script>
+{{FBJS}}
+</script>
+<script>
+{{READERJS}}
+</script>
+</body>
+</html>

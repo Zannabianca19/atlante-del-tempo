@@ -1,0 +1,23 @@
+const TAPPE=[
+[-3300000,-40000,1,1,"Il lungo inizio","Per milioni di anni la nostra storia è quella di specie diverse di ominidi: pietre scheggiate, il fuoco, poi Homo sapiens che esce dall'Africa e popola il pianeta."],
+[-40000,-10000,1,1,"La rivoluzione dei simboli","Compaiono le grotte dipinte, le prime sculture, gli ornamenti: gli esseri umani cominciano a rappresentare ciò che vedono e ciò che immaginano."],
+[-10000,-3500,1,1,"Campi, villaggi e pietre erette","Con la fine dell'era glaciale nascono l'agricoltura e l'allevamento. I villaggi crescono, si erigono i primi santuari e i megaliti orientati sul sole."],
+[-3500,-2000,2,2,"Le prime città e la scrittura","Lungo i grandi fiumi nascono città, re, templi e scribi. In Mesopotamia e in Egitto la scrittura trasforma il modo di ricordare e di governare."],
+[-2000,-1000,2,2,"Gli imperi del bronzo","Babilonia, l'Egitto del Nuovo Regno, gli Shang in Cina, i palazzi di Creta e Micene: un mondo di grandi regni collegati dai commerci, che crolla intorno al 1200 a.C."],
+[-1000,-500,3,3,"Ferro, alfabeto e nuove città","Il ferro si diffonde, l'alfabeto fenicio viaggia nel Mediterraneo, nascono la polis greca e Roma; in Persia sorge il primo grande impero universale."],
+[-500,-1,3,4,"L'età dei filosofi e degli imperi","Buddha, Confucio, i filosofi greci: nascono le grandi idee che reggono ancora il mondo. Alessandro, Roma e la Cina dei Qin e degli Han costruiscono imperi immensi."],
+[1,500,4,5,"Roma, la Cina degli Han e le nuove fedi","L'impero romano raggiunge la massima estensione e diventa cristiano; il buddhismo si diffonde in Asia. In Occidente l'impero si dissolve."],
+[500,1000,4,8,"Bisanzio, l'Islam e la Cina dei Tang","Nasce l'Islam e in un secolo si estende dalla Spagna all'India. Bisanzio custodisce l'eredità romana, la Cina dei Tang è la civiltà più ricca del tempo."],
+[1000,1300,4,5,"Cattedrali, crociate e Mongoli","L'Europa rinasce: città, università, cattedrali. Le crociate mettono a contatto Oriente e Occidente; i Mongoli costruiscono il più vasto impero di terra della storia."],
+[1300,1450,4,5,"Peste, Dante e il primo Rinascimento","La peste nera uccide un terzo degli europei. In Italia Giotto, Dante e Petrarca aprono una nuova stagione; nelle Americhe fioriscono gli Aztechi e gli Inca."],
+[1450,1550,5,6,"Stampa, navi e Rinascimento","La stampa moltiplica i libri, le navi europee attraversano gli oceani, Leonardo e Michelangelo portano l'arte al vertice. Lutero spezza l'unità della cristianità."],
+[1550,1650,5,6,"Il mondo si allarga","Imperi globali, guerre di religione, il Barocco. Copernico e Galileo cambiano il posto dell'uomo nell'universo; in Giappone e in Cina si consolidano nuove dinastie."],
+[1650,1750,6,6,"La ragione e i re assoluti","Newton scopre le leggi del moto, Versailles diventa il modello delle corti. Locke e i primi illuministi ripensano il potere e i diritti."],
+[1750,1815,6,6,"Le rivoluzioni","La macchina a vapore avvia la rivoluzione industriale; le rivoluzioni americana e francese proclamano i diritti dell'uomo; Napoleone ridisegna l'Europa."],
+[1815,1870,7,7,"Ferrovie e nazioni","Treni, telegrafi e fabbriche cambiano la vita quotidiana. I popoli si organizzano in nazioni: nascono l'Italia unita e il Giappone moderno. Darwin cambia l'immagine dell'uomo."],
+[1870,1914,7,7,"L'età dell'imperialismo","Elettricità, telefono, automobile, cinema. Le potenze europee si spartiscono l'Africa; l'arte, dall'Impressionismo al Cubismo, rompe con la tradizione."],
+[1914,1945,8,7,"Le guerre mondiali","Due guerre mondiali, la rivoluzione russa, i totalitarismi, la Shoah e la bomba atomica: il periodo più distruttivo della storia."],
+[1945,1970,8,7,"Guerra fredda e decolonizzazione","USA e URSS si contendono il mondo; decine di colonie diventano Stati indipendenti. Nasce l'Europa unita, l'uomo arriva sulla Luna."],
+[1970,1991,8,7,"La fine del secolo breve","Il microprocessore, la crisi del petrolio, le dittature in America Latina. Nel 1989 cade il Muro di Berlino, nel 1991 finisce l'Unione Sovietica."],
+[1991,2027,9,7,"Il mondo globale","Internet, la globalizzazione, nuove crisi e nuove guerre, la pandemia e l'intelligenza artificiale: il presente in cui viviamo."]
+];

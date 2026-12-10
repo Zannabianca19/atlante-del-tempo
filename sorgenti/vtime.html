@@ -1,0 +1,42 @@
+<style>
+.vt{position:relative;background:linear-gradient(180deg,#0a0f24 0%,color-mix(in srgb,#2a2350 calc(var(--p,0)*1%),#0e1530) 100%);border-bottom:1px solid var(--rule);transition:background .6s}
+.vt .top2{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 24px;margin-bottom:22px}
+.rail{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;scrollbar-width:thin}
+.rail button{flex:none;scroll-snap-align:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:rgba(10,15,36,.6);color:#c9c5d6;font-size:13px;white-space:nowrap;cursor:pointer}
+.rail button:hover{border-color:var(--mute);color:var(--ink)}
+.rail button[aria-current=true]{background:var(--dawn);color:#1a1020;border-color:var(--dawn);font-weight:600}
+.stage{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;margin:18px 0 8px}
+.arrow{width:52px;height:52px;border-radius:50%;border:1px solid #3a4475;background:rgba(10,15,36,.6);color:var(--ink);font-size:24px;cursor:pointer}
+.arrow:hover{border-color:var(--dawn)}
+.arrow:disabled{opacity:.3;cursor:default}
+.stage .when2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(40px,6.5vw,84px);line-height:1;color:var(--dawn);margin:0;font-variant-numeric:lining-nums}
+.stage h3{font-size:clamp(26px,3vw,36px);margin:8px 0 8px}
+.stage p{font-family:Spectral,Georgia,serif;font-size:18px;color:#ddd6c8;margin:0;max-width:72ch}
+.vlinks{display:flex;flex-wrap:wrap;gap:8px 20px;margin:14px 0 26px;font-size:15px}
+.vlinks a,.vlinks button{color:var(--dawn);font-weight:600;text-decoration:none;background:none;border:0;padding:6px 0;cursor:pointer}
+.vlinks a:hover,.vlinks button:hover{text-decoration:underline}
+.cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.colx{background:rgba(5,8,26,.55);border:1px solid var(--rule);border-top:3px solid var(--c);border-radius:12px;padding:14px 14px 10px;min-height:120px}
+.colx h4{font-family:Inter,sans-serif;font-size:13px;font-weight:600;color:var(--c);margin:0 0 8px;display:flex;justify-content:space-between}
+.colx h4 span{color:var(--mute);font-weight:400}
+.it{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid rgba(255,255,255,.06);padding:8px 0;cursor:pointer;color:var(--ink);font-size:14px;line-height:1.35}
+.it:hover .tt{text-decoration:underline}
+.it .dd{display:block;font-family:Spectral,Georgia,serif;font-size:13px;color:var(--mute)}
+.colx .none{font-size:13px;color:var(--mute);padding:8px 0}
+@media (max-width:1100px){.cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}.stage{grid-template-columns:minmax(0,1fr)}.stage .arrow{display:none}}
+.navm{display:flex;gap:8px}
+</style>
+<section class="band vt homeonly" id="viaggio">
+ <div class="wrap">
+  <div class="top2">
+   <div><p class="kicker">Viaggio nel tempo</p><h2 class="h2" style="margin:0">Ripercorri gli anni</h2></div>
+   
+  </div>
+  <p class="intro" style="margin-bottom:14px">Scegli un periodo: vedrai insieme che cosa accadeva nella storia, nell'arte, nelle idee, nella scienza e nei simboli. Puoi andare avanti e indietro con le frecce, anche da tastiera.</p>
+  <nav class="rail" id="rail" aria-label="Periodi"></nav>
+  <div class="stage" aria-live="polite"><button class="arrow" id="vprev" aria-label="Periodo precedente">‹</button><div id="vhead"></div><button class="arrow" id="vnext" aria-label="Periodo successivo">›</button></div>
+  <div class="vlinks" id="vlinks"></div>
+  <div class="cols" id="vcols"></div>
+ </div>
+</section>

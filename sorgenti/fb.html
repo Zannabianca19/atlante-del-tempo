@@ -1,0 +1,35 @@
+<style>
+.fbb{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:40;min-height:46px;padding:0 18px;border-radius:999px;border:1px solid #3a4475;background:#141c3d;color:var(--ink);font-weight:600;cursor:pointer;box-shadow:0 10px 30px -10px rgba(0,0,0,.8)}
+.fbb:hover{border-color:var(--dawn)}
+.fbm{position:fixed;inset:0;z-index:60;background:rgba(4,6,18,.8);display:grid;place-items:center;padding:16px}
+.fbm[hidden]{display:none}
+.fbm form{width:min(560px,100%);max-height:calc(100vh - 32px);overflow:auto;background:var(--bg2);border:1px solid var(--rule);border-radius:16px;padding:22px}
+.fbm h3{font-size:30px;margin-bottom:6px}
+.fbm p.sub{margin:0 0 14px}
+.fbm label{display:block;font-size:14px;color:#c9c5d6;margin:12px 0 6px}
+.fbm select,.fbm textarea,.fbm input{width:100%;font-size:16px;padding:10px 12px;border-radius:8px;border:1px solid var(--rule);background:var(--bg);color:var(--ink)}
+.fbm textarea{min-height:120px;resize:vertical}
+.fbm .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;margin-top:16px}
+.fbm .ok{background:var(--dawn);color:#1a1020;border:0;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;cursor:pointer}
+.fbm .no{background:none;border:1px solid var(--rule);color:var(--ink);min-height:44px;padding:0 18px;border-radius:999px;cursor:pointer}
+.fbm .msg{font-size:15px;margin-top:12px;color:var(--ink)}
+.fbm .ctx{font-size:13px;color:var(--mute)}
+</style>
+<button class="fbb" id="fbb">Segnala o correggi</button>
+<div class="fbm" id="fbm" hidden role="dialog" aria-modal="true" aria-labelledby="fbt">
+ <form id="fbf">
+  <h3 id="fbt">Aiuta a migliorare il sito</h3>
+  <p class="sub">Hai trovato un errore, manca qualcosa, conosci una fonte migliore? Ogni segnalazione viene letta e, se corretta, entra nel prossimo aggiornamento.</p>
+  <p class="ctx" id="fbctx"></p>
+  <label for="fbk">Tipo di segnalazione</label>
+  <select id="fbk"><option>Errore da correggere</option><option>Manca qualcosa</option><option>Fonte o bibliografia</option><option>Immagine</option><option>Suggerimento sul sito</option></select>
+  <label for="fbx">Che cosa hai notato</label>
+  <textarea id="fbx" required placeholder="Per esempio: la data della battaglia di Lepanto è il 7 ottobre 1571, non 1572."></textarea>
+  <label for="fbs">Fonte (facoltativa)</label>
+  <input id="fbs" type="url" placeholder="https://…">
+  <label for="fbn">Il tuo nome (facoltativo)</label>
+  <input id="fbn" type="text" autocomplete="name">
+  <div class="msg" id="fbmsg" aria-live="polite"></div>
+  <div class="row"><button type="button" class="no" id="fbc">Chiudi</button><button type="submit" class="ok" id="fbsend">Invia</button></div>
+ </form>
+</div>
