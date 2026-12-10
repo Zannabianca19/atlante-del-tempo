@@ -154,138 +154,207 @@ L'hangul nasce con 28 lettere (oggi ne restano in uso 24), pensate a tavolino da
 
 ### 113
 W: Caduta di Costantinopoli
+F: Britannica: Fall of Constantinople | https://www.britannica.com/event/Fall-of-Constantinople-1453
+F: World History Encyclopedia: 1453, The Fall of Constantinople | https://www.worldhistory.org/article/1180/1453-the-fall-of-constantinople/
+V: 2026-12-10
 Il 29 maggio 1453, dopo quasi due mesi di assedio, l'esercito ottomano del giovane sultano Maometto II conquista Costantinopoli. I grandi cannoni costruiti da un ingegnere ungherese aprono brecce nelle antiche mura; l'ultimo imperatore, Costantino XI, muore combattendo.
 
 Finisce così, dopo oltre mille anni, l'impero bizantino, ultimo erede di Roma. Costantinopoli, che sarà chiamata Istanbul, diventa la capitale ottomana e Santa Sofia una moschea. Molti dotti greci fuggono in Italia portando manoscritti antichi. Per lungo tempo questa data è stata considerata, insieme al 1492, la fine del Medioevo.
 
 ### 114
 W: Bibbia di Gutenberg
+F: Library of Congress: The Gutenberg Bible | https://www.loc.gov/exhibits/bibles/interactives/gutenberg/index.html
+F: Britannica: Gutenberg Bible | https://www.britannica.com/topic/Gutenberg-Bible
+V: 2026-12-10
 Intorno al 1455 a Magonza, in Germania, Johannes Gutenberg completa la stampa di una Bibbia in latino, in circa 180 copie, su carta e su pergamena. È il primo grande libro stampato in Europa con caratteri mobili di metallo.
 
-L'invenzione di Gutenberg combina più elementi: caratteri fusi in una lega di piombo, stagno e antimonio, tutti uguali e riutilizzabili; un inchiostro a base d'olio; un torchio derivato da quelli per il vino. In cinquant'anni si stampano in Europa milioni di libri. La stampa rende i testi più economici, uguali e diffusi: senza di essa la Riforma, la rivoluzione scientifica e l'Illuminismo sarebbero stati impossibili.
+L'invenzione di Gutenberg combina più elementi: caratteri fusi in una lega di piombo, stagno e antimonio, tutti uguali e riutilizzabili; un inchiostro a base d'olio; un torchio derivato da quelli per il vino. In cinquant'anni si stampano in Europa milioni di libri. La stampa rende i testi più economici, uguali e diffusi: senza di essa la Riforma, la rivoluzione scientifica e l'Illuminismo sono difficili da immaginare.
 
 ### 115
 W: Dittico dei duchi di Urbino
+F: Uffizi: I duchi di Urbino | https://www.uffizi.it/en/artworks/the-duke-and-duchess-of-urbino-federico-da-montefeltro-and-battista-sforza
+F: Smarthistory: Portraits of the Duke and Duchess of Urbino | https://smarthistory.org/piero-della-francesca-portraits-of-the-duke-and-duchess-of-urbino/
+V: 2026-12-10
 Intorno al 1473-1475 Piero della Francesca dipinge il ritratto di Federico da Montefeltro, duca di Urbino, e della moglie Battista Sforza, morta da poco. I due si guardano di profilo su due tavole affiancate, davanti a un paesaggio ampio e luminoso; sul retro sono raffigurati su carri trionfali con le virtù.
 
 Federico è mostrato dal lato sinistro perché aveva perso l'occhio destro e parte del naso in un torneo. Il dittico unisce il ritratto di profilo, come sulle monete antiche, alla luce chiara e allo spazio misurato che erano la specialità di Piero, matematico oltre che pittore. Oggi si trova agli Uffizi di Firenze.
 
 ### 116
 W: Nascita di Venere
+F: Uffizi: Nascita di Venere | https://www.uffizi.it/en/artworks/birth-of-venus
+F: Britannica: Birth of Venus | https://www.britannica.com/topic/Birth-of-Venus
+V: 2026-12-10
 Intorno al 1485 Sandro Botticelli dipinge a Firenze, probabilmente per un membro della famiglia Medici, la Nascita di Venere. La dea, nata dalla spuma del mare, arriva a riva in piedi su una conchiglia, sospinta dai venti Zefiro e Aura, mentre una figura femminile, forse una delle Ore, si prepara a coprirla con un manto fiorito.
 
 È uno dei primi grandi dipinti dopo l'antichità con un soggetto mitologico e un nudo femminile in grandezza quasi naturale. Per i filosofi neoplatonici della cerchia dei Medici, Venere poteva rappresentare la bellezza che eleva l'anima verso il divino. L'opera è agli Uffizi ed è tra le immagini più riconoscibili del Rinascimento.
 
 ### 117
 W: Cristoforo Colombo
+F: Britannica: Where Did Columbus Land? | https://www.britannica.com/topic/Where-Did-Columbus-Land
+F: World History Encyclopedia: Columbian Exchange | https://www.worldhistory.org/Columbian_Exchange/
+V: 2026-12-10
 Il 12 ottobre 1492 il navigatore genovese Cristoforo Colombo, al servizio dei re di Spagna, sbarca su un'isola delle Bahamas, che chiama San Salvador. Cercava una rotta per l'Asia navigando verso ovest e fino alla morte crederà di essere arrivato nelle Indie.
 
 Colombo non è il primo europeo in America: i Vichinghi c'erano stati intorno all'anno 1000. Ma il suo viaggio crea un collegamento stabile tra i due mondi. Comincia lo scambio colombiano di piante, animali, persone e malattie: patate, mais e pomodori arrivano in Europa, cavalli e grano in America, insieme a epidemie che decimano le popolazioni indigene, e più tardi la tratta degli schiavi africani.
 
 ### 118
 W: Partita doppia
+F: Britannica: Double-entry bookkeeping | https://www.britannica.com/topic/double-entry-bookkeeping
+F: Britannica Kids: Luca Pacioli | https://kids.britannica.com/students/article/Luca-Pacioli/312873
+V: 2026-12-10
 Nel 1494 il frate francescano e matematico Luca Pacioli pubblica a Venezia la Summa de arithmetica, una grande enciclopedia della matematica. Un capitolo descrive il metodo di contabilità "alla veneziana", la partita doppia, in cui ogni operazione viene registrata due volte, in dare e in avere, così che i conti devono sempre pareggiare.
 
 Pacioli non inventa il metodo, usato da tempo dai mercanti italiani, ma è il primo a spiegarlo per iscritto e la stampa lo diffonde in tutta Europa. La partita doppia permette di sapere in ogni momento quanto vale un'impresa e se guadagna o perde: è ancora oggi la base della contabilità di tutte le aziende del mondo.
 
 ### 119
 W: Ultima Cena (Leonardo)
+F: Britannica: Last Supper | https://www.britannica.com/topic/Last-Supper-fresco-by-Leonardo-da-Vinci
+F: UNESCO: Santa Maria delle Grazie | https://whc.unesco.org/en/list/93/
+V: 2026-12-10
 Tra il 1495 e il 1498 Leonardo da Vinci dipinge sulla parete del refettorio del convento di Santa Maria delle Grazie a Milano, per Ludovico il Moro, l'Ultima Cena. Rappresenta il momento in cui Gesù annuncia "uno di voi mi tradirà" e gli apostoli reagiscono, a gruppi di tre, con gesti di stupore, dolore, indignazione.
 
 Leonardo, invece di dipingere ad affresco, sperimenta una tecnica a tempera su muro asciutto che gli permette di lavorare lentamente; ma il colore comincia a rovinarsi già pochi anni dopo. Il dipinto è sopravvissuto a umidità, restauri sbagliati e a un bombardamento nel 1943. Il restauro finito nel 1999 ha recuperato ciò che restava dell'originale.
 
 ### 120
 W: Safavidi
+F: Britannica: Safavid dynasty | https://www.britannica.com/topic/Safavid-dynasty
+F: Britannica: Ismāʿīl I | https://www.britannica.com/biography/Ismail-I-shah-of-Iran
+V: 2026-12-10
 Nel 1501 Ismail, giovane capo di un ordine sufi dell'Azerbaigian, conquista Tabriz e si proclama scià dell'Iran. Fonda la dinastia safavide, che governerà la Persia fino al 1736, e impone come religione di Stato l'islam sciita duodecimano, allora minoritario nella regione.
 
 È una scelta che segna l'identità dell'Iran fino a oggi: il paese diventa il grande centro dello sciismo, in contrasto con l'impero ottomano sunnita, con cui combatte per oltre un secolo. Sotto lo scià Abbas il Grande, alla fine del Cinquecento, la capitale Isfahan diventa una delle città più belle del mondo, con la grande piazza, moschee e ponti.
 
 ### 121
 W: David (Michelangelo)
+F: Galleria dell'Accademia: David | https://www.galleriaaccademiafirenze.it/en/artworks/david-michelangelo/
+F: Britannica: David | https://www.britannica.com/topic/David-sculpture
+V: 2026-12-10
 Nel 1501 Michelangelo, ventiseienne, riceve dall'Opera del Duomo di Firenze un enorme blocco di marmo di Carrara già sbozzato e abbandonato da altri scultori. Nel 1504 completa il David, alto oltre cinque metri compresa la base. Una commissione, di cui fa parte anche Leonardo, decide di metterlo davanti a Palazzo Vecchio, sede del governo.
 
 A differenza delle versioni precedenti, il David di Michelangelo non è il ragazzo vittorioso con la testa di Golia, ma un giovane concentrato prima della sfida, con lo sguardo teso. Diventa il simbolo della repubblica fiorentina che difende la libertà contro i più forti. Dal 1873 l'originale è alla Galleria dell'Accademia.
 
 ### 122
 W: Horapollo
-Nel 1505 l'editore veneziano Aldo Manuzio stampa per la prima volta gli Hieroglyphica, un trattato in greco attribuito a un egiziano, Orapollo, del V secolo, che spiega il significato di quasi duecento geroglifici. Il manoscritto era arrivato a Firenze nel 1419.
+F: Wikipedia: Horapollo | https://en.wikipedia.org/wiki/Horapollo
+F: University of Toronto CRRS: Horapollo, Hieroglyphica | https://crrs.library.utoronto.ca/items/show/9797
+V: 2026-12-10
+Nel 1505 l'editore veneziano Aldo Manuzio stampa per la prima volta gli Hieroglyphica, un trattato in greco attribuito a un egiziano, Orapollo, del V secolo, che spiega il significato di quasi duecento geroglifici. L'unico manoscritto noto era stato trovato nel 1419 sull'isola greca di Andro e portato poi a Firenze.
 
 Il libro dice per esempio che il serpente che si morde la coda significa l'universo e che il leone significa la forza. Le spiegazioni sono in gran parte sbagliate: interpretano i geroglifici come simboli segreti di idee e non come una scrittura che rappresenta anche dei suoni. Ma gli umanisti ne sono entusiasti e il libro ispira per due secoli l'arte degli emblemi e delle imprese.
 
 ### 123
 W: Volta della Cappella Sistina
+F: Musei Vaticani: la Volta | https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html
+F: Britannica: Michelangelo, the Sistine ceiling | https://www.britannica.com/biography/Michelangelo/The-ceiling-of-the-Sistine-Chapel
+V: 2026-12-10
 Tra il 1508 e il 1512 Michelangelo, che si considerava soprattutto scultore, affresca su incarico di papa Giulio II la volta della Cappella Sistina in Vaticano: oltre 500 metri quadrati con più di trecento figure. Lavora quasi da solo, su un ponteggio da lui progettato, dipingendo in piedi con la testa piegata all'indietro.
 
 Al centro ci sono nove scene della Genesi, dalla separazione della luce dalle tenebre all'ebbrezza di Noè, tra cui la celebre Creazione di Adamo; intorno, profeti, sibille e i corpi atletici degli ignudi. Più di vent'anni dopo, tra il 1536 e il 1541, Michelangelo dipingerà sulla parete dell'altare il Giudizio universale.
 
 ### 124
 W: Il Principe
+F: Britannica: The Prince | https://www.britannica.com/topic/The-Prince
+F: Britannica: Index Librorum Prohibitorum | https://www.britannica.com/topic/Index-Librorum-Prohibitorum
+V: 2026-12-10
 Nel 1513 Niccolò Machiavelli, ex segretario della repubblica di Firenze, caduto in disgrazia con il ritorno dei Medici, scrive nella sua casa di campagna Il Principe, un breve trattato su come si conquista e si conserva il potere. Sarà pubblicato solo nel 1532, dopo la sua morte.
 
 Machiavelli descrive la politica come è, e non come dovrebbe essere: un principe deve saper essere "volpe e leone", usare la forza e l'astuzia, e a volte agire contro la morale comune per il bene dello Stato. Per questo il libro fu messo all'Indice e "machiavellico" divenne sinonimo di cinico. Oggi è considerato l'atto di nascita della scienza politica moderna.
 
 ### 125
 W: Orlando furioso
+F: Treccani: Ariosto, Ludovico | https://www.treccani.it/enciclopedia/ludovico-ariosto/
+F: Britannica: Orlando furioso | https://www.britannica.com/topic/Orlando-furioso
+V: 2026-12-10
 Ludovico Ariosto, poeta alla corte degli Este a Ferrara, pubblica l'Orlando furioso nel 1516 e ne dà l'edizione definitiva, con nuovi canti, nel 1532. È un lunghissimo poema cavalleresco in ottave che continua l'Orlando innamorato di Boiardo.
 
 Il paladino Orlando impazzisce d'amore per la bella Angelica; intorno a lui si intrecciano decine di storie di cavalieri, maghe, mostri e duelli, tra cui il viaggio di Astolfo sulla Luna con l'ippogrifo, per recuperare il senno di Orlando. Ariosto racconta con ironia e leggerezza, e il suo stile, limpido e armonioso, è uno dei vertici della lingua italiana del Rinascimento.
 
 ### 126
 W: Novantacinque tesi
+F: Britannica: Ninety-five Theses | https://www.britannica.com/event/Ninety-five-Theses
+F: World History Encyclopedia: Protestant Reformation | https://www.worldhistory.org/Protestant_Reformation/
+V: 2026-12-10
 Il 31 ottobre 1517 il monaco agostiniano Martin Lutero, professore a Wittenberg, rende pubbliche 95 tesi contro la vendita delle indulgenze, cioè la remissione delle pene per i peccati in cambio di denaro. Secondo la tradizione le affigge alla porta della chiesa del castello; di sicuro le manda al vescovo e la stampa le diffonde in poche settimane in tutta la Germania.
 
 Lutero sostiene che ci si salva solo per fede e per grazia di Dio, e che l'unica autorità è la Bibbia, che traduce in tedesco. Scomunicato nel 1521, trova la protezione di alcuni principi. Comincia la Riforma protestante, che divide per sempre il cristianesimo occidentale.
 
 ### 127
 W: Conquista dell'impero azteco
+F: Britannica: Battle of Tenochtitlan | https://www.britannica.com/event/Battle-of-Tenochtitlan
+F: Britannica: Battle of Cajamarca | https://www.britannica.com/event/Battle-of-Cajamarca-1532
+V: 2026-12-10
 Nel 1519 lo spagnolo Hernán Cortés arriva in Messico con poche centinaia di uomini. Grazie ai cavalli, alle armi d'acciaio e soprattutto all'alleanza con migliaia di guerrieri indigeni nemici degli Aztechi, come i Tlaxcaltechi, conquista Tenochtitlan nel 1521, in una città già devastata dal vaiolo portato dagli europei.
 
 Nel 1532 Francisco Pizarro, con meno di duecento uomini, cattura a Cajamarca l'imperatore inca Atahualpa, approfittando di una guerra civile; lo fa uccidere l'anno dopo nonostante l'enorme riscatto in oro. In pochi decenni i due più grandi imperi delle Americhe scompaiono, e la popolazione indigena crolla per le epidemie e lo sfruttamento.
 
 ### 128
 W: Battaglia di Mohács
+F: Britannica: Battle of Mohács | https://www.britannica.com/event/Battle-of-Mohacs
+F: Britannica: First Battle of Panipat | https://www.britannica.com/event/First-Battle-of-Panipat-1526
+V: 2026-12-10
 Nel 1526 succedono, in due luoghi lontanissimi, due battaglie decisive. A Mohács l'esercito ottomano di Solimano il Magnifico distrugge quello del regno d'Ungheria; il giovane re Luigi II muore nella fuga. Gran parte dell'Ungheria diventa ottomana e tre anni dopo Solimano assedia Vienna.
 
 Nello stesso anno, a Panipat, in India, Babur, un principe dell'Asia centrale discendente di Tamerlano e di Gengis Khan, sconfigge il sultano di Delhi grazie all'artiglieria. Fonda l'impero Moghul, che sotto Akbar e i suoi successori unificherà gran parte dell'India e lascerà capolavori come il Taj Mahal.
 
 ### 129
 W: Niccolò Copernico
+F: Britannica: Nicolaus Copernicus | https://www.britannica.com/biography/Nicolaus-Copernicus
+F: Britannica: Copernican Revolution | https://www.britannica.com/topic/Copernican-Revolution
+V: 2026-12-10
 Nel 1543, l'anno della sua morte, l'astronomo polacco Niccolò Copernico pubblica il De revolutionibus orbium coelestium, "Sulle rivoluzioni delle sfere celesti". Vi sostiene che al centro dell'universo non c'è la Terra, ma il Sole, e che la Terra gli gira intorno come gli altri pianeti, ruotando ogni giorno su se stessa.
 
 Il sistema di Copernico non è più preciso di quello di Tolomeo, perché usa ancora orbite circolari, ma è più semplice e cambia completamente il punto di vista: l'uomo non è più al centro del cosmo. Ci vorrà oltre un secolo, con Keplero, Galileo e Newton, perché l'idea si imponga. Da lui viene l'espressione "rivoluzione copernicana".
 
 ### 130
 W: De humani corporis fabrica
+F: National Library of Medicine: Vesalius | https://www.nlm.nih.gov/exhibition/historicalanatomies/vesalius_bio.html
+F: Metropolitan Museum: De humani corporis fabrica | https://www.metmuseum.org/art/collection/search/358129
+V: 2026-12-10
 Nel 1543 il medico fiammingo Andrea Vesalio, professore a Padova, pubblica a Basilea il De humani corporis fabrica, "Sulla struttura del corpo umano", un grande trattato di anatomia in sette libri con oltre duecento illustrazioni su legno di qualità straordinaria, forse della bottega di Tiziano.
 
 Vesalio seziona personalmente i cadaveri invece di leggere Galeno dalla cattedra mentre un assistente taglia. Così scopre che molte descrizioni di Galeno, basate su animali, sono sbagliate per l'uomo. Il libro esce lo stesso anno di quello di Copernico: il 1543 è spesso indicato come l'inizio della rivoluzione scientifica.
 
 ### 131
 W: Rosarium philosophorum
+F: Wikipedia: Rosary of the Philosophers | https://en.wikipedia.org/wiki/Rosarium_philosophorum
+F: ARAS: On the Rosarium Philosophorum | https://aras.org/node/632545
+V: 2026-12-10
 Nel 1550 viene stampato a Francoforte il Rosarium philosophorum, "il roseto dei filosofi", un trattato di alchimia composto in parte da testi più antichi. È famoso soprattutto per una serie di venti xilografie che illustrano le fasi dell'opera alchemica.
 
 Le immagini mostrano un re e una regina, il Sole e la Luna, che si incontrano, si uniscono, muoiono in un sepolcro e rinascono come un unico essere, maschile e femminile insieme, l'androgino. Per gli alchimisti erano i passaggi della trasformazione della materia. Nel Novecento lo psicologo Carl Gustav Jung le userà per descrivere le trasformazioni della psiche.
 
 ### 132
 W: Battaglia di Lepanto
+F: Britannica: Battle of Lepanto | https://www.britannica.com/event/Battle-of-Lepanto
+F: Britannica: Miguel de Cervantes | https://www.britannica.com/biography/Miguel-de-Cervantes
+V: 2026-12-10
 Il 7 ottobre 1571, nel golfo di Lepanto, in Grecia, la flotta della Lega Santa, formata da Spagna, Venezia, Stato pontificio, Genova e altri Stati italiani e guidata da don Giovanni d'Austria, sconfigge la flotta ottomana. È una delle più grandi battaglie navali della storia, combattuta da centinaia di galee a remi.
 
 In Europa la vittoria viene celebrata come un miracolo e papa Pio V istituisce la festa della Madonna della Vittoria, poi del Rosario. Militarmente cambia meno di quanto si pensasse: Venezia aveva già perso Cipro e gli Ottomani ricostruiscono la flotta in un anno. Tra i feriti c'è Miguel de Cervantes, che perde l'uso della mano sinistra.
 
 ### 133
 W: Iconologia (Ripa)
+F: Metropolitan Museum: Ripa, Nova Iconologia | https://www.metmuseum.org/art/collection/search/370219
+F: Britannica: Cesare Ripa | https://www.britannica.com/biography/Cesare-Ripa
+V: 2026-12-10
 Nel 1593 il perugino Cesare Ripa pubblica a Roma l'Iconologia, un dizionario in ordine alfabetico di centinaia di concetti astratti, come Abbondanza, Carità, Fama, Giustizia, Malinconia, ognuno descritto come una figura umana con abiti, colori e oggetti simbolici. Dall'edizione del 1603 il libro è illustrato.
 
 Ripa raccoglie la tradizione antica, medievale e rinascimentale e la mette in ordine. Per quasi due secoli pittori, scultori e decoratori di tutta Europa useranno l'Iconologia come manuale per rappresentare le idee. Per questo oggi è uno strumento fondamentale per capire le allegorie dell'arte barocca.
 
 ### 134
 W: Vocazione di san Matteo
+F: Smarthistory: Caravaggio, Calling of Saint Matthew | https://smarthistory.org/caravaggio-calling-of-st-matthew/
+F: Britannica: The Calling of St. Matthew | https://www.britannica.com/topic/The-Calling-of-St-Matthew
+V: 2026-12-10
 Tra il 1599 e il 1600 Caravaggio dipinge per la cappella Contarelli nella chiesa di San Luigi dei Francesi a Roma la Vocazione di san Matteo. La scena evangelica è ambientata in una stanza qualunque, una specie di osteria: un gruppo di uomini vestiti alla moda del tempo conta del denaro attorno a un tavolo.
 
 Da destra entra Cristo e indica Matteo, insieme a un fascio di luce che taglia l'ombra in diagonale. La luce è la vera protagonista: rivela, sceglie, chiama. Caravaggio usa persone comuni come modelli e un realismo che scandalizza alcuni contemporanei, ma il suo modo di usare luce e ombra cambia la pittura europea.
 
 ### 135
 W: Amleto
+F: Britannica: Hamlet | https://www.britannica.com/topic/Hamlet-by-Shakespeare
+F: Britannica: List of plays by Shakespeare | https://www.britannica.com/biography/list-of-plays-by-Shakespeare-2069685
+V: 2026-12-10
 Intorno al 1600 William Shakespeare scrive Amleto, la sua tragedia più lunga e forse la più famosa. Il principe di Danimarca incontra il fantasma del padre, che gli rivela di essere stato ucciso dal fratello Claudio, ora re e marito della regina. Amleto deve vendicarlo, ma esita, dubita, finge la pazzia.
 
 È una tragedia del pensiero: il monologo "Essere o non essere" è una delle pagine più citate della letteratura mondiale. Shakespeare, attore e autore per la compagnia del Globe di Londra, scrive circa quaranta opere tra tragedie, commedie e drammi storici, e ha arricchito la lingua inglese di centinaia di parole ed espressioni.
@@ -298,60 +367,90 @@ Antonio Vivaldi, a Venezia, scrive centinaia di concerti, tra cui le Quattro sta
 
 ### 137
 W: Compagnia olandese delle Indie orientali
+F: Britannica: Dutch East India Company | https://www.britannica.com/topic/Dutch-East-India-Company
+F: Britannica: What Was the First Publicly Traded Company? | https://www.britannica.com/video/Dutch-East-India-Company-role-empire-Republic/-193805
+V: 2026-12-10
 Nel 1602 le Province Unite dei Paesi Bassi fondano la VOC, la Compagnia olandese delle Indie orientali, per commerciare spezie con l'Asia. Lo Stato le concede il monopolio e poteri quasi statali: può fare guerre, firmare trattati, costruire fortezze e battere moneta.
 
-È la prima grande società per azioni moderna: chiunque può comprarne quote, che si scambiano nella borsa di Amsterdam, la prima borsa valori del mondo. Nel Seicento la VOC diventa l'impresa più ricca del mondo, controlla le Molucche e Giava, con violenze terribili sulle popolazioni locali. Fallisce alla fine del Settecento.
+È la prima grande società per azioni moderna: chiunque può comprarne quote, che si scambiano nella borsa di Amsterdam, considerata la prima borsa valori moderna. Nel Seicento la VOC diventa l'impresa più ricca del mondo, controlla le Molucche e Giava, con violenze terribili sulle popolazioni locali. Carica di debiti, viene sciolta nel 1799.
 
 ### 138
 W: Shogunato Tokugawa
+F: Britannica: Battle of Sekigahara | https://www.britannica.com/event/Battle-of-Sekigahara
+F: Britannica: Sakoku | https://www.britannica.com/topic/sakoku
+V: 2026-12-10
 Dopo oltre un secolo di guerre tra signori feudali, Tokugawa Ieyasu, vincitore della battaglia di Sekigahara nel 1600, riceve nel 1603 dall'imperatore il titolo di shogun, cioè capo militare supremo. L'imperatore resta a Kyoto con un ruolo simbolico; il vero governo è a Edo, l'attuale Tokyo.
 
 Lo shogunato Tokugawa dura fino al 1868 e garantisce al Giappone oltre due secoli e mezzo di pace. Dagli anni Trenta del Seicento il paese si chiude quasi del tutto agli stranieri: il cristianesimo viene vietato e solo olandesi e cinesi possono commerciare, a Nagasaki. È l'epoca del teatro kabuki, delle stampe ukiyo-e e della crescita delle città.
 
 ### 139
 W: Don Chisciotte della Mancia
+F: Britannica: Don Quixote | https://www.britannica.com/topic/Don-Quixote-novel
+F: Britannica: Miguel de Cervantes | https://www.britannica.com/summary/Miguel-de-Cervantes
+V: 2026-12-10
 Miguel de Cervantes pubblica la prima parte del Don Chisciotte nel 1605 e la seconda nel 1615. Un hidalgo della Mancia, impazzito a forza di leggere romanzi di cavalleria, decide di diventare cavaliere errante e parte su un ronzino, Ronzinante, con il contadino Sancio Panza come scudiero, scambiando mulini a vento per giganti.
 
 Nato come parodia dei romanzi cavallereschi, il libro diventa molto di più: una riflessione sul rapporto tra sogno e realtà, sulla letteratura e sulla follia. Per la sua varietà di voci e di punti di vista è spesso considerato il primo romanzo moderno. Ha avuto un successo enorme fin da subito.
 
 ### 140
 W: Galileo Galilei
-Nel 1609 Galileo Galilei, professore a Padova, costruisce un cannocchiale migliore di quelli olandesi e lo punta verso il cielo. Vede le montagne della Luna, le fasi di Venere, quattro satelliti che girano intorno a Giove, innumerevoli stelle nella Via Lattea. Nel Sidereus nuncius del 1610 annuncia le scoperte, che sostengono il sistema di Copernico.
+F: Britannica: Galileo | https://www.britannica.com/biography/Galileo-Galilei
+F: Britannica: Galileo's Achievements | https://www.britannica.com/summary/Galileos-Achievements
+V: 2026-12-10
+Nel 1609 Galileo Galilei, professore a Padova, costruisce un cannocchiale migliore di quelli olandesi e lo punta verso il cielo. Vede le montagne della Luna, quattro satelliti che girano intorno a Giove, innumerevoli stelle nella Via Lattea, e le annuncia nel Sidereus nuncius del 1610. Poco dopo osserva anche le fasi di Venere: sono prove a favore del sistema di Copernico.
 
-Galileo afferma che il libro della natura è scritto in lingua matematica e che va interrogato con esperimenti e misure. Nel 1633 il tribunale dell'Inquisizione lo costringe ad abiurare il copernicanesimo. Agli arresti domiciliari scrive, nel 1638, i Discorsi su due nuove scienze, base della fisica moderna. Nel 1992 la Chiesa ha riconosciuto l'errore.
+Galileo afferma che il libro della natura è scritto in lingua matematica e che va interrogato con esperimenti e misure. Nel 1633 il tribunale dell'Inquisizione lo costringe ad abiurare il copernicanesimo. Agli arresti domiciliari scrive, nel 1638, i Discorsi su due nuove scienze, base della fisica moderna. Nel 1992 papa Giovanni Paolo II ha riconosciuto gli errori commessi nel suo processo.
 
 ### 141
 W: Rosacroce
+F: Britannica: Rosicrucian | https://www.britannica.com/topic/Rosicrucians
+F: Wikipedia: Fama Fraternitatis | https://en.wikipedia.org/wiki/Fama_Fraternitatis
+V: 2026-12-10
 Nel 1614 viene stampato a Kassel, in Germania, un opuscolo anonimo, la Fama Fraternitatis. Racconta di Christian Rosenkreutz, un cavaliere tedesco del Quattrocento che avrebbe appreso in Oriente una sapienza segreta e fondato una confraternita di saggi impegnati a riformare il mondo. Seguono altri due testi, nel 1615 e nel 1616.
 
 Non esistono prove che la confraternita fosse reale: i testi sono probabilmente un'invenzione letteraria di un gruppo di studiosi luterani di Tubinga, tra cui Johann Valentin Andreae. Ma suscitano in Europa centinaia di risposte e la ricerca dei misteriosi Rosacroce. Dal Settecento in poi nasceranno davvero ordini rosacrociani, legati anche alla massoneria.
 
 ### 142
 W: Guerra dei trent'anni
+F: Britannica: Germany, Thirty Years' War and Westphalia | https://www.britannica.com/place/Germany/The-Thirty-Years-War-and-the-Peace-of-Westphalia
+F: World History Encyclopedia: Thirty Years' War | https://www.worldhistory.org/Thirty_Years'_War/
+V: 2026-12-10
 Nel 1618 a Praga i nobili protestanti di Boemia gettano dalla finestra due funzionari dell'imperatore cattolico. Comincia una guerra che coinvolge quasi tutta l'Europa: nata come conflitto religioso tra cattolici e protestanti nel Sacro Romano Impero, diventa una guerra di potere tra Asburgo, Francia, Svezia e Danimarca.
 
-È una delle guerre più distruttive della storia europea: eserciti di mercenari saccheggiano, fame e peste uccidono; alcune regioni della Germania perdono un terzo della popolazione. La pace di Vestfalia del 1648 riconosce la sovranità degli Stati e la libertà dei principi di scegliere la religione: è considerata la nascita del sistema internazionale moderno.
+È una delle guerre più distruttive della storia europea: eserciti di mercenari saccheggiano, fame e peste uccidono; secondo le stime più diffuse la Germania perde tra il 15 e il 20 per cento degli abitanti, e alcune regioni un terzo o più. La pace di Vestfalia del 1648 riconosce la sovranità degli Stati e la libertà dei principi di scegliere la religione: è considerata la nascita del sistema internazionale moderno.
 
 ### 143
 W: William Harvey
+F: Britannica: William Harvey, discovery of circulation | https://www.britannica.com/biography/William-Harvey/Key-discoveries-and-influences
+F: PMC: Harvey's De motu cordis | https://pmc.ncbi.nlm.nih.gov/articles/PMC2680639/
+V: 2026-12-10
 Nel 1628 il medico inglese William Harvey pubblica un piccolo libro, De motu cordis, in cui dimostra che il sangue non viene prodotto continuamente dal fegato e consumato dagli organi, come insegnava Galeno, ma circola: il cuore lo pompa nelle arterie e lo riceve dalle vene, in un circuito chiuso.
 
 Harvey arriva a questa conclusione con esperimenti e con un semplice calcolo: la quantità di sangue che il cuore pompa in un'ora è molto più grande del peso di tutto il corpo, quindi deve essere sempre lo stesso sangue. Mancavano i capillari che collegano arterie e vene: li vedrà al microscopio Marcello Malpighi nel 1661.
 
 ### 144
 W: Discorso sul metodo
+F: Britannica: The Discourse on Method | https://www.britannica.com/topic/The-Discourse-on-Method
+F: Stanford Encyclopedia of Philosophy: Descartes | https://plato.stanford.edu/entries/descartes/
+V: 2026-12-10
 Nel 1637 il filosofo francese René Descartes, Cartesio, pubblica in Olanda, in francese e non in latino, il Discorso sul metodo. Propone di accettare come vero solo ciò che appare chiaro e distinto, di scomporre i problemi in parti più semplici, di procedere con ordine dal semplice al complesso.
 
 Cartesio decide di dubitare di tutto, anche dei sensi, finché non trova una certezza che resiste al dubbio: se dubito, penso, e se penso, esisto. "Penso, dunque sono". Divide la realtà in materia estesa e pensiero. Il libro è anche l'introduzione a trattati scientifici, tra cui la Geometria, dove nasce la geometria analitica con gli assi cartesiani.
 
 ### 145
 W: Dinastia Qing
+F: Britannica: Qing dynasty | https://www.britannica.com/topic/Qing-dynasty
+F: Britannica: History of China, early Qing | https://www.britannica.com/topic/history-of-China/The-early-Qing-dynasty
+V: 2026-12-10
 Nel 1644 Pechino cade nelle mani di un esercito di contadini ribelli e l'ultimo imperatore Ming si toglie la vita. Poco dopo i Manciù, un popolo del nord-est, entrano in città con l'aiuto di un generale cinese e fondano la dinastia Qing, che governerà la Cina fino al 1912.
 
 I Qing sono una minoranza che domina una grande maggioranza han: impongono il codino agli uomini cinesi, ma adottano le istituzioni e la cultura confuciana. Sotto gli imperatori Kangxi e Qianlong, nel Settecento, la Cina raggiunge la massima estensione, con il Tibet, la Mongolia e il Xinjiang. Nell'Ottocento la dinastia sarà indebolita dalle potenze occidentali.
 
 ### 146
 W: Estasi di santa Teresa
+F: Smarthistory: Bernini, Ecstasy of Saint Teresa | https://smarthistory.org/bernini-ecstasy-of-st-teresa/
+F: Britannica: The Ecstasy of Saint Teresa | https://www.britannica.com/topic/The-Ecstasy-of-Saint-Teresa
+V: 2026-12-10
 Tra il 1647 e il 1652 Gian Lorenzo Bernini realizza per la cappella del cardinale Federico Cornaro nella chiesa di Santa Maria della Vittoria a Roma l'Estasi di santa Teresa. La mistica spagnola, abbandonata su una nuvola, riceve da un angelo sorridente il dardo dell'amore divino, come racconta lei stessa nella sua autobiografia.
 
 Il marmo sembra diventare stoffa, carne, nuvola. Una finestra nascosta fa scendere la luce dall'alto lungo raggi di bronzo dorato; ai lati, come da palchi di teatro, i membri della famiglia Cornaro osservano la scena. È il manifesto del Barocco: unire architettura, scultura e pittura per commuovere lo spettatore.
