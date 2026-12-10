@@ -479,6 +479,9 @@ Il sogno usa un linguaggio di immagini e simboli: condensa più idee in una, spo
 
 ### 204
 W: Meccanica quantistica
+F: Britannica: Quantum mechanics | https://www.britannica.com/science/quantum-mechanics-physics
+F: Britannica: Bohr model | https://www.britannica.com/science/Bohr-model
+V: 2026-12-10
 Nel 1900 il fisico tedesco Max Planck, per spiegare la radiazione emessa dai corpi caldi, ipotizza che l'energia non venga emessa in modo continuo, ma in pacchetti, che chiama quanti. Nel 1905 Einstein usa l'idea per spiegare l'effetto fotoelettrico; nel 1913 Niels Bohr la applica all'atomo.
 
 Negli anni Venti, con Heisenberg, Schrödinger, Dirac, Born e altri, nasce la meccanica quantistica: una teoria che descrive il mondo degli atomi e delle particelle con leggi strane e probabilistiche, come il principio di indeterminazione. È tra le teorie più verificate della scienza e sta alla base dell'elettronica, dei laser, dei computer e della risonanza magnetica.
@@ -530,6 +533,9 @@ La musica, con ritmi irregolari e violenti e dissonanze aspre, e la danza, con m
 
 ### 210
 W: Alla ricerca del tempo perduto
+F: Britannica: In Search of Lost Time | https://www.britannica.com/topic/In-Search-of-Lost-Time
+F: BnF: Support Proust | https://www.bnf.fr/en/support-proust
+V: 2026-12-10
 Tra il 1913 e il 1927 esce, in sette volumi, Alla ricerca del tempo perduto di Marcel Proust; gli ultimi sono pubblicati dopo la sua morte, avvenuta nel 1922. Il narratore ripercorre la propria vita, l'infanzia, gli amori, la società aristocratica e borghese di Parigi tra fine Ottocento e Prima guerra mondiale.
 
 L'episodio più famoso è quello della madeleine: il sapore di un dolcetto inzuppato nel tè fa riaffiorare all'improvviso, intatto, un mondo di ricordi d'infanzia. Proust mostra che il passato non si recupera con la memoria volontaria, ma con quella involontaria, e che l'arte può salvare il tempo perduto. È uno dei vertici del romanzo moderno.
@@ -545,72 +551,108 @@ Il 28 giugno 1914 a Sarajevo un giovane nazionalista serbo-bosniaco, Gavrilo Pri
 
 ### 212
 W: Ferdinand de Saussure
+F: Britannica: Ferdinand de Saussure | https://www.britannica.com/biography/Ferdinand-de-Saussure
+F: Britannica: Semiotics | https://www.britannica.com/science/semiotics
+V: 2026-12-10
 Nel 1916 due allievi del linguista svizzero Ferdinand de Saussure, morto nel 1913, pubblicano il Corso di linguistica generale, ricostruito dai loro appunti delle sue lezioni a Ginevra. Saussure sostiene che la lingua è un sistema di segni, e che ogni segno unisce un significante, il suono o la parola scritta, e un significato, il concetto.
 
 Il legame tra i due è arbitrario: non c'è nessun motivo naturale per cui un certo animale si chiami cane in italiano e dog in inglese. Il valore di ogni segno dipende dalle differenze con gli altri segni del sistema. Saussure immagina una scienza generale dei segni, la semiologia, e ispira lo strutturalismo del Novecento.
 
 ### 213
 W: Rivoluzione russa
+F: Britannica: Russian Revolution | https://www.britannica.com/event/Russian-Revolution
+F: Britannica: How did the Soviet Union form after the Russian Revolution? | https://www.britannica.com/place/How-did-the-Soviet-Union-form-after-the-Russian-Revolution
+V: 2026-12-10
 Nel 1917 la Russia, esausta per la guerra, vive due rivoluzioni. A febbraio (marzo nel nostro calendario) proteste e scioperi a Pietrogrado costringono lo zar Nicola II ad abdicare: nasce un governo provvisorio. A ottobre (novembre) i bolscevichi di Lenin prendono il potere con un'insurrezione armata.
 
-Il nuovo governo firma la pace con la Germania, nazionalizza terre e industrie e vince una sanguinosa guerra civile contro i "bianchi". Nel 1922 nasce l'Unione Sovietica, il primo Stato comunista, retto da un partito unico; la famiglia dello zar era stata uccisa nel 1918. La rivoluzione russa influenzerà tutta la storia del Novecento.
+Il nuovo governo firma la pace con la Germania, nazionalizza terre e industrie e vince una sanguinosa guerra civile contro i "bianchi". Il 30 dicembre 1922 nasce l'Unione Sovietica, il primo Stato comunista, retto da un partito unico; la famiglia dello zar era stata uccisa nel 1918. La rivoluzione russa influenzerà tutta la storia del Novecento.
 
 ### 214
 W: Svastica
+F: USHMM: History of the Swastika | https://encyclopedia.ushmm.org/content/en/article/history-of-the-swastika
+F: Britannica: Swastika | https://www.britannica.com/topic/swastika
+V: 2026-12-10
 Nel 1920 Adolf Hitler sceglie per il Partito nazionalsocialista una bandiera rossa con un cerchio bianco e al centro una svastica nera inclinata. La svastica, una croce con i bracci piegati, è uno dei simboli più antichi e diffusi del mondo: in India, nell'induismo, nel buddhismo e nel giainismo, è ancora oggi un segno di buon augurio e prosperità.
 
 Nell'Ottocento alcuni studiosi europei l'avevano associata ai presunti antichi "Ariani", e i movimenti nazionalisti tedeschi l'avevano adottata. Con il nazismo diventa il simbolo dell'odio razziale, della guerra e dello sterminio. In Europa è oggi un simbolo vietato in molti paesi, mentre in Asia continua ad avere il suo significato originale.
 
 ### 215
 W: Marcia su Roma
+F: Treccani: Marcia su Roma | https://www.treccani.it/enciclopedia/marcia-su-roma_(Dizionario-di-Storia)/
+F: Britannica: March on Rome | https://www.britannica.com/event/March-on-Rome
+V: 2026-12-10
 Alla fine di ottobre del 1922 migliaia di squadristi fascisti in camicia nera si radunano attorno a Roma minacciando di prendere il potere con la forza. Il governo chiede di proclamare lo stato d'assedio, ma il re Vittorio Emanuele III rifiuta di firmarlo. Il 30 ottobre affida a Benito Mussolini l'incarico di formare il governo.
 
 La marcia è più una minaccia che un'insurrezione, ma funziona. Nei tre anni successivi, dopo l'assassinio del deputato socialista Giacomo Matteotti nel 1924, Mussolini trasforma il governo in una dittatura: partito unico, fine della libertà di stampa, opposizione perseguitata. Il fascismo durerà fino al 1943-1945.
 
 ### 216
 W: Muralismo messicano
+F: Britannica: Diego Rivera | https://www.britannica.com/biography/Diego-Rivera
+F: MoMA: Diego Rivera, cronologia | https://www.moma.org/interactives/exhibitions/2011/rivera/chronology.php
+V: 2026-12-10
 Nel 1922, dopo la rivoluzione messicana, il ministro dell'Educazione José Vasconcelos affida ad alcuni pittori le pareti di edifici pubblici. Diego Rivera dipinge il suo primo murale, La creazione, nell'anfiteatro della Scuola nazionale preparatoria di Città del Messico. Con lui lavorano José Clemente Orozco e David Alfaro Siqueiros.
 
 È la nascita del muralismo messicano: grandi pitture murali accessibili a tutti, anche a chi non sa leggere, che raccontano la storia del Messico, le civiltà precolombiane, la conquista, la rivoluzione, il lavoro dei contadini e degli operai. Il movimento influenzerà l'arte pubblica in tutto il mondo, anche negli Stati Uniti.
 
 ### 217
 W: Ulisse (romanzo)
+F: Britannica: Ulysses | https://www.britannica.com/topic/Ulysses-novel-by-Joyce
+F: Library of Congress: James Joyce, Ulysses and the meaning of obscenity | https://blogs.loc.gov/law/2016/02/james-joyce-ulysses-and-the-meaning-of-obscenity/
+V: 2026-12-10
 Il 2 febbraio 1922, giorno del suo quarantesimo compleanno, lo scrittore irlandese James Joyce pubblica a Parigi l'Ulisse. Il romanzo racconta una sola giornata, il 16 giugno 1904, a Dublino, seguendo l'agente pubblicitario Leopold Bloom, la moglie Molly e il giovane Stephen Dedalus. Ogni capitolo corrisponde a un episodio dell'Odissea.
 
-Joyce usa stili diversi in ogni capitolo e il "flusso di coscienza", che riproduce i pensieri dei personaggi così come scorrono, senza punteggiatura, come nel lungo monologo finale di Molly. Il libro viene vietato per oscenità negli Stati Uniti fino al 1933. È uno dei romanzi più importanti del Novecento. Il 16 giugno si festeggia il Bloomsday.
+Joyce usa stili diversi in ogni capitolo e il "flusso di coscienza", che riproduce i pensieri dei personaggi così come scorrono, a volte perfino senza punteggiatura, come nel lungo monologo finale di Molly. Il libro viene vietato per oscenità negli Stati Uniti fino al 1933. È uno dei romanzi più importanti del Novecento. Il 16 giugno si festeggia il Bloomsday.
 
 ### 218
 W: Mustafa Kemal Atatürk
+F: Britannica: Kemal Atatürk, the Turkish republic | https://www.britannica.com/biography/Kemal-Ataturk/The-Turkish-republic
+F: Britannica: Turkey, declaration of the republic | https://www.britannica.com/place/Turkey/Declaration-of-the-Turkish-republic
+V: 2026-12-10
 Dopo la sconfitta nella Prima guerra mondiale l'impero ottomano viene smembrato e la stessa Anatolia è occupata da potenze straniere. Il generale Mustafa Kemal guida una guerra di liberazione e, il 29 ottobre 1923, proclama la Repubblica di Turchia, con capitale Ankara; ne è il primo presidente.
 
-Kemal trasforma radicalmente il paese: abolisce il sultanato e il califfato, separa la religione dallo Stato, introduce l'alfabeto latino al posto di quello arabo, i codici europei, il calendario occidentale, il voto alle donne. Nel 1934 il Parlamento gli dà il cognome Atatürk, "padre dei Turchi". Il suo governo è però autoritario e a partito unico.
+Kemal trasforma radicalmente il paese: dopo il sultanato, abolito nel 1922, abolisce nel 1924 il califfato, separa la religione dallo Stato, introduce l'alfabeto latino al posto di quello arabo, i codici europei, il calendario occidentale, il voto alle donne. Nel 1934 il Parlamento gli dà il cognome Atatürk, "padre dei Turchi". Il suo governo è però autoritario e a partito unico.
 
 ### 219
 W: Surrealismo
+F: Britannica: Manifeste du surréalisme | https://www.britannica.com/topic/Manifeste-du-surrealisme
+F: MoMA: Surrealist strategies | https://www.moma.org/collection/terms/surrealism/surrealist-strategies
+V: 2026-12-10
 Nel 1924 il poeta francese André Breton pubblica il Manifesto del Surrealismo. Lo definisce un "automatismo psichico puro": esprimere il funzionamento reale del pensiero, senza il controllo della ragione e della morale. Ispirato da Freud, il movimento vuole liberare l'inconscio, i sogni, il desiderio, il caso.
 
 Il Surrealismo coinvolge scrittori, pittori, fotografi, registi: Max Ernst, Joan Miró, René Magritte, Salvador Dalí con i suoi orologi molli, Man Ray, Luis Buñuel. Immagini assurde e inquietanti, accostamenti inaspettati, scrittura automatica, giochi collettivi. Dopo il dadaismo, è il movimento d'avanguardia più influente del periodo tra le due guerre.
 
 ### 220
 W: Penicillina
-Nel settembre 1928 il batteriologo scozzese Alexander Fleming, tornato dalle vacanze nel suo laboratorio al St Mary's Hospital di Londra, nota che in una piastra di coltura di stafilococchi è cresciuta una muffa, il Penicillium, e che intorno a essa i batteri sono morti. Chiama la sostanza prodotta dalla muffa penicillina.
+F: American Chemical Society: Discovery and development of penicillin | https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html
+F: Britannica: Alexander Fleming | https://www.britannica.com/biography/Alexander-Fleming
+V: 2026-12-10
+Il 3 settembre 1928 il batteriologo scozzese Alexander Fleming, tornato dalle vacanze nel suo laboratorio al St Mary's Hospital di Londra, nota che in una piastra di coltura di stafilococchi è cresciuta una muffa, il Penicillium, e che intorno a essa i batteri sono morti. Chiama la sostanza prodotta dalla muffa penicillina.
 
 Fleming non riesce a produrla in quantità. Ci riescono, all'inizio degli anni Quaranta, a Oxford, Howard Florey ed Ernst Chain; la produzione industriale negli Stati Uniti la rende disponibile per i soldati alleati. È il primo antibiotico: infezioni che prima uccidevano diventano curabili. I tre ricevono il Nobel nel 1945.
 
 ### 221
 W: Piano quinquennale
+F: Britannica: Five-Year Plans | https://www.britannica.com/money/Five-Year-Plans
+F: Britannica: collectivization | https://www.britannica.com/money/collectivization
+V: 2026-12-10
 Nel 1928 Iosif Stalin, ormai padrone dell'Unione Sovietica dopo la morte di Lenin, lancia il primo piano quinquennale: un programma di industrializzazione rapidissima, diretto dallo Stato, con obiettivi di produzione fissati dal centro per acciaio, carbone, elettricità, macchinari.
 
 In pochi anni nascono enormi complessi industriali e nuove città, come Magnitogorsk. Ma il prezzo è altissimo: la collettivizzazione forzata delle campagne, con la deportazione dei contadini benestanti, i kulaki, e l'uso del lavoro forzato nei campi del gulag. L'URSS diventa una grande potenza industriale, capace di resistere alla Germania nella Seconda guerra mondiale.
 
 ### 222
 W: Grande depressione
+F: Britannica: Stock market crash of 1929 | https://www.britannica.com/event/stock-market-crash-of-1929
+F: Britannica: Great Depression | https://www.britannica.com/event/Great-Depression/Causes-of-the-decline
+V: 2026-12-10
 Nell'ottobre 1929 la Borsa di Wall Street, a New York, crolla dopo anni di speculazione: il "giovedì nero" del 24 ottobre e il "martedì nero" del 29. È l'inizio della Grande Depressione, la più grave crisi economica del mondo industriale.
 
 Le banche falliscono, le fabbriche chiudono, il commercio mondiale crolla. Negli Stati Uniti la disoccupazione arriva a un lavoratore su quattro. La crisi si diffonde in Europa, soprattutto in Germania, dove favorisce l'ascesa del nazismo. Per uscirne il presidente americano Roosevelt lancia il New Deal, con grandi lavori pubblici e protezioni sociali; l'economista Keynes teorizza l'intervento dello Stato nell'economia.
 
 ### 223
 W: Legge di Hubble
+F: Britannica: Hubble's law | https://www.britannica.com/science/Hubbles-law
+F: Britannica: Galaxies and the expanding universe | https://www.britannica.com/science/astronomy/Galaxies-and-the-expanding-universe
+V: 2026-12-10
 Nel 1929 l'astronomo americano Edwin Hubble, all'osservatorio di Mount Wilson in California, pubblica una scoperta decisiva: le galassie si allontanano da noi, e più sono lontane più velocemente si allontanano. Pochi anni prima aveva già dimostrato che la Via Lattea non è tutto l'universo, ma una galassia tra innumerevoli altre.
 
 La spiegazione è che l'universo stesso si sta espandendo: lo aveva previsto pochi anni prima il belga Georges Lemaître. Se si espande, in passato doveva essere molto più piccolo e denso: è l'idea che porterà alla teoria del Big Bang. Il telescopio spaziale lanciato nel 1990 porta il nome di Hubble.
@@ -626,228 +668,343 @@ In Ucraina la carestia è chiamata Holodomor, "sterminio per fame". Il regime im
 
 ### 225
 W: Legge dei pieni poteri
+F: Britannica: Enabling Act | https://www.britannica.com/topic/Enabling-Act
+F: USHMM: The Nazi rise to power | https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power
+V: 2026-12-10
 Il 30 gennaio 1933 il presidente tedesco Hindenburg nomina cancelliere Adolf Hitler, capo del partito nazista, che alle elezioni precedenti era diventato il primo partito, pensando di poterlo controllare. Il 27 febbraio un incendio distrugge il Reichstag, il Parlamento: il governo lo usa per sospendere le libertà civili e arrestare comunisti e oppositori.
 
 Il 23 marzo, con i deputati comunisti arrestati e in un clima di intimidazione, il Parlamento approva la legge dei pieni poteri, che permette al governo di fare leggi senza il Parlamento. In pochi mesi la Germania diventa una dittatura a partito unico: sindacati sciolti, primi campi di concentramento, persecuzioni.
 
 ### 226
 W: Leggi di Norimberga
+F: USHMM: Nuremberg Laws | https://encyclopedia.ushmm.org/content/en/article/nuremberg-laws
+F: Britannica: Nürnberg Laws | https://www.britannica.com/topic/Nurnberg-Laws
+V: 2026-12-10
 Il 15 settembre 1935, durante il congresso del partito nazista a Norimberga, vengono approvate due leggi razziali. La prima stabilisce che solo chi è "di sangue tedesco" è cittadino del Reich con pieni diritti; la seconda vieta i matrimoni e le relazioni tra ebrei e tedeschi "ariani".
 
 Le leggi definiscono chi è ebreo in base alla religione dei nonni, e tolgono agli ebrei tedeschi la cittadinanza piena. È un passo decisivo verso l'esclusione totale degli ebrei dalla società tedesca, che porterà alla persecuzione e allo sterminio. Nel 1938 anche l'Italia fascista approverà le sue leggi razziali.
 
 ### 227
 W: Grande purga
+F: Britannica: Great Purge | https://www.britannica.com/event/Great-Purge
+F: Britannica: KGB, pre-KGB Soviet security services | https://www.britannica.com/topic/KGB
+V: 2026-12-10
 Tra il 1936 e il 1938 Stalin scatena in Unione Sovietica il Grande Terrore. Con i processi di Mosca, processi spettacolo in cui gli imputati confessano crimini mai commessi, vengono eliminati quasi tutti i vecchi capi bolscevichi della rivoluzione. Poi la repressione si estende all'esercito, al partito e a tutta la società.
 
-La polizia politica, l'NKVD, arresta centinaia di migliaia di persone sulla base di denunce e di quote da raggiungere; circa 700.000 vengono fucilate e moltissime altre deportate nei campi del gulag. Nessuno è al sicuro. Il Terrore indebolisce l'Armata Rossa poco prima della guerra e lascia una paura profonda nella società sovietica.
+La polizia politica, l'NKVD, arresta centinaia di migliaia di persone sulla base di denunce e di quote da raggiungere; secondo Britannica oltre 750.000 vengono fucilate nel solo biennio 1937-1938 e moltissime altre deportate nei campi del gulag. Nessuno è al sicuro. Il Terrore indebolisce l'Armata Rossa poco prima della guerra e lascia una paura profonda nella società sovietica.
 
 ### 228
 W: Guernica (Picasso)
-Il 26 aprile 1937, durante la guerra civile spagnola, aerei tedeschi e italiani alleati del generale Franco bombardano Guernica, piccola città dei Paesi Baschi, uccidendo molti civili. È uno dei primi bombardamenti a tappeto su una popolazione inerme.
+F: Museo Reina Sofía: Guernica | https://www.museoreinasofia.es/en/collections/artwork/guernica-0/
+F: Britannica: Guernica | https://www.britannica.com/topic/Guernica-by-Picasso
+V: 2026-12-10
+Il 26 aprile 1937, durante la guerra civile spagnola, aerei tedeschi e italiani alleati del generale Franco bombardano Guernica, piccola città dei Paesi Baschi, uccidendo molti civili. È uno dei primi bombardamenti aerei che colpiscono in pieno una città e i suoi civili.
 
-Picasso, che sta preparando un'opera per il padiglione spagnolo all'Esposizione internazionale di Parigi, dipinge in poche settimane Guernica: un'enorme tela in bianco, nero e grigio, con un toro, un cavallo agonizzante, una madre che urla con il figlio morto, una lampada. Il quadro diventa il simbolo universale contro la guerra. Dal 1992 è al museo Reina Sofía di Madrid.
+Picasso, che sta preparando un'opera per il padiglione spagnolo all'Esposizione internazionale di Parigi, dipinge in poco più di un mese Guernica: un'enorme tela in bianco, nero e grigio, con un toro, un cavallo agonizzante, una madre che urla con il figlio morto, una lampada. Il quadro diventa il simbolo universale contro la guerra. Dal 1992 è al museo Reina Sofía di Madrid.
 
 ### 229
 W: Notte dei cristalli
-Nella notte tra il 9 e il 10 novembre 1938, in tutta la Germania e in Austria, squadre naziste incendiano centinaia di sinagoghe, distruggono migliaia di negozi e case di ebrei, uccidono decine di persone. Il pretesto è l'uccisione di un diplomatico tedesco a Parigi da parte di un giovane ebreo.
+F: USHMM: Kristallnacht | https://encyclopedia.ushmm.org/content/en/article/kristallnacht
+F: Britannica: Kristallnacht | https://www.britannica.com/event/Kristallnacht
+V: 2026-12-10
+Nella notte tra il 9 e il 10 novembre 1938, in tutta la Germania e in Austria, squadre naziste incendiano o danneggiano oltre mille sinagoghe, distruggono migliaia di negozi e case di ebrei, uccidono almeno 91 persone. Il pretesto è l'uccisione di un diplomatico tedesco a Parigi da parte di un giovane ebreo.
 
 Il nome viene dai vetri infranti delle vetrine che coprivano le strade. Nei giorni seguenti circa 30.000 uomini ebrei vengono deportati nei campi di concentramento e alla comunità ebraica viene imposta una multa enorme per i danni. È il segnale che la persecuzione è diventata violenza aperta. Molti ebrei cercano di emigrare, ma pochi paesi li accolgono.
 
 ### 230
 W: Seconda guerra mondiale
-Il 1° settembre 1939 la Germania nazista invade la Polonia; Francia e Gran Bretagna le dichiarano guerra. Fino al 1945 il conflitto coinvolge quasi tutto il mondo: Germania, Italia e Giappone contro Gran Bretagna, Unione Sovietica, Stati Uniti e Cina. È la guerra più distruttiva della storia, con circa 60-70 milioni di morti, in maggioranza civili.
+F: Britannica: World War II, costs of the war | https://www.britannica.com/event/World-War-II/Costs-of-the-war
+F: Britannica: World War II summary | https://www.britannica.com/summary/World-War-II
+V: 2026-12-10
+Il 1° settembre 1939 la Germania nazista invade la Polonia; Francia e Gran Bretagna le dichiarano guerra. Fino al 1945 il conflitto coinvolge quasi tutto il mondo: Germania, Italia e Giappone contro Gran Bretagna, Unione Sovietica, Stati Uniti e Cina. È la guerra più distruttiva della storia: le stime dei morti, scrive Britannica, vanno da 35 a 60 milioni, in maggioranza civili.
 
 Durante la guerra la Germania nazista compie la Shoah, lo sterminio sistematico di circa sei milioni di ebrei d'Europa, in ghetti, fucilazioni di massa e campi di sterminio come Auschwitz, insieme a rom, disabili, oppositori e prigionieri. La guerra finisce in Europa l'8 maggio 1945 e in Asia a settembre, dopo le bombe atomiche sul Giappone.
 
 ### 231
 W: Progetto Manhattan
+F: OSTI (Dipartimento dell'energia USA): CP-1, Chicago Pile 1 | https://www.osti.gov/opennet/manhattan-project-history/Places/MetLab/cp1.html
+F: Britannica: Atomic bombings of Hiroshima and Nagasaki | https://www.britannica.com/event/atomic-bombings-of-Hiroshima-and-Nagasaki
+F: OSTI: The Manhattan Project (2010) | https://www.osti.gov/opennet/manhattan-project-history/publications/Manhattan_Project_2010.pdf
+V: 2026-12-10
 Il 2 dicembre 1942, sotto le tribune di uno stadio di Chicago, il fisico italiano Enrico Fermi, emigrato negli Stati Uniti per sfuggire alle leggi razziali che colpivano la moglie, avvia il primo reattore nucleare: la prima reazione a catena controllata della storia.
 
-È parte del Progetto Manhattan, il programma segreto americano per costruire la bomba atomica prima della Germania, diretto da Robert Oppenheimer a Los Alamos. Il 16 luglio 1945 avviene il primo test nel deserto del New Mexico; il 6 e il 9 agosto le bombe distruggono Hiroshima e Nagasaki, uccidendo oltre 200.000 persone. Comincia l'era nucleare.
+È parte del Progetto Manhattan, il programma segreto americano per costruire la bomba atomica prima della Germania, diretto da Robert Oppenheimer a Los Alamos. Il 16 luglio 1945 avviene il primo test nel deserto del New Mexico; il 6 e il 9 agosto le bombe distruggono Hiroshima e Nagasaki. Secondo una storia ufficiale del Dipartimento dell'energia americano, solo a Hiroshima i morti salgono a circa 140.000 entro la fine del 1945. Comincia l'era nucleare.
 
 ### 232
 W: Conferenza di Bretton Woods
+F: Federal Reserve History: Creation of the Bretton Woods system | https://www.federalreservehistory.org/essays/bretton-woods-created
+F: IMF: The rethinking of the international monetary system | https://www.imf.org/en/blogs/articles/2021/08/16/from-the-history-books-the-rethinking-of-the-international-monetary-system
+V: 2026-12-10
 Nel luglio 1944, mentre la guerra è ancora in corso, i rappresentanti di 44 paesi alleati si riuniscono a Bretton Woods, nel New Hampshire, per progettare il sistema economico del dopoguerra ed evitare il caos degli anni Trenta. Tra i protagonisti c'è l'economista britannico John Maynard Keynes.
 
 Nasce un sistema di cambi fissi: le monete sono legate al dollaro, e il dollaro è convertibile in oro a 35 dollari l'oncia. Vengono creati il Fondo monetario internazionale e la Banca mondiale. Il sistema accompagna la grande crescita economica occidentale del dopoguerra, fino al 1971, quando gli Stati Uniti sospendono la convertibilità del dollaro in oro.
 
 ### 233
 W: Costituzione della Repubblica Italiana
+F: Camera dei deputati: Assemblea Costituente | https://conoscere.camera.it/norme-essenziali/la-costituzione/assemblea-costituente-nelle-carte-dellarchivio-storico
+F: Senato: Il 2 giugno 1946 | https://www.senato.it/CESUS/2giugno/
+V: 2026-12-10
 Il 2 giugno 1946 gli italiani, e per la prima volta in elezioni nazionali le italiane, votano in un referendum tra monarchia e repubblica: vince la repubblica, con circa il 54% dei voti. Nello stesso giorno eleggono l'Assemblea costituente, che deve scrivere la nuova costituzione.
 
 L'Assemblea, in cui siedono democristiani, socialisti, comunisti, liberali e altri, lavora per un anno e mezzo e trova compromessi tra visioni molto diverse. La Costituzione entra in vigore il 1° gennaio 1948: l'Italia è "una Repubblica democratica, fondata sul lavoro"; ripudia la guerra, garantisce i diritti fondamentali e l'uguaglianza di tutti i cittadini.
 
 ### 234
 W: Indipendenza dell'India
+F: Britannica: Partition of India | https://www.britannica.com/event/Partition-of-India
+F: Britannica: Indian Independence Act | https://www.britannica.com/topic/Indian-Independence-Act-1947
+V: 2026-12-10
 Il 15 agosto 1947 l'India diventa indipendente dopo quasi due secoli di dominio britannico, al termine di una lunga lotta guidata dal Partito del Congresso e da Mahatma Gandhi, con il metodo della resistenza non violenta, e da Jawaharlal Nehru, che diventa il primo primo ministro.
 
-L'indipendenza arriva con la Partizione: il territorio viene diviso tra l'India, a maggioranza indù, e il Pakistan, a maggioranza musulmana. Circa quindici milioni di persone sono costrette a spostarsi e centinaia di migliaia muoiono in violenze tra comunità. Il 30 gennaio 1948 Gandhi viene ucciso da un estremista indù. L'India diventa la più grande democrazia del mondo.
+L'indipendenza arriva con la Partizione: il territorio viene diviso tra l'India, a maggioranza indù, e il Pakistan, a maggioranza musulmana. Circa quindici milioni di persone sono costrette a spostarsi; nelle violenze tra comunità muoiono, secondo le stime riportate da Britannica, tra 200.000 e 2 milioni di persone. Il 30 gennaio 1948 Gandhi viene ucciso da un estremista indù. L'India diventa la più grande democrazia del mondo.
 
 ### 235
 W: Transistor
+F: Britannica: Transistor, innovation at Bell Labs | https://www.britannica.com/technology/transistor/Innovation-at-Bell-Labs
+F: NobelPrize.org: Walter H. Brattain | https://www.nobelprize.org/prizes/physics/1956/brattain/facts/
+V: 2026-12-10
 Nel dicembre 1947, nei Bell Laboratories, in New Jersey, i fisici John Bardeen e Walter Brattain, nel gruppo diretto da William Shockley, realizzano il primo transistor: un piccolo dispositivo a semiconduttore capace di amplificare e commutare segnali elettrici, al posto delle grandi, fragili e calde valvole termoioniche.
 
 Il transistor è il mattone di tutta l'elettronica moderna: radio portatili, televisori, computer, telefoni. Dagli anni Sessanta milioni, poi miliardi di transistor vengono integrati in un singolo chip di silicio. I tre scienziati ricevono il Nobel per la fisica nel 1956. Shockley fonda un'azienda in California da cui nascerà la Silicon Valley.
 
 ### 236
 W: Repubblica Popolare Cinese
+F: Britannica: Chinese Civil War, 1949 | https://www.britannica.com/event/Chinese-Civil-War/Nationalist-collapse-and-the-establishment-of-the-Peoples-Republic-of-China-1949
+F: Britannica: Great Leap Forward | https://www.britannica.com/event/Great-Leap-Forward
+V: 2026-12-10
 Il 1° ottobre 1949, dalla porta di Tienanmen, a Pechino, Mao Zedong proclama la nascita della Repubblica Popolare Cinese. È la conclusione di una lunga guerra civile tra i comunisti e i nazionalisti del Kuomintang, interrotta dalla guerra contro il Giappone. I nazionalisti di Chiang Kai-shek si rifugiano sull'isola di Taiwan.
 
-Il paese più popoloso del mondo diventa comunista. Il regime di Mao realizza la riforma agraria, ma provoca anche disastri come il Grande balzo in avanti, con una carestia che uccide decine di milioni di persone, e la Rivoluzione culturale. Dopo la sua morte, nel 1976, la Cina cambierà strada con Deng Xiaoping.
+Il paese più popoloso del mondo diventa comunista. Il regime di Mao realizza la riforma agraria, ma provoca anche disastri come il Grande balzo in avanti, con una carestia che uccide, secondo le stime riportate da Britannica, circa 20 milioni di persone (alcuni studi arrivano a 45 milioni), e la Rivoluzione culturale. Dopo la sua morte, nel 1976, la Cina cambierà strada con Deng Xiaoping.
 
 ### 237
 W: 1984 (romanzo)
+F: Britannica: Nineteen Eighty-four | https://www.britannica.com/topic/Nineteen-Eighty-four
+F: Orwell Foundation: Nineteen Eighty-Four | https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/nineteen-eighty-four/
+V: 2026-12-10
 Nel giugno 1949 lo scrittore inglese George Orwell, malato di tubercolosi, pubblica 1984. Il romanzo descrive un futuro in cui il mondo è diviso in tre superstati in guerra perpetua. In Oceania governa il Partito, guidato dal Grande Fratello, che controlla tutto attraverso teleschermi, propaganda e una polizia del pensiero.
 
 Il protagonista, Winston Smith, lavora al Ministero della Verità riscrivendo il passato; si ribella, si innamora, viene arrestato e "rieducato". Il romanzo ha dato al linguaggio parole come Grande Fratello, neolingua, bispensiero. È diventato il libro di riferimento per parlare di totalitarismo, sorveglianza e manipolazione della verità.
 
 ### 238
 W: Colomba della pace
-Nel 1949 il poeta Louis Aragon sceglie una litografia di Pablo Picasso che raffigura una colomba bianca come manifesto del Congresso mondiale dei partigiani della pace, a Parigi. L'immagine ha un successo immediato e viene riprodotta in tutto il mondo. Picasso chiama Paloma, "colomba", la figlia nata in quei giorni.
+F: Musée Picasso Paris: cronologia | https://www.museepicassoparis.fr/en/picasso-biography/timeline/
+F: Tate: Picasso, Peace and Freedom | https://www.tate.org.uk/press/press-releases/picasso-peace-and-freedom
+V: 2026-12-10
+Nel 1949 il poeta Louis Aragon sceglie una litografia di Pablo Picasso che raffigura una colomba bianca come manifesto del Congresso mondiale dei partigiani della pace, a Parigi. L'immagine ha un successo immediato e viene riprodotta in tutto il mondo. Picasso chiama Paloma, "colomba" in spagnolo, la figlia nata nello stesso mese del congresso.
 
 La colomba era già un simbolo antico: nella Bibbia torna all'arca di Noè con un ramo d'ulivo nel becco, segno che il diluvio è finito, e nel cristianesimo rappresenta lo Spirito Santo. Con Picasso diventa il simbolo laico e universale della pace, usato da movimenti di ogni orientamento, anche se inizialmente legato al movimento pacifista vicino ai comunisti.
 
 ### 239
 W: Dichiarazione Schuman
+F: Unione europea: storia 1945-59 | https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en
+F: Unione europea: Jean Monnet | https://european-union.europa.eu/principles-countries-history/history-eu/eu-pioneers/jean-monnet_en
+V: 2026-12-10
 Il 9 maggio 1950 il ministro degli esteri francese Robert Schuman, su un progetto di Jean Monnet, propone di mettere in comune la produzione di carbone e acciaio di Francia e Germania sotto un'autorità comune, aperta ad altri paesi europei. L'idea è semplice e geniale: se le industrie della guerra sono condivise, una nuova guerra tra i due paesi diventa impossibile.
 
 Nel 1951 nasce la CECA, la Comunità europea del carbone e dell'acciaio, con Francia, Germania Ovest, Italia, Belgio, Paesi Bassi e Lussemburgo. È il primo passo dell'integrazione europea. Il 9 maggio si celebra la Festa dell'Europa.
 
 ### 240
 W: DNA
+F: Nature: What Rosalind Franklin truly contributed (2023) | https://www.nature.com/articles/d41586-023-01313-5
+F: Britannica: Rosalind Franklin | https://www.britannica.com/biography/Rosalind-Franklin
+V: 2026-12-10
 Nel 1953 il biologo americano James Watson e il fisico inglese Francis Crick, all'università di Cambridge, pubblicano su Nature il modello della struttura del DNA, la molecola che contiene l'informazione genetica: una doppia elica, come una scala a chiocciola, i cui gradini sono formati da coppie di basi che si appaiano sempre allo stesso modo.
 
-Il modello spiega come il DNA possa copiarsi: le due eliche si separano e ognuna fa da stampo. Fondamentali furono le immagini ai raggi X ottenute da Rosalind Franklin e Maurice Wilkins al King's College di Londra; il contributo di Franklin, morta nel 1958, fu a lungo sottovalutato. È l'inizio della biologia molecolare.
+Il modello spiega come il DNA possa copiarsi: le due eliche si separano e ognuna fa da stampo. Fondamentali furono i dati ai raggi X del King's College di Londra, in particolare la "foto 51" di Rosalind Franklin, mostrata a Watson da Maurice Wilkins; il contributo di Franklin, morta nel 1958, fu a lungo sottovalutato. È l'inizio della biologia molecolare.
 
 ### 241
 W: Vaccino antipolio
+F: Britannica: Jonas Salk | https://www.britannica.com/biography/Jonas-Salk
+F: University of Michigan: About Thomas Francis Jr. | https://president.umich.edu/honors-awards/francis-medal/about-thomas-francis-jr/
+V: 2026-12-10
 Il 12 aprile 1955 l'università del Michigan annuncia che il vaccino contro la poliomielite sviluppato da Jonas Salk è sicuro ed efficace. La polio era una malattia temutissima, che ogni estate paralizzava migliaia di bambini; alcuni dovevano vivere nel "polmone d'acciaio" per respirare.
 
-La sperimentazione era stata la più grande della storia, con oltre un milione di bambini coinvolti. Salk rinuncia a brevettare il vaccino: "Si può brevettare il sole?". Pochi anni dopo Albert Sabin sviluppa un vaccino orale, più facile da somministrare. Grazie alle vaccinazioni la polio è oggi scomparsa da quasi tutto il mondo.
+La sperimentazione era stata la più grande della storia, con oltre 1,8 milioni di bambini coinvolti. Salk rinuncia a brevettare il vaccino: "Si può brevettare il sole?". Pochi anni dopo Albert Sabin sviluppa un vaccino orale, più facile da somministrare. Grazie alle vaccinazioni la polio è oggi scomparsa da quasi tutto il mondo.
 
 ### 242
 W: Trattati di Roma
+F: EUR-Lex: 60 anni dei Trattati di Roma | https://eur-lex.europa.eu/content/news/treaty_rome.html
+F: Britannica: Treaty of Rome | https://www.britannica.com/event/Treaty-of-Rome
+V: 2026-12-10
 Il 25 marzo 1957, in Campidoglio, a Roma, i rappresentanti di Francia, Germania Ovest, Italia, Belgio, Paesi Bassi e Lussemburgo firmano i trattati di Roma. Nascono la Comunità economica europea, la CEE, detta Mercato comune, e l'Euratom, per l'energia atomica.
 
 L'obiettivo è creare un mercato comune in cui merci, persone, servizi e capitali possano circolare liberamente, abolendo i dazi tra i sei paesi e creando politiche comuni, come quella agricola. Sul progetto economico si costruirà nei decenni l'integrazione politica: nel 1992 il trattato di Maastricht trasformerà la Comunità in Unione europea.
 
 ### 243
 W: Ghana
+F: Britannica: History of Ghana | https://www.britannica.com/topic/history-of-Ghana
+F: Britannica: Flag of Ghana | https://www.britannica.com/topic/flag-of-Ghana
+V: 2026-12-10
 Il 6 marzo 1957 la Costa d'Oro, colonia britannica, diventa indipendente con il nome di Ghana, dall'antico impero africano medievale. È la prima colonia dell'Africa subsahariana a conquistare l'indipendenza. A guidarla è Kwame Nkrumah, che aveva organizzato scioperi e campagne di disobbedienza civile ed era stato anche imprigionato.
 
 "Il Ghana, il nostro amato paese, è libero per sempre", dice Nkrumah nella notte dell'indipendenza. Diventa un simbolo e un esempio per tutto il continente; Nkrumah è un grande sostenitore del panafricanismo, l'unità dei popoli africani. In seguito il suo governo diventa autoritario e nel 1966 viene rovesciato da un colpo di Stato.
 
 ### 244
 W: Sputnik 1
+F: NASA: Dawn of the Space Age | https://www.nasa.gov/history/dawn-of-the-space-age/
+F: Britannica: Sputnik | https://www.britannica.com/technology/Sputnik
+V: 2026-12-10
 Il 4 ottobre 1957 l'Unione Sovietica lancia in orbita lo Sputnik 1, una sfera di metallo di 58 centimetri con quattro antenne, che trasmette un semplice "bip" captato dai radioamatori di tutto il mondo. È il primo satellite artificiale della storia. Un mese dopo lo Sputnik 2 porta in orbita la cagnetta Laika.
 
 Negli Stati Uniti è uno shock: se i sovietici possono mandare un satellite in orbita, possono anche colpire l'America con missili. Comincia la corsa allo spazio tra le due superpotenze: nel 1958 nasce la NASA, nel 1961 il sovietico Jurij Gagarin è il primo uomo nello spazio, nel 1969 gli americani arrivano sulla Luna.
 
 ### 245
 W: Rivoluzione cubana
+F: Britannica: Cuban Revolution | https://www.britannica.com/event/Cuban-Revolution
+F: Britannica: Fidel Castro | https://www.britannica.com/biography/Fidel-Castro
+V: 2026-12-10
 Il 1° gennaio 1959 il dittatore cubano Fulgencio Batista fugge dall'isola. Pochi giorni dopo entrano all'Avana i guerriglieri del Movimento 26 luglio guidati da Fidel Castro, che combattevano sulle montagne della Sierra Maestra dal 1956, insieme al fratello Raúl e all'argentino Ernesto "Che" Guevara.
 
 Il nuovo governo nazionalizza le terre e le imprese, anche americane; gli Stati Uniti rispondono con l'embargo e nel 1961 sostengono un fallito sbarco di esuli alla Baia dei Porci. Castro si avvicina all'Unione Sovietica e proclama il carattere socialista della rivoluzione. Nel 1962 i missili sovietici a Cuba portano il mondo sull'orlo della guerra nucleare.
 
 ### 246
 W: Anno dell'Africa
+F: Britannica: List of African countries' independence dates | https://www.britannica.com/topic/list-of-African-Countries-Independence-Dates
+F: Britannica: Patrice Lumumba | https://www.britannica.com/biography/Patrice-Lumumba
+V: 2026-12-10
 Il 1960 è chiamato "l'anno dell'Africa": in dodici mesi diciassette paesi africani diventano indipendenti, quattordici dei quali erano colonie francesi, tra cui Senegal, Costa d'Avorio, Camerun e Madagascar. Diventano indipendenti anche la Nigeria, il paese più popoloso del continente, la Somalia e il Congo belga.
 
 L'indipendenza del Congo precipita subito nel caos: secessioni, intervento belga e dell'ONU, e l'assassinio, nel 1961, del primo ministro Patrice Lumumba. Nel giro di pochi anni quasi tutta l'Africa è indipendente, ma i nuovi Stati ereditano confini artificiali, economie dipendenti e spesso la competizione della Guerra fredda.
 
 ### 247
 W: WWF
+F: WWF: How is WWF run? (storia del logo) | https://wwf.panda.org/discover/about_wwf/how_were_run/
+F: WWF: Giant panda no longer endangered (2016) | https://wwf.panda.org/wwf_news/?277372%2FGiant-panda-no-longer-endangered-but-iconic-species-still-at-risk=
+V: 2026-12-10
 Nel 1961 un gruppo di naturalisti e uomini d'affari fonda in Svizzera il World Wildlife Fund, oggi World Wide Fund for Nature, per raccogliere fondi per la protezione degli animali e degli ambienti naturali. Come simbolo viene scelto un panda gigante, disegnato dal naturalista Peter Scott sulla base di Chi Chi, una femmina di panda arrivata allo zoo di Londra.
 
-La scelta è ragionata: il panda è un animale amato, raro, in pericolo, ed è facile da riprodurre in bianco e nero, risparmiando sui costi di stampa. È diventato uno dei loghi più riconoscibili del mondo e il simbolo stesso della protezione della natura. Nel 2016 il panda gigante è passato da "in pericolo" a "vulnerabile".
+La scelta è ragionata: il panda è un animale amato, raro, in pericolo, ed è facile da riprodurre in bianco e nero, risparmiando sui costi di stampa. È diventato uno dei loghi più riconoscibili del mondo e il simbolo stesso della protezione della natura. Nel 2016 la IUCN ha spostato il panda gigante da "in pericolo" a "vulnerabile".
 
 ### 248
 W: Concilio Vaticano II
+F: Britannica: Second Vatican Council | https://www.britannica.com/event/Second-Vatican-Council
+F: Britannica: Nostra aetate | https://www.britannica.com/topic/Nostra-aetate
+V: 2026-12-10
 L'11 ottobre 1962 papa Giovanni XXIII apre in San Pietro il Concilio Vaticano II, a cui partecipano oltre duemila vescovi di tutto il mondo. Il papa vuole un aggiornamento della Chiesa, per dialogare con il mondo moderno. Morto Giovanni XXIII nel 1963, il Concilio è portato a termine da Paolo VI nel 1965.
 
 Le novità sono molte: la messa si può celebrare nelle lingue nazionali e non più solo in latino, si apre il dialogo con le altre confessioni cristiane e le altre religioni, si afferma la libertà religiosa, si condanna ogni forma di antisemitismo e si rifiuta l'accusa di "deicidio" agli ebrei. È l'evento più importante della Chiesa cattolica nel Novecento.
 
 ### 249
 W: Assassinio di John F. Kennedy
+F: Britannica: Assassination of John F. Kennedy | https://www.britannica.com/event/assassination-of-John-F-Kennedy
+F: National Archives: Warren Commission Report, cap. 1 | https://www.archives.gov/research/jfk/warren-commission-report/chapter-1
+V: 2026-12-10
 Il 22 novembre 1963, a Dallas, in Texas, il presidente degli Stati Uniti John F. Kennedy viene ucciso a colpi di fucile mentre attraversa la città su un'auto scoperta. Viene arrestato Lee Harvey Oswald, ex marine che era vissuto in Unione Sovietica; due giorni dopo Oswald viene ucciso a sua volta da Jack Ruby, davanti alle telecamere.
 
 La commissione Warren concluse che Oswald aveva agito da solo, ma molti americani non ne sono mai stati convinti e sull'omicidio sono nate innumerevoli teorie del complotto. Kennedy, giovane e carismatico, aveva affrontato la crisi dei missili di Cuba. La sua morte, seguita in diretta televisiva, segnò profondamente un'intera generazione.
 
 ### 250
 W: Arte povera
+F: Treccani: Arte povera | https://www.treccani.it/enciclopedia/arte-povera_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)/
+F: Tate: Pistoletto, Venus of the Rags | https://www.tate.org.uk/art/artworks/pistoletto-venus-of-the-rags-t12200
+V: 2026-12-10
 Nel 1967 il critico genovese Germano Celant usa per la prima volta l'espressione "Arte povera" per un gruppo di giovani artisti italiani, tra cui Michelangelo Pistoletto, Jannis Kounellis, Mario Merz, Giuseppe Penone, Alighiero Boetti. Usano materiali semplici e quotidiani, come terra, legno, stracci, piante, carbone, neon, contro l'arte come merce e la società dei consumi.
 
-L'opera più famosa è la Venere degli stracci di Pistoletto, del 1967: la copia di una statua classica di Venere rivolta verso un mucchio di vestiti usati, colorati. L'antico e lo scarto, la bellezza eterna e la merce consumata, si incontrano. L'Arte povera è il movimento italiano più importante del secondo Novecento.
+L'opera più famosa è la Venere degli stracci di Pistoletto, del 1967: la copia di una statua classica di Venere rivolta verso un mucchio di vestiti usati, colorati. L'antico e lo scarto, la bellezza eterna e la merce consumata, si incontrano. L'Arte povera è tra le esperienze più importanti dell'arte italiana del secondo Novecento.
 
 ### 251
 W: Christiaan Barnard
+F: Britannica: Christiaan Barnard | https://www.britannica.com/biography/Christiaan-Barnard
+F: Britannica: Heart transplant | https://www.britannica.com/science/heart-transplant
+V: 2026-12-10
 Il 3 dicembre 1967, all'ospedale Groote Schuur di Città del Capo, in Sudafrica, il chirurgo Christiaan Barnard esegue il primo trapianto di cuore da uomo a uomo. Il paziente, Louis Washkansky, riceve il cuore di una giovane donna morta in un incidente stradale e sopravvive 18 giorni, prima di morire di polmonite.
 
 L'impresa fa il giro del mondo. Seguono molti tentativi, spesso falliti per il rigetto, finché negli anni Ottanta un nuovo farmaco, la ciclosporina, permette di controllarlo. Oggi i trapianti di cuore sono interventi diffusi. Il trapianto pose anche nuove domande etiche, come la definizione di morte cerebrale.
 
 ### 252
 W: Cent'anni di solitudine
+F: Britannica: One Hundred Years of Solitude | https://www.britannica.com/topic/One-Hundred-Years-of-Solitude
+F: NobelPrize.org: Nobel per la letteratura 1982 | https://www.nobelprize.org/prizes/literature/1982/press-release/
+V: 2026-12-10
 Nel 1967 lo scrittore colombiano Gabriel García Márquez pubblica a Buenos Aires Cent'anni di solitudine. Racconta sette generazioni della famiglia Buendía nell'immaginario villaggio di Macondo, dalla fondazione alla fine, tra guerre civili, piantagioni di banane, amori, follie e solitudini.
 
 Nel romanzo il magico è normale: una donna sale in cielo mentre stende le lenzuola, piove per quattro anni, un'epidemia di insonnia cancella la memoria. È il capolavoro del "realismo magico", che diventa il simbolo del boom della letteratura latinoamericana. Il libro ha venduto decine di milioni di copie; García Márquez riceve il Nobel nel 1982.
 
 ### 253
 W: Apollo 11
+F: NASA: Apollo 11 mission overview | https://www.nasa.gov/history/apollo-11-mission-overview/
+F: Britannica: Apollo 11 | https://www.britannica.com/topic/Apollo-11
+V: 2026-12-10
 Il 20 luglio 1969 il modulo lunare Eagle della missione americana Apollo 11 si posa sulla Luna, nel Mare della Tranquillità. Poche ore dopo Neil Armstrong scende la scaletta e posa il piede sul suolo lunare: "È un piccolo passo per un uomo, ma un grande balzo per l'umanità". Lo segue Buzz Aldrin, mentre Michael Collins resta in orbita.
 
-Circa seicento milioni di persone seguono l'evento in televisione. È il culmine della corsa allo spazio con l'Unione Sovietica, lanciata dal presidente Kennedy nel 1961. Tra il 1969 e il 1972 dodici astronauti cammineranno sulla Luna; nessuno vi è più tornato da allora.
+Secondo le stime, tra 600 e 650 milioni di persone seguono l'evento in televisione. È il culmine della corsa allo spazio con l'Unione Sovietica, lanciata dal presidente Kennedy nel 1961. Tra il 1969 e il 1972 dodici astronauti cammineranno sulla Luna; dopo il 1972 nessuno vi ha più messo piede.
 
 ### 254
 W: Intel 4004
+F: Computer History Museum: Intel's microprocessor | https://www.computerhistory.org/revolution/digital-logic/12/285
+F: IMF: The rethinking of the international monetary system | https://www.imf.org/en/blogs/articles/2021/08/16/from-the-history-books-the-rethinking-of-the-international-monetary-system
+V: 2026-12-10
 Nel 1971 l'azienda americana Intel mette in commercio il 4004, il primo microprocessore: un intero processore di calcolo in un unico chip di silicio, con circa 2300 transistor. Tra i progettisti c'è l'italiano Federico Faggin. Era nato per una calcolatrice giapponese; aprirà la strada ai personal computer.
 
 Nello stesso anno, il 15 agosto, il presidente americano Richard Nixon annuncia che il dollaro non sarà più convertibile in oro. Finisce il sistema di Bretton Woods: le monete diventano libere di fluttuare e il loro valore si basa solo sulla fiducia nello Stato che le emette. Due cambiamenti che segnano l'economia dei decenni successivi.
 
 ### 255
 W: Colpo di Stato in Cile del 1973
+F: Britannica: 1973 Chilean coup d'état | https://www.britannica.com/event/1973-Chilean-coup-d-etat
+F: Britannica: Augusto Pinochet | https://www.britannica.com/biography/Augusto-Pinochet
+V: 2026-12-10
 L'11 settembre 1973 le forze armate cilene, guidate dal generale Augusto Pinochet, rovesciano il governo del presidente socialista Salvador Allende, eletto democraticamente nel 1970. Il palazzo presidenziale della Moneda viene bombardato; Allende muore al suo interno, suicida secondo le indagini.
 
-Gli Stati Uniti avevano sostenuto l'opposizione al governo Allende. Segue una dittatura militare che dura fino al 1990: migliaia di persone vengono uccise o fatte sparire, decine di migliaia torturate e imprigionate, molte esiliate. Il regime applica anche riforme economiche liberiste radicali. Il Cile torna alla democrazia dopo un referendum del 1988.
+Gli Stati Uniti avevano sostenuto l'opposizione al governo Allende. Segue una dittatura militare che dura fino al 1990: secondo Britannica migliaia di persone vengono uccise o fatte sparire e decine di migliaia torturate; molte altre sono imprigionate o esiliate. Il regime applica anche riforme economiche liberiste radicali. Il Cile torna alla democrazia dopo un referendum del 1988.
 
 ### 256
 W: Operazione Condor
+F: Britannica: Operation Condor | https://www.britannica.com/topic/Operation-Condor
+F: Oxford, Latin American Centre: The Operation Condor trial | https://www.lac.ox.ac.uk/node/713796
+V: 2026-12-10
 Nel novembre 1975 a Santiago del Cile i capi dei servizi segreti delle dittature militari di Cile, Argentina, Uruguay, Paraguay, Bolivia e poi Brasile si accordano per coordinare la repressione degli oppositori politici al di là dei confini: è l'operazione Condor.
 
-Gli oppositori fuggiti all'estero vengono rintracciati, rapiti, torturati, uccisi o fatti sparire, a volte anche in Europa e negli Stati Uniti. Le vittime sono decine di migliaia. In Argentina, dopo il golpe del 1976, i desaparecidos sono decine di migliaia. Gli archivi del terrore scoperti in Paraguay nel 1992 hanno permesso di ricostruire il piano e di processare alcuni responsabili, anche in Italia.
+Gli oppositori fuggiti all'estero vengono rintracciati, rapiti, torturati, uccisi o fatti sparire, a volte anche in Europa e negli Stati Uniti. Le vittime dirette del piano sono centinaia; quelle della repressione interna delle dittature molte di più. In Argentina, dopo il golpe del 1976, la commissione ufficiale CONADEP documenta quasi 9.000 desaparecidos, mentre le associazioni per i diritti umani ne stimano 30.000. Gli archivi del terrore scoperti in Paraguay nel 1992 hanno permesso di ricostruire il piano e di processare alcuni responsabili, anche in Italia.
 
 ### 257
 W: Hōkūleʻa
+F: Polynesian Voyaging Society: History | https://hokulea.com/history/
+F: Polynesian Voyaging Society: 50 anni dal viaggio del 1976 | https://hokulea.com/polynesian-voyaging-society-honors-the-50th-anniversary-of-hokule%CA%BBas-1976-maiden-voyage-to-tahiti/
+V: 2026-12-10
 Nel 1976 la Hōkūleʻa, una canoa a doppio scafo costruita sul modello delle antiche imbarcazioni polinesiane, naviga dalle Hawaii a Tahiti, oltre 4000 chilometri, senza strumenti moderni. A guidarla è Mau Piailug, un navigatore della Micronesia, che si orienta con le stelle, il sole, le onde e gli uccelli.
 
 Il viaggio dimostra che gli antichi Polinesiani potevano esplorare e colonizzare il Pacifico deliberatamente, e non per caso, come pensavano alcuni studiosi. Diventa un simbolo della rinascita culturale hawaiana e polinesiana: la navigazione tradizionale, quasi perduta, viene insegnata a nuove generazioni. La Hōkūleʻa ha poi compiuto il giro del mondo.
 
 ### 258
 W: Servizio sanitario nazionale (Italia)
+F: Ministero della Salute: SSN, nascita ed evoluzione | https://www.salute.gov.it/new/it/tema/ssn-principi-e-organizzazione/ssn-nascita-ed-evoluzione/
+F: Camera dei deputati, portale storico: seduta del 16 dicembre 1978 | https://storia.camera.it/lavori/sedute/16-dicembre-1978-s07-13501
+V: 2026-12-10
 Il 23 dicembre 1978 il Parlamento italiano approva la legge 833, che istituisce il Servizio sanitario nazionale. Prima l'assistenza sanitaria era garantita da molte mutue diverse, legate alla professione, e una parte della popolazione ne restava esclusa.
 
-Il nuovo sistema si ispira al servizio sanitario britannico: è universale, cioè garantisce cure a tutti i cittadini, indipendentemente dal reddito e dal lavoro, ed è finanziato con le tasse. Attua l'articolo 32 della Costituzione, che tutela la salute come diritto fondamentale. La legge porta il nome della ministra Tina Anselmi. Il sistema è oggi organizzato su base regionale.
+Come il servizio sanitario britannico, il nuovo sistema è universale: cioè garantisce cure a tutti i cittadini, indipendentemente dal reddito e dal lavoro, ed è finanziato con le tasse. Attua l'articolo 32 della Costituzione, che tutela la salute come diritto fondamentale. La legge viene approvata quando è ministra della Sanità Tina Anselmi, che ne segue il cammino in Parlamento. Il sistema è oggi organizzato su base regionale.
 
 ### 259
 W: Deng Xiaoping
-Nel dicembre 1978, due anni dopo la morte di Mao, il Partito comunista cinese, sotto la guida di Deng Xiaoping, lancia la politica di "riforma e apertura". I contadini possono vendere sul mercato una parte del raccolto, si creano zone economiche speciali aperte agli investimenti stranieri, come Shenzhen.
+F: Britannica: Deng Xiaoping | https://www.britannica.com/biography/Deng-Xiaoping
+F: Britannica: China, economic policy changes | https://www.britannica.com/place/China/Economic-policy-changes
+V: 2026-12-10
+Nel dicembre 1978, due anni dopo la morte di Mao, il Partito comunista cinese, sotto la guida di Deng Xiaoping, lancia la politica di "riforma e apertura". I contadini possono vendere sul mercato una parte del raccolto, nascono, a partire dal 1979-1980, zone economiche speciali aperte agli investimenti stranieri, come Shenzhen.
 
 "Non importa che il gatto sia bianco o nero, purché acchiappi i topi", aveva detto Deng. In quarant'anni la Cina diventa la fabbrica del mondo e la seconda economia mondiale, e centinaia di milioni di persone escono dalla povertà estrema. Il potere politico resta però nelle mani del partito unico, come mostra la repressione di Tienanmen nel 1989.
 
 ### 260
 W: Eradicazione del vaiolo
+F: OMS: Commemorating smallpox eradication | https://www.who.int/news/item/08-05-2020-commemorating-smallpox-eradication-a-legacy-of-hope-for-covid-19-and-other-diseases
+F: CDC: History of smallpox | https://www.cdc.gov/smallpox/about/history.html
+V: 2026-12-10
 L'8 maggio 1980 l'Assemblea mondiale della sanità dichiara ufficialmente che il vaiolo è stato eradicato dal mondo. È la prima e finora l'unica malattia umana completamente eliminata. Il vaiolo aveva ucciso centinaia di milioni di persone nella storia, solo nel Novecento forse 300 milioni.
 
 Il risultato arriva grazie a una campagna mondiale dell'Organizzazione mondiale della sanità iniziata nel 1967, basata sulla vaccinazione mirata intorno ai casi, collaborando anche tra paesi rivali nella Guerra fredda. L'ultimo caso naturale fu registrato in Somalia nel 1977. Il virus oggi esiste solo in due laboratori, negli Stati Uniti e in Russia.
 
 ### 261
 W: Michail Gorbačëv
+F: Britannica: Mikhail Gorbachev | https://www.britannica.com/biography/Mikhail-Gorbachev
+F: NobelPrize.org: Mikhail Gorbachev | https://www.nobelprize.org/prizes/peace/1990/gorbachev/facts/
+V: 2026-12-10
 Nel marzo 1985 Michail Gorbačëv, a 54 anni, diventa segretario generale del Partito comunista dell'Unione Sovietica. L'economia sovietica è in stagnazione, la guerra in Afghanistan è un disastro, la corsa agli armamenti costa troppo. Gorbačëv lancia due parole d'ordine: perestrojka, "ricostruzione" dell'economia, e glasnost, "trasparenza", cioè libertà di parola e critica.
 
 Firma accordi di disarmo con gli Stati Uniti, ritira le truppe dall'Afghanistan e non interviene quando i paesi dell'Europa orientale abbandonano il comunismo nel 1989. Ma le riforme sfuggono al suo controllo e accelerano la fine dell'URSS. Riceve il Nobel per la pace nel 1990.
 
 ### 262
 W: Caduta del muro di Berlino
+F: Britannica: German reunification | https://www.britannica.com/topic/German-reunification
+F: Berlin.de: Opening and fall of the Berlin Wall | https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html
+V: 2026-12-10
 La sera del 9 novembre 1989 un portavoce del governo della Germania Est annuncia per errore, in una conferenza stampa, che i cittadini possono attraversare liberamente il confine "da subito". Migliaia di berlinesi dell'Est si accalcano ai varchi del Muro, che divideva la città dal 1961; le guardie, senza ordini, aprono le sbarre.
 
 Quella notte la gente sale sul Muro, festeggia, lo prende a martellate. È il simbolo della fine della Guerra fredda. Nello stesso anno cadono i regimi comunisti di Polonia, Ungheria, Cecoslovacchia, Bulgaria e Romania. Il 3 ottobre 1990 la Germania viene riunificata.
