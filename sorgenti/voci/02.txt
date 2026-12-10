@@ -1,131 +1,197 @@
 ### 41
 W: Porta di Ishtar
+F: Staatliche Museen zu Berlin: il Pergamonmuseum e i lavori di restauro | https://www.smb.museum/en/museums-institutions/pergamonmuseum/about-us/profile/
+F: Wikipedia (inglese): la Porta di Ishtar | https://en.wikipedia.org/wiki/Ishtar_Gate
+V: 2026-12-10
 Intorno al 575 a.C. il re Nabucodonosor II fa costruire a Babilonia una nuova porta monumentale dedicata alla dea Ishtar, all'inizio della via delle processioni. È rivestita di mattoni smaltati di un blu intenso, su cui spiccano in rilievo animali dorati: tori, draghi e, lungo la via, file di leoni.
 
-Ogni animale ha un padrone divino: il toro è di Adad, dio della tempesta; il drago-serpente, il mušḫuššu, è di Marduk, dio della città; il leone è di Ishtar. Chi entrava a Babilonia attraversava un muro di simboli del potere sacro. La porta, ricostruita con i mattoni originali, è oggi al Pergamonmuseum di Berlino.
+Ogni animale ha un padrone divino: il toro è di Adad, dio della tempesta; il drago-serpente, il mušḫuššu, è di Marduk, dio della città; il leone è di Ishtar. Chi entrava a Babilonia attraversava un muro di simboli del potere sacro. La porta, ricostruita con i mattoni originali, è al Pergamonmuseum di Berlino, nell'ala sud, chiusa per restauri fino al 2037 circa.
 
 ### 42
 W: Repubblica romana
+F: Britannica: la storia antica di Roma, le date della tradizione | https://www.britannica.com/place/ancient-Rome/Romes-foundation-myth
+F: Wikipedia (inglese): la Repubblica romana | https://en.wikipedia.org/wiki/Roman_Republic
+V: 2026-12-10
 Secondo la tradizione, nel 509 a.C. i Romani cacciano l'ultimo re, Tarquinio il Superbo, e fondano la repubblica (res publica, "la cosa pubblica"). Il potere non è più di uno solo: lo esercitano due consoli eletti ogni anno, il Senato e le assemblee del popolo.
 
 Per due secoli la repubblica è attraversata dalla lotta tra patrizi, le famiglie nobili, e plebei, che ottengono a poco a poco i tribuni della plebe, le leggi scritte delle Dodici Tavole e l'accesso alle cariche. Il sistema di cariche brevi, controlli reciproci e magistrati eletti ispirerà, molti secoli dopo, i fondatori degli Stati Uniti e le costituzioni moderne.
 
 ### 43
 W: Faravahar
+F: World History Encyclopedia: il Faravahar | https://www.worldhistory.org/Faravahar/
+F: Wikipedia (inglese): Faravahar | https://en.wikipedia.org/wiki/Faravahar
+V: 2026-12-10
 Sulle pareti di Persepoli, la capitale cerimoniale costruita da Dario I intorno al 500 a.C., compare più volte un simbolo: un disco alato con al centro una figura umana barbuta che tiene un anello. È il Faravahar.
 
 Deriva dal disco alato egizio e assiro, simbolo del sole e della protezione divina. Per molto tempo è stato interpretato come immagine di Ahura Mazda, il dio supremo dello zoroastrismo, oppure come la gloria regale che protegge il sovrano. Oggi è il simbolo più conosciuto dello zoroastrismo e, per molti iraniani di qualunque fede, un segno di identità nazionale.
 
 ### 44
 W: Linee di Nazca
+F: UNESCO: linee e geoglifi di Nasca e Palpa | https://whc.unesco.org/en/list/700
+F: Britannica: le linee di Nazca | https://www.britannica.com/place/Nazca-Lines
+V: 2026-12-10
 Nel deserto di Nazca, nel sud del Perù, tra il 500 a.C. e il 500 d.C. circa, la popolazione locale traccia sul terreno centinaia di linee, figure geometriche e disegni giganti: un colibrì, una scimmia, un ragno, un'orca. Le hanno ottenute togliendo le pietre scure di superficie e lasciando scoperto il suolo chiaro.
 
 Molte figure si capiscono bene solo dall'alto, e questo ha alimentato fantasie su alieni e piste di atterraggio. Gli archeologi le interpretano invece come percorsi rituali da camminare, legati all'acqua e alla fertilità in un ambiente molto arido, forse anche come segni di confine tra gruppi. Il clima secchissimo le ha conservate fino a oggi.
 
 ### 45
 W: Guerre persiane
+F: World History Encyclopedia: le guerre persiane | https://www.worldhistory.org/Persian_Wars/
+F: Britannica: le ultime guerre persiane | https://www.britannica.com/place/ancient-Greece/The-last-Persian-Wars
+V: 2026-12-10
 All'inizio del V secolo a.C. l'impero persiano cerca di sottomettere le città greche. Nel 490 a.C. un piccolo esercito ateniese sconfigge i Persiani a Maratona; la leggenda del messaggero che corre fino ad Atene per annunciare la vittoria darà il nome alla gara moderna.
 
 Nel 480 a.C. il re Serse torna con un esercito enorme. Trecento Spartani guidati da Leonida resistono alle Termopili; poi, nella baia di Salamina, la flotta greca guidata da Temistocle distrugge quella persiana. Le vittorie danno ai Greci, e soprattutto ad Atene, una grande fiducia in se stessi: segue il secolo d'oro della democrazia ateniese, del teatro e del Partenone.
 
 ### 46
 W: Ippocrate di Coo
+F: National Library of Medicine (USA): la medicina greca e il giuramento | https://www.nlm.nih.gov/hmd/topics/greek-medicine/index.html
+F: Harvard Health: «prima di tutto non nuocere» | https://www.health.harvard.edu/blog/first-do-no-harm-201510138421
+V: 2026-12-10
 Ippocrate, nato sull'isola di Coo verso il 460 a.C., è considerato il padre della medicina occidentale. Gli scritti a lui attribuiti, il Corpus hippocraticum, sono in realtà di molti medici diversi, ma condividono un'idea rivoluzionaria: le malattie non sono punizioni degli dèi, ma hanno cause naturali da osservare e capire.
 
-Il medico ippocratico osserva il malato, annota i sintomi, considera l'alimentazione, il clima, l'acqua che beve. Il trattato sulla "malattia sacra", l'epilessia, dice chiaramente che non è più sacra delle altre. Al suo nome è legato il giuramento di Ippocrate, che ancora oggi ispira l'etica dei medici: prima di tutto non nuocere.
+Il medico ippocratico osserva il malato, annota i sintomi, considera l'alimentazione, il clima, l'acqua che beve. Il trattato sulla "malattia sacra", l'epilessia, dice chiaramente che non è più sacra delle altre. Al suo nome è legato il giuramento di Ippocrate, che ancora oggi ispira l'etica dei medici. La massima «prima di tutto non nuocere» non è nel giuramento: riassume un consiglio delle Epidemie, aiutare o almeno non fare danno.
 
 ### 47
 W: Partenone
+F: Britannica: il Partenone | https://www.britannica.com/summary/Parthenon
+F: Reed College: cronologia e correzioni ottiche del Partenone | https://www.reed.edu/glam/studyguides/temples/parthenon-intro.html
+V: 2026-12-10
 Tra il 447 e il 432 a.C., su iniziativa di Pericle, sull'Acropoli di Atene viene costruito il Partenone, tempio dedicato ad Atena Parthenos, "la vergine", protettrice della città. Lo progettano gli architetti Ictino e Callicrate; lo scultore Fidia dirige la decorazione e realizza la grande statua d'oro e avorio della dea.
 
-È il capolavoro dell'ordine dorico. Sembra perfettamente regolare, ma è pieno di piccole correzioni ottiche: le colonne sono leggermente rigonfie e inclinate, il basamento è curvo, per apparire dritto all'occhio. Il fregio mostra la processione delle Panatenee. Gran parte delle sculture si trova oggi al British Museum di Londra, e la Grecia ne chiede da tempo la restituzione.
+È il capolavoro dell'ordine dorico. Sembra perfettamente regolare, ma è pieno di piccole correzioni ottiche: le colonne sono leggermente rigonfie e inclinate, il basamento è curvo, per apparire dritto all'occhio. Il fregio mostra la processione delle Panatenee. Molte sculture, staccate da Lord Elgin all'inizio dell'Ottocento, si trovano oggi al British Museum di Londra, e la Grecia ne chiede da tempo la restituzione.
 
 ### 48
 W: Edipo re
-Sofocle, uno dei tre grandi tragici ateniesi insieme a Eschilo ed Euripide, scrive l'Edipo re intorno al 429 a.C. Edipo, re di Tebe, vuole scoprire chi ha ucciso il re precedente per liberare la città dalla peste. L'indagine lo porta a scoprire la verità più terribile: il colpevole è lui, e senza saperlo ha ucciso suo padre e sposato sua madre.
+F: World History Encyclopedia: Edipo re | https://www.worldhistory.org/Oedipus_the_King/
+F: Encyclopedia.com: Edipo re | https://www.encyclopedia.com/arts/educational-magazines/oedipus-rex
+V: 2026-12-10
+Sofocle, uno dei tre grandi tragici ateniesi insieme a Eschilo ed Euripide, scrive l'Edipo re, probabilmente intorno al 429 a.C. Edipo, re di Tebe, vuole scoprire chi ha ucciso il re precedente per liberare la città dalla peste. L'indagine lo porta a scoprire la verità più terribile: il colpevole è lui, e senza saperlo ha ucciso suo padre e sposato sua madre.
 
 Aristotele considerava questa tragedia il modello perfetto del genere. È una storia sul destino, sul limite della conoscenza umana e sul coraggio di cercare la verità anche quando distrugge. Più di duemila anni dopo Freud prenderà il nome di Edipo per descrivere uno dei concetti centrali della psicoanalisi.
 
 ### 49
 W: Repubblica (dialogo)
+F: Stanford Encyclopedia of Philosophy: la teoria politica di Aristotele | https://plato.stanford.edu/entries/aristotle-politics/
+F: Wikipedia (inglese): la Politica di Aristotele | https://en.wikipedia.org/wiki/Politics_(Aristotle)
+V: 2026-12-10
 Nel IV secolo a.C. Platone e il suo allievo Aristotele scrivono due opere fondamentali sul modo di vivere insieme. Nella Repubblica Platone immagina una città ideale e giusta, governata dai filosofi, dove ognuno svolge il compito adatto alla sua natura; qui si trova anche il mito della caverna.
 
-Aristotele, nella Politica, parte invece dall'osservazione: raccoglie le costituzioni di molte città e definisce l'uomo "animale politico", fatto per vivere nella comunità. Classifica i governi in monarchia, aristocrazia e regime costituzionale, e nelle loro forme degenerate. Da queste due opere nasce la riflessione occidentale sulla politica.
+Aristotele, nella Politica, parte invece dall'osservazione: fa raccogliere le costituzioni di 158 città e definisce l'uomo "animale politico", fatto per vivere nella comunità. Classifica i governi in monarchia, aristocrazia e regime costituzionale, e nelle loro forme degenerate. Da queste due opere nasce la riflessione occidentale sulla politica.
 
 ### 50
 W: Simbolo
+F: Kurdybaylo, ΣΧΟΛΗ 2025: la doppia natura del simbolo | https://classics.nsu.ru/schole/assets/files/19-1-kurdybaylo.pdf
+F: Domaradzki, Elenchos 2011: Teagene di Reggio e l'interpretazione allegorica | https://www.academia.edu/29033194/Theagenes_of_Rhegium_and_the_Rise_of_Allegorical_Interpretation
+V: 2026-12-10
 Il greco symbolon indicava un oggetto spezzato in due, per esempio una tessera di coccio o un anello, le cui metà venivano tenute da due persone legate da un patto di ospitalità. Quando le due metà si riunivano, perfettamente combacianti, si riconoscevano. Il verbo symballein significa "mettere insieme".
 
-Da qui nasce il senso moderno: un simbolo è un segno che rimanda a qualcos'altro e lo ricongiunge. Negli stessi secoli alcuni pensatori greci cominciano a leggere Omero in modo allegorico, cioè a cercare sotto il racconto letterale un significato nascosto, morale o filosofico. È l'inizio di una lunga tradizione di interpretazione dei simboli.
+Da qui nasce il senso moderno: un simbolo è un segno che rimanda a qualcos'altro e lo ricongiunge. Già dal VI secolo a.C., con Teagene di Reggio, alcuni pensatori greci cominciano a leggere Omero in modo allegorico, cioè a cercare sotto il racconto letterale un significato nascosto, morale o filosofico. È l'inizio di una lunga tradizione di interpretazione dei simboli.
 
 ### 51
 W: Socrate
+F: Britannica: Socrate | https://www.britannica.com/summary/Socrates
+F: Wikipedia (inglese): il processo a Socrate | https://en.wikipedia.org/wiki/Trial_of_Socrates
+V: 2026-12-10
 Nel 399 a.C. il filosofo Socrate, a settant'anni, viene processato ad Atene con l'accusa di non riconoscere gli dèi della città e di corrompere i giovani. Condannato a morte, rifiuta di fuggire, come gli propongono gli amici, e beve la cicuta.
 
 Socrate non ha scritto nulla: lo conosciamo soprattutto dai dialoghi del suo allievo Platone. Interrogava le persone per strada, mettendo in crisi le loro certezze, convinto di "sapere di non sapere". La sua morte, per rispetto delle leggi anche quando sono ingiuste, è diventata il simbolo del filosofo che non rinuncia alla verità e alla coscienza.
 
 ### 52
 W: Alessandro Magno
+F: Britannica: Alessandro Magno | https://britannica.com/biography/Alexander-the-Great/Introduction
+F: National Geographic: chi era Alessandro Magno | https://www.nationalgeographic.com/culture/people/reference/alexander-the-great/
+V: 2026-12-10
 Alessandro, re di Macedonia, a vent'anni eredita il regno dal padre Filippo. Tra il 334 e il 323 a.C. conquista l'impero persiano, l'Egitto, dove fonda Alessandria, e arriva fino all'India. Muore a Babilonia a 32 anni, senza aver mai perso una battaglia.
 
 Il suo impero si divide subito tra i suoi generali, ma l'effetto delle conquiste dura secoli. Nasce il mondo ellenistico: la lingua e la cultura greche si diffondono dall'Egitto all'Afghanistan, si mescolano con quelle orientali, e città come Alessandria diventano capitali del sapere, con la grande biblioteca e il museo. Roma erediterà questo mondo.
 
 ### 53
 W: Ashoka
+F: Britannica: Ashoka | https://www.britannica.com/biography/Ashoka
+F: PBS, The Story of India: gli editti di Ashoka | https://www.pbs.org/thestoryofindia/gallery/photos/6.html
+V: 2026-12-10
 Ashoka, imperatore della dinastia Maurya, governa nel III secolo a.C. quasi tutto il subcontinente indiano. Dopo la sanguinosa conquista del regno di Kalinga, inorridito dalla strage, si converte al buddhismo e cambia modo di governare.
 
 Fa incidere su rocce e colonne in tutto l'impero editti che invitano alla non violenza, alla tolleranza tra religioni, al rispetto per gli animali, alla cura dei malati. Manda missionari buddhisti a Sri Lanka e verso l'Asia centrale. È uno dei pochi sovrani dell'antichità ricordati più per la loro morale che per le conquiste; il suo capitello dei leoni è oggi l'emblema dell'India.
 
 ### 54
 W: Mahābhārata
-Il Mahabharata è un poema epico indiano in sanscrito, composto e ampliato nel corso di molti secoli, all'incirca tra il IV secolo a.C. e il IV d.C. Con circa centomila strofe è uno dei testi più lunghi mai scritti, molte volte l'Iliade e l'Odissea messe insieme.
+F: Britannica: la letteratura epica in sanscrito | https://www.britannica.com/art/South-Asian-arts/Sanskrit-epic-and-didactic-literature-400-bc-ad-1000
+F: Britannica: Mahabharata | https://www.britannica.com/topic/Mahabharata
+V: 2026-12-10
+Il Mahabharata è un poema epico indiano in sanscrito, composto e ampliato nel corso di molti secoli, all'incirca tra il IV secolo a.C. e il IV d.C. Con circa centomila strofe è uno dei testi più lunghi mai scritti, più di sette volte l'Iliade e l'Odissea messe insieme.
 
 Racconta la guerra tra due rami della stessa famiglia, i Pandava e i Kaurava, ma contiene di tutto: miti, leggende, insegnamenti morali e religiosi. La parte più famosa è la Bhagavad Gita, il dialogo in cui il dio Krishna spiega al guerriero Arjuna il senso del dovere e dell'azione. È ancora oggi un testo vivissimo nella cultura indiana.
 
 ### 55
 W: Guerre puniche
+F: Britannica: le guerre puniche | https://www.britannica.com/summary/Punic-Wars
+F: World History Encyclopedia: le guerre puniche | https://www.worldhistory.org/Punic_Wars/
+V: 2026-12-10
 Tra il 264 e il 146 a.C. Roma e Cartagine, la grande potenza commerciale fenicia del Nord Africa, combattono tre guerre per il controllo del Mediterraneo occidentale. Nella prima Roma costruisce per la prima volta una flotta e conquista la Sicilia.
 
 Nella seconda il generale cartaginese Annibale attraversa le Alpi con gli elefanti e infligge ai Romani sconfitte terribili, come quella di Canne nel 216 a.C.; ma Roma resiste, porta la guerra in Africa e Scipione lo sconfigge a Zama nel 202 a.C. Nella terza Cartagine viene rasa al suolo. Da allora Roma domina il Mediterraneo.
 
 ### 56
 W: Capitello dei leoni di Sarnath
+F: Governo indiano (Know India): l'emblema dello Stato | https://knowindia.india.gov.in/national-identity-elements/state-emblem.php
+F: Wikipedia (inglese): l'emblema dell'India | https://en.wikipedia.org/wiki/State_Emblem_of_India
+V: 2026-12-10
 Nel III secolo a.C. l'imperatore Ashoka fa erigere a Sarnath, dove il Buddha tenne il suo primo sermone, una colonna sormontata da un capitello in arenaria levigata. In cima, quattro leoni seduti schiena contro schiena guardano verso i quattro punti cardinali; sotto, una fascia con ruote e animali.
 
 Il leone era simbolo di regalità, e il Buddha stesso era chiamato "il leone dei Sakya": i quattro leoni annunciano il suo insegnamento in tutte le direzioni. La ruota è il dharma, la legge. Nel 1950 l'India indipendente ha scelto il capitello come emblema nazionale e la ruota è al centro della sua bandiera.
 
 ### 57
 W: Qin Shi Huang
+F: Smarthistory: la dinastia Qin | https://smarthistory.org/qin-dynasty-intro
+F: History.com: le tombe di Xi'an e l'esercito di terracotta | https://www.history.com/articles/xian-tombs
+V: 2026-12-10
 Nel 221 a.C. il re dello Stato di Qin conclude un lungo periodo di guerre, detto dei Regni Combattenti, e unifica la Cina. Prende il titolo di Shi Huangdi, "primo imperatore". Da Qin viene probabilmente il nome Cina.
 
 Il suo regno è breve e durissimo: unifica la scrittura, le monete, i pesi e le misure e perfino la larghezza degli assi dei carri; collega le mura difensive del nord, prima forma della Grande Muraglia; perseguita i letterati e fa bruciare libri. Per la sua tomba fa costruire l'esercito di terracotta, migliaia di soldati a grandezza naturale scoperti nel 1974. Il modello di Stato unitario durerà oltre duemila anni.
 
 ### 58
 W: Opus caementicium
+F: Britannica: le conquiste dell'edilizia romana | https://www.Britannica.Com/technology/construction/Roman-achievements
+F: Università del Wisconsin: il calcestruzzo romano | https://ancientengrtech.wisc.edu/roman-concrete/
+V: 2026-12-10
 I Romani perfezionano un materiale che cambierà l'architettura: il calcestruzzo, ottenuto mescolando calce, pietrame e pozzolana, una cenere vulcanica dei dintorni di Napoli che lo rende resistente perfino sott'acqua. Insieme all'arco e alla volta, permette di coprire grandi spazi senza bisogno di molte colonne.
 
 Così nascono acquedotti che portano l'acqua per decine di chilometri, ponti, porti, terme, anfiteatri come il Colosseo e soprattutto il Pantheon, la cui cupola, completata sotto Adriano, è ancora oggi la più grande cupola in calcestruzzo non armato del mondo. Molte di queste opere sono in piedi da duemila anni.
 
 ### 59
 W: Augusto
+F: Britannica: Augusto | https://www.britannica.com/biography/Augustus-Roman-emperor
+F: World History Encyclopedia: Augusto | https://www.worldhistory.org/augustus/
+V: 2026-12-10
 Nel 27 a.C. Ottaviano, pronipote ed erede di Giulio Cesare, dopo aver sconfitto Antonio e Cleopatra ad Azio, riceve dal Senato il titolo di Augusto. Formalmente dichiara di aver restaurato la repubblica; in realtà concentra nelle sue mani tutti i poteri decisivi. È il primo imperatore romano.
 
 Augusto regna fino al 14 d.C. e chiude un secolo di guerre civili. Comincia la pax romana, due secoli di relativa pace in cui l'impero prospera. Riorganizza province, esercito e finanze, e usa architettura, poesia e immagini per costruire il proprio mito, con l'aiuto di Mecenate e di poeti come Virgilio e Orazio. Il mese di agosto porta il suo nome.
 
 ### 60
 W: Eneide
+F: Britannica: come morì Virgilio | https://www.britannica.com/question/How-did-Virgil-die
+F: Poetry Foundation: Virgilio | https://www.poetryfoundation.org/poets/virgil
+V: 2026-12-10
 Virgilio dedica gli ultimi dieci anni della sua vita all'Eneide, il poema che racconta il viaggio di Enea, fuggito da Troia in fiamme, fino all'Italia, dove i suoi discendenti fonderanno Roma. Muore nel 19 a.C. a Brindisi, prima di averlo finito, e chiede che il manoscritto sia bruciato.
 
 Augusto si oppone e lo fa pubblicare così com'è, con alcuni versi incompleti. Il poema diventa subito il grande testo nazionale di Roma: lega la città a un'origine eroica e divina e celebra il destino di pace e di governo affidato ai Romani. Per tutto il Medioevo Virgilio sarà considerato il poeta per eccellenza, e Dante lo sceglierà come guida.
 
 ### 61
 W: Ara Pacis
+F: Britannica: Ara Pacis | https://www.britannica.com/topic/Ara-Pacis
+F: Reed College: cronologia dell'Ara Pacis | https://reed.edu/ara-pacis/chronology.php
+V: 2026-12-10
 L'Ara Pacis Augustae, l'altare della Pace di Augusto, fu decretata dal Senato nel 13 a.C. per celebrare il ritorno dell'imperatore dalle province occidentali e inaugurata nel 9 a.C. nel Campo Marzio. È un recinto di marmo che racchiude un altare per i sacrifici.
 
 È un manifesto politico in pietra: sui lati sfila in processione la famiglia di Augusto, con bambini e sacerdoti; altri pannelli mostrano Enea e Romolo, le origini di Roma, e una figura femminile con bambini e frutti che simboleggia la prosperità portata dalla pace. Ricomposta nel Novecento, oggi si trova nel museo progettato da Richard Meier sul Lungotevere.
 
 ### 62
 W: Le metamorfosi
+F: Britannica: le opere di Ovidio | https://www.britannica.com/biography/Ovid-Roman-poet/Works
+F: National Geographic: l'esilio di Ovidio | https://www.nationalgeographic.com/history/world-history-magazine/article/exiled-roman-poet-ovid
+V: 2026-12-10
 Le Metamorfosi di Ovidio, completate intorno all'8 d.C., sono un poema in quindici libri che raccoglie circa 250 miti greci e romani, tutti legati da un filo: la trasformazione. Dafne diventa alloro, Narciso un fiore, Aracne un ragno, e il racconto va dalla creazione del mondo fino alla trasformazione di Giulio Cesare in stella.
 
 Lo stesso anno Augusto esilia Ovidio a Tomi, sul Mar Nero, per ragioni mai chiarite. Le Metamorfosi sono diventate il grande serbatoio di miti della cultura europea: pittori, scultori e poeti, da Bernini a Tiziano, da Dante a Shakespeare, hanno conosciuto la mitologia soprattutto attraverso questo libro.

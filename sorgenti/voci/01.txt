@@ -315,36 +315,54 @@ Ne nasce un'età più povera ma nuova, con il ferro, l'alfabeto fenicio, i picco
 
 ### 35
 W: Giochi olimpici antichi
+F: Britannica: i Giochi olimpici antichi | https://www.britannica.com/sports/ancient-Olympic-Games
+F: Metropolitan Museum: i Giochi olimpici nell'antica Grecia | https://metmuseum.org/perspectives/articles/2021/7/ancient-greek-olympic-games
+V: 2026-12-10
 Secondo la tradizione, nel 776 a.C. si tengono a Olimpia, nel santuario di Zeus, i primi giochi olimpici. All'inizio c'era una sola gara, la corsa di uno stadio (circa 192 metri); poi si aggiungono la lotta, il pugilato, il pentathlon, le corse dei carri.
 
 I giochi si ripetevano ogni quattro anni e durante il loro svolgimento valeva una tregua sacra che permetteva agli atleti di viaggiare. Partecipavano solo uomini liberi di lingua greca, e il premio era una corona d'ulivo. Il calcolo del tempo per olimpiadi diventò uno dei modi in cui i Greci datavano gli eventi. I giochi furono aboliti alla fine del IV secolo d.C. e ripresi nel 1896.
 
 ### 36
 W: Fondazione di Roma
+F: Britannica: il mito della fondazione di Roma | https://www.britannica.com/place/ancient-Rome/Romes-foundation-myth
+F: History Today: la fondazione di Roma | https://www.historytoday.com/archive/months-past/foundation-rome
+V: 2026-12-10
 Secondo la leggenda, il 21 aprile del 753 a.C. Romolo traccia con l'aratro il solco sacro della nuova città sul Palatino, dopo aver ucciso il gemello Remo. I due erano figli del dio Marte e di una vestale, e da neonati erano stati allattati da una lupa.
 
 La data fu calcolata a posteriori da eruditi romani. L'archeologia mostra che sui colli lungo il Tevere esistevano villaggi già da secoli, e che tra VIII e VII secolo a.C. si unirono gradualmente in una città. La leggenda resta importante perché è il modo in cui i Romani si raccontavano: un popolo di origine divina e guerriera, destinato a governare.
 
 ### 37
 W: Omero
-L'Iliade e l'Odissea sono i due poemi più antichi della letteratura greca. Furono messi per iscritto intorno all'VIII secolo a.C. e attribuiti a un poeta, Omero, di cui non sappiamo quasi nulla; nascono da una lunga tradizione orale di cantori che li recitavano a memoria.
+F: Britannica: Omero | https://www.britannica.com/biography/Homer-Greek-poet
+F: Wikipedia (inglese): la questione omerica | https://en.wikipedia.org/wiki/Homeric_Question
+V: 2026-12-10
+L'Iliade e l'Odissea sono i due poemi più antichi della letteratura greca. Furono composti probabilmente tra la fine dell'VIII e l'inizio del VII secolo a.C. e attribuiti a un poeta, Omero, di cui non sappiamo quasi nulla; nascono da una lunga tradizione orale di cantori che li recitavano a memoria.
 
 L'Iliade racconta pochi giorni della guerra di Troia, l'ira di Achille e la morte di Ettore. L'Odissea racconta il lungo ritorno di Ulisse a Itaca, tra mostri, maghe e naufragi. Per i Greci furono una specie di enciclopedia e di Bibbia: si imparava a leggere su Omero. Ancora oggi sono un modello di come si racconta una storia.
 
 ### 38
 W: Monetazione
+F: World History Encyclopedia: lo statere lidio, la prima moneta | https://www.worldhistory.org/article/797
+F: LBMA: lo statere di Creso, la prima moneta d'oro | https://www.lbma.org.uk/wonders-of-gold/items/croesus-stater
+V: 2026-12-10
 Nel VII secolo a.C., in Lidia, regno dell'attuale Turchia occidentale, vengono coniate le prime monete: piccoli pezzi di elettro, una lega naturale di oro e argento, con un'impronta, spesso una testa di leone, che ne garantiva il peso e il valore. Più tardi il re Creso emette monete separate d'oro e d'argento.
 
 La moneta è un'invenzione decisiva. Prima si pagava con metallo pesato, grano o bestiame; ora c'è un oggetto standard, facile da contare e da trasportare. In pochi decenni le monete si diffondono nelle città greche e diventano anche un mezzo di propaganda, con i simboli della città. Indipendentemente, la Cina sviluppa monete a forma di attrezzi.
 
 ### 39
 W: Ciro il Grande
+F: British Museum: il Cilindro di Ciro | https://www.britishmuseum.org/explore/highlights/articles/c/cyrus_cylinder_-_translation.aspx
+F: Getty Museum: il Cilindro di Ciro e l'antica Persia | https://getty.edu/art/exhibitions/cyrus_cylinder
+V: 2026-12-10
 Nel VI secolo a.C. Ciro, re dei Persiani, conquista la Media, la Lidia di Creso e nel 539 a.C. Babilonia. Nasce l'impero achemenide, il più grande che il mondo avesse visto, dall'Egeo all'Indo, che i suoi successori Dario e Serse estenderanno ancora.
 
 Ciro è ricordato per la sua politica verso i popoli vinti: rispettava i loro dèi e le loro usanze e permise agli Ebrei esiliati di tornare a Gerusalemme, tanto che la Bibbia lo chiama "unto del Signore". L'impero era diviso in province, le satrapie, collegate da strade con stazioni di posta: un modello di amministrazione che ispirerà Alessandro e i Romani.
 
 ### 40
 W: Età assiale
+F: Britannica: l'età assiale in cinque punti | https://www.britannica.com/list/the-axial-age-5-fast-facts
+F: Karl Jaspers, Origine e senso della storia, cap. 1 (Columbia University) | https://www.columbia.edu/itc/religion/f2001/docs/axial_age.html
+V: 2026-12-10
 Tra il VI e il V secolo a.C., in luoghi lontanissimi tra loro e senza contatti diretti, nascono idee che segnano ancora il mondo. In India Siddhartha Gautama, il Buddha, insegna come liberarsi dalla sofferenza. In Cina Confucio insegna il rispetto, la virtù e il buon governo, e la tradizione attribuisce a Laozi il Tao. In Grecia i primi filosofi, a Mileto, cercano il principio di tutte le cose senza ricorrere ai miti.
 
 Il filosofo Karl Jaspers ha chiamato questo periodo "età assiale", perché da qui partono gli assi della civiltà: religioni e filosofie che pongono domande universali sull'uomo, sul bene e sul senso della vita. Negli stessi secoli predicano anche i profeti di Israele.
