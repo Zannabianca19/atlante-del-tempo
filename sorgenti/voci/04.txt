@@ -1011,90 +1011,139 @@ Quella notte la gente sale sul Muro, festeggia, lo prende a martellate. È il si
 
 ### 263
 W: Dissoluzione dell'Unione Sovietica
+F: CERN: A short history of the Web | https://home.cern/science/computing/the-birth-of-the-web/short-history-web/
+F: CERN: The birth of the Web | https://home.cern/science/computing/the-birth-of-the-web/
+F: Britannica: Collapse of the Soviet Union | https://www.britannica.com/event/the-collapse-of-the-Soviet-Union/The-rise-of-Yeltsin-and-the-foundation-of-post-Soviet-Russia
+V: 2026-12-10
 Nell'agosto 1991 un gruppo di dirigenti comunisti tenta un colpo di Stato contro Gorbačëv; fallisce in tre giorni, anche per la resistenza guidata a Mosca da Boris Eltsin. Le repubbliche sovietiche proclamano una dopo l'altra l'indipendenza. Il 25 dicembre Gorbačëv si dimette e la bandiera rossa viene ammainata dal Cremlino: l'Unione Sovietica non esiste più.
 
-Nello stesso anno, al CERN di Ginevra, l'informatico inglese Tim Berners-Lee mette a disposizione di tutti il World Wide Web, un sistema di pagine collegate tra loro attraverso Internet, che aveva proposto nel 1989. Nel 1993 il CERN lo rende di pubblico dominio: in pochi anni cambierà il modo di comunicare e informarsi.
+Nello stesso anno comincia a diffondersi fuori dal CERN di Ginevra il World Wide Web, un sistema di pagine collegate tra loro attraverso Internet, proposto nel 1989 dall'informatico inglese Tim Berners-Lee. Il 30 aprile 1993 il CERN ne mette il software in pubblico dominio: in pochi anni cambierà il modo di comunicare e informarsi.
 
 ### 264
 W: Genocidio del Ruanda
+F: Britannica: Rwanda genocide of 1994 | https://www.britannica.com/event/Rwanda-genocide-of-1994/Genocide
+F: ONU: Remember. Unite. Renew. | https://www.un.org/en/exhibits/exhibit/rwanda-remember-unite-renew
+V: 2026-12-10
 Il 6 aprile 1994 l'aereo del presidente del Ruanda, Juvénal Habyarimana, viene abbattuto. Nelle ore successive estremisti hutu, con l'esercito e le milizie Interahamwe, cominciano a sterminare la minoranza tutsi e gli hutu moderati, istigati anche da una radio che chiama i tutsi "scarafaggi".
 
-In circa cento giorni vengono uccise tra 500.000 e 800.000 persone, molte a colpi di machete, da vicini di casa, in chiese e scuole. La comunità internazionale e l'ONU, presente con i caschi blu, non intervengono. Il genocidio termina con la vittoria del Fronte patriottico ruandese. È uno degli episodi più tragici della fine del Novecento.
+In circa cento giorni vengono uccisi, secondo Britannica, oltre 800.000 civili (l'ONU e il governo ruandese parlano di circa un milione), molte a colpi di machete, da vicini di casa, in chiese e scuole. La comunità internazionale e l'ONU, presente con i caschi blu, non intervengono per fermarlo. Il genocidio termina con la vittoria del Fronte patriottico ruandese. È uno degli episodi più tragici della fine del Novecento.
 
 ### 265
 W: Museo Guggenheim (Bilbao)
+F: Britannica: Guggenheim Museum Bilbao | https://www.britannica.com/topic/Guggenheim-Museum-Bilbao
+F: Guggenheim Bilbao: Frank Gehry | https://www.guggenheim-bilbao.eus/en/did-you-know/frank-gehry
+V: 2026-12-10
 Nell'ottobre 1997 apre a Bilbao, città industriale dei Paesi Baschi in crisi, il museo Guggenheim progettato dall'architetto americano-canadese Frank Gehry. L'edificio, rivestito di titanio, è fatto di volumi curvi e irregolari che sembrano una nave o un fiore metallico lungo il fiume.
 
 È stato progettato con un software usato nell'industria aeronautica, che permetteva di calcolare forme altrimenti impossibili. Il museo attira milioni di visitatori e rilancia l'economia e l'immagine di tutta la città: si è parlato di "effetto Bilbao", cioè dell'uso di un'architettura spettacolare per rigenerare una città. È uno dei simboli dell'architettura contemporanea.
 
 ### 266
 W: Attentati dell'11 settembre 2001
-L'11 settembre 2001 diciannove terroristi dell'organizzazione islamista al-Qaeda dirottano quattro aerei di linea negli Stati Uniti. Due si schiantano contro le Torri gemelle del World Trade Center di New York, che crollano; uno colpisce il Pentagono, vicino a Washington; il quarto precipita in Pennsylvania dopo la ribellione dei passeggeri. Muoiono quasi tremila persone.
+F: Britannica: September 11 attacks | https://www.britannica.com/event/September-11-attacks
+F: 9/11 Memorial & Museum: Events of the day | https://www.911memorial.org/learn/resources/911-primer/module-1-events-day
+V: 2026-12-10
+L'11 settembre 2001 diciannove terroristi dell'organizzazione islamista al-Qaeda dirottano quattro aerei di linea negli Stati Uniti. Due si schiantano contro le Torri gemelle del World Trade Center di New York, che crollano; uno colpisce il Pentagono, vicino a Washington; il quarto precipita in Pennsylvania dopo la ribellione dei passeggeri. Muoiono 2.977 persone, oltre ai 19 terroristi.
 
-È l'attacco terroristico più grave della storia, seguito in diretta in tutto il mondo. Gli Stati Uniti rispondono con la "guerra al terrore": nel 2001 invadono l'Afghanistan, che ospitava Osama bin Laden, e nel 2003 l'Iraq. Cambiano la sicurezza degli aeroporti, le leggi sulla sorveglianza e la politica internazionale.
+È l'attacco terroristico più grave mai avvenuto sul suolo degli Stati Uniti, seguito in diretta in tutto il mondo. Gli Stati Uniti rispondono con la "guerra al terrore": nel 2001 invadono l'Afghanistan, che ospitava Osama bin Laden, e nel 2003 l'Iraq. Cambiano la sicurezza degli aeroporti, le leggi sulla sorveglianza e la politica internazionale.
 
 ### 267
 W: Progetto genoma umano
-Nel 2003 il Progetto genoma umano, un consorzio internazionale pubblico di centri di ricerca avviato nel 1990, annuncia di aver completato la lettura della sequenza quasi completa del DNA umano: circa tre miliardi di lettere, le basi A, C, G, T, che formano il nostro patrimonio genetico. Una prima bozza era stata presentata nel 2000, in concorrenza con un'impresa privata, la Celera.
+F: NHGRI: Human Genome Project timeline | https://www.genome.gov/human-genome-project/timeline
+F: Britannica: Human Genome Project | https://www.britannica.com/event/Human-Genome-Project
+V: 2026-12-10
+Nell'aprile 2003 il Progetto genoma umano, un consorzio internazionale pubblico di centri di ricerca avviato nel 1990, annuncia di aver completato la lettura della sequenza quasi completa del DNA umano: circa tre miliardi di lettere, le basi A, C, G, T, che formano il nostro patrimonio genetico. Una prima bozza era stata presentata nel 2000, in concorrenza con un'impresa privata, la Celera.
 
 Il progetto rivela che abbiamo circa 20.000 geni, molti meno di quanto si pensasse. I dati sono pubblici e gratuiti. Da allora il costo per leggere un genoma è crollato, e la genomica è diventata essenziale per la medicina, la ricerca sulle malattie ereditarie, l'oncologia e lo studio delle origini umane.
 
 ### 268
 W: Smartphone
+F: Apple: Apple reinvents the phone with iPhone (2007) | https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/
+F: Britannica: iOS | https://www.britannica.com/technology/iOS
+V: 2026-12-10
 Il 9 gennaio 2007 Steve Jobs presenta a San Francisco l'iPhone di Apple: un telefono, un lettore musicale e un dispositivo per navigare su Internet, con un grande schermo tattile e quasi senza tasti. Esistevano già telefoni "intelligenti", ma l'iPhone cambia il modo di usarli. Nel 2008 arrivano l'App Store e i primi telefoni con il sistema Android di Google.
 
 In pochi anni lo smartphone diventa l'oggetto più diffuso al mondo: macchina fotografica, mappa, banca, televisione, ufficio. Cambia il modo in cui le persone comunicano, lavorano, si informano, si incontrano, e porta Internet a miliardi di persone che non avevano mai avuto un computer.
 
 ### 269
 W: Crisi finanziaria del 2007-2008
+F: Britannica: Bankruptcy of Lehman Brothers | https://www.britannica.com/event/bankruptcy-of-Lehman-Brothers
+F: Federal Reserve History: The Great Recession and its aftermath | https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath
+V: 2026-12-10
 Nel settembre 2008 fallisce la banca d'affari americana Lehman Brothers. È il momento più drammatico di una crisi cominciata nel 2007 con i mutui subprime: prestiti per la casa concessi a famiglie che non potevano ripagarli, impacchettati in titoli complessi e venduti a banche di tutto il mondo.
 
 Quando i prezzi delle case scendono, il sistema finanziario mondiale va nel panico. I governi spendono enormi somme per salvare le banche, le banche centrali tagliano i tassi. Segue la recessione più grave dalla Grande Depressione, che in Europa diventa crisi dei debiti pubblici, soprattutto per Grecia, Italia, Spagna e Portogallo.
 
 ### 270
 W: Bosone di Higgs
+F: CERN: The Higgs boson | https://home.cern/science/physics/higgs-boson/
+F: NobelPrize.org: Nobel per la fisica 2013 | https://www.nobelprize.org/prizes/physics/2013/popular-information/
+V: 2026-12-10
 Il 4 luglio 2012 i ricercatori del CERN di Ginevra annunciano di aver osservato, con il grande acceleratore di particelle LHC, una nuova particella compatibile con il bosone di Higgs. La sua esistenza era stata prevista nel 1964 da Peter Higgs, François Englert e altri, per spiegare come le particelle acquistano massa.
 
 L'LHC è un anello di 27 chilometri sotto il confine tra Francia e Svizzera, dove i protoni si scontrano a velocità vicine a quella della luce. La scoperta completa il Modello standard, la teoria delle particelle elementari, ed è frutto del lavoro di migliaia di scienziati, molti italiani. Higgs ed Englert ricevono il Nobel nel 2013.
 
 ### 271
 W: Pandemia di COVID-19
-Alla fine del 2019 a Wuhan, in Cina, compaiono casi di una nuova polmonite causata da un coronavirus, il SARS-CoV-2. Il virus si diffonde rapidamente in tutto il mondo; l'11 marzo 2020 l'Organizzazione mondiale della sanità dichiara la pandemia. L'Italia è il primo paese occidentale colpito duramente e il primo a imporre un lockdown nazionale.
+F: OMS: 14,9 milioni di morti in eccesso nel 2020 e 2021 | https://www.who.int/news/item/05-05-2022-14.9-million-excess-deaths-were-associated-with-the-covid-19-pandemic-in-2020-and-2021
+F: OMS: dichiarazione del 5 maggio 2023 | https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing---5-may-2023
+V: 2026-12-10
+Alla fine del 2019 a Wuhan, in Cina, compaiono casi di una nuova polmonite causata da un coronavirus, il SARS-CoV-2. Il virus si diffonde rapidamente in tutto il mondo; l'11 marzo 2020 l'Organizzazione mondiale della sanità dichiara la pandemia. L'Italia è il primo paese europeo colpito duramente e nel marzo 2020 impone un lockdown su tutto il territorio nazionale.
 
-Scuole e negozi chiudono, i viaggi si fermano, miliardi di persone restano in casa per settimane. Secondo le stime dell'OMS la pandemia causa, direttamente e indirettamente, molti milioni di morti. Cambiano il lavoro, con lo smart working, la scuola, la sanità. Nel maggio 2023 l'OMS dichiara terminata l'emergenza sanitaria internazionale.
+Scuole e negozi chiudono, i viaggi si fermano, miliardi di persone restano in casa per settimane. Secondo le stime dell'OMS, solo nel 2020 e nel 2021 la pandemia causa, direttamente e indirettamente, circa 15 milioni di morti in più del normale. Cambiano il lavoro, con lo smart working, la scuola, la sanità. Nel maggio 2023 l'OMS dichiara terminata l'emergenza sanitaria internazionale.
 
 ### 272
 W: Vaccino a mRNA
+F: NobelPrize.org: Nobel per la medicina 2023 | https://www.nobelprize.org/prizes/medicine/2023/press-release/
+F: NobelPrize.org: Advanced information 2023 | https://www.nobelprize.org/prizes/medicine/2023/advanced-information/
+V: 2026-12-10
 Nel dicembre 2020, meno di un anno dopo l'identificazione del virus, vengono autorizzati e somministrati i primi vaccini contro il Covid-19, sviluppati da Pfizer-BioNTech e da Moderna. Usano una tecnologia nuova, l'RNA messaggero: invece di iniettare il virus indebolito, si forniscono alle cellule le istruzioni per produrre una proteina del virus e allenare il sistema immunitario.
 
 La rapidità è stata possibile grazie a decenni di ricerche precedenti, tra cui quelle della biochimica ungherese Katalin Karikó e dell'immunologo Drew Weissman, premiati con il Nobel per la medicina nel 2023. Miliardi di dosi sono state somministrate nel mondo. La tecnologia è ora studiata anche contro altre malattie, compresi alcuni tumori.
 
 ### 273
 W: Invasione russa dell'Ucraina
+F: OHCHR, missione ONU in Ucraina: rapporto del 13 agosto 2026 | https://ukraine.ohchr.org/en/UN-human-rights-monitors-report-the-highest-monthly-number-of-civilian-deaths-and-injuries-in-Ukraine-since-March-2022
+F: UN News: Civilian harm in Ukraine at highest level since early 2022 (dicembre 2026) | https://news.un.org/en/story/2026/12/1168969
+V: 2026-12-10
 Il 24 febbraio 2022 la Russia di Vladimir Putin invade l'Ucraina da nord, est e sud. Era già in corso dal 2014 un conflitto nel Donbass e la Russia si era annessa la Crimea. Le forze russe tentano di raggiungere Kiev, ma vengono respinte dalla resistenza ucraina, guidata dal presidente Volodymyr Zelensky.
 
-La guerra diventa un lungo conflitto di logoramento, con centinaia di migliaia di morti e feriti tra i militari, migliaia di civili uccisi e milioni di profughi. L'Unione europea e gli Stati Uniti sostengono l'Ucraina con armi e aiuti e impongono sanzioni alla Russia. È la più grande guerra in Europa dalla Seconda guerra mondiale.
+La guerra diventa un lungo conflitto di logoramento, ancora in corso alla fine del 2026 nonostante brevi tregue e negoziati. Le perdite militari sono enormi da entrambe le parti; secondo la missione ONU per i diritti umani, ad agosto 2026 i civili uccisi verificati erano quasi 17.000, e il numero reale è probabilmente più alto. Milioni di persone sono state costrette a fuggire. L'Unione europea e gli Stati Uniti sostengono l'Ucraina con armi e aiuti e impongono sanzioni alla Russia. È la più grande guerra in Europa dalla Seconda guerra mondiale.
 
 ### 274
 W: Intelligenza artificiale generativa
-Negli anni Venti del XXI secolo l'intelligenza artificiale generativa entra nella vita quotidiana. Nel novembre 2022 OpenAI rende pubblico ChatGPT, che in due mesi raggiunge oltre cento milioni di utenti; seguono altri assistenti, come Claude di Anthropic e Gemini di Google, e programmi che creano immagini, musica e video da una descrizione.
+F: Commissione europea: AI Act enters into force | https://commission.europa.eu/news/ai-act-enters-force-2024-08-01_en
+F: Time: How ChatGPT managed to grow faster than TikTok or Instagram | https://time.com/6253615/chatgpt-fastest-growing/
+V: 2026-12-10
+Negli anni Venti del XXI secolo l'intelligenza artificiale generativa entra nella vita quotidiana. Nel novembre 2022 OpenAI rende pubblico ChatGPT, che secondo una stima della banca UBS raggiunge in due mesi cento milioni di utenti al mese; seguono altri assistenti, come Claude di Anthropic e Gemini di Google, e programmi che creano immagini, musica e video da una descrizione.
 
-Questi sistemi si basano su grandi modelli linguistici, reti neurali addestrate su enormi quantità di testi, che imparano a prevedere e produrre linguaggio. Cambiano il modo di lavorare, studiare, programmare e cercare informazioni. Pongono anche nuove domande: errori e informazioni false, lavoro, diritti d'autore, sicurezza, consumo di energia, regole. L'Unione europea ha approvato nel 2024 una legge sull'IA.
+Questi sistemi si basano su grandi modelli linguistici, reti neurali addestrate su enormi quantità di testi, che imparano a prevedere e produrre linguaggio. Cambiano il modo di lavorare, studiare, programmare e cercare informazioni. Pongono anche nuove domande: errori e informazioni false, lavoro, diritti d'autore, sicurezza, consumo di energia, regole. L'Unione europea si è data una legge sull'IA, l'AI Act, entrato in vigore il 1° agosto 2024.
 
 ### 275
 W: Attacco di Hamas del 7 ottobre 2023
-Il 7 ottobre 2023 miliziani di Hamas e di altri gruppi armati palestinesi partiti dalla Striscia di Gaza attaccano il sud di Israele: uccidono circa 1200 persone, in maggioranza civili, in kibbutz, città e a un festival musicale, e rapiscono circa 250 ostaggi. È il giorno con più vittime ebree dalla Shoah.
+F: Britannica: Israel-Hamas War | https://www.britannica.com/event/Israel-Hamas-War
+F: PBS/AP: Living hostages and Palestinian prisoners released (13 ottobre 2025) | https://www.pbs.org/newshour/world/living-hostages-and-palestinian-prisoners-released-as-part-of-gaza-ceasefire
+F: Latin Times/Reuters: Gaza death toll as truce stalls (dicembre 2026) | https://www.latintimes.com/gaza-death-toll-truce-israel-hamas-stalled-602146
+V: 2026-12-10
+Il 7 ottobre 2023 miliziani di Hamas e di altri gruppi armati palestinesi partiti dalla Striscia di Gaza attaccano il sud di Israele: uccidono circa 1200 persone, in maggioranza civili, in kibbutz, città e a un festival musicale, e rapiscono 251 ostaggi. È il giorno con più vittime ebree dalla Shoah.
 
-Israele risponde con una guerra contro Hamas a Gaza: bombardamenti e un'offensiva di terra che durano oltre due anni. Secondo le autorità sanitarie di Gaza le vittime palestinesi sono decine di migliaia, in gran parte civili; quasi tutta la popolazione è sfollata e la crisi umanitaria è gravissima. Il conflitto si allarga al Libano, allo Yemen e all'Iran.
+Israele risponde con una guerra contro Hamas a Gaza: bombardamenti e un'offensiva di terra che durano due anni, fino al cessate il fuoco del 10 ottobre 2025. Secondo il ministero della Salute di Gaza, guidato da Hamas, alla fine del 2026 i morti palestinesi sono quasi 75.000; quasi tutta la popolazione è stata sfollata e la crisi umanitaria è gravissima. Il conflitto si allarga al Libano, allo Yemen e all'Iran.
 
 ### 276
 W: Caduta del regime di Assad
+F: PBS/AP: Syrian government falls to rebel offensive (8 dicembre 2024) | https://www.pbs.org/newshour/world/syrian-government-falls-to-rebel-offensive-in-stunning-end-to-assad-familys-50-year-rule
+F: VOA: How it happened, two weeks that toppled Syria's government | https://www.voanews.com/a/how-it-happened-two-seismic-weeks-that-toppled-syria-s-government/7891849.html
+V: 2026-12-10
 Alla fine di novembre del 2024 una coalizione di gruppi ribelli siriani guidata da Hayat Tahrir al-Sham lancia un'offensiva dal nord-ovest del paese. In meno di due settimane conquista Aleppo, Hama, Homs e, l'8 dicembre, la capitale Damasco. Il presidente Bashar al-Assad fugge in Russia.
 
-Finisce così il regime della famiglia Assad, al potere dal 1971, e una guerra civile cominciata nel 2011 con la repressione delle proteste pacifiche, che aveva causato centinaia di migliaia di morti e milioni di profughi. Il crollo è favorito dall'indebolimento dei suoi alleati, Russia, Iran ed Hezbollah. Il paese entra in una difficile transizione.
+Finisce così il regime della famiglia Assad, al potere da oltre cinquant'anni, e una guerra civile cominciata nel 2011 con la repressione delle proteste pacifiche, che aveva causato centinaia di migliaia di morti e milioni di profughi. Il crollo è favorito dall'indebolimento dei suoi alleati, Russia, Iran ed Hezbollah. Il paese entra in una difficile transizione.
 
 ### 277
 W: Guerra Israele-Hamas
-Nel 2025, dopo un primo cessate il fuoco temporaneo a inizio anno, nell'ottobre viene raggiunto un nuovo accordo per una tregua a Gaza, sulla base di un piano promosso dagli Stati Uniti, con il rilascio degli ostaggi israeliani ancora vivi e di detenuti palestinesi. Il futuro della Striscia e la sua ricostruzione restano molto incerti.
+F: PBS/AP: Living hostages and Palestinian prisoners released (13 ottobre 2025) | https://www.pbs.org/newshour/world/living-hostages-and-palestinian-prisoners-released-as-part-of-gaza-ceasefire
+F: Atradius: US trade evolution since Liberation Day | https://group.atradius.com/knowledge-and-research/reports/economic-research-liberation-day-us-trade-evolution-march-2026
+F: Lexology: Supreme Court rules IEEPA does not authorize presidential tariffs | https://www.lexology.com/library/detail.aspx?g=47657da7-8a3d-4c3f-bdcb-3f7fe2ce4441
+F: Latin Times/Reuters: Gaza death toll as truce stalls (dicembre 2026) | https://www.latintimes.com/gaza-death-toll-truce-israel-hamas-stalled-602146
+V: 2026-12-10
+Nel 2025, dopo un primo cessate il fuoco temporaneo a inizio anno, nell'ottobre viene raggiunto un nuovo accordo per una tregua a Gaza, sulla base di un piano promosso dagli Stati Uniti. Il 13 ottobre tornano a casa i 20 ostaggi israeliani ancora vivi, in cambio di quasi 2.000 detenuti palestinesi. La tregua regge solo in parte: secondo il ministero della Salute di Gaza, entro dicembre 2026 oltre 1.700 palestinesi sono stati uccisi dopo il cessate il fuoco. Il futuro della Striscia e la sua ricostruzione restano molto incerti.
 
-Nello stesso anno gli Stati Uniti, con la seconda presidenza di Donald Trump, impongono dazi elevati sulle importazioni da quasi tutti i paesi, la più grande svolta protezionista da decenni. Molti paesi rispondono con negoziati o contromisure: il commercio mondiale, che dal dopoguerra si era aperto sempre di più, entra in una fase di nuove tensioni.
+Nello stesso anno gli Stati Uniti, con la seconda presidenza di Donald Trump, impongono dazi elevati sulle importazioni da quasi tutti i paesi, la più grande svolta protezionista da decenni. Molti paesi rispondono con negoziati o contromisure: il commercio mondiale, che dal dopoguerra si era aperto sempre di più, entra in una fase di nuove tensioni. Nel febbraio 2026 la Corte suprema americana stabilisce che la legge sui poteri economici d'emergenza, usata per gran parte di questi dazi, non autorizza il presidente a imporli.
