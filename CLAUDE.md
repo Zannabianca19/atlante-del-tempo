@@ -1,0 +1,45 @@
+# Atlante del tempo: istruzioni per Claude
+
+Progetto di Stefano Zanini. Un sito di riferimento sulla storia dell'umanità: storia e potere, arte, idee e fedi, scienza e scoperte, simboli, dalle origini a oggi. Si risponde sempre in italiano.
+
+- Sito pubblico: https://zannabianca19.github.io/atlante-del-tempo/ (GitHub Pages, ramo `main`, cartella radice; `index.html` rimanda a `sito/`)
+- Copia su Claude (artifact): https://claude.ai/artifact/QioXCgMkfqfzSdneRU74LM (slug `c0185a68-8c68-407c-ad6c-f08c4b7d522e`)
+- Documenti di origine su Claude Docs: compendio "Da ciò che eravamo a ciò che siamo" (https://claude.ai/artifact/JDcLJRC67oojRRnjmNW1Tu) e "Summa del simbolismo" (https://claude.ai/artifact/YKuyJ96AMpxdseXoBkw1BA)
+
+## Regole fisse
+
+1. **Il repository è la fonte di verità.** I testi del sito si modificano qui. I documenti su Claude Docs sono copie di lettura: se cambia qualcosa di importante, si riporta anche lì, ma si parte sempre da qui.
+2. **L'email di Stefano non compare mai nel sito**, né nel codice, né nei file pubblici. Le segnalazioni devono restare interne.
+3. **Ogni modifica si ricostruisce e si controlla prima di pubblicarla**: `cd sorgenti && python3 build.py`, poi test con Playwright (desktop 1280 e telefono 390: nessun errore JS, niente scorrimento orizzontale, clic su una data → pagina della voce).
+4. **Niente fatti inventati.** Su date e fatti recenti si cerca sul web prima di scrivere. Se un dato è incerto si dice "circa" o si toglie. Quando si verifica una voce, si aggiungono le fonti.
+5. **Stile delle voci**: italiano chiaro, frasi brevi, tono da buon divulgatore e mai da manuale. Due paragrafi: il primo dice cosa è successo, il secondo perché conta. Niente opinioni sui temi politici controversi: si riportano i fatti e le posizioni principali. Su guerre e conflitti recenti si usano numeri attribuiti a una fonte.
+6. **Commit** in italiano, con le righe di attribuzione richieste dalla sessione. Si pubblica su `main`.
+7. Dopo un cambiamento al sito si aggiorna anche l'artifact su Claude (publish_files: index.html e i file cambiati, massimo 256 per chiamata).
+
+## Com'è fatto
+
+```
+index.html            rimando a sito/
+sito/index.html       pagina principale (generata, non modificare a mano)
+sito/voce/*.html      una pagina per ogni data (generate)
+sito/img/             118 immagini del compendio (webp)
+sorgenti/             tutto ciò che genera il sito
+ROADMAP.md            lavori fatti, in corso, da fare
+```
+
+In `sorgenti/`:
+
+- `data.js` (182 date della Cronologia) + `extra.json` (96 date aggiunte). Formato: `[inizio, fine, "data leggibile", "titolo", corsia, "aree", "etichetta area", "dove approfondire"]`. Corsie: S storia, A arte, P idee, T scienza, Y simboli. Anni a.C. negativi.
+- `voci/*.txt`: le spiegazioni delle voci. Blocchi `### n` (n = posizione in ordine cronologico, ordinando per inizio e fine), riga `W: titolo Wikipedia`, poi paragrafi separati da una riga vuota. **Attenzione**: se si aggiunge una data, i numeri delle voci successive cambiano. Prima di aggiungere date bisogna passare a chiavi stabili (vedi ROADMAP).
+- `voci.py`: genera `sito/voce/` e `slugs.json`. Viene chiamato da `build.py`.
+- `build.py`: unisce template, dati e script in `sito/index.html`. Applica anche delle sostituzioni testuali su `app.js`: se si modifica `app.js`, controllare che le stringhe cercate da `build.py` esistano ancora.
+- `site.tpl.html`: grafica e struttura (tema notturno: --bg #0a0f24, --dawn #ffc77a; font Cormorant Garamond, Spectral, Inter).
+- `app.js` (linea del tempo), `vtime.js` (Ripercorri gli anni), `site.js` (capitoli, percorsi, vite, fili), `reader.js` (pagine di lettura `#leggi-...`), `fb.js` (modulo Segnala o correggi).
+- `read.json` e `summa.json`: i testi del compendio e della Summa, convertiti da Claude Docs con `conv.py` e `conv_summa.py`.
+- `tappe.js`: i 21 periodi di "Ripercorri gli anni".
+
+Collegamenti interni utili: `index.html#leggi-cap-N`, `#leggi-perc-N`, `#leggi-summa-N`, `#voce-<slug>` (seleziona la data sulla linea), `#segnala-<slug>` (apre il modulo per quella voce).
+
+## Segnalazioni
+
+Nell'artifact su Claude il modulo salva nel database (`segnalazioni/<utente>`; possono scrivere solo i collaboratori). Sul sito pubblico, per ora, mostra un testo da copiare. Il passo previsto è un servizio di moduli (per esempio Formspree) che inoltri all'email di Stefano senza mostrarla.
