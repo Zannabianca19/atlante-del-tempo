@@ -14,7 +14,7 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 
 2. ~~**Fonti nelle pagine delle voci**~~: fatto (righe `F:` e `V:` nei file delle voci). Resta da aggiungerle via via, capitolo per capitolo.
 3. **Modulo segnalazioni sul sito pubblico**: account Formspree (o simile) di Stefano, invio all'email senza mostrarla, protezione anti-spam.
-4. **Versione inglese, "Atlas of Time"**: in corso. Si parte dalle voci (38 su 328 a dicembre 2026, capitoli 1 e 2; prossimi: capitolo 3, poi 4 e così via); poi l'interfaccia, il viaggio negli anni e la linea del tempo; infine i capitoli del racconto uno alla volta.
+4. **Versione inglese, "Atlas of Time"**: in corso. Si parte dalle voci (138 su 328 a dicembre 2026, capitoli 1-4; prossimi: capitolo 5, poi 6 e così via); poi l'interfaccia, il viaggio negli anni e la linea del tempo; infine i capitoli del racconto uno alla volta.
 5. **Nuovi approfondimenti**: preistoria, Africa, Americhe prima del 1500, Asia orientale, Oceania. Più date fuori dall'Europa (11 dicembre: 50 date nuove in cinque blocchi; l'Europa occidentale ha ancora circa 170 date su 328).
 6. **Immagini nelle voci**: 60 voci hanno l'immagine del compendio. Per le altre lo script `strumenti/commons.py` (fuori dal repository) cerca l'immagine principale su it.wikipedia con autore e licenza; l'11 dicembre Wikimedia rispondeva "troppe richieste" e non è stato possibile usarlo. Solo licenze libere, niente foto di persone reali.
 
@@ -26,6 +26,7 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 ## Fatto
 
 - 2026-12-11 · Versione inglese, primo passo: 38 voci tradotte (capitoli 1 e 2) in `sito/en/voce/`, con indice inglese, link "English" nelle pagine italiane e nel menu del sito. Testi in `sorgenti/voci_en/`
+- 2026-12-11 · Versione inglese: tradotti i capitoli 3 e 4 (100 voci), totale 138 su 328.
 - 2026-12-11 · Immagini nelle pagine delle voci: 60 voci mostrano l'immagine del compendio che le riguarda, con autore e licenza (`sorgenti/immagini.json`). Per le altre servono immagini nuove da Wikimedia Commons: l'API di Commons dal workspace risponde "troppe richieste" e Wikipedia non è raggiungibile
 - 2026-12-11 · Dieci date su Russia, Medio Oriente moderno e Americhe, con voce, fonti e verifica: battesimo della Rus', San Pietroburgo, fine della servitù della gleba, primo petrolio del Medio Oriente, rivoluzione messicana, nascita dell'ONU, nascita di Israele e guerra del 1948, diritti civili negli USA, Gagarin, rivoluzione iraniana
 - 2026-12-11 · Altre dieci date fuori dall'Europa, con voce, fonti e verifica: Tamerlano e Samarcanda, sultanato di Malacca, tratta atlantica, Akbar, prima flotta in Australia, abolizione della schiavitù in Brasile, Adua, marcia del sale, crisi di Suez, guerra del Vietnam
