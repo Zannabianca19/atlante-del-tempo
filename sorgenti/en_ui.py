@@ -262,6 +262,8 @@ def read(rdj, site):
         d = dict(d)
         if k in tr:
             d.update(tr[k]); d['it'] = 0
+            ms = re.match(r'summa-(\d+)$', k)
+            if ms: d['span'] = SUMMA_EN[int(ms.group(1)) - 1][1]
         else:
             d['it'] = 1
             m = re.match(r'(cap|perc|summa)-(\d+)$', k)
