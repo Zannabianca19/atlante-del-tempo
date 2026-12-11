@@ -11,7 +11,7 @@ allev=sorted(base+_j.load(open('extra.json')),key=lambda e:(e[0],e[1]))
 t=t.replace('{{EV}}','const EV='+_j.dumps(allev,ensure_ascii=False)+';\nconst EVALL=EV;\n'+open('tappe.js').read()+'\nvar VSL='+open('slugs.json').read()+';').replace('{{SITE}}',json.dumps(D,ensure_ascii=False).replace('</','<\\/')).replace('{{APP}}',app).replace('{{SITEJS}}',s)
 app2=app
 rd=_j.load(open('read.json'));rd.update(_j.load(open('summa.json')))
-t=t.replace('{{VTIME}}',open('vtime.html').read()).replace('{{SUMMASEC}}',open('summasec.html').read()).replace('{{FB}}',open('fb.html').read()).replace('{{VTIMEJS}}',open('vtime.js').read()).replace('{{FBJS}}',open('fb.js').read())
+t=t.replace('{{VTIME}}',open('vtime.html').read()).replace('{{SUMMASEC}}',open('summasec.html').read()).replace('{{FB}}',open('fb.html').read()).replace('{{VTIMEJS}}',open('vtime.js').read()).replace('{{FBJS}}',open('fb.js').read()).replace('{{CERCA}}',open('cerca.html').read()).replace('{{CERCAJS}}',open('cerca.js').read())
 t=t.replace('{{READER}}',open('reader.html').read()).replace('{{READ}}',_j.dumps(rd,ensure_ascii=False).replace('</','<\\/')).replace('{{READERJS}}',open('reader.js').read())
 import os
 os.makedirs('../sito',exist_ok=True)

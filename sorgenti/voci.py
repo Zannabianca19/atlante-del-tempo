@@ -173,4 +173,6 @@ for old, new in ALIAS.items():
     assert new in SL, new
     open('../sito/voce/%s.html' % old, 'w').write('<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=%s.html"><link rel="canonical" href="%s.html"><title>Atlante del tempo</title></head><body><a href="%s.html">Questa voce si è spostata: vai alla nuova pagina</a></body></html>' % (new, new, new))
 json.dump(SL, open('slugs.json', 'w'))
+# indice per la ricerca globale (letto da cerca.js alla prima apertura)
+json.dump([[SL[i], e[3], e[2], e[4], ' '.join(TX[i][1])] for i, e in enumerate(EV)], open('../sito/voce/cerca.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 print('Voci generate:', len(EV))

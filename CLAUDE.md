@@ -35,11 +35,11 @@ In `sorgenti/`:
 - `voci.py`: genera `sito/voce/` e `slugs.json`. Viene chiamato da `build.py`.
 - `build.py`: unisce template, dati e script in `sito/index.html`. Applica anche delle sostituzioni testuali su `app.js`: se si modifica `app.js`, controllare che le stringhe cercate da `build.py` esistano ancora.
 - `site.tpl.html`: grafica e struttura (tema notturno: --bg #0a0f24, --dawn #ffc77a; font Cormorant Garamond, Spectral, Inter).
-- `app.js` (linea del tempo), `vtime.js` (Ripercorri gli anni), `site.js` (capitoli, percorsi, vite, fili), `reader.js` (pagine di lettura `#leggi-...`), `fb.js` (modulo Segnala o correggi).
+- `app.js` (linea del tempo), `vtime.js` (Ripercorri gli anni), `site.js` (capitoli, percorsi, vite, fili), `reader.js` (pagine di lettura `#leggi-...`), `fb.js` (modulo Segnala o correggi), `cerca.html` + `cerca.js` (ricerca globale: voci da `sito/voce/cerca.json`, generato da `voci.py`; racconto, percorsi e Summa dai testi già nella pagina).
 - `read.json` e `summa.json`: i testi del compendio e della Summa, convertiti da Claude Docs con `conv.py` e `conv_summa.py`.
 - `tappe.js`: i 21 periodi di "Ripercorri gli anni".
 
-Collegamenti interni utili: `index.html#leggi-cap-N`, `#leggi-perc-N`, `#leggi-summa-N`, `#voce-<slug>` (seleziona la data sulla linea), `#segnala-<slug>` (apre il modulo per quella voce).
+Collegamenti interni utili: `index.html#leggi-cap-N` (anche `#leggi-cap-N/sK` per andare alla sezione K), `#cerca` (apre la ricerca; anche il tasto /), `#leggi-perc-N`, `#leggi-summa-N`, `#voce-<slug>` (seleziona la data sulla linea), `#segnala-<slug>` (apre il modulo per quella voce).
 
 ## Segnalazioni
 

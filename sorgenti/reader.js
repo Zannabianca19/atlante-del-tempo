@@ -48,7 +48,7 @@ lb.addEventListener('click',closeLb);document.addEventListener('keydown',e=>{if(
 const T0=document.title;
 function route(){
  const h=decodeURIComponent(location.hash.slice(1));
- if(h.startsWith('leggi-')&&READ[h.slice(6)]){homes.forEach(x=>x.hidden=true);R.hidden=false;render(h.slice(6));window.scrollTo(0,0);return}
+ const hk=h.slice(6).split('/');if(h.startsWith('leggi-')&&READ[hk[0]]){homes.forEach(x=>x.hidden=true);R.hidden=false;render(hk[0]);window.scrollTo(0,0);if(hk[1]){const t=document.getElementById(hk[1]);t&&setTimeout(()=>t.scrollIntoView(),30)}return}
  const wasReader=!R.hidden;R.hidden=true;homes.forEach(x=>x.hidden=false);document.title=T0;
  if(wasReader){const t=h&&document.getElementById(h);setTimeout(()=>{t?t.scrollIntoView():window.scrollTo(0,0)},0);window.dispatchEvent(new Event('resize'))}
 }

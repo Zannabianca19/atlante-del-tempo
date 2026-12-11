@@ -1,0 +1,29 @@
+<style>
+.nav a.srch{color:var(--ink);text-decoration:none;font-size:15px;white-space:nowrap;padding:7px 14px;border:1px solid var(--rule);border-radius:999px;background:var(--band)}
+.nav a.srch:hover{border-color:var(--dawn)}
+.csm{position:fixed;inset:0;z-index:70;background:rgba(4,6,18,.86);backdrop-filter:blur(6px);display:flex;justify-content:center;align-items:flex-start;padding:max(16px,4vh) 12px 12px}
+.csm[hidden]{display:none}
+.csb{width:min(760px,100%);max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);display:flex;flex-direction:column;background:var(--bg2);border:1px solid var(--rule);border-radius:16px;overflow:hidden;box-shadow:0 30px 80px -20px #000}
+.csh{display:flex;gap:10px;align-items:center;padding:14px;border-bottom:1px solid var(--rule)}
+.csh input{flex:1;min-width:0;font-size:17px;padding:12px 14px;border-radius:10px;border:1px solid var(--rule);background:var(--bg);color:var(--ink)}
+.csh input:focus{outline:2px solid var(--dawn);outline-offset:1px}
+.csh button{flex:none;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:none;color:var(--ink);cursor:pointer}
+.csr{overflow:auto;padding:6px 14px 18px;overscroll-behavior:contain}
+.csr .tip{color:var(--mute);font-size:14.5px;margin:14px 2px}
+.csr h4{font-family:Inter,system-ui,sans-serif;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--mute);margin:18px 2px 8px;font-weight:600}
+.csr ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.csr li a{display:block;padding:10px 12px;border:1px solid var(--rule);border-radius:10px;background:var(--band);text-decoration:none;color:var(--ink)}
+.csr li a:hover,.csr li a:focus{border-color:var(--dawn);background:var(--band2);outline:none}
+.csr li b{font-weight:600;display:block}
+.csr li .m{font-size:12.5px;color:var(--dawn)}
+.csr li .m i{font-style:normal;display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:var(--x,var(--dawn))}
+.csr li p{margin:4px 0 0;font-size:14px;line-height:1.5;color:#c9c5d6;overflow-wrap:anywhere}
+.csr mark{background:rgba(255,199,122,.25);color:var(--ink);border-radius:3px;padding:0 1px}
+.csr .more{margin-top:8px;background:none;border:1px dashed var(--rule);color:var(--mute);border-radius:10px;padding:8px 12px;cursor:pointer;width:100%}
+</style>
+<div class="csm" id="csm" hidden role="dialog" aria-modal="true" aria-label="Cerca nell'Atlante">
+ <div class="csb">
+  <div class="csh"><input id="csq" type="search" placeholder="Cerca in voci, racconto, percorsi e Summa…" aria-label="Cerca nell'Atlante" autocomplete="off" enterkeyhint="search"><button type="button" id="csx">Chiudi</button></div>
+  <div class="csr" id="csr" aria-live="polite"></div>
+ </div>
+</div>
