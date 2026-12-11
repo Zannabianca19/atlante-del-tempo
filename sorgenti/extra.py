@@ -118,5 +118,15 @@ for r in [
 (1050,1350,"circa 1050-1350","Cahokia, la città dei tumuli sul Mississippi","S","am","Nord America","cap. 4","cahokia-la-citta-dei-tumuli-sul-mississippi"),
 (1405,1433,"1405-1433","Le sette spedizioni dell'ammiraglio Zheng He","S","as","Cina","cap. 4","le-sette-spedizioni-dell-ammiraglio-zheng-he"),
 (1450,1600,"XV-XVI secolo","Timbuctù, capitale del sapere nel Sahel","P","af","Mali","cap. 5","timbuctu-capitale-del-sapere-nel-sahel"),
+(-1600,-500,"circa 1600-500 a.C.","I navigatori Lapita popolano le isole del Pacifico","S","mn","Oceania","cap. 2","i-navigatori-lapita-popolano-le-isole-del-pacifico"),
+(250,900,"circa 250-900","I Maya dell'età classica: città, scrittura e calendario","S","am","Mesoamerica","cap. 4","i-maya-dell-eta-classica-citta-scrittura-e-calendario"),
+(427,1200,"V-XIII secolo","Nalanda, la grande università buddhista","P","as","India","cap. 4","nalanda-la-grande-universita-buddhista"),
+(813,833,"tra 813 e 833 circa","Al-Khwarizmi scrive il libro dell'algebra a Baghdad","T","mo","Iraq","cap. 4","al-khwarizmi-scrive-il-libro-dell-algebra-a-baghdad"),
+(1181,1221,"fine XII - inizio XIII secolo","Le chiese scavate nella roccia di Lalibela","A","af","Etiopia","cap. 4","le-chiese-scavate-nella-roccia-di-lalibela"),
+(1377,1377,"1377","Il Jikji, il più antico libro stampato a caratteri mobili di metallo","T","as","Corea","cap. 4","il-jikji-il-piu-antico-libro-stampato-a-caratteri-mobili-di-metallo"),
+(1438,1438,"1438","Pachacútec crea l'impero inca","S","am","Perù","cap. 4","pachacutec-crea-l-impero-inca"),
+(1632,1648,"1632-1648","Il Taj Mahal","A","as","India","cap. 5","il-taj-mahal"),
+(1808,1826,"1808-1826","Le guerre d'indipendenza dell'America latina","S","am","America latina","cap. 7","le-guerre-d-indipendenza-dell-america-latina"),
+(1994,1994,"1994","Fine dell'apartheid: Mandela presidente del Sudafrica","S","af","Sudafrica","cap. 9","fine-dell-apartheid-mandela-presidente-del-sudafrica"),
 ]: a(*r)
 json.dump(X,open('extra.json','w'),ensure_ascii=False);print(len(X))
