@@ -14,7 +14,6 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 4. **Versione inglese, "Atlas of Time"**: prima l'interfaccia, il viaggio negli anni, le date e le voci; poi i capitoli uno alla volta.
 5. **Nuovi approfondimenti**: preistoria, Africa, Americhe prima del 1500, Asia orientale, Oceania. Più date fuori dall'Europa.
 6. **Immagini nelle voci**: solo immagini libere (Wikimedia Commons, pubblico dominio), con autore e licenza.
-8. **Correggere nel compendio** il refuso "1347-135 2" della Peste nera nella Cronologia.
 
 ## Decisioni da prendere (Stefano)
 
@@ -24,6 +23,7 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 
 ## Fatto
 
+- 2026-12-11 · Controllato il refuso «1347-135 2» nella Cronologia del compendio: nel documento la data si legge già «1347-1352»
 - 2026-12-11 · Ricerca globale: pulsante «Cerca» (o tasto /) che cerca tra le 278 voci, i capitoli, i percorsi e la Summa, senza badare agli accenti; i risultati portano alla voce o alla sezione giusta del testo
 - 2026-12-11 · Chiavi stabili: ogni data ha una chiave fissa (nono elemento in `data.js`/`extra.json`), usata per i blocchi delle voci e per gli indirizzi delle pagine. Ora si possono aggiungere date senza rinumerare nulla
 - 2026-12-10 · Rilettura completa dei 9 capitoli: tutte le 278 voci verificate, corrette dove serviva, con fonti
