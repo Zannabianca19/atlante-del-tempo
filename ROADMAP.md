@@ -7,6 +7,9 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 - [ ] **Rilettura e fonti delle voci**, un capitolo alla volta (9 blocchi). Per ogni voce: verificare date e fatti su fonti affidabili, correggere, aggiungere 2 fonti e il segno "verificata".
   - [x] Cap. 1 Le origini · [x] 2 · [x] 3 · [x] 4 · [x] 5 · [x] 6 · [x] 7 (tutti 10 dic 2026) · [x] 8 · [x] 9 Ciò che siamo oggi
 
+- [ ] **Rilettura dei testi lunghi del racconto** (capitoli del compendio, poi percorsi e Summa): verificare i fatti, correggere qui (`read.json`, con `racconto.py`) e nel compendio su Claude Docs, aggiungere le fonti.
+  - [x] Cap. 1 (11 dic 2026) · [ ] 2 · [ ] 3 · [ ] 4 · [ ] 5 · [ ] 6 · [ ] 7 · [ ] 8 · [ ] 9
+
 ## Prossimi passi
 
 2. ~~**Fonti nelle pagine delle voci**~~: fatto (righe `F:` e `V:` nei file delle voci). Resta da aggiungerle via via, capitolo per capitolo.
