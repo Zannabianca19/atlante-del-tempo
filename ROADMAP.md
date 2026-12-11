@@ -15,7 +15,7 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 2. ~~**Fonti nelle pagine delle voci**~~: fatto (righe `F:` e `V:` nei file delle voci). Resta da aggiungerle via via, capitolo per capitolo.
 3. **Modulo segnalazioni sul sito pubblico**: account Formspree (o simile) di Stefano, invio all'email senza mostrarla, protezione anti-spam.
 4. **Versione inglese, "Atlas of Time"**: prima l'interfaccia, il viaggio negli anni, le date e le voci; poi i capitoli uno alla volta.
-5. **Nuovi approfondimenti**: preistoria, Africa, Americhe prima del 1500, Asia orientale, Oceania. Più date fuori dall'Europa (11 dicembre: 20 date nuove in due blocchi; l'Europa ha ancora circa 170 date su 298).
+5. **Nuovi approfondimenti**: preistoria, Africa, Americhe prima del 1500, Asia orientale, Oceania. Più date fuori dall'Europa (11 dicembre: 30 date nuove in tre blocchi; l'Europa ha ancora circa 170 date su 308).
 6. **Immagini nelle voci**: solo immagini libere (Wikimedia Commons, pubblico dominio), con autore e licenza.
 
 ## Decisioni da prendere (Stefano)
@@ -25,6 +25,7 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 
 ## Fatto
 
+- 2026-12-11 · Dieci date su Cina e Giappone, con voce, fonti e verifica: ceramica Jōmon, esami imperiali, Gran Canale, Grande Buddha di Nara, prima banconota di Stato, primo shogun, Città proibita, La grande onda di Hokusai, rivolta dei Taiping, fine dell'impero cinese
 - 2026-12-11 · Altre dieci date fuori dall'Europa, con voce, fonti e verifica: navigatori Lapita, Maya dell'età classica, Nalanda, al-Khwarizmi e l'algebra, chiese di Lalibela, Jikji, Pachacútec e l'impero inca, Taj Mahal, indipendenze dell'America latina, fine dell'apartheid
 - 2026-12-11 · Licenza: testi CC BY-SA 4.0 (`LICENZA-TESTI.md`), codice MIT (`LICENSE`); nota nel piè di pagina del sito e in ogni pagina delle voci. Le immagini mantengono la loro licenza
 - 2026-12-11 · Riletti e verificati prologo, epilogo, 21 percorsi e i 9 volumi della Summa (una correzione: Newgrange e Stonehenge)

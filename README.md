@@ -20,7 +20,7 @@ Il sito è un'unica pagina `sito/index.html` con le immagini in `sito/img/`. Non
 | `tappe.js` | i 21 periodi di "Ripercorri gli anni" |
 | `read.json` | i testi del compendio (prologo, 9 capitoli, epilogo, 21 percorsi) |
 | `summa.json` | i 9 volumi della Summa del simbolismo |
-| `voci/*.txt` | le spiegazioni delle voci (298 a dicembre 2026), una per ogni data |
+| `voci/*.txt` | le spiegazioni delle voci (308 a dicembre 2026), una per ogni data |
 | `voci.py` | crea una pagina per ogni voce in `sito/voce/` |
 | `site.json` | testi brevi delle sezioni (capitoli, venti vite, fili) |
 | `site.tpl.html` | il modello della pagina: grafica e struttura |

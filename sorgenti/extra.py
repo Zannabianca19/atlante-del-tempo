@@ -128,5 +128,15 @@ for r in [
 (1632,1648,"1632-1648","Il Taj Mahal","A","as","India","cap. 5","il-taj-mahal"),
 (1808,1826,"1808-1826","Le guerre d'indipendenza dell'America latina","S","am","America latina","cap. 7","le-guerre-d-indipendenza-dell-america-latina"),
 (1994,1994,"1994","Fine dell'apartheid: Mandela presidente del Sudafrica","S","af","Sudafrica","cap. 9","fine-dell-apartheid-mandela-presidente-del-sudafrica"),
+(-14500,-300,"circa 14.500 - 300 a.C.","La ceramica Jōmon in Giappone","A","as","Giappone","cap. 1","la-ceramica-jomon-in-giappone"),
+(605,605,"605","Nascono in Cina gli esami imperiali","P","as","Cina","cap. 4","nascono-in-cina-gli-esami-imperiali"),
+(605,609,"605-609","Il Gran Canale cinese unisce il nord e il sud","S","as","Cina","cap. 4","il-gran-canale-cinese-unisce-il-nord-e-il-sud"),
+(752,752,"752","Il Grande Buddha del Tōdai-ji a Nara","A","as","Giappone","cap. 4","il-grande-buddha-del-todai-ji-a-nara"),
+(1024,1024,"1024","In Cina nasce la prima banconota di Stato","T","as","Cina","cap. 4","in-cina-nasce-la-prima-banconota-di-stato"),
+(1185,1192,"1185-1192","Il primo shogun: nasce il governo dei samurai","S","as","Giappone","cap. 4","il-primo-shogun-nasce-il-governo-dei-samurai"),
+(1406,1420,"1406-1420","La Città proibita di Pechino","A","as","Cina","cap. 4","la-citta-proibita-di-pechino"),
+(1831,1831,"circa 1831","Hokusai stampa La grande onda","A","as","Giappone","cap. 7","hokusai-stampa-la-grande-onda"),
+(1850,1864,"1850-1864","La rivolta dei Taiping","S","as","Cina","cap. 7","la-rivolta-dei-taiping"),
+(1911,1912,"1911-1912","Cade l'ultimo imperatore: nasce la Repubblica di Cina","S","as","Cina","cap. 7","cade-l-ultimo-imperatore-nasce-la-repubblica-di-cina"),
 ]: a(*r)
 json.dump(X,open('extra.json','w'),ensure_ascii=False);print(len(X))
