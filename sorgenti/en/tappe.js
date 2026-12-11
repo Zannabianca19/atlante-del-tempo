@@ -1,0 +1,23 @@
+const TAPPE=[
+[-3300000,-40000,1,1,"The long beginning","For millions of years our story is that of different species of hominins: chipped stones, fire, then Homo sapiens leaving Africa and populating the planet."],
+[-40000,-10000,1,1,"The revolution of symbols","Painted caves, the first sculptures and ornaments appear: human beings begin to represent what they see and what they imagine."],
+[-10000,-3500,1,1,"Fields, villages and standing stones","With the end of the Ice Age, farming and herding are born. Villages grow, the first sanctuaries are built and megaliths are aligned with the sun."],
+[-3500,-2000,2,2,"The first cities and writing","Along the great rivers, cities, kings, temples and scribes appear. In Mesopotamia and Egypt writing transforms the way people remember and govern."],
+[-2000,-1000,2,2,"The Bronze Age empires","Babylon, New Kingdom Egypt, the Shang in China, the palaces of Crete and Mycenae: a world of great kingdoms linked by trade, which collapses around 1200 BC."],
+[-1000,-500,3,3,"Iron, the alphabet and new cities","Iron spreads, the Phoenician alphabet travels the Mediterranean, the Greek polis and Rome are born; in Persia the first great universal empire arises."],
+[-500,-1,3,4,"The age of philosophers and empires","The Buddha, Confucius, the Greek philosophers: the great ideas that still hold up the world are born. Alexander, Rome and the China of the Qin and Han build immense empires."],
+[1,500,4,5,"Rome, Han China and the new faiths","The Roman Empire reaches its greatest extent and becomes Christian; Buddhism spreads across Asia. In the West the empire dissolves."],
+[500,1000,4,8,"Byzantium, Islam and Tang China","Islam is born and within a century stretches from Spain to India. Byzantium guards the Roman heritage, and Tang China is the richest civilisation of its time."],
+[1000,1300,4,5,"Cathedrals, crusades and Mongols","Europe revives: cities, universities, cathedrals. The crusades bring East and West into contact; the Mongols build the largest land empire in history."],
+[1300,1450,4,5,"Plague, Dante and the early Renaissance","The Black Death kills a third of Europeans. In Italy Giotto, Dante and Petrarch open a new season; in the Americas the Aztecs and the Inca flourish."],
+[1450,1550,5,6,"Printing, ships and the Renaissance","Printing multiplies books, European ships cross the oceans, Leonardo and Michelangelo take art to its peak. Luther breaks the unity of Christendom."],
+[1550,1650,5,6,"The world grows wider","Global empires, wars of religion, the Baroque. Copernicus and Galileo change humanity's place in the universe; in Japan and China new dynasties take hold."],
+[1650,1750,6,6,"Reason and absolute kings","Newton discovers the laws of motion, Versailles becomes the model for royal courts. Locke and the first Enlightenment thinkers rethink power and rights."],
+[1750,1815,6,6,"The revolutions","The steam engine sets off the Industrial Revolution; the American and French revolutions proclaim the rights of man; Napoleon redraws Europe."],
+[1815,1870,7,7,"Railways and nations","Trains, telegraphs and factories change everyday life. Peoples organise themselves into nations: united Italy and modern Japan are born. Darwin changes the image of humanity."],
+[1870,1914,7,7,"The age of imperialism","Electricity, the telephone, the car, cinema. The European powers carve up Africa; art, from Impressionism to Cubism, breaks with tradition."],
+[1914,1945,8,7,"The world wars","Two world wars, the Russian Revolution, totalitarian regimes, the Holocaust and the atomic bomb: the most destructive period in history."],
+[1945,1970,8,7,"Cold War and decolonisation","The USA and the USSR compete for the world; dozens of colonies become independent states. A united Europe is born, and humans reach the Moon."],
+[1970,1991,8,7,"The end of the short century","The microprocessor, the oil crisis, the dictatorships in Latin America. In 1989 the Berlin Wall falls, in 1991 the Soviet Union comes to an end."],
+[1991,2027,9,7,"The global world","The Internet, globalisation, new crises and new wars, the pandemic and artificial intelligence: the present we live in."]
+];

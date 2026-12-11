@@ -1,0 +1,443 @@
+{
+"caps": [
+{
+"n": 1,
+"t": "Origins",
+"lead": "For more than 95% of its existence our species has lived by hunting and gathering, in small nomadic groups. Everything we call \"history\" (cities, writing, empires) takes up only the last 5,000 years or so. This chapter tells of the long time before: how we became human, how we began to think in symbols, and how farming changed everything.",
+"sub": [
+"One species among many",
+"The revolution in thought",
+"The great turning point: farming",
+"Stones and metals"
+],
+"min": 11
+},
+{
+"n": 2,
+"t": "The first civilisations",
+"lead": "Between 3500 and 1500 BC, along four great rivers, the first civilisations are born: in Mesopotamia, in Egypt, in the Indus valley and in China. They share surprising features: cities, kings, temples, scribes, armies, taxes. With them history in the strict sense begins, because writing begins.",
+"sub": [
+"Why along rivers?",
+"Mesopotamia: the land between two rivers",
+"Egypt: the gift of the Nile",
+"The Indus civilisation: the great unknown",
+"China: the civilisation that never broke off",
+"The Bronze Age Mediterranean",
+"Meanwhile, in the Americas"
+],
+"min": 16
+},
+{
+"n": 3,
+"t": "The Axial Age and the classical world",
+"lead": "Between 800 and 200 BC, in regions very far apart and without contact with one another, almost all the great ideas we still live by are born. The philosopher Karl Jaspers called this period the Axial Age, because it is the axis around which the history of thought turns. On this foundation the great classical empires are then built: Persia, Alexander's Greece, Rome, Han China and Maurya India.",
+"sub": [
+"An explosion of thought",
+"Greece: freedom, reason, beauty",
+"Alexander and the Hellenistic world",
+"Rome: from village to empire",
+"The other great empires"
+],
+"min": 18
+},
+{
+"n": 4,
+"t": "The millennium of faiths",
+"lead": "From the 1st to the 15th century the great universal religions, Christianity, Islam and Buddhism, become the centre of people's lives. They shape power, art, knowledge and everyday life. It is the period that in Europe we call the Middle Ages, the \"middle age\" between antiquity and the Renaissance. But it was not a dark age at all: it was the time of cathedrals, universities, cities and great encounters between civilisations.",
+"sub": [
+"Christianity conquers the empire",
+"The end of the Western Empire",
+"Byzantium, the Rome of the East",
+"Islam: a new civilisation",
+"Charlemagne and feudal Europe",
+"Europe after the year 1000",
+"Cathedrals, universities, poets",
+"The rest of the world",
+"The other worlds, more closely"
+],
+"min": 21
+},
+{
+"n": 5,
+"t": "The world grows wider",
+"lead": "Between about 1400 and 1650 Europe changes the way it looks at humanity, the past, God and the world. The Renaissance is born in Italy. European ships cross the oceans and, for the first time, link all the continents. Western Christendom breaks apart with the Reformation. From these three earthquakes modern Europe is born, which for a few centuries would dominate the planet.",
+"sub": [
+"Humanism: back to the ancients to look ahead",
+"Florence and Renaissance art",
+"The voyages of discovery",
+"The Reformation: Christendom breaks apart",
+"The Baroque: art that moves",
+"Meanwhile in Asia"
+],
+"min": 19
+},
+{
+"n": 6,
+"t": "Reason and revolutions",
+"lead": "Between the mid-16th century and 1815 Europe goes through two revolutions that change the world for ever. The first is in the way of knowing: modern science is born, founded on experiment and mathematics. The second is in the way of governing: the Enlightenment questions the absolute power of kings, and the American and French revolutions declare that power belongs to the citizens and that all men have natural rights.",
+"sub": [
+"The Scientific Revolution",
+"The century of absolute kings",
+"The Enlightenment: the courage to think",
+"Art and music of the 18th century",
+"The American Revolution",
+"The French Revolution",
+"Napoleon"
+],
+"min": 15
+},
+{
+"n": 7,
+"t": "The century of machines and nations",
+"lead": "The long 19th century, from 1815 to 1914, is the century in which the modern world is born. The Industrial Revolution transforms work, cities and everyday life more than any change since the coming of farming. The peoples of Europe organise themselves into nations. The European powers come to control most of the Earth. And art, from Romanticism to Impressionism, discovers subjectivity and modernity.",
+"sub": [
+"The Industrial Revolution",
+"The age of nations",
+"Imperialism",
+"Science changes the image of humanity",
+"Romanticism",
+"Impressionism and the birth of modern art"
+],
+"min": 17
+},
+{
+"n": 8,
+"t": "The short century",
+"lead": "The historian Eric Hobsbawm called the period between 1914 and 1991 the short century. It opens with the First World War and closes with the end of the Soviet Union. In between come the two most destructive wars in history, the totalitarian regimes, the extermination of Europe's Jews, the atomic bomb and the Cold War. But also reconstruction, democracies, mass prosperity and a continuous revolution in art, science and ways of life.",
+"sub": [
+"The Great War",
+"Revolutions and totalitarian regimes",
+"The Second World War",
+"The world after the war",
+"The Cold War",
+"The avant-gardes: art breaks with the past",
+"The other arts and science"
+],
+"min": 20
+},
+{
+"n": 9,
+"t": "What we are today",
+"lead": "The world we live in grows out of three great transformations that began after 1945. Decolonisation multiplied the number of states and gave billions of people back their voice. Globalisation has tied together the economies and cultures of the whole planet. The digital revolution has changed the way we work, get information and spend time together. Today there are more than 8 billion of us, we live on average far longer than in any past age, and we are more connected than ever. But we also face new, global challenges, such as the climate, that no country can solve alone.",
+"sub": [
+"The end of the colonial empires",
+"A global world",
+"A new century, between crises and conflicts",
+"The digital revolution",
+"The planet's challenges",
+"The art of our time"
+],
+"min": 15
+}
+],
+"percs": [
+{
+"n": 1,
+"t": "The great religions",
+"lead": "More than three quarters of humanity today identify with a religion. The great traditions were born in two cradles: India, which gave rise to Hinduism and Buddhism, and the Middle East, which gave rise to Judaism, Christianity and Islam, the three \"Abrahamic\" religions.",
+"min": 8,
+"l": "P"
+},
+{
+"n": 2,
+"t": "Myths",
+"lead": "Myths are the stories with which ancient peoples explained the origin of the world, nature, fate and human behaviour. They are not fairy tales for children: they are the first form of reflection on existence.",
+"min": 7,
+"l": "P"
+},
+{
+"n": 3,
+"t": "Philosophy in brief",
+"lead": "Philosophy is born when someone asks \"why?\" and is not satisfied with tradition's answer. In the West, from Thales to today, it is a dialogue twenty-five centuries long around a few great questions.",
+"min": 5,
+"l": "P"
+},
+{
+"n": 4,
+"t": "A history of music",
+"lead": "Music is perhaps the oldest of the arts: the oldest flute we know, made from a bone, is about 40,000 years old. But it is also the hardest to preserve, because for millennia it existed only in the moment it was played.",
+"min": 7,
+"l": "A"
+},
+{
+"n": 5,
+"t": "A history of science",
+"lead": "Science is the most effective way humanity has found to understand how the world works. It is not a set of final truths but a method: forming hypotheses, testing them against observations and experiments, discarding those that do not hold up.",
+"min": 6,
+"l": "T"
+},
+{
+"n": 6,
+"t": "How to look at a work of art",
+"lead": "In front of a painting or a church many people think \"it's beautiful\" or \"I don't like it\", and move on. But a work of art is like a text in a foreign language: with a few basic rules, it begins to speak.",
+"min": 7,
+"l": "A"
+},
+{
+"n": 7,
+"t": "Literature",
+"lead": "Literature is where an age tells its own story from the inside: what it feared, what it dreamed, how it loved. A \"classic\", said Italo Calvino, is a book that has never finished saying what it has to say.",
+"min": 6,
+"l": "P"
+},
+{
+"n": 8,
+"t": "Italy in brief",
+"lead": "Italy is a young state, born in 1861, but a very ancient land. For almost all its history the peninsula was divided into many states, partly ruled by foreign powers, and yet united by a common culture.",
+"min": 7,
+"l": "S"
+},
+{
+"n": 9,
+"t": "Geography of the world",
+"lead": "History always happens somewhere. Rivers, mountains, seas, deserts and climates decided where civilisations were born, where armies and trade passed, why some peoples remained isolated and others met.",
+"min": 6,
+"l": "S"
+},
+{
+"n": 10,
+"t": "Women in history",
+"lead": "For almost all of history women have been half of the population but a small part of the sources. The chronicles were written by men, who told of wars, kings and councils, the very places from which women were excluded.",
+"min": 8,
+"l": "S"
+},
+{
+"n": 11,
+"t": "Everyday life through the centuries",
+"lead": "Great history is made of battles and treaties, but for almost everyone who has lived on Earth, life was something else: getting food, keeping warm, working from dawn to dusk, raising children, surviving disease. Historians of the French Annales school, like Fernand Braudel, taught us to look at this \"slow history\" that changes over centuries, not years.",
+"min": 6,
+"l": "S"
+},
+{
+"n": 12,
+"t": "The Italian language",
+"lead": "Italian has a unique history among the great European languages: for six centuries it was above all a written, literary language, used by a small minority, while people spoke their dialects. It became the spoken language of all Italians only in the second half of the 20th century.",
+"min": 5,
+"l": "P"
+},
+{
+"n": 13,
+"t": "Architecture and the city",
+"lead": "The city is humanity's greatest collective work. Every age has left a layer in it: walls, squares, churches, palaces, avenues, suburbs.",
+"min": 6,
+"l": "A"
+},
+{
+"n": 14,
+"t": "Photography and cinema",
+"lead": "Until the 19th century the only way to keep the image of something was to draw or paint it. Then, within sixty years, photography and cinema arrived, and changed for ever the way we look at the world, remember the past and tell stories.",
+"min": 5,
+"l": "A"
+},
+{
+"n": 15,
+"t": "Art of the world",
+"lead": "The history of art taught in Italian schools is almost entirely European, and for good reasons: it is our heritage, and we have it before our eyes. But every great civilisation developed its own way of seeing and creating, often starting from ideas very different from ours about what art is and what it is for.",
+"min": 8,
+"l": "A"
+},
+{
+"n": 16,
+"t": "Money, trade and crises",
+"lead": "Behind many events in history lies a simple question: who produces wealth, who controls it, how it circulates. The Crusades, the voyages of discovery, the French Revolution, Fascism and the end of the Soviet Union all have an economic explanation too.",
+"min": 7,
+"l": "S"
+},
+{
+"n": 17,
+"t": "Technology",
+"lead": "The human being is the animal that makes tools. Every great invention has changed not only the way we work, but the way we live, think and even wage war.",
+"min": 5,
+"l": "T"
+},
+{
+"n": 18,
+"t": "Political ideas",
+"lead": "Every society has to answer a few questions that have no obvious answer. Who should rule, and why should the others obey?",
+"min": 8,
+"l": "P"
+},
+{
+"n": 19,
+"t": "Medicine and health",
+"lead": "For almost all of human history life expectancy at birth stayed around thirty years. Not because all adults died young, but because very many children did not reach the age of five, and infections, childbirth and epidemics cut down people of every age.",
+"min": 6,
+"l": "T"
+},
+{
+"n": 20,
+"t": "The Islamic world and the Ottoman Empire",
+"lead": "In school books the Islamic world appears twice: when it is born, in the 7th century, and when it besieges Vienna, in 1683. In between lie almost a thousand years in which it was one of the richest, most cultured and most powerful civilisations on Earth, and the neighbour with which Europe, and Italy first of all, traded, fought and exchanged ideas.",
+"min": 7,
+"l": "S"
+}
+],
+"vite": [
+{
+"n": "Confucius",
+"y": "about 551–479 BC",
+"p": "For more than two thousand years his ideas were the basis of education and of the examinations for becoming an imperial official, abolished only in 1905; they still shape life in China, Korea, Japan and Vietnam.",
+"a": -551,
+"b": -479
+},
+{
+"n": "Socrates",
+"y": "about 470–399 BC",
+"p": "With him philosophy moves from nature to humanity and to the question of how one should live; he is the model of the person who questions everything.",
+"a": -470,
+"b": -399
+},
+{
+"n": "Alexander the Great",
+"y": "356–323 BC",
+"p": "He opens the Hellenistic age, in which Greek becomes the common language of the eastern Mediterranean: the New Testament would be written in Greek.",
+"a": -356,
+"b": -323
+},
+{
+"n": "Julius Caesar",
+"y": "100–44 BC",
+"p": "His story marks the end of the Roman Republic; his heir Octavian would become Augustus, the first emperor; his name became a title, from which come Kaiser and tsar.",
+"a": -100,
+"b": -44
+},
+{
+"n": "Charlemagne",
+"y": "about 748–814",
+"p": "His is the first great attempt at a united Europe after Rome; from the division of his empire France and Germany are born, in embryo.",
+"a": 748,
+"b": 814
+},
+{
+"n": "Dante Alighieri",
+"y": "1265–1321",
+"p": "By writing a work of that greatness in the Florentine vernacular he laid the foundations of the Italian language; the Comedy is the synthesis of medieval knowledge.",
+"a": 1265,
+"b": 1321
+},
+{
+"n": "Leonardo da Vinci",
+"y": "1452–1519",
+"p": "He is the symbol of the universal man of the Renaissance, in whom art and science spring from the same close observation of nature.",
+"a": 1452,
+"b": 1519
+},
+{
+"n": "Christopher Columbus",
+"y": "1451–1506",
+"p": "From then on the two hemispheres remain permanently linked: plants, animals, diseases and people begin to move between the continents, with the European conquest and the collapse of the native populations.",
+"a": 1451,
+"b": 1506
+},
+{
+"n": "Martin Luther",
+"y": "1483–1546",
+"p": "From him comes the Protestant Reformation, which divides Western Christendom for good and leads to a century of wars of religion; printing spread his ideas faster than anything before.",
+"a": 1483,
+"b": 1546
+},
+{
+"n": "Galileo Galilei",
+"y": "1564–1642",
+"p": "He is the father of the experimental method and of the idea that the book of nature is written in the language of mathematics.",
+"a": 1564,
+"b": 1642
+},
+{
+"n": "William Shakespeare",
+"y": "1564–1616",
+"p": "He is considered the greatest writer in the English language; his characters have become universal figures of doubt, jealousy, ambition and love.",
+"a": 1564,
+"b": 1616
+},
+{
+"n": "Isaac Newton",
+"y": "1643–1727",
+"p": "He is the culmination of the Scientific Revolution; his picture of a universe governed by mathematical laws inspired the Enlightenment.",
+"a": 1643,
+"b": 1727
+},
+{
+"n": "Napoleon Bonaparte",
+"y": "1769–1821",
+"p": "He spread some principles of the Revolution across Europe by force of arms, such as equality before the law; in Italy the tricolour flag was born in those years.",
+"a": 1769,
+"b": 1821
+},
+{
+"n": "Charles Darwin",
+"y": "1809–1882",
+"p": "His theory is the foundation of modern biology and changed the way humanity thinks of its own place in nature.",
+"a": 1809,
+"b": 1882
+},
+{
+"n": "Giuseppe Garibaldi",
+"y": "1807–1882",
+"p": "He is the popular face of the Risorgimento, the \"hero of two worlds\", admired across Europe and the Americas.",
+"a": 1807,
+"b": 1882
+},
+{
+"n": "Karl Marx",
+"y": "1818–1883",
+"p": "His ideas inspired the socialist and communist parties, the trade unions and the communist regimes of the 20th century; his analyses are still debated in economics, history and sociology, while their political outcomes are among the most controversial subjects of the century.",
+"a": 1818,
+"b": 1883
+},
+{
+"n": "Marie Curie",
+"y": "1867–1934",
+"p": "She opened the way to nuclear physics and radiotherapy, and became the symbol of women in science.",
+"a": 1867,
+"b": 1934
+},
+{
+"n": "Mohandas Gandhi",
+"y": "1869–1948",
+"p": "His method inspired Martin Luther King, Nelson Mandela and many rights movements around the world.",
+"a": 1869,
+"b": 1948
+},
+{
+"n": "Maria Montessori",
+"y": "1870–1952",
+"p": "Montessori schools are now found all over the world; her portrait was on the last 1,000-lira banknote.",
+"a": 1870,
+"b": 1952
+},
+{
+"n": "Albert Einstein",
+"y": "1879–1955",
+"p": "He is the founder of modern physics together with the fathers of quantum mechanics; even the GPS in our phones has to correct its calculations according to relativity.",
+"a": 1879,
+"b": 1955
+}
+],
+"fili": [
+{
+"t": "cooperation on an ever larger scale",
+"p": "We started out as bands of a few dozen hunters. Then came villages, cities, kingdoms, empires, nations, international organisations, a global network of exchange. Each step was made possible by something millions of people believe in together: shared gods, laws, money, ideals, institutions."
+},
+{
+"t": "energy and technology",
+"p": "For almost all of history the energy available was that of muscles, human and animal, plus a little wind and water. Fire, farming, metals, printing, steam, electricity, the computer: every great technical leap changed the way people live, work and think. And almost always it brought new possibilities and new problems together."
+},
+{
+"t": "power, and who must obey",
+"p": "Priest-kings, pharaohs, emperors, popes, absolute monarchs, dictators, elected parliaments. The question is always the same: who has the right to command, and why? The long answer the West has given in recent centuries, individual rights, the separation of powers and the sovereignty of the people, is a recent and fragile achievement."
+},
+{
+"t": "the search for meaning",
+"p": "From the paintings of Lascaux to the cathedrals, from the Buddhist sutras to the Divine Comedy, from Bach's fugues to Guernica: human beings are not content to survive. They want to understand who they are, where they come from and what really matters. Religion, philosophy, art and science are four different ways, sometimes in conflict, of answering the same question."
+},
+{
+"t": "the meeting, and clash, of cultures",
+"p": "Civilisations have never been islands. Indian numerals reaching Europe through the Arabs, Chinese paper, the Phoenician alphabet, the Japanese prints that inspired the Impressionists, the American tomato in Italian cooking. Every great flowering was born of an encounter."
+}
+],
+"pro": [
+"This book tells a single story: how a species of African primates became today's global civilisation. It is not a textbook divided into subjects, but one single thread. Wars, cathedrals, religions, paintings, machines and ideas appear in it together, because in reality they were born together.",
+"At school history is studied in one hour, art in another, philosophy in yet another. That way you learn many things, but rarely understand why they happened. The Parthenon is not just a temple: it is Athens' answer to its victory over the Persians. The Sistine Chapel is not just a masterpiece: it is the face of an immensely rich Church on the eve of the Reformation. Every work is a snapshot of its time, and every time is better understood by looking at its works."
+]
+}

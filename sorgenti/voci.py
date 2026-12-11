@@ -236,7 +236,7 @@ def head_en(title, desc, it_href):
 <title>{H(title)}</title><meta name="description" content="{H(desc)}">{f'<link rel="alternate" hreflang="it" href="{it_href}">' if it_href else ''}
 <meta property="og:title" content="{H(title)}"><meta property="og:description" content="{H(desc)}"><meta property="og:type" content="article">
 {FONTS}<style>{CSS}</style></head><body>
-<header class="top"><a class="brand" href="../../index.html">Atlante del tempo</a><nav><a href="../../index.html#linea">Timeline <small>(IT)</small></a><a href="index.html">All entries</a>{f'<a href="{it_href}" hreflang="it" lang="it">Italiano</a>' if it_href else ''}</nav></header>'''
+<header class="top"><a class="brand" href="../index.html">Atlante del tempo</a><nav><a href="../index.html#linea">Timeline</a><a href="index.html">All entries</a>{f'<a href="{it_href}" hreflang="it" lang="it">Italiano</a>' if it_href else ''}</nav></header>'''
 LIC_EN = {'pubblico dominio': 'public domain'}
 def fig_en(key):
     if key not in IMGS: return ''
@@ -258,6 +258,10 @@ def fonti_en(i):
         out += '<ul>' + ''.join('<li><a href="%s" target="_blank" rel="noopener">%s ↗</a> <small class="note">%s</small></li>' % (H(u), H(t.split(':')[0]), H(urllib.parse.urlparse(u).netloc.replace('www.', ''))) for t, u in fonti) + '</ul>'
     return out + '</section>'
 ENI = [i for i in range(len(EV)) if SL[i] in EN]
+try:
+    READ_EN = json.load(open('en/read.json'))
+except Exception:
+    READ_EN = {}
 for n, i in enumerate(ENI):
     e = EV[i]; k = SL[i]; s0, en_, q, t, l = e[:5]
     T, D, W, paras = EN[k]
@@ -272,19 +276,20 @@ for n, i in enumerate(ENI):
 <p class="when">{H(D)}</p><h1>{H(T)}</h1><div class="bar"></div>
 {fig_en(k)}<div class="txt">{''.join('<p>%s</p>' % H(p) for p in paras)}</div>{fonti_en(i)}
 <section><h2>Learn more</h2><ul class="ln"><li><a href="{H(wk)}" target="_blank" rel="noopener"><b>Wikipedia ↗</b><small>{H(W)}</small></a></li>
-<li><a href="../../index.html#leggi-cap-{ci+1}" lang="it"><b>Chapter {ci+1} of the story</b><small>in Italian</small></a></li></ul></section>
+<li><a href="../index.html#leggi-cap-{ci+1}"><b>Chapter {ci+1} of the story</b><small>{H(CAP_EN[ci]) if ('cap-%d' % (ci+1)) in READ_EN else 'in Italian for now'}</small></a></li></ul></section>
 <section><h2>At the same time</h2>{'<ul class="ln same">' + ''.join(f'<li><a href="{SL[j]}.html" style="--x:var(--{EV[j][4]})"><span class="dot"></span><span class="d">{H(EN[SL[j]][1])}</span><b>{H(EN[SL[j]][0])}</b></a></li>' for j in near) + '</ul>' if near else '<p class="note">No other translated entries are close in time yet.</p>'}</section>
 <nav class="pn">{f'<a href="{SL[prv]}.html"><small>← Earlier</small>{H(EN[SL[prv]][0])}</a>' if prv is not None else ''}{f'<a class="r" href="{SL[nxt]}.html"><small>Later →</small>{H(EN[SL[nxt]][0])}</a>' if nxt is not None else ''}</nav>
-<div class="foot"><a class="btn main" href="../../index.html#voce-{k}">See it on the timeline <small>(IT)</small></a><a class="btn" href="../../index.html#segnala-{k}">Report an error</a></div>
+<div class="foot"><a class="btn main" href="../index.html#voce-{k}">See it on the timeline</a><a class="btn" href="../index.html#segnala-{k}">Report an error</a></div>
 <p class="lic">Text licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="license noopener">CC BY-SA 4.0</a>: you may reuse it if you credit Atlante del tempo and share it under the same licence. Translated from the Italian original.</p>
 </main></body></html>'''
     open('../sito/en/voce/%s.html' % k, 'w').write(pg)
 pg = head_en('All entries in English · Atlante del tempo', 'Atlante del tempo in English: a timeline of human history, from the origins to today.', '../../voce/index.html')
-pg += '<main style="max-width:900px"><p class="when">%d of %d entries</p><h1>Atlante del tempo in English</h1><div class="bar" style="--c:var(--dawn)"></div><p class="note">A timeline of human history, from the first stone tools to today: power, art, ideas, science and symbols. The English translation is in progress; the rest of the site, including the interactive timeline, is in Italian for now.</p>' % (len(ENI), len(EV))
+pg += '<main style="max-width:900px"><p class="when">%d of %d entries</p><h1>Atlante del tempo in English</h1><div class="bar" style="--c:var(--dawn)"></div><p class="note">A timeline of human history, from the first stone tools to today: power, art, ideas, science and symbols. You can also explore every entry on the <a href="../index.html#linea">interactive timeline</a>.</p>' % (len(ENI), len(EV))
 for ci, c in enumerate(CAP_EN):
     items = [i for i in ENI if capof((EV[i][0] + EV[i][1]) / 2) == ci]
     if not items: continue
     pg += f'<section><h2>{ci+1}. {H(c)}</h2><ul class="ln same">' + ''.join(f'<li><a href="{SL[i]}.html" style="--x:var(--{EV[i][4]})"><span class="dot"></span><span class="d">{H(EN[SL[i]][1])}</span><b>{H(EN[SL[i]][0])}</b></a></li>' for i in items) + '</ul></section>'
 pg += '</main></body></html>'
 open('../sito/en/voce/index.html', 'w').write(pg)
+json.dump([[SL[i], EN[SL[i]][0], EN[SL[i]][1], EV[i][4], ' '.join(EN[SL[i]][3])] for i in ENI], open('../sito/en/voce/cerca.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 print('Voci in inglese:', len(ENI))
