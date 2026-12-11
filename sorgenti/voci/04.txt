@@ -1,4 +1,4 @@
-### 151
+### principia-di-newton
 W: Philosophiae Naturalis Principia Mathematica
 F: Britannica: Principia | https://www.britannica.com/topic/Principia
 F: Britannica: History of science, Newton | https://www.britannica.com/science/history-of-science/Newton
@@ -7,7 +7,7 @@ Nel 1687 Isaac Newton pubblica i Philosophiae naturalis principia mathematica, "
 
 Per la prima volta la stessa legge spiega la caduta di una mela, le maree, il moto della Luna e le orbite dei pianeti: il cielo e la Terra obbediscono alle stesse regole matematiche. È il culmine della rivoluzione scientifica cominciata con Copernico. La fisica di Newton resterà la base della scienza per oltre due secoli, fino a Einstein.
 
-### 152
+### due-trattati-sul-governo-di-locke
 W: Due trattati sul governo
 F: Britannica: Two Treatises of Government | https://www.britannica.com/topic/Two-Treatises-of-Government
 F: Stanford Encyclopedia of Philosophy: Locke's Political Philosophy | https://plato.stanford.edu/entries/locke-political/
@@ -16,7 +16,7 @@ Nel 1689, subito dopo la Gloriosa rivoluzione che ha cacciato il re Giacomo II e
 
 Il governo nasce da un accordo tra i cittadini per proteggere questi diritti; se il sovrano li viola, il popolo ha il diritto di resistere e di cambiarlo. Nello stesso anno Locke pubblica anche una Lettera sulla tolleranza religiosa. Le sue idee sono alla base del liberalismo e ispireranno direttamente la Dichiarazione d'indipendenza americana.
 
-### 153
+### nasce-la-prima-gran-loggia-massonica-a-londra
 W: Massoneria
 F: United Grand Lodge of England: History of Freemasonry | https://www.ugle.org.uk/discover-freemasonry/history-freemasonry
 F: Britannica: Clement XII | https://www.britannica.com/biography/Clement-XII
@@ -25,7 +25,7 @@ Il 24 giugno 1717, giorno di san Giovanni, quattro logge di Londra si riuniscono
 
 I massoni usano come simboli gli strumenti del cantiere, la squadra, il compasso, il grembiule, la pietra grezza da levigare, per parlare del miglioramento morale di sé. Nel Settecento le logge si diffondono in tutta Europa e in America, frequentate da molti illuministi, e diventano luoghi di discussione libera. La Chiesa cattolica le condanna dal 1738.
 
-### 154
+### lo-spirito-delle-leggi-di-montesquieu
 W: Lo spirito delle leggi
 F: Britannica: The Spirit of Laws | https://www.britannica.com/topic/The-Spirit-of-Laws
 F: Britannica: Separation of powers | https://www.britannica.com/topic/separation-of-powers
@@ -34,7 +34,7 @@ Nel 1748 il barone di Montesquieu, magistrato e filosofo francese, pubblica Lo s
 
 L'idea più famosa è la separazione dei poteri: per evitare la tirannia, il potere di fare le leggi (legislativo), di applicarle (esecutivo) e di giudicare (giudiziario) devono essere in mani diverse e controllarsi a vicenda. Montesquieu prende come modello l'Inghilterra. Il principio è stato adottato dalla Costituzione americana e da quasi tutte le costituzioni democratiche.
 
-### 155
+### il-classicismo-haydn-mozart-beethoven
 W: Classicismo (musica)
 F: Britannica: Classical music | https://www.britannica.com/art/classical-music
 F: Britannica: Symphony, mature Classical period | https://www.britannica.com/art/symphony-music/The-mature-Classical-period
@@ -43,7 +43,7 @@ Tra il 1750 e il 1820 circa la musica europea vive l'età classica, con centro a
 
 I tre grandi sono Joseph Haydn, "padre" della sinfonia e del quartetto; Wolfgang Amadeus Mozart, bambino prodigio, autore di capolavori in ogni genere, dalle sinfonie alle opere come Don Giovanni e il Flauto magico; Ludwig van Beethoven, che porta la forma classica ai limiti e apre la strada al Romanticismo con opere come la Nona sinfonia.
 
-### 156
+### il-contratto-sociale-di-rousseau-dei-delitti-e-delle-pene-di-beccaria
 W: Dei delitti e delle pene
 F: Britannica: Cesare Beccaria | https://www.britannica.com/biography/Cesare-Beccaria
 F: Treccani: Pena di morte | https://www.treccani.it/enciclopedia/pena-di-morte_(Il-Libro-dell'Anno)/
@@ -52,7 +52,7 @@ Nel 1762 Jean-Jacques Rousseau pubblica Il contratto sociale, che comincia con u
 
 Nel 1764 il giovane milanese Cesare Beccaria pubblica Dei delitti e delle pene. Propone una giustizia razionale: pene proporzionate al reato, certe e rapide più che crudeli, l'abolizione della tortura e della pena di morte, che giudica inutile e ingiusta. Il libro viene tradotto e letto in tutta Europa; nel 1786 il Granducato di Toscana è il primo Stato ad abolire la pena di morte.
 
-### 157
+### brevetto-della-macchina-a-vapore-di-watt
 W: James Watt
 F: Science Museum: James Watt and the separate condenser | https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/
 F: Britannica: James Watt | https://www.britannica.com/summary/James-Watt
@@ -61,7 +61,7 @@ Nel 1769 l'ingegnere scozzese James Watt brevetta un miglioramento decisivo dell
 
 Con il socio Matthew Boulton, Watt sviluppa poi macchine capaci di produrre un moto rotatorio, utili per far girare telai e macchinari. La macchina a vapore libera le fabbriche dalla dipendenza dai fiumi e diventa il motore della rivoluzione industriale, prima in Inghilterra e poi nel mondo. In suo onore l'unità di misura della potenza si chiama watt.
 
-### 158
+### indipendenza-americana
 W: Dichiarazione d'indipendenza degli Stati Uniti d'America
 F: National Archives: Declaration of Independence | https://www.archives.gov/milestone-documents/declaration-of-independence
 F: Britannica: Declaration of Independence | https://www.britannica.com/topic/Declaration-of-Independence
@@ -70,7 +70,7 @@ Il 4 luglio 1776 tredici colonie britanniche dell'America del Nord, in guerra co
 
 Il testo afferma che tutti gli uomini sono creati uguali e hanno diritti inalienabili, tra cui la vita, la libertà e la ricerca della felicità, e che i governi esistono per garantirli. La guerra, vinta con l'aiuto della Francia, finisce nel 1783. Nel 1787 la Costituzione fonda gli Stati Uniti, la prima grande repubblica moderna. Ma la schiavitù resta, e durerà fino al 1865.
 
-### 159
+### lavoisier-fonda-la-chimica-moderna
 W: Antoine Lavoisier
 F: Science History Institute: Antoine-Laurent Lavoisier | https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier/
 F: Britannica: Antoine Lavoisier | https://www.britannica.com/biography/Antoine-Lavoisier
@@ -79,7 +79,7 @@ Nella seconda metà del Settecento il chimico francese Antoine Lavoisier, usando
 
 Nel 1789 pubblica il Trattato elementare di chimica, in cui definisce gli elementi come sostanze che non si possono scomporre e introduce, con altri, una nomenclatura chimica razionale che usiamo ancora. È considerato il padre della chimica moderna. Fu ghigliottinato nel 1794, durante il Terrore, perché era stato esattore delle tasse.
 
-### 160
+### kant-pubblica-la-critica-della-ragion-pura
 W: Critica della ragion pura
 F: Britannica: Kant, the three Critiques | https://www.britannica.com/biography/Immanuel-Kant/Period-of-the-three-Critiques
 F: Stanford Encyclopedia of Philosophy: Kant | https://plato.stanford.edu/entries/kant/
@@ -88,7 +88,7 @@ Nel 1781 Immanuel Kant, professore a Königsberg, pubblica la Critica della ragi
 
 Così possiamo conoscere i fenomeni, cioè le cose come ci appaiono, ma non le cose come sono in sé, né dimostrare con la ragione l'esistenza di Dio o l'immortalità dell'anima. Seguiranno la Critica della ragion pratica, sulla morale, e la Critica del giudizio, sul bello.
 
-### 161
+### canova-scolpisce-amore-e-psiche
 W: Amore e Psiche (Canova)
 F: Louvre: Bringing marble to life (Canova) | https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/bringing-marble-to-life
 F: Wikipedia: Psyche Revived by Cupid's Kiss | https://en.wikipedia.org/wiki/Psyche_Revived_by_Cupid%27s_Kiss
@@ -97,7 +97,7 @@ Tra il 1787 e il 1793 lo scultore veneto Antonio Canova realizza a Roma Amore e 
 
 Le due figure si incrociano formando una X, con le ali di Amore aperte verso l'alto: un movimento delicato, sospeso, prima del bacio. Il marmo levigato sembra pelle. Canova è il grande maestro del Neoclassicismo, lo stile ispirato all'arte greca e romana che domina l'Europa tra fine Settecento e inizio Ottocento, con il suo ideale di bellezza calma e nobile.
 
-### 162
+### rivoluzione-francese
 W: Rivoluzione francese
 F: Britannica: French Revolution, events of 1789 | https://www.britannica.com/event/French-Revolution/Events-of-1789
 F: Britannica: Declaration of the Rights of Man | https://www.britannica.com/topic/Declaration-of-the-Rights-of-Man-and-of-the-Citizen
@@ -106,7 +106,7 @@ Nel 1789 la Francia è in crisi: lo Stato è indebitato, il pane è caro, i priv
 
 In agosto l'Assemblea abolisce i privilegi feudali e approva la Dichiarazione dei diritti dell'uomo e del cittadino. Negli anni seguenti la monarchia cade, il re viene giustiziato nel 1793, la Francia diventa repubblica e combatte contro mezza Europa. Libertà, uguaglianza, fraternità, sovranità della nazione: la Rivoluzione cambia il linguaggio della politica in tutto il mondo.
 
-### 163
+### il-terrore-david-dipinge-la-morte-di-marat
 W: Morte di Marat
 F: Britannica: Reign of Terror | https://www.britannica.com/event/Reign-of-Terror
 F: Smarthistory: David, The Death of Marat | https://smarthistory.org/jacques-louis-david-the-death-of-marat/
@@ -115,7 +115,7 @@ Nel 1793, con la Francia in guerra e minacciata da rivolte interne, il governo r
 
 Nel luglio 1793 il giornalista radicale Jean-Paul Marat viene ucciso nella vasca da bagno da Charlotte Corday. Il pittore Jacques-Louis David, amico di Marat e deputato, lo ritrae morto come un martire laico, quasi come un Cristo deposto: è uno dei primi grandi esempi di arte di propaganda politica.
 
-### 164
+### jenner-sperimenta-il-primo-vaccino-contro-il-vaiolo
 W: Edward Jenner
 F: WHO: History of smallpox vaccination | https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination
 F: Britannica: Edward Jenner | https://www.britannica.com/biography/Edward-Jenner
@@ -124,7 +124,7 @@ Nel 1796 il medico inglese Edward Jenner osserva che le mungitrici che si erano 
 
 È il primo vaccino: la parola viene dal latino vacca. Il metodo si diffonde rapidamente in tutto il mondo. Quasi due secoli dopo, nel 1980, grazie a una campagna mondiale di vaccinazione, il vaiolo diventerà la prima malattia umana completamente eradicata.
 
-### 165
+### alessandro-volta-annuncia-l-invenzione-della-pila
 W: Pila di Volta
 F: Royal Society: lettera di Volta a Banks, 20 marzo 1800 | https://makingscience.royalsociety.org/items/l-and-p_11_137
 F: Britannica: Voltaic pile | https://www.britannica.com/technology/voltaic-pile
@@ -133,7 +133,7 @@ Nel 1800 il fisico comasco Alessandro Volta, professore a Pavia, annuncia in una
 
 Volta la inventa per dimostrare, in una disputa con Luigi Galvani, che l'elettricità non viene dagli animali ma dal contatto tra metalli diversi. Per la prima volta si ha a disposizione una corrente costante: in pochi anni la pila permette di scoprire nuovi elementi chimici e di studiare l'elettromagnetismo. L'unità di misura della tensione elettrica si chiama volt.
 
-### 166
+### napoleone-imperatore-indipendenza-di-haiti
 W: Rivoluzione haitiana
 F: Fondation Napoléon: the coronation of Napoleon I | https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-the-coronation-of-napoleon-i/
 F: Britannica: Haitian Revolution | https://www.britannica.com/topic/Haitian-Revolution
@@ -142,7 +142,7 @@ Il 2 dicembre 1804, nella cattedrale di Notre-Dame, Napoleone Bonaparte, già pr
 
 Nello stesso anno, il 1° gennaio 1804, Haiti proclama la sua indipendenza dalla Francia, dopo una rivolta di schiavi cominciata nel 1791 e guidata da Toussaint Louverture e poi da Jean-Jacques Dessalines. È il primo Stato nato da una rivolta di schiavi e il secondo Stato indipendente delle Americhe, dopo gli Stati Uniti.
 
-### 167
+### goethe-faust
 W: Faust (Goethe)
 F: Britannica: Faust | https://www.britannica.com/topic/Faust-play
 F: Britannica: Johann Wolfgang von Goethe | https://www.britannica.com/biography/Johann-Wolfgang-von-Goethe
@@ -151,7 +151,7 @@ Johann Wolfgang von Goethe lavora al Faust per quasi tutta la vita. La prima par
 
 Nella prima parte c'è la tragedia dell'amore per Margherita; nella seconda, Faust attraversa la storia, il mito e la politica. Diversamente dalla leggenda, alla fine si salva, perché non ha mai smesso di desiderare e agire. Il Faust è considerato il capolavoro della letteratura tedesca e uno dei grandi miti dell'uomo moderno.
 
-### 168
+### waterloo-e-congresso-di-vienna
 W: Congresso di Vienna
 F: Britannica: Battle of Waterloo | https://www.britannica.com/event/Battle-of-Waterloo
 F: Britannica: The Congress of Vienna and the Hundred Days | https://www.britannica.com/event/Napoleonic-Wars/The-Congress-of-Vienna-and-the-Hundred-Days
@@ -160,7 +160,7 @@ Nel giugno 1815, a Waterloo, in Belgio, Napoleone, tornato al potere per cento g
 
 Intanto a Vienna i rappresentanti delle grandi potenze europee, con il cancelliere austriaco Metternich come regista, ridisegnano la carta d'Europa. Il Congresso di Vienna restaura molti sovrani spodestati e crea un equilibrio tra le potenze che evita una grande guerra europea per un secolo; ma ignora le aspirazioni dei popoli alla libertà e all'indipendenza, come in Italia.
 
-### 169
+### champollion-decifra-i-geroglifici
 W: Jean-François Champollion
 F: British Museum: Eureka! Finding the key to ancient Egypt | https://www.britishmuseum.org/blog/eureka-finding-key-ancient-egypt
 F: Britannica: Rosetta Stone | https://www.britannica.com/topic/Rosetta-Stone
@@ -169,7 +169,7 @@ Nel 1822 il giovane studioso francese Jean-François Champollion annuncia di ave
 
 Champollion capisce ciò che per secoli era sfuggito, anche a causa di libri come quello di Orapollo: i geroglifici non sono solo simboli di idee, ma una scrittura mista, in cui molti segni rappresentano suoni, come in un alfabeto. Fondamentale è la conoscenza del copto, l'ultima fase della lingua egizia. Così, dopo quindici secoli di silenzio, l'antico Egitto torna a parlare.
 
-### 170
+### manzoni-i-promessi-sposi
 W: I promessi sposi
 F: Treccani: I promessi sposi | https://www.treccani.it/enciclopedia/i-promessi-sposi/
 F: Treccani: Alessandro Manzoni | https://www.treccani.it/enciclopedia/alessandro-manzoni/
@@ -178,7 +178,7 @@ Alessandro Manzoni pubblica I promessi sposi in una prima edizione nel 1827 e po
 
 Sullo sfondo ci sono la dominazione spagnola, la carestia, la guerra e la peste del 1630. È il primo grande romanzo italiano moderno, e con la sua lingua ha aiutato a costruire un italiano comune. Al centro c'è la Provvidenza: la storia dei potenti vista dagli umili.
 
-### 171
+### ferrovia-liverpool-manchester
 W: Ferrovia Liverpool-Manchester
 F: Science and Industry Museum: the Liverpool and Manchester Railway | https://www.scienceandindustrymuseum.org.uk/objects-and-stories/making-the-liverpool-and-manchester-railway
 F: Britannica: Liverpool and Manchester Railway | https://www.britannica.com/topic/Liverpool-and-Manchester-Railway
@@ -187,7 +187,7 @@ Il 15 settembre 1830 viene inaugurata in Inghilterra la ferrovia tra Liverpool e
 
 Il giorno stesso dell'inaugurazione un parlamentare, William Huskisson, viene investito e muore: la prima vittima famosa delle ferrovie. In pochi decenni le linee ferroviarie si moltiplicano in tutto il mondo. Il treno riduce i tempi di viaggio, unifica i mercati, sposta persone e merci, impone orari uguali per tutti: l'ora nazionale nasce proprio per le ferrovie.
 
-### 172
+### il-telegrafo-elettrico
 W: Telegrafo elettrico
 F: Britannica: Telegraph | https://www.britannica.com/technology/telegraph
 F: Library of Congress: Invention of the telegraph | https://www.loc.gov/collections/samuel-morse-papers/articles-and-essays/invention-of-the-telegraph/
@@ -196,7 +196,7 @@ Tra il 1837 e il 1844 il telegrafo elettrico diventa realtà. Nel 1837 in Inghil
 
 Per la prima volta nella storia una notizia viaggia più veloce di un uomo a cavallo o di una nave. Nel 1866 un cavo sottomarino collega stabilmente Europa e America. Giornali, borse, eserciti e governi cambiano il loro modo di lavorare: è l'inizio delle telecomunicazioni.
 
-### 173
+### prima-guerra-dell-oppio
 W: Prima guerra dell'oppio
 F: Britannica: First Opium War | https://www.britannica.com/event/First-Opium-War
 F: Britannica: Treaty of Nanjing | https://www.britannica.com/event/Treaty-of-Nanjing
@@ -205,7 +205,7 @@ Nel 1839 il commissario imperiale cinese Lin Zexu fa sequestrare e distruggere a
 
 Le navi a vapore e i cannoni britannici sconfiggono facilmente le forze cinesi. Con il trattato di Nanchino del 1842 la Cina deve cedere Hong Kong, aprire cinque porti al commercio straniero e pagare un forte indennizzo. È il primo dei "trattati ineguali" e l'inizio di quello che i Cinesi chiamano il "secolo dell'umiliazione".
 
-### 174
+### anestesia-con-l-etere
 W: Anestesia
 F: Massachusetts General Hospital: Ether Dome e luoghi dell'etere | https://libguides.massgeneral.org/mghhistory/ethersites
 F: Britannica: Anesthesia | https://www.britannica.com/science/anesthesia
@@ -214,7 +214,7 @@ Il 16 ottobre 1846, al Massachusetts General Hospital di Boston, il dentista Wil
 
 Prima dell'anestesia la chirurgia era un tormento: i chirurghi dovevano essere velocissimi e i pazienti venivano tenuti fermi con la forza. In pochi mesi l'etere e poi il cloroformio si diffondono in tutto il mondo. La regina Vittoria userà il cloroformio durante un parto nel 1853, rendendolo socialmente accettato. La sala di quell'operazione si chiama ancora Ether Dome.
 
-### 175
+### semmelweis-lavarsi-le-mani-salva-le-partorienti
 W: Ignác Semmelweis
 F: Britannica: Ignaz Semmelweis | https://www.britannica.com/biography/Ignaz-Semmelweis
 F: Best, Neuhauser: Ignaz Semmelweis and the birth of infection control (PMC) | https://pmc.ncbi.nlm.nih.gov/articles/PMC6333090/
@@ -223,7 +223,7 @@ Nel 1847 il medico ungherese Ignaz Semmelweis lavora all'ospedale generale di Vi
 
 Impone il lavaggio delle mani con una soluzione di cloro e la mortalità crolla. Ma la sua idea non viene accettata: i colleghi si sentono accusati e manca una teoria che spieghi il perché, che arriverà solo con Pasteur. Semmelweis muore nel 1865 in un manicomio. Oggi è ricordato come il "salvatore delle madri".
 
-### 176
+### rivoluzioni-in-europa-manifesto-di-marx-statuto-albertino
 W: Moti del 1848
 F: Britannica: Italy, the Revolutions of 1848 | https://www.britannica.com/place/Italy/The-Revolutions-of-1848
 F: Britannica: The Communist Manifesto | https://www.britannica.com/topic/The-Communist-Manifesto
@@ -233,7 +233,7 @@ Il 1848 è l'anno delle rivoluzioni: da Parigi a Vienna, da Berlino a Milano, da
 
 Nello stesso anno Karl Marx e Friedrich Engels pubblicano il Manifesto del Partito comunista: "Proletari di tutti i paesi, unitevi!". E il re Carlo Alberto concede al Regno di Sardegna lo Statuto Albertino, una costituzione che resterà in vigore e sarà estesa a tutta l'Italia unita fino al 1948.
 
-### 177
+### grande-esposizione-nel-crystal-palace-di-londra
 W: Crystal Palace
 F: Britannica: Great Exhibition of 1851 | https://www.britannica.com/topic/Great-Exhibition-of-1851
 F: V&A: A view of the Crystal Palace | https://collections.vam.ac.uk/item/O133569/a-view-of-crystal-palace-watercolour-walker-edmund/
@@ -242,7 +242,7 @@ Nel 1851, a Hyde Park, Londra ospita la Grande Esposizione dei lavori dell'indus
 
 In cinque mesi oltre sei milioni di visitatori vedono macchine a vapore, telai, locomotive, invenzioni e prodotti da tutto il mondo, ma soprattutto dalla Gran Bretagna, allora "officina del mondo". È una celebrazione del progresso industriale e dell'impero. Seguiranno altre esposizioni universali, come quella di Parigi del 1889, per cui sarà costruita la Torre Eiffel.
 
-### 178
+### baudelaire-corrispondenze-la-foresta-di-simboli
 W: Corrispondenze (Baudelaire)
 F: Britannica: Charles Baudelaire | https://www.britannica.com/biography/Charles-Baudelaire/Maturity-and-decline
 F: BnF: Les Fleurs du mal | https://expositions.bnf.fr/baudelaire/les-fleurs-du-mal/
@@ -251,7 +251,7 @@ Nel 1857 Charles Baudelaire pubblica I fiori del male, raccolta poetica che fa s
 
 Il sonetto Corrispondenze dice che la natura è un tempio dove l'uomo passa "attraverso foreste di simboli": profumi, colori e suoni si rispondono, e dietro le cose visibili si nasconde un significato più profondo. Questa poesia diventa il manifesto del Simbolismo, il movimento di fine Ottocento che cerca di esprimere l'invisibile attraverso suggestioni, da Verlaine a Mallarmé.
 
-### 179
+### l-origine-delle-specie-di-darwin
 W: L'origine delle specie
 F: Britannica: Charles Darwin, On the Origin of Species | https://www.britannica.com/biography/Charles-Darwin/On-the-Origin-of-Species
 F: Darwin Correspondence Project: Origin of Species | https://www.darwinproject.ac.uk/about-darwin/origin-species
@@ -260,7 +260,7 @@ Nel 1859 il naturalista inglese Charles Darwin pubblica L'origine delle specie, 
 
 Darwin sostiene che le specie viventi non sono fisse, ma cambiano nel tempo: tra gli individui ci sono piccole differenze, e quelli più adatti all'ambiente sopravvivono e si riproducono di più. È la selezione naturale. La teoria dell'evoluzione suscita grandi polemiche, soprattutto per le sue conseguenze sull'origine dell'uomo, ed è oggi la base di tutta la biologia.
 
-### 180
+### pasteur-e-koch-fondano-la-teoria-dei-germi
 W: Teoria dei germi
 F: Britannica: Germ theory | https://www.britannica.com/science/germ-theory
 F: Institut Pasteur: history of the first rabies vaccination | https://www.pasteur.fr/en/whats-new/latest-news/news/history-first-rabies-vaccination-1885
@@ -269,7 +269,7 @@ Tra il 1860 e il 1890 il francese Louis Pasteur e il tedesco Robert Koch dimostr
 
 Koch identifica il batterio del carbonchio, quello della tubercolosi nel 1882 e quello del colera, e stabilisce i criteri per dimostrare che un microbo causa una malattia. È la nascita della microbiologia: cambiano l'igiene, la chirurgia, l'acqua potabile, gli ospedali. L'aspettativa di vita comincia a crescere.
 
-### 181
+### regno-d-italia-inizia-la-guerra-di-secessione-americana
 W: Proclamazione del Regno d'Italia
 F: Treccani: Risorgimento | https://www.treccani.it/enciclopedia/risorgimento_(Dizionario-di-Storia)/
 F: Britannica: American Civil War, cost and significance | https://www.britannica.com/event/American-Civil-War/The-cost-and-significance-of-the-Civil-War
@@ -278,7 +278,7 @@ Il 17 marzo 1861 il primo Parlamento italiano, riunito a Torino, proclama Vittor
 
 Nello stesso anno, negli Stati Uniti, gli Stati del Sud, che vogliono mantenere la schiavitù, si separano e formano la Confederazione dopo l'elezione di Abraham Lincoln. Comincia la guerra di secessione, che durerà fino al 1865 con circa 620.000 morti secondo la stima tradizionale, circa 750.000 secondo studi più recenti. Il Nord vince e la schiavitù viene abolita con il XIII emendamento.
 
-### 182
+### mendel-e-le-leggi-dell-ereditarieta
 W: Gregor Mendel
 F: Britannica: Gregor Mendel | https://www.britannica.com/biography/Gregor-Mendel/Theoretical-interpretation
 F: Britannica: Heredity, Mendelian genetics | https://www.britannica.com/science/heredity-genetics/Mendelian-genetics
@@ -287,7 +287,7 @@ Nel 1865 il monaco agostiniano Gregor Mendel, che coltivava piselli nell'orto de
 
 Scopre che i caratteri si trasmettono secondo regole precise, attraverso "fattori" che vengono uno dal padre e uno dalla madre, alcuni dominanti e altri recessivi. Il suo lavoro viene ignorato per oltre trent'anni e riscoperto nel 1900. Quei fattori si chiameranno geni: Mendel è il padre della genetica.
 
-### 183
+### dostoevskij-delitto-e-castigo
 W: Delitto e castigo
 F: Britannica: Crime and Punishment | https://www.britannica.com/topic/Crime-and-Punishment-novel
 F: Britannica: Dostoyevsky, Crime and Punishment | https://www.britannica.com/biography/Fyodor-Dostoyevsky/Crime-and-Punishment
@@ -296,7 +296,7 @@ Nel 1866 lo scrittore russo Fëdor Dostoevskij pubblica Delitto e castigo. Rasko
 
 Il romanzo racconta soprattutto ciò che succede dopo: la febbre, il senso di colpa, il dialogo con il giudice Porfirij, l'incontro con Sonja, una giovane costretta a prostituirsi, che lo spinge a confessare. Dostoevskij esplora l'animo umano con una profondità nuova; i suoi romanzi influenzeranno filosofia, psicologia e letteratura del Novecento.
 
-### 184
+### lister-introduce-l-antisepsi-in-chirurgia
 W: Joseph Lister
 F: Science Museum: Joseph Lister's antisepsis system | https://www.sciencemuseum.org.uk/objects-and-stories/medicine/listers-antisepsis-system
 F: Britannica: Joseph Lister | https://www.britannica.com/biography/Joseph-Lister-Baron-Lister-of-Lyme-Regis
@@ -305,7 +305,7 @@ Nel 1867 il chirurgo inglese Joseph Lister, avendo letto gli studi di Pasteur su
 
 La mortalità dei suoi pazienti, che spesso morivano di cancrena dopo un'amputazione, diminuisce drasticamente. L'antisepsi, e poi l'asepsi, cioè l'eliminazione dei germi prima che arrivino, trasformano la chirurgia: insieme all'anestesia rendono possibili operazioni prima impensabili. Un famoso collutorio, il Listerine, porta il suo nome.
 
-### 185
+### restaurazione-meiji
 W: Restaurazione Meiji
 F: Britannica: Meiji Restoration | https://www.britannica.com/event/Meiji-Restoration
 F: Britannica: Japan, the fall of the Tokugawa | https://www.britannica.com/place/Japan/The-fall-of-the-Tokugawa
@@ -314,7 +314,7 @@ Nel 1853 le navi da guerra americane del commodoro Perry costringono il Giappone
 
 In pochi decenni il Giappone si trasforma: abolisce i samurai e i feudi, crea un esercito moderno, scuole obbligatorie, ferrovie, fabbriche, una costituzione sul modello tedesco. Il motto è "paese ricco, esercito forte". Alla fine del secolo è una potenza industriale e militare, capace di sconfiggere la Cina nel 1895 e la Russia nel 1905.
 
-### 186
+### mendeleev-e-la-tavola-periodica
 W: Tavola periodica degli elementi
 F: Britannica: Dmitri Mendeleev | https://www.britannica.com/biography/Dmitri-Mendeleev
 F: Royal Society of Chemistry: Mendeleev, the man and his legacy | https://edu.rsc.org/feature/mendeleev-the-man-and-his-legacy-/2020190.article
@@ -323,7 +323,7 @@ Nel 1869 il chimico russo Dmitrij Mendeleev, mentre prepara un manuale di chimic
 
 Il colpo di genio è lasciare caselle vuote: Mendeleev predice l'esistenza di elementi ancora sconosciuti e ne descrive le proprietà. Pochi anni dopo vengono scoperti il gallio, lo scandio e il germanio, esattamente come aveva previsto. La tavola periodica diventa la mappa della chimica; l'elemento 101 si chiama mendelevio.
 
-### 187
+### proclamazione-dell-impero-tedesco-a-versailles
 W: Impero tedesco
 F: Britannica: German Empire | https://www.britannica.com/place/German-Empire
 F: Britannica: Franco-German War | https://www.britannica.com/event/Franco-German-War
@@ -332,7 +332,7 @@ Il 18 gennaio 1871, nella Galleria degli specchi della reggia di Versailles, men
 
 La scelta del luogo è un'umiliazione per la Francia, che perde anche l'Alsazia e parte della Lorena. Il nuovo impero diventa in pochi decenni una delle maggiori potenze industriali del mondo. Il rancore francese e la crescita tedesca saranno tra le cause della Prima guerra mondiale, alla fine della quale la Germania firmerà la pace nella stessa sala.
 
-### 188
+### prima-mostra-degli-impressionisti
 W: Impressionismo
 F: Britannica: The eight Impressionist exhibitions | https://www.britannica.com/art/the-eight-Impressionist-exhibitions
 F: National Gallery of Art: 1874, the birth of Impressionism | https://www.nga.gov/stories/articles/1874-birth-impressionism
@@ -341,7 +341,7 @@ Il 15 aprile 1874, nello studio del fotografo Nadar a Parigi, un gruppo di pitto
 
 Gli impressionisti dipingono all'aria aperta, con pennellate rapide e colori puri, per catturare la luce e l'atmosfera di un istante: un riflesso sull'acqua, la nebbia di un porto, una festa in un giardino. Scelgono soggetti moderni, la città, i caffè, le stazioni, i divertimenti. È l'inizio dell'arte moderna.
 
-### 189
+### il-telefono
 W: Telefono
 F: Library of Congress: Who is credited with inventing the telephone? | https://www.loc.gov/everyday-mysteries/technology/item/who-is-credited-with-inventing-the-telephone/
 F: Congress.gov: H.Res.269 (2002) su Antonio Meucci | https://www.congress.gov/bill/107th-congress/house-resolution/269/all-info
@@ -350,7 +350,7 @@ Nel 1876 Alexander Graham Bell, scozzese emigrato negli Stati Uniti, insegnante 
 
 La paternità dell'invenzione è stata molto contesa: l'italiano Antonio Meucci aveva sviluppato un "telettrofono" anni prima ma non aveva potuto rinnovare il brevetto provvisorio; nel 2002 la Camera degli Stati Uniti ne ha riconosciuto il contributo. In pochi decenni il telefono entra nelle case e negli uffici di tutto il mondo.
 
-### 190
+### wagner-inaugura-il-teatro-di-bayreuth-con-l-anello-del-nibelungo
 W: Festspielhaus di Bayreuth
 F: Britannica: Richard Wagner, last years in Bayreuth | https://www.britannica.com/biography/Richard-Wagner-German-composer/Last-years-in-Bayreuth
 F: Bayreuther Festspiele | https://www.bayreuther-festspiele.de/en/
@@ -359,7 +359,7 @@ Nel 1876 il compositore tedesco Richard Wagner inaugura nella piccola città di 
 
 Wagner vuole un'opera d'arte totale, che unisca musica, poesia e teatro. Nel suo teatro l'orchestra è nascosta sotto il palco e la sala resta al buio, cosa allora insolita. La sua musica, con i leitmotiv, temi ricorrenti legati ai personaggi, influenza enormemente compositori successivi e il cinema. Il festival di Bayreuth si tiene ancora ogni estate.
 
-### 191
+### la-regina-vittoria-proclamata-imperatrice-dell-india
 W: Impero anglo-indiano
 F: Britannica: British raj | https://www.britannica.com/event/British-raj
 F: Britannica: Benjamin Disraeli, Conservative leader | https://www.britannica.com/biography/Benjamin-Disraeli/Conservative-leader
@@ -368,7 +368,7 @@ Il 1° maggio 1876 la regina Vittoria assume il titolo di imperatrice dell'India
 
 L'India è "il gioiello della Corona", la colonia più ricca e popolosa dell'impero britannico, che all'inizio del Novecento arriva a coprire quasi un quarto delle terre emerse: "l'impero su cui non tramonta mai il sole". Il dominio britannico durerà fino al 1947.
 
-### 192
+### la-lampadina-a-incandescenza
 W: Lampada a incandescenza
 F: Britannica: Lamp | https://www.britannica.com/technology/lamp
 F: ETHW: Edison's electric light and power system | https://ethw.org/Edison's_Electric_Light_and_Power_System
@@ -377,7 +377,7 @@ Nel 1879 Thomas Edison, negli Stati Uniti, e Joseph Swan, in Inghilterra, lavora
 
 Edison non inventa solo la lampadina, ma tutto il sistema per farla funzionare nelle case: centrali, cavi, contatori, interruttori. I due rivali finiranno per unire le loro aziende in Gran Bretagna. La luce elettrica cambia il modo di vivere la notte, il lavoro e le città.
 
-### 193
+### prime-centrali-elettriche-pearl-street-a-new-york-santa-radegonda-a-mi
 W: Centrale elettrica Santa Radegonda
 F: ETHW: Pearl Street Station, 1882 | https://ethw.org/Milestones:Pearl_Street_Station,_1882
 F: Politecnico di Milano: Santa Radegonda power station | https://www.historicalcollections.deib.polimi.it/en/announcement/1880-2
@@ -387,7 +387,7 @@ Nel settembre 1882 Thomas Edison mette in funzione a New York, in Pearl Street, 
 
 La centrale milanese illumina il teatro alla Scala e la Galleria. Nasce l'industria elettrica: in pochi decenni l'elettricità arriva nelle fabbriche, nei tram, nelle case. Le prime centrali usano corrente continua; presto si imporrà la corrente alternata, sostenuta da Tesla e Westinghouse, più adatta a viaggiare lontano.
 
-### 194
+### conferenza-di-berlino
 W: Conferenza di Berlino (1884)
 F: World History Encyclopedia: Berlin Conference 1884-5 | https://www.worldhistory.org/Berlin_Conference_1884-5/
 F: Britannica: Congo Free State | https://www.britannica.com/place/Congo-Free-State
@@ -396,7 +396,7 @@ Tra il novembre 1884 e il febbraio 1885 rappresentanti di quattordici Stati, tra
 
 La conferenza riconosce lo Stato libero del Congo come proprietà personale del re del Belgio Leopoldo II, dove saranno commesse atrocità terribili, e stabilisce che per rivendicare un territorio bisogna occuparlo davvero. Segue la "corsa all'Africa": nel 1914 solo l'Etiopia e la Liberia sono indipendenti. Molti confini tracciati allora con il righello esistono ancora oggi.
 
-### 195
+### l-automobile-con-motore-a-scoppio
 W: Benz Patent-Motorwagen
 F: Mercedes-Benz Group: Benz Patent Motor Car (1885-1886) | https://group.mercedes-benz.com/company/tradition/company-history/1885-1886.html
 F: Britannica: Karl Benz | https://www.britannica.com/biography/Karl-Benz
@@ -405,7 +405,7 @@ Nel 1886 l'ingegnere tedesco Karl Benz brevetta la Motorwagen, un veicolo a tre 
 
 Nel 1888 la moglie di Benz, Bertha, guida la Motorwagen per oltre cento chilometri, con i figli, per far conoscere l'invenzione: è il primo lungo viaggio in automobile. All'inizio l'automobile è un giocattolo per ricchi; diventerà un mezzo di massa con la Ford Model T e la catena di montaggio, dal 1908-1913.
 
-### 196
+### torre-eiffel-van-gogh-dipinge-la-notte-stellata
 W: Notte stellata
 F: Britannica: Eiffel Tower | https://www.britannica.com/topic/Eiffel-Tower-Paris-France
 F: MoMA: Van Gogh, The Starry Night | https://www.moma.org/collection/works/79802
@@ -414,7 +414,7 @@ Nel 1889 Parigi ospita l'Esposizione universale per i cento anni della Rivoluzio
 
 Nello stesso anno Vincent van Gogh, ricoverato in una casa di cura a Saint-Rémy-de-Provence, dipinge la Notte stellata: un cielo vorticoso di stelle e luna sopra un villaggio, con un cipresso che sale come una fiamma. Van Gogh vende pochissimo in vita e muore nel 1890; oggi è tra i pittori più amati del mondo.
 
-### 197
+### enciclica-rerum-novarum-di-leone-xiii
 W: Rerum novarum
 F: Vatican.va: Rerum novarum | https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html
 F: Britannica: Rerum novarum | https://www.britannica.com/topic/Rerum-Novarum
@@ -423,7 +423,7 @@ Il 15 maggio 1891 papa Leone XIII pubblica l'enciclica Rerum novarum, "Delle cos
 
 L'enciclica afferma che gli operai hanno diritto a un salario giusto, a orari di lavoro umani, al riposo festivo, e che possono riunirsi in associazioni, cioè sindacati; e che lo Stato deve proteggere i più deboli. È il documento fondatore della dottrina sociale della Chiesa e ispira i movimenti cattolici sociali e i partiti cristiano-democratici.
 
-### 198
+### primo-cinema-dei-lumiere-esperimenti-radio-di-marconi
 W: Fratelli Lumière
 F: Britannica: Cinématographe | https://www.britannica.com/technology/Cinematographe
 F: NobelPrize.org: Guglielmo Marconi, biographical | https://www.nobelprize.org/prizes/physics/1909/marconi/biographical/
@@ -432,7 +432,7 @@ Il 28 dicembre 1895, nel Salon indien del Grand Café di Parigi, i fratelli Augu
 
 Nello stesso anno il giovanissimo Guglielmo Marconi, a Pontecchio vicino a Bologna, trasmette segnali senza fili con le onde elettromagnetiche a una distanza crescente, oltre una collina. Nel 1901 la radio attraverserà l'Atlantico. Cinema e radio diventeranno i grandi mezzi di comunicazione di massa del Novecento.
 
-### 199
+### rontgen-scopre-i-raggi-x
 W: Wilhelm Röntgen
 F: NobelPrize.org: Röntgen, a helping hand from the media | https://www.nobelprize.org/prizes/physics/1901/perspectives/
 F: Britannica: Wilhelm Conrad Röntgen | https://www.britannica.com/biography/Wilhelm-Rontgen
@@ -441,7 +441,7 @@ L'8 novembre 1895 il fisico tedesco Wilhelm Conrad Röntgen, all'università di 
 
 Qualche settimana dopo realizza una delle prime radiografie, la più famosa: la mano della moglie, con le ossa e l'anello ben visibili. La notizia fa il giro del mondo; in pochi mesi i raggi X vengono usati negli ospedali per vedere fratture e proiettili. Nel 1901 Röntgen riceve il primo premio Nobel per la fisica. I pericoli delle radiazioni saranno capiti più tardi.
 
-### 200
+### il-saccheggio-di-benin-city-e-la-dispersione-dei-bronzi
 W: Spedizione punitiva britannica in Benin
 F: Staatliche Museen zu Berlin: la collezione Benin | https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/benin-collection/
 F: NPR: Germany returns looted artifacts to Nigeria (2022) | https://www.npr.org/2022/12/21/1144666811/germany-nigeria-returns-benin-bronzes-looted
@@ -450,7 +450,7 @@ Nel 1897 una spedizione militare britannica conquista Benin City, capitale del r
 
 I soldati saccheggiano il palazzo reale, portando via migliaia di opere d'arte: placche, teste e statue di bronzo e ottone, avori scolpiti, che raccontavano la storia della dinastia e avevano funzione rituale. Vendute all'asta, finiscono in musei di tutto il mondo, soprattutto a Londra e Berlino. Negli ultimi anni alcuni musei hanno cominciato a restituirle alla Nigeria: nel 2022 la Germania ha trasferito alla Nigeria la proprietà di oltre mille pezzi.
 
-### 201
+### pellizza-da-volpedo-dipinge-il-quarto-stato
 W: Il Quarto Stato
 F: Treccani: Pellizza da Volpedo, l'avanzarsi fatale dei lavoratori | https://www.treccani.it/magazine/atlante/cultura/Pellizza_da_Volpedo_l_avanzarsi_fatale_dei_lavoratori.html
 F: Museo del Novecento: Il Quarto Stato è in GAM | https://www.museodelnovecento.org/en/home
@@ -459,7 +459,7 @@ Tra il 1898 e il 1901 il pittore piemontese Giuseppe Pellizza da Volpedo dipinge
 
 Il titolo richiama il Terzo Stato della Rivoluzione francese: ora tocca ai lavoratori, il quarto stato, prendere la parola. Pellizza usa la tecnica divisionista, con piccoli tratti di colore puro accostati. Il quadro diventa un simbolo del movimento operaio ed è stato usato in manifesti e film, come l'apertura di Novecento di Bertolucci. È esposto a Milano: per anni al Museo del Novecento, oggi alla Galleria d'Arte Moderna.
 
-### 202
+### marie-curie-e-la-radioattivita
 W: Marie Curie
 F: NobelPrize.org: Marie Curie | https://www.nobelprize.org/stories/women-who-changed-science/marie-curie/
 F: Britannica: Marie Curie | https://www.britannica.com/biography/Marie-Curie
@@ -468,7 +468,7 @@ Marie Skłodowska, polacca trasferitasi a Parigi, studia dal 1897 con il marito 
 
 Nel 1903 vince il premio Nobel per la fisica insieme a Pierre e Becquerel; nel 1911 vince da sola il Nobel per la chimica. È la prima donna a vincere un Nobel e la prima persona a vincerne due in discipline scientifiche diverse. Muore nel 1934 di anemia aplastica, probabilmente causata dalle radiazioni. I suoi quaderni sono ancora radioattivi.
 
-### 203
+### freud-l-interpretazione-dei-sogni
 W: L'interpretazione dei sogni
 F: Freud Museum London: The Interpretation of Dreams | https://www.freud.org.uk/schools/resources/the-interpretation-of-dreams/
 F: Britannica: The Interpretation of Dreams | https://www.britannica.com/topic/The-Interpretation-of-Dreams
@@ -477,7 +477,7 @@ Nel novembre 1899 il medico viennese Sigmund Freud pubblica L'interpretazione de
 
 Il sogno usa un linguaggio di immagini e simboli: condensa più idee in una, sposta l'importanza da una cosa all'altra. Interpretarlo è "la via regia" per conoscere l'inconscio. Il libro è il fondamento della psicoanalisi, che cambierà la psicologia, la medicina, l'arte e la letteratura del Novecento, dai surrealisti al cinema, anche se molte sue teorie sono oggi discusse.
 
-### 204
+### nasce-la-meccanica-quantistica
 W: Meccanica quantistica
 F: Britannica: Quantum mechanics | https://www.britannica.com/science/quantum-mechanics-physics
 F: Britannica: Bohr model | https://www.britannica.com/science/Bohr-model
@@ -486,7 +486,7 @@ Nel 1900 il fisico tedesco Max Planck, per spiegare la radiazione emessa dai cor
 
 Negli anni Venti, con Heisenberg, Schrödinger, Dirac, Born e altri, nasce la meccanica quantistica: una teoria che descrive il mondo degli atomi e delle particelle con leggi strane e probabilistiche, come il principio di indeterminazione. È tra le teorie più verificate della scienza e sta alla base dell'elettronica, dei laser, dei computer e della risonanza magnetica.
 
-### 205
+### primo-volo-a-motore-dei-fratelli-wright
 W: Fratelli Wright
 F: Smithsonian National Air and Space Museum: 1903 Wright Flyer | https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000
 F: National Park Service: 1903, the first flight | https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm
@@ -495,7 +495,7 @@ Il 17 dicembre 1903, sulle dune di Kitty Hawk, nella Carolina del Nord, Orville 
 
 I Wright avevano capito l'importanza del controllo: con le ali che si piegano potevano manovrare l'aereo. In pochi anni l'aviazione si sviluppa rapidamente: nel 1909 Louis Blériot attraversa la Manica e durante la Prima guerra mondiale gli aerei diventano armi.
 
-### 206
+### gaudi-costruisce-casa-batllo-e-casa-mila-a-barcellona
 W: Casa Batlló
 F: UNESCO: Works of Antoni Gaudí | https://whc.unesco.org/en/list/320
 F: Britannica: Antoni Gaudí | https://www.britannica.com/biography/Antoni-Gaudi
@@ -504,7 +504,7 @@ Tra il 1904 e il 1910 l'architetto catalano Antoni Gaudí realizza a Barcellona 
 
 Gaudí è il grande maestro del modernismo catalano, versione locale dell'Art Nouveau: rifiuta le linee rette e si ispira alle forme della natura, ossa, alberi, onde. Dedica gli ultimi decenni alla Sagrada Família, la basilica ancora in costruzione. Molte sue opere sono patrimonio dell'UNESCO.
 
-### 207
+### einstein-e-la-relativita
 W: Teoria della relatività
 F: Britannica: Annus mirabilis (Einstein, 1905) | https://www.britannica.com/topic/annus-mirabilis-phrase
 F: Britannica: How Einstein developed general relativity | https://www.britannica.com/story/how-albert-einstein-developed-the-theory-of-general-relativity
@@ -513,7 +513,7 @@ Nel 1905 Albert Einstein, impiegato all'ufficio brevetti di Berna, pubblica quat
 
 Nel 1915 Einstein completa la relatività generale: la gravità non è una forza, ma la curvatura dello spazio-tempo causata dalla massa. Nel 1919 l'osservazione della deviazione della luce delle stelle durante un'eclissi conferma la teoria. La relatività è essenziale anche per il funzionamento del GPS.
 
-### 208
+### picasso-dipinge-les-demoiselles-d-avignon-nasce-il-cubismo
 W: Les Demoiselles d'Avignon
 F: MoMA: Les Demoiselles d'Avignon | https://www.moma.org/collection/works/79766
 F: MoMA: sala 502, Les Demoiselles d'Avignon | https://www.moma.org/calendar/galleries/5696
@@ -522,7 +522,7 @@ Nel 1907 Pablo Picasso dipinge a Parigi Les Demoiselles d'Avignon: cinque donne 
 
 Anche gli amici sono sconvolti. Poco dopo, con Georges Braque, Picasso sviluppa il Cubismo: gli oggetti vengono scomposti in piani e ricomposti sulla tela, rinunciando alla prospettiva tradizionale usata dal Rinascimento in poi. È una delle rivoluzioni più radicali della storia dell'arte. Il quadro è al MoMA di New York.
 
-### 209
+### prima-della-sagra-della-primavera-di-stravinskij-a-parigi
 W: La sagra della primavera
 F: Britannica: The Rite of Spring | https://www.britannica.com/topic/The-Rite-of-Spring
 F: Britannica: Igor Stravinsky | https://www.britannica.com/biography/Igor-Stravinsky
@@ -531,7 +531,7 @@ Il 29 maggio 1913, al Théâtre des Champs-Élysées di Parigi, i Balletti russi
 
 La musica, con ritmi irregolari e violenti e dissonanze aspre, e la danza, con movimenti pesanti e scomposti, provocano in sala urla, risate e litigi: uno degli scandali più famosi della storia della musica. La Sagra diventa presto uno dei capolavori del Novecento e cambia il modo di usare il ritmo.
 
-### 210
+### proust-alla-ricerca-del-tempo-perduto
 W: Alla ricerca del tempo perduto
 F: Britannica: In Search of Lost Time | https://www.britannica.com/topic/In-Search-of-Lost-Time
 F: BnF: Support Proust | https://www.bnf.fr/en/support-proust
@@ -540,7 +540,7 @@ Tra il 1913 e il 1927 esce, in sette volumi, Alla ricerca del tempo perduto di M
 
 L'episodio più famoso è quello della madeleine: il sapore di un dolcetto inzuppato nel tè fa riaffiorare all'improvviso, intatto, un mondo di ricordi d'infanzia. Proust mostra che il passato non si recupera con la memoria volontaria, ma con quella involontaria, e che l'arte può salvare il tempo perduto. È uno dei vertici del romanzo moderno.
 
-### 211
+### prima-guerra-mondiale
 W: Prima guerra mondiale
 F: Britannica: World War I, killed, wounded and missing | https://www.britannica.com/event/World-War-I/Killed-wounded-and-missing
 F: Britannica: How many people died during World War I? | https://www.britannica.com/question/How-many-people-died-during-World-War-I
@@ -549,7 +549,7 @@ Il 28 giugno 1914 a Sarajevo un giovane nazionalista serbo-bosniaco, Gavrilo Pri
 
 È una guerra nuova e terribile: trincee, mitragliatrici, gas, carri armati, aerei. Secondo le stime riportate da Britannica muoiono circa 8,5 milioni di soldati e forse fino a 13 milioni di civili, per fame, malattie, combattimenti e massacri. Nel 1918 crollano quattro imperi: tedesco, austro-ungarico, russo e ottomano. I trattati di pace ridisegnano l'Europa e il Medio Oriente, ma lasciano rancori che porteranno a una nuova guerra.
 
-### 212
+### saussure-e-la-scienza-dei-segni
 W: Ferdinand de Saussure
 F: Britannica: Ferdinand de Saussure | https://www.britannica.com/biography/Ferdinand-de-Saussure
 F: Britannica: Semiotics | https://www.britannica.com/science/semiotics
@@ -558,7 +558,7 @@ Nel 1916 due allievi del linguista svizzero Ferdinand de Saussure, morto nel 191
 
 Il legame tra i due è arbitrario: non c'è nessun motivo naturale per cui un certo animale si chiami cane in italiano e dog in inglese. Il valore di ogni segno dipende dalle differenze con gli altri segni del sistema. Saussure immagina una scienza generale dei segni, la semiologia, e ispira lo strutturalismo del Novecento.
 
-### 213
+### rivoluzione-russa
 W: Rivoluzione russa
 F: Britannica: Russian Revolution | https://www.britannica.com/event/Russian-Revolution
 F: Britannica: How did the Soviet Union form after the Russian Revolution? | https://www.britannica.com/place/How-did-the-Soviet-Union-form-after-the-Russian-Revolution
@@ -567,7 +567,7 @@ Nel 1917 la Russia, esausta per la guerra, vive due rivoluzioni. A febbraio (mar
 
 Il nuovo governo firma la pace con la Germania, nazionalizza terre e industrie e vince una sanguinosa guerra civile contro i "bianchi". Il 30 dicembre 1922 nasce l'Unione Sovietica, il primo Stato comunista, retto da un partito unico; la famiglia dello zar era stata uccisa nel 1918. La rivoluzione russa influenzerà tutta la storia del Novecento.
 
-### 214
+### la-svastica-diventa-il-simbolo-del-partito-nazista
 W: Svastica
 F: USHMM: History of the Swastika | https://encyclopedia.ushmm.org/content/en/article/history-of-the-swastika
 F: Britannica: Swastika | https://www.britannica.com/topic/swastika
@@ -576,7 +576,7 @@ Nel 1920 Adolf Hitler sceglie per il Partito nazionalsocialista una bandiera ros
 
 Nell'Ottocento alcuni studiosi europei l'avevano associata ai presunti antichi "Ariani", e i movimenti nazionalisti tedeschi l'avevano adottata. Con il nazismo diventa il simbolo dell'odio razziale, della guerra e dello sterminio. In Europa è oggi un simbolo vietato in molti paesi, mentre in Asia continua ad avere il suo significato originale.
 
-### 215
+### marcia-su-roma
 W: Marcia su Roma
 F: Treccani: Marcia su Roma | https://www.treccani.it/enciclopedia/marcia-su-roma_(Dizionario-di-Storia)/
 F: Britannica: March on Rome | https://www.britannica.com/event/March-on-Rome
@@ -585,7 +585,7 @@ Alla fine di ottobre del 1922 migliaia di squadristi fascisti in camicia nera si
 
 La marcia è più una minaccia che un'insurrezione, ma funziona. Nei tre anni successivi, dopo l'assassinio del deputato socialista Giacomo Matteotti nel 1924, Mussolini trasforma il governo in una dittatura: partito unico, fine della libertà di stampa, opposizione perseguitata. Il fascismo durerà fino al 1943-1945.
 
-### 216
+### in-messico-diego-rivera-dipinge-il-suo-primo-murale-nasce-il-muralismo
 W: Muralismo messicano
 F: Britannica: Diego Rivera | https://www.britannica.com/biography/Diego-Rivera
 F: MoMA: Diego Rivera, cronologia | https://www.moma.org/interactives/exhibitions/2011/rivera/chronology.php
@@ -594,7 +594,7 @@ Nel 1922, dopo la rivoluzione messicana, il ministro dell'Educazione José Vasco
 
 È la nascita del muralismo messicano: grandi pitture murali accessibili a tutti, anche a chi non sa leggere, che raccontano la storia del Messico, le civiltà precolombiane, la conquista, la rivoluzione, il lavoro dei contadini e degli operai. Il movimento influenzerà l'arte pubblica in tutto il mondo, anche negli Stati Uniti.
 
-### 217
+### joyce-ulisse
 W: Ulisse (romanzo)
 F: Britannica: Ulysses | https://www.britannica.com/topic/Ulysses-novel-by-Joyce
 F: Library of Congress: James Joyce, Ulysses and the meaning of obscenity | https://blogs.loc.gov/law/2016/02/james-joyce-ulysses-and-the-meaning-of-obscenity/
@@ -603,7 +603,7 @@ Il 2 febbraio 1922, giorno del suo quarantesimo compleanno, lo scrittore irlande
 
 Joyce usa stili diversi in ogni capitolo e il "flusso di coscienza", che riproduce i pensieri dei personaggi così come scorrono, a volte perfino senza punteggiatura, come nel lungo monologo finale di Molly. Il libro viene vietato per oscenità negli Stati Uniti fino al 1933. È uno dei romanzi più importanti del Novecento. Il 16 giugno si festeggia il Bloomsday.
 
-### 218
+### ataturk-fonda-la-repubblica-turca
 W: Mustafa Kemal Atatürk
 F: Britannica: Kemal Atatürk, the Turkish republic | https://www.britannica.com/biography/Kemal-Ataturk/The-Turkish-republic
 F: Britannica: Turkey, declaration of the republic | https://www.britannica.com/place/Turkey/Declaration-of-the-Turkish-republic
@@ -612,7 +612,7 @@ Dopo la sconfitta nella Prima guerra mondiale l'impero ottomano viene smembrato 
 
 Kemal trasforma radicalmente il paese: dopo il sultanato, abolito nel 1922, abolisce nel 1924 il califfato, separa la religione dallo Stato, introduce l'alfabeto latino al posto di quello arabo, i codici europei, il calendario occidentale, il voto alle donne. Nel 1934 il Parlamento gli dà il cognome Atatürk, "padre dei Turchi". Il suo governo è però autoritario e a partito unico.
 
-### 219
+### andre-breton-pubblica-il-manifesto-del-surrealismo
 W: Surrealismo
 F: Britannica: Manifeste du surréalisme | https://www.britannica.com/topic/Manifeste-du-surrealisme
 F: MoMA: Surrealist strategies | https://www.moma.org/collection/terms/surrealism/surrealist-strategies
@@ -621,7 +621,7 @@ Nel 1924 il poeta francese André Breton pubblica il Manifesto del Surrealismo. 
 
 Il Surrealismo coinvolge scrittori, pittori, fotografi, registi: Max Ernst, Joan Miró, René Magritte, Salvador Dalí con i suoi orologi molli, Man Ray, Luis Buñuel. Immagini assurde e inquietanti, accostamenti inaspettati, scrittura automatica, giochi collettivi. Dopo il dadaismo, è il movimento d'avanguardia più influente del periodo tra le due guerre.
 
-### 220
+### fleming-scopre-la-penicillina
 W: Penicillina
 F: American Chemical Society: Discovery and development of penicillin | https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html
 F: Britannica: Alexander Fleming | https://www.britannica.com/biography/Alexander-Fleming
@@ -630,7 +630,7 @@ Il 3 settembre 1928 il batteriologo scozzese Alexander Fleming, tornato dalle va
 
 Fleming non riesce a produrla in quantità. Ci riescono, all'inizio degli anni Quaranta, a Oxford, Howard Florey ed Ernst Chain; la produzione industriale negli Stati Uniti la rende disponibile per i soldati alleati. È il primo antibiotico: infezioni che prima uccidevano diventano curabili. I tre ricevono il Nobel nel 1945.
 
-### 221
+### primo-piano-quinquennale-di-stalin
 W: Piano quinquennale
 F: Britannica: Five-Year Plans | https://www.britannica.com/money/Five-Year-Plans
 F: Britannica: collectivization | https://www.britannica.com/money/collectivization
@@ -639,7 +639,7 @@ Nel 1928 Iosif Stalin, ormai padrone dell'Unione Sovietica dopo la morte di Leni
 
 In pochi anni nascono enormi complessi industriali e nuove città, come Magnitogorsk. Ma il prezzo è altissimo: la collettivizzazione forzata delle campagne, con la deportazione dei contadini benestanti, i kulaki, e l'uso del lavoro forzato nei campi del gulag. L'URSS diventa una grande potenza industriale, capace di resistere alla Germania nella Seconda guerra mondiale.
 
-### 222
+### grande-depressione
 W: Grande depressione
 F: Britannica: Stock market crash of 1929 | https://www.britannica.com/event/stock-market-crash-of-1929
 F: Britannica: Great Depression | https://www.britannica.com/event/Great-Depression/Causes-of-the-decline
@@ -648,7 +648,7 @@ Nell'ottobre 1929 la Borsa di Wall Street, a New York, crolla dopo anni di specu
 
 Le banche falliscono, le fabbriche chiudono, il commercio mondiale crolla. Negli Stati Uniti la disoccupazione arriva a un lavoratore su quattro. La crisi si diffonde in Europa, soprattutto in Germania, dove favorisce l'ascesa del nazismo. Per uscirne il presidente americano Roosevelt lancia il New Deal, con grandi lavori pubblici e protezioni sociali; l'economista Keynes teorizza l'intervento dello Stato nell'economia.
 
-### 223
+### hubble-l-universo-si-espande
 W: Legge di Hubble
 F: Britannica: Hubble's law | https://www.britannica.com/science/Hubbles-law
 F: Britannica: Galaxies and the expanding universe | https://www.britannica.com/science/astronomy/Galaxies-and-the-expanding-universe
@@ -657,7 +657,7 @@ Nel 1929 l'astronomo americano Edwin Hubble, all'osservatorio di Mount Wilson in
 
 La spiegazione è che l'universo stesso si sta espandendo: lo aveva previsto pochi anni prima il belga Georges Lemaître. Se si espande, in passato doveva essere molto più piccolo e denso: è l'idea che porterà alla teoria del Big Bang. Il telescopio spaziale lanciato nel 1990 porta il nome di Hubble.
 
-### 224
+### grande-carestia-in-urss-l-holodomor-in-ucraina
 W: Holodomor
 F: Britannica: Holodomor | https://www.britannica.com/event/Holodomor
 F: Britannica: Ukraine, the famine of 1932-33 | https://www.britannica.com/place/Ukraine/The-famine-of-1932-33-Holodomor
@@ -666,7 +666,7 @@ Tra il 1932 e il 1933 l'Unione Sovietica è colpita da una terribile carestia, c
 
 In Ucraina la carestia è chiamata Holodomor, "sterminio per fame". Il regime impedì ai contadini affamati di spostarsi in cerca di cibo e negò per decenni l'esistenza della carestia. Secondo le stime riportate da Britannica, dei circa cinque milioni di morti in tutta l'Unione Sovietica quasi quattro milioni sono ucraini. Molti paesi la riconoscono come genocidio; il tema resta discusso tra gli storici e politicamente molto sensibile.
 
-### 225
+### hitler-cancelliere-legge-dei-pieni-poteri
 W: Legge dei pieni poteri
 F: Britannica: Enabling Act | https://www.britannica.com/topic/Enabling-Act
 F: USHMM: The Nazi rise to power | https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power
@@ -675,7 +675,7 @@ Il 30 gennaio 1933 il presidente tedesco Hindenburg nomina cancelliere Adolf Hit
 
 Il 23 marzo, con i deputati comunisti arrestati e in un clima di intimidazione, il Parlamento approva la legge dei pieni poteri, che permette al governo di fare leggi senza il Parlamento. In pochi mesi la Germania diventa una dittatura a partito unico: sindacati sciolti, primi campi di concentramento, persecuzioni.
 
-### 226
+### leggi-razziali-di-norimberga
 W: Leggi di Norimberga
 F: USHMM: Nuremberg Laws | https://encyclopedia.ushmm.org/content/en/article/nuremberg-laws
 F: Britannica: Nürnberg Laws | https://www.britannica.com/topic/Nurnberg-Laws
@@ -684,7 +684,7 @@ Il 15 settembre 1935, durante il congresso del partito nazista a Norimberga, ven
 
 Le leggi definiscono chi è ebreo in base alla religione dei nonni, e tolgono agli ebrei tedeschi la cittadinanza piena. È un passo decisivo verso l'esclusione totale degli ebrei dalla società tedesca, che porterà alla persecuzione e allo sterminio. Nel 1938 anche l'Italia fascista approverà le sue leggi razziali.
 
-### 227
+### grande-terrore-staliniano
 W: Grande purga
 F: Britannica: Great Purge | https://www.britannica.com/event/Great-Purge
 F: Britannica: KGB, pre-KGB Soviet security services | https://www.britannica.com/topic/KGB
@@ -693,7 +693,7 @@ Tra il 1936 e il 1938 Stalin scatena in Unione Sovietica il Grande Terrore. Con 
 
 La polizia politica, l'NKVD, arresta centinaia di migliaia di persone sulla base di denunce e di quote da raggiungere; secondo Britannica oltre 750.000 vengono fucilate nel solo biennio 1937-1938 e moltissime altre deportate nei campi del gulag. Nessuno è al sicuro. Il Terrore indebolisce l'Armata Rossa poco prima della guerra e lascia una paura profonda nella società sovietica.
 
-### 228
+### picasso-dipinge-guernica
 W: Guernica (Picasso)
 F: Museo Reina Sofía: Guernica | https://www.museoreinasofia.es/en/collections/artwork/guernica-0/
 F: Britannica: Guernica | https://www.britannica.com/topic/Guernica-by-Picasso
@@ -702,7 +702,7 @@ Il 26 aprile 1937, durante la guerra civile spagnola, aerei tedeschi e italiani 
 
 Picasso, che sta preparando un'opera per il padiglione spagnolo all'Esposizione internazionale di Parigi, dipinge in poco più di un mese Guernica: un'enorme tela in bianco, nero e grigio, con un toro, un cavallo agonizzante, una madre che urla con il figlio morto, una lampada. Il quadro diventa il simbolo universale contro la guerra. Dal 1992 è al museo Reina Sofía di Madrid.
 
-### 229
+### notte-dei-cristalli-in-germania
 W: Notte dei cristalli
 F: USHMM: Kristallnacht | https://encyclopedia.ushmm.org/content/en/article/kristallnacht
 F: Britannica: Kristallnacht | https://www.britannica.com/event/Kristallnacht
@@ -711,7 +711,7 @@ Nella notte tra il 9 e il 10 novembre 1938, in tutta la Germania e in Austria, s
 
 Il nome viene dai vetri infranti delle vetrine che coprivano le strade. Nei giorni seguenti circa 30.000 uomini ebrei vengono deportati nei campi di concentramento e alla comunità ebraica viene imposta una multa enorme per i danni. È il segnale che la persecuzione è diventata violenza aperta. Molti ebrei cercano di emigrare, ma pochi paesi li accolgono.
 
-### 230
+### seconda-guerra-mondiale-e-shoah
 W: Seconda guerra mondiale
 F: Britannica: World War II, costs of the war | https://www.britannica.com/event/World-War-II/Costs-of-the-war
 F: Britannica: World War II summary | https://www.britannica.com/summary/World-War-II
@@ -720,7 +720,7 @@ Il 1° settembre 1939 la Germania nazista invade la Polonia; Francia e Gran Bret
 
 Durante la guerra la Germania nazista compie la Shoah, lo sterminio sistematico di circa sei milioni di ebrei d'Europa, in ghetti, fucilazioni di massa e campi di sterminio come Auschwitz, insieme a rom, disabili, oppositori e prigionieri. La guerra finisce in Europa l'8 maggio 1945 e in Asia a settembre, dopo le bombe atomiche sul Giappone.
 
-### 231
+### reattore-nucleare-e-bomba-atomica
 W: Progetto Manhattan
 F: OSTI (Dipartimento dell'energia USA): CP-1, Chicago Pile 1 | https://www.osti.gov/opennet/manhattan-project-history/Places/MetLab/cp1.html
 F: Britannica: Atomic bombings of Hiroshima and Nagasaki | https://www.britannica.com/event/atomic-bombings-of-Hiroshima-and-Nagasaki
@@ -730,7 +730,7 @@ Il 2 dicembre 1942, sotto le tribune di uno stadio di Chicago, il fisico italian
 
 È parte del Progetto Manhattan, il programma segreto americano per costruire la bomba atomica prima della Germania, diretto da Robert Oppenheimer a Los Alamos. Il 16 luglio 1945 avviene il primo test nel deserto del New Mexico; il 6 e il 9 agosto le bombe distruggono Hiroshima e Nagasaki. Secondo una storia ufficiale del Dipartimento dell'energia americano, solo a Hiroshima i morti salgono a circa 140.000 entro la fine del 1945. Comincia l'era nucleare.
 
-### 232
+### accordi-di-bretton-woods
 W: Conferenza di Bretton Woods
 F: Federal Reserve History: Creation of the Bretton Woods system | https://www.federalreservehistory.org/essays/bretton-woods-created
 F: IMF: The rethinking of the international monetary system | https://www.imf.org/en/blogs/articles/2021/08/16/from-the-history-books-the-rethinking-of-the-international-monetary-system
@@ -739,7 +739,7 @@ Nel luglio 1944, mentre la guerra è ancora in corso, i rappresentanti di 44 pae
 
 Nasce un sistema di cambi fissi: le monete sono legate al dollaro, e il dollaro è convertibile in oro a 35 dollari l'oncia. Vengono creati il Fondo monetario internazionale e la Banca mondiale. Il sistema accompagna la grande crescita economica occidentale del dopoguerra, fino al 1971, quando gli Stati Uniti sospendono la convertibilità del dollaro in oro.
 
-### 233
+### repubblica-e-costituzione-italiana
 W: Costituzione della Repubblica Italiana
 F: Camera dei deputati: Assemblea Costituente | https://conoscere.camera.it/norme-essenziali/la-costituzione/assemblea-costituente-nelle-carte-dellarchivio-storico
 F: Senato: Il 2 giugno 1946 | https://www.senato.it/CESUS/2giugno/
@@ -748,7 +748,7 @@ Il 2 giugno 1946 gli italiani, e per la prima volta in elezioni nazionali le ita
 
 L'Assemblea, in cui siedono democristiani, socialisti, comunisti, liberali e altri, lavora per un anno e mezzo e trova compromessi tra visioni molto diverse. La Costituzione entra in vigore il 1° gennaio 1948: l'Italia è "una Repubblica democratica, fondata sul lavoro"; ripudia la guerra, garantisce i diritti fondamentali e l'uguaglianza di tutti i cittadini.
 
-### 234
+### indipendenza-dell-india
 W: Indipendenza dell'India
 F: Britannica: Partition of India | https://www.britannica.com/event/Partition-of-India
 F: Britannica: Indian Independence Act | https://www.britannica.com/topic/Indian-Independence-Act-1947
@@ -757,7 +757,7 @@ Il 15 agosto 1947 l'India diventa indipendente dopo quasi due secoli di dominio 
 
 L'indipendenza arriva con la Partizione: il territorio viene diviso tra l'India, a maggioranza indù, e il Pakistan, a maggioranza musulmana. Circa quindici milioni di persone sono costrette a spostarsi; nelle violenze tra comunità muoiono, secondo le stime riportate da Britannica, tra 200.000 e 2 milioni di persone. Il 30 gennaio 1948 Gandhi viene ucciso da un estremista indù. L'India diventa la più grande democrazia del mondo.
 
-### 235
+### invenzione-del-transistor
 W: Transistor
 F: Britannica: Transistor, innovation at Bell Labs | https://www.britannica.com/technology/transistor/Innovation-at-Bell-Labs
 F: NobelPrize.org: Walter H. Brattain | https://www.nobelprize.org/prizes/physics/1956/brattain/facts/
@@ -766,7 +766,7 @@ Nel dicembre 1947, nei Bell Laboratories, in New Jersey, i fisici John Bardeen e
 
 Il transistor è il mattone di tutta l'elettronica moderna: radio portatili, televisori, computer, telefoni. Dagli anni Sessanta milioni, poi miliardi di transistor vengono integrati in un singolo chip di silicio. I tre scienziati ricevono il Nobel per la fisica nel 1956. Shockley fonda un'azienda in California da cui nascerà la Silicon Valley.
 
-### 236
+### cina-comunista
 W: Repubblica Popolare Cinese
 F: Britannica: Chinese Civil War, 1949 | https://www.britannica.com/event/Chinese-Civil-War/Nationalist-collapse-and-the-establishment-of-the-Peoples-Republic-of-China-1949
 F: Britannica: Great Leap Forward | https://www.britannica.com/event/Great-Leap-Forward
@@ -775,7 +775,7 @@ Il 1° ottobre 1949, dalla porta di Tienanmen, a Pechino, Mao Zedong proclama la
 
 Il paese più popoloso del mondo diventa comunista. Il regime di Mao realizza la riforma agraria, ma provoca anche disastri come il Grande balzo in avanti, con una carestia che uccide, secondo le stime riportate da Britannica, circa 20 milioni di persone (alcuni studi arrivano a 45 milioni), e la Rivoluzione culturale. Dopo la sua morte, nel 1976, la Cina cambierà strada con Deng Xiaoping.
 
-### 237
+### orwell-1984
 W: 1984 (romanzo)
 F: Britannica: Nineteen Eighty-four | https://www.britannica.com/topic/Nineteen-Eighty-four
 F: Orwell Foundation: Nineteen Eighty-Four | https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/nineteen-eighty-four/
@@ -784,7 +784,7 @@ Nel giugno 1949 lo scrittore inglese George Orwell, malato di tubercolosi, pubbl
 
 Il protagonista, Winston Smith, lavora al Ministero della Verità riscrivendo il passato; si ribella, si innamora, viene arrestato e "rieducato". Il romanzo ha dato al linguaggio parole come Grande Fratello, neolingua, bispensiero. È diventato il libro di riferimento per parlare di totalitarismo, sorveglianza e manipolazione della verità.
 
-### 238
+### la-colomba-di-picasso-simbolo-della-pace
 W: Colomba della pace
 F: Musée Picasso Paris: cronologia | https://www.museepicassoparis.fr/en/picasso-biography/timeline/
 F: Tate: Picasso, Peace and Freedom | https://www.tate.org.uk/press/press-releases/picasso-peace-and-freedom
@@ -793,7 +793,7 @@ Nel 1949 il poeta Louis Aragon sceglie una litografia di Pablo Picasso che raffi
 
 La colomba era già un simbolo antico: nella Bibbia torna all'arca di Noè con un ramo d'ulivo nel becco, segno che il diluvio è finito, e nel cristianesimo rappresenta lo Spirito Santo. Con Picasso diventa il simbolo laico e universale della pace, usato da movimenti di ogni orientamento, anche se inizialmente legato al movimento pacifista vicino ai comunisti.
 
-### 239
+### dichiarazione-schuman-nasce-l-idea-della-ceca
 W: Dichiarazione Schuman
 F: Unione europea: storia 1945-59 | https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en
 F: Unione europea: Jean Monnet | https://european-union.europa.eu/principles-countries-history/history-eu/eu-pioneers/jean-monnet_en
@@ -802,7 +802,7 @@ Il 9 maggio 1950 il ministro degli esteri francese Robert Schuman, su un progett
 
 Nel 1951 nasce la CECA, la Comunità europea del carbone e dell'acciaio, con Francia, Germania Ovest, Italia, Belgio, Paesi Bassi e Lussemburgo. È il primo passo dell'integrazione europea. Il 9 maggio si celebra la Festa dell'Europa.
 
-### 240
+### la-struttura-del-dna
 W: DNA
 F: Nature: What Rosalind Franklin truly contributed (2023) | https://www.nature.com/articles/d41586-023-01313-5
 F: Britannica: Rosalind Franklin | https://www.britannica.com/biography/Rosalind-Franklin
@@ -811,7 +811,7 @@ Nel 1953 il biologo americano James Watson e il fisico inglese Francis Crick, al
 
 Il modello spiega come il DNA possa copiarsi: le due eliche si separano e ognuna fa da stampo. Fondamentali furono i dati ai raggi X del King's College di Londra, in particolare la "foto 51" di Rosalind Franklin, mostrata a Watson da Maurice Wilkins; il contributo di Franklin, morta nel 1958, fu a lungo sottovalutato. È l'inizio della biologia molecolare.
 
-### 241
+### il-vaccino-di-salk-contro-la-poliomielite
 W: Vaccino antipolio
 F: Britannica: Jonas Salk | https://www.britannica.com/biography/Jonas-Salk
 F: University of Michigan: About Thomas Francis Jr. | https://president.umich.edu/honors-awards/francis-medal/about-thomas-francis-jr/
@@ -820,7 +820,7 @@ Il 12 aprile 1955 l'università del Michigan annuncia che il vaccino contro la p
 
 La sperimentazione era stata la più grande della storia, con oltre 1,8 milioni di bambini coinvolti. Salk rinuncia a brevettare il vaccino: "Si può brevettare il sole?". Pochi anni dopo Albert Sabin sviluppa un vaccino orale, più facile da somministrare. Grazie alle vaccinazioni la polio è oggi scomparsa da quasi tutto il mondo.
 
-### 242
+### trattati-di-roma
 W: Trattati di Roma
 F: EUR-Lex: 60 anni dei Trattati di Roma | https://eur-lex.europa.eu/content/news/treaty_rome.html
 F: Britannica: Treaty of Rome | https://www.britannica.com/event/Treaty-of-Rome
@@ -829,7 +829,7 @@ Il 25 marzo 1957, in Campidoglio, a Roma, i rappresentanti di Francia, Germania 
 
 L'obiettivo è creare un mercato comune in cui merci, persone, servizi e capitali possano circolare liberamente, abolendo i dazi tra i sei paesi e creando politiche comuni, come quella agricola. Sul progetto economico si costruirà nei decenni l'integrazione politica: nel 1992 il trattato di Maastricht trasformerà la Comunità in Unione europea.
 
-### 243
+### il-ghana-e-la-prima-colonia-dell-africa-subsahariana-indipendente
 W: Ghana
 F: Britannica: History of Ghana | https://www.britannica.com/topic/history-of-Ghana
 F: Britannica: Flag of Ghana | https://www.britannica.com/topic/flag-of-Ghana
@@ -838,7 +838,7 @@ Il 6 marzo 1957 la Costa d'Oro, colonia britannica, diventa indipendente con il 
 
 "Il Ghana, il nostro amato paese, è libero per sempre", dice Nkrumah nella notte dell'indipendenza. Diventa un simbolo e un esempio per tutto il continente; Nkrumah è un grande sostenitore del panafricanismo, l'unità dei popoli africani. In seguito il suo governo diventa autoritario e nel 1966 viene rovesciato da un colpo di Stato.
 
-### 244
+### sputnik-il-primo-satellite-artificiale
 W: Sputnik 1
 F: NASA: Dawn of the Space Age | https://www.nasa.gov/history/dawn-of-the-space-age/
 F: Britannica: Sputnik | https://www.britannica.com/technology/Sputnik
@@ -847,7 +847,7 @@ Il 4 ottobre 1957 l'Unione Sovietica lancia in orbita lo Sputnik 1, una sfera di
 
 Negli Stati Uniti è uno shock: se i sovietici possono mandare un satellite in orbita, possono anche colpire l'America con missili. Comincia la corsa allo spazio tra le due superpotenze: nel 1958 nasce la NASA, nel 1961 il sovietico Jurij Gagarin è il primo uomo nello spazio, nel 1969 gli americani arrivano sulla Luna.
 
-### 245
+### rivoluzione-cubana-di-fidel-castro
 W: Rivoluzione cubana
 F: Britannica: Cuban Revolution | https://www.britannica.com/event/Cuban-Revolution
 F: Britannica: Fidel Castro | https://www.britannica.com/biography/Fidel-Castro
@@ -856,7 +856,7 @@ Il 1° gennaio 1959 il dittatore cubano Fulgencio Batista fugge dall'isola. Poch
 
 Il nuovo governo nazionalizza le terre e le imprese, anche americane; gli Stati Uniti rispondono con l'embargo e nel 1961 sostengono un fallito sbarco di esuli alla Baia dei Porci. Castro si avvicina all'Unione Sovietica e proclama il carattere socialista della rivoluzione. Nel 1962 i missili sovietici a Cuba portano il mondo sull'orlo della guerra nucleare.
 
-### 246
+### anno-dell-africa
 W: Anno dell'Africa
 F: Britannica: List of African countries' independence dates | https://www.britannica.com/topic/list-of-African-Countries-Independence-Dates
 F: Britannica: Patrice Lumumba | https://www.britannica.com/biography/Patrice-Lumumba
@@ -865,7 +865,7 @@ Il 1960 è chiamato "l'anno dell'Africa": in dodici mesi diciassette paesi afric
 
 L'indipendenza del Congo precipita subito nel caos: secessioni, intervento belga e dell'ONU, e l'assassinio, nel 1961, del primo ministro Patrice Lumumba. Nel giro di pochi anni quasi tutta l'Africa è indipendente, ma i nuovi Stati ereditano confini artificiali, economie dipendenti e spesso la competizione della Guerra fredda.
 
-### 247
+### il-panda-diventa-l-emblema-del-wwf
 W: WWF
 F: WWF: How is WWF run? (storia del logo) | https://wwf.panda.org/discover/about_wwf/how_were_run/
 F: WWF: Giant panda no longer endangered (2016) | https://wwf.panda.org/wwf_news/?277372%2FGiant-panda-no-longer-endangered-but-iconic-species-still-at-risk=
@@ -874,7 +874,7 @@ Nel 1961 un gruppo di naturalisti e uomini d'affari fonda in Svizzera il World W
 
 La scelta è ragionata: il panda è un animale amato, raro, in pericolo, ed è facile da riprodurre in bianco e nero, risparmiando sui costi di stampa. È diventato uno dei loghi più riconoscibili del mondo e il simbolo stesso della protezione della natura. Nel 2016 la IUCN ha spostato il panda gigante da "in pericolo" a "vulnerabile".
 
-### 248
+### concilio-vaticano-ii
 W: Concilio Vaticano II
 F: Britannica: Second Vatican Council | https://www.britannica.com/event/Second-Vatican-Council
 F: Britannica: Nostra aetate | https://www.britannica.com/topic/Nostra-aetate
@@ -883,7 +883,7 @@ L'11 ottobre 1962 papa Giovanni XXIII apre in San Pietro il Concilio Vaticano II
 
 Le novità sono molte: la messa si può celebrare nelle lingue nazionali e non più solo in latino, si apre il dialogo con le altre confessioni cristiane e le altre religioni, si afferma la libertà religiosa, si condanna ogni forma di antisemitismo e si rifiuta l'accusa di "deicidio" agli ebrei. È l'evento più importante della Chiesa cattolica nel Novecento.
 
-### 249
+### assassinio-di-john-f-kennedy-a-dallas
 W: Assassinio di John F. Kennedy
 F: Britannica: Assassination of John F. Kennedy | https://www.britannica.com/event/assassination-of-John-F-Kennedy
 F: National Archives: Warren Commission Report, cap. 1 | https://www.archives.gov/research/jfk/warren-commission-report/chapter-1
@@ -892,7 +892,7 @@ Il 22 novembre 1963, a Dallas, in Texas, il presidente degli Stati Uniti John F.
 
 La commissione Warren concluse che Oswald aveva agito da solo, ma molti americani non ne sono mai stati convinti e sull'omicidio sono nate innumerevoli teorie del complotto. Kennedy, giovane e carismatico, aveva affrontato la crisi dei missili di Cuba. La sua morte, seguita in diretta televisiva, segnò profondamente un'intera generazione.
 
-### 250
+### germano-celant-da-il-nome-all-arte-povera-pistoletto-venere-degli-stra
 W: Arte povera
 F: Treccani: Arte povera | https://www.treccani.it/enciclopedia/arte-povera_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)/
 F: Tate: Pistoletto, Venus of the Rags | https://www.tate.org.uk/art/artworks/pistoletto-venus-of-the-rags-t12200
@@ -901,7 +901,7 @@ Nel 1967 il critico genovese Germano Celant usa per la prima volta l'espressione
 
 L'opera più famosa è la Venere degli stracci di Pistoletto, del 1967: la copia di una statua classica di Venere rivolta verso un mucchio di vestiti usati, colorati. L'antico e lo scarto, la bellezza eterna e la merce consumata, si incontrano. L'Arte povera è tra le esperienze più importanti dell'arte italiana del secondo Novecento.
 
-### 251
+### primo-trapianto-di-cuore-a-citta-del-capo
 W: Christiaan Barnard
 F: Britannica: Christiaan Barnard | https://www.britannica.com/biography/Christiaan-Barnard
 F: Britannica: Heart transplant | https://www.britannica.com/science/heart-transplant
@@ -910,7 +910,7 @@ Il 3 dicembre 1967, all'ospedale Groote Schuur di Città del Capo, in Sudafrica,
 
 L'impresa fa il giro del mondo. Seguono molti tentativi, spesso falliti per il rigetto, finché negli anni Ottanta un nuovo farmaco, la ciclosporina, permette di controllarlo. Oggi i trapianti di cuore sono interventi diffusi. Il trapianto pose anche nuove domande etiche, come la definizione di morte cerebrale.
 
-### 252
+### garcia-marquez-cent-anni-di-solitudine
 W: Cent'anni di solitudine
 F: Britannica: One Hundred Years of Solitude | https://www.britannica.com/topic/One-Hundred-Years-of-Solitude
 F: NobelPrize.org: Nobel per la letteratura 1982 | https://www.nobelprize.org/prizes/literature/1982/press-release/
@@ -919,7 +919,7 @@ Nel 1967 lo scrittore colombiano Gabriel García Márquez pubblica a Buenos Aire
 
 Nel romanzo il magico è normale: una donna sale in cielo mentre stende le lenzuola, piove per quattro anni, un'epidemia di insonnia cancella la memoria. È il capolavoro del "realismo magico", che diventa il simbolo del boom della letteratura latinoamericana. Il libro ha venduto decine di milioni di copie; García Márquez riceve il Nobel nel 1982.
 
-### 253
+### l-uomo-sulla-luna
 W: Apollo 11
 F: NASA: Apollo 11 mission overview | https://www.nasa.gov/history/apollo-11-mission-overview/
 F: Britannica: Apollo 11 | https://www.britannica.com/topic/Apollo-11
@@ -928,7 +928,7 @@ Il 20 luglio 1969 il modulo lunare Eagle della missione americana Apollo 11 si p
 
 Secondo le stime, tra 600 e 650 milioni di persone seguono l'evento in televisione. È il culmine della corsa allo spazio con l'Unione Sovietica, lanciata dal presidente Kennedy nel 1961. Tra il 1969 e il 1972 dodici astronauti cammineranno sulla Luna; dopo il 1972 nessuno vi ha più messo piede.
 
-### 254
+### il-primo-microprocessore-fine-della-convertibilita-del-dollaro-in-oro
 W: Intel 4004
 F: Computer History Museum: Intel's microprocessor | https://www.computerhistory.org/revolution/digital-logic/12/285
 F: IMF: The rethinking of the international monetary system | https://www.imf.org/en/blogs/articles/2021/08/16/from-the-history-books-the-rethinking-of-the-international-monetary-system
@@ -937,7 +937,7 @@ Nel 1971 l'azienda americana Intel mette in commercio il 4004, il primo micropro
 
 Nello stesso anno, il 15 agosto, il presidente americano Richard Nixon annuncia che il dollaro non sarà più convertibile in oro. Finisce il sistema di Bretton Woods: le monete diventano libere di fluttuare e il loro valore si basa solo sulla fiducia nello Stato che le emette. Due cambiamenti che segnano l'economia dei decenni successivi.
 
-### 255
+### colpo-di-stato-di-pinochet-in-cile
 W: Colpo di Stato in Cile del 1973
 F: Britannica: 1973 Chilean coup d'état | https://www.britannica.com/event/1973-Chilean-coup-d-etat
 F: Britannica: Augusto Pinochet | https://www.britannica.com/biography/Augusto-Pinochet
@@ -946,7 +946,7 @@ L'11 settembre 1973 le forze armate cilene, guidate dal generale Augusto Pinoche
 
 Gli Stati Uniti avevano sostenuto l'opposizione al governo Allende. Segue una dittatura militare che dura fino al 1990: secondo Britannica migliaia di persone vengono uccise o fatte sparire e decine di migliaia torturate; molte altre sono imprigionate o esiliate. Il regime applica anche riforme economiche liberiste radicali. Il Cile torna alla democrazia dopo un referendum del 1988.
 
-### 256
+### le-dittature-militari-sudamericane-si-coordinano-nel-piano-condor
 W: Operazione Condor
 F: Britannica: Operation Condor | https://www.britannica.com/topic/Operation-Condor
 F: Oxford, Latin American Centre: The Operation Condor trial | https://www.lac.ox.ac.uk/node/713796
@@ -955,7 +955,7 @@ Nel novembre 1975 a Santiago del Cile i capi dei servizi segreti delle dittature
 
 Gli oppositori fuggiti all'estero vengono rintracciati, rapiti, torturati, uccisi o fatti sparire, a volte anche in Europa e negli Stati Uniti. Le vittime dirette del piano sono centinaia; quelle della repressione interna delle dittature molte di più. In Argentina, dopo il golpe del 1976, la commissione ufficiale CONADEP documenta quasi 9.000 desaparecidos, mentre le associazioni per i diritti umani ne stimano 30.000. Gli archivi del terrore scoperti in Paraguay nel 1992 hanno permesso di ricostruire il piano e di processare alcuni responsabili, anche in Italia.
 
-### 257
+### il-viaggio-della-canoa-hokulea-riaccende-la-navigazione-polinesiana
 W: Hōkūleʻa
 F: Polynesian Voyaging Society: History | https://hokulea.com/history/
 F: Polynesian Voyaging Society: 50 anni dal viaggio del 1976 | https://hokulea.com/polynesian-voyaging-society-honors-the-50th-anniversary-of-hokule%CA%BBas-1976-maiden-voyage-to-tahiti/
@@ -964,7 +964,7 @@ Nel 1976 la Hōkūleʻa, una canoa a doppio scafo costruita sul modello delle an
 
 Il viaggio dimostra che gli antichi Polinesiani potevano esplorare e colonizzare il Pacifico deliberatamente, e non per caso, come pensavano alcuni studiosi. Diventa un simbolo della rinascita culturale hawaiana e polinesiana: la navigazione tradizionale, quasi perduta, viene insegnata a nuove generazioni. La Hōkūleʻa ha poi compiuto il giro del mondo.
 
-### 258
+### nasce-il-servizio-sanitario-nazionale
 W: Servizio sanitario nazionale (Italia)
 F: Ministero della Salute: SSN, nascita ed evoluzione | https://www.salute.gov.it/new/it/tema/ssn-principi-e-organizzazione/ssn-nascita-ed-evoluzione/
 F: Camera dei deputati, portale storico: seduta del 16 dicembre 1978 | https://storia.camera.it/lavori/sedute/16-dicembre-1978-s07-13501
@@ -973,7 +973,7 @@ Il 23 dicembre 1978 il Parlamento italiano approva la legge 833, che istituisce 
 
 Come il servizio sanitario britannico, il nuovo sistema è universale: cioè garantisce cure a tutti i cittadini, indipendentemente dal reddito e dal lavoro, ed è finanziato con le tasse. Attua l'articolo 32 della Costituzione, che tutela la salute come diritto fondamentale. La legge viene approvata quando è ministra della Sanità Tina Anselmi, che ne segue il cammino in Parlamento. Il sistema è oggi organizzato su base regionale.
 
-### 259
+### deng-xiaoping-avvia-le-riforme-di-mercato-in-cina
 W: Deng Xiaoping
 F: Britannica: Deng Xiaoping | https://www.britannica.com/biography/Deng-Xiaoping
 F: Britannica: China, economic policy changes | https://www.britannica.com/place/China/Economic-policy-changes
@@ -982,7 +982,7 @@ Nel dicembre 1978, due anni dopo la morte di Mao, il Partito comunista cinese, s
 
 "Non importa che il gatto sia bianco o nero, purché acchiappi i topi", aveva detto Deng. In quarant'anni la Cina diventa la fabbrica del mondo e la seconda economia mondiale, e centinaia di milioni di persone escono dalla povertà estrema. Il potere politico resta però nelle mani del partito unico, come mostra la repressione di Tienanmen nel 1989.
 
-### 260
+### l-organizzazione-mondiale-della-sanita-dichiara-eradicato-il-vaiolo
 W: Eradicazione del vaiolo
 F: OMS: Commemorating smallpox eradication | https://www.who.int/news/item/08-05-2020-commemorating-smallpox-eradication-a-legacy-of-hope-for-covid-19-and-other-diseases
 F: CDC: History of smallpox | https://www.cdc.gov/smallpox/about/history.html
@@ -991,7 +991,7 @@ L'8 maggio 1980 l'Assemblea mondiale della sanità dichiara ufficialmente che il
 
 Il risultato arriva grazie a una campagna mondiale dell'Organizzazione mondiale della sanità iniziata nel 1967, basata sulla vaccinazione mirata intorno ai casi, collaborando anche tra paesi rivali nella Guerra fredda. L'ultimo caso naturale fu registrato in Somalia nel 1977. Il virus oggi esiste solo in due laboratori, negli Stati Uniti e in Russia.
 
-### 261
+### gorbacev-alla-guida-dell-unione-sovietica-perestrojka-e-glasnost
 W: Michail Gorbačëv
 F: Britannica: Mikhail Gorbachev | https://www.britannica.com/biography/Mikhail-Gorbachev
 F: NobelPrize.org: Mikhail Gorbachev | https://www.nobelprize.org/prizes/peace/1990/gorbachev/facts/
@@ -1000,7 +1000,7 @@ Nel marzo 1985 Michail Gorbačëv, a 54 anni, diventa segretario generale del Pa
 
 Firma accordi di disarmo con gli Stati Uniti, ritira le truppe dall'Afghanistan e non interviene quando i paesi dell'Europa orientale abbandonano il comunismo nel 1989. Ma le riforme sfuggono al suo controllo e accelerano la fine dell'URSS. Riceve il Nobel per la pace nel 1990.
 
-### 262
+### caduta-del-muro-di-berlino
 W: Caduta del muro di Berlino
 F: Britannica: German reunification | https://www.britannica.com/topic/German-reunification
 F: Berlin.de: Opening and fall of the Berlin Wall | https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html
@@ -1009,7 +1009,7 @@ La sera del 9 novembre 1989 un portavoce del governo della Germania Est annuncia
 
 Quella notte la gente sale sul Muro, festeggia, lo prende a martellate. È il simbolo della fine della Guerra fredda. Nello stesso anno cadono i regimi comunisti di Polonia, Ungheria, Cecoslovacchia, Bulgaria e Romania. Il 3 ottobre 1990 la Germania viene riunificata.
 
-### 263
+### fine-dell-urss-nasce-il-web
 W: Dissoluzione dell'Unione Sovietica
 F: CERN: A short history of the Web | https://home.cern/science/computing/the-birth-of-the-web/short-history-web/
 F: CERN: The birth of the Web | https://home.cern/science/computing/the-birth-of-the-web/
@@ -1019,7 +1019,7 @@ Nell'agosto 1991 un gruppo di dirigenti comunisti tenta un colpo di Stato contro
 
 Nello stesso anno comincia a diffondersi fuori dal CERN di Ginevra il World Wide Web, un sistema di pagine collegate tra loro attraverso Internet, proposto nel 1989 dall'informatico inglese Tim Berners-Lee. Il 30 aprile 1993 il CERN ne mette il software in pubblico dominio: in pochi anni cambierà il modo di comunicare e informarsi.
 
-### 264
+### genocidio-in-ruanda
 W: Genocidio del Ruanda
 F: Britannica: Rwanda genocide of 1994 | https://www.britannica.com/event/Rwanda-genocide-of-1994/Genocide
 F: ONU: Remember. Unite. Renew. | https://www.un.org/en/exhibits/exhibit/rwanda-remember-unite-renew
@@ -1028,7 +1028,7 @@ Il 6 aprile 1994 l'aereo del presidente del Ruanda, Juvénal Habyarimana, viene 
 
 In circa cento giorni vengono uccisi, secondo Britannica, oltre 800.000 civili (l'ONU e il governo ruandese parlano di circa un milione), molte a colpi di machete, da vicini di casa, in chiese e scuole. La comunità internazionale e l'ONU, presente con i caschi blu, non intervengono per fermarlo. Il genocidio termina con la vittoria del Fronte patriottico ruandese. È uno degli episodi più tragici della fine del Novecento.
 
-### 265
+### apre-il-guggenheim-di-bilbao-di-frank-gehry
 W: Museo Guggenheim (Bilbao)
 F: Britannica: Guggenheim Museum Bilbao | https://www.britannica.com/topic/Guggenheim-Museum-Bilbao
 F: Guggenheim Bilbao: Frank Gehry | https://www.guggenheim-bilbao.eus/en/did-you-know/frank-gehry
@@ -1037,7 +1037,7 @@ Nell'ottobre 1997 apre a Bilbao, città industriale dei Paesi Baschi in crisi, i
 
 È stato progettato con un software usato nell'industria aeronautica, che permetteva di calcolare forme altrimenti impossibili. Il museo attira milioni di visitatori e rilancia l'economia e l'immagine di tutta la città: si è parlato di "effetto Bilbao", cioè dell'uso di un'architettura spettacolare per rigenerare una città. È uno dei simboli dell'architettura contemporanea.
 
-### 266
+### attentati-dell-11-settembre
 W: Attentati dell'11 settembre 2001
 F: Britannica: September 11 attacks | https://www.britannica.com/event/September-11-attacks
 F: 9/11 Memorial & Museum: Events of the day | https://www.911memorial.org/learn/resources/911-primer/module-1-events-day
@@ -1046,7 +1046,7 @@ L'11 settembre 2001 diciannove terroristi dell'organizzazione islamista al-Qaeda
 
 È l'attacco terroristico più grave mai avvenuto sul suolo degli Stati Uniti, seguito in diretta in tutto il mondo. Gli Stati Uniti rispondono con la "guerra al terrore": nel 2001 invadono l'Afghanistan, che ospitava Osama bin Laden, e nel 2003 l'Iraq. Cambiano la sicurezza degli aeroporti, le leggi sulla sorveglianza e la politica internazionale.
 
-### 267
+### il-progetto-genoma-umano
 W: Progetto genoma umano
 F: NHGRI: Human Genome Project timeline | https://www.genome.gov/human-genome-project/timeline
 F: Britannica: Human Genome Project | https://www.britannica.com/event/Human-Genome-Project
@@ -1055,7 +1055,7 @@ Nell'aprile 2003 il Progetto genoma umano, un consorzio internazionale pubblico 
 
 Il progetto rivela che abbiamo circa 20.000 geni, molti meno di quanto si pensasse. I dati sono pubblici e gratuiti. Da allora il costo per leggere un genoma è crollato, e la genomica è diventata essenziale per la medicina, la ricerca sulle malattie ereditarie, l'oncologia e lo studio delle origini umane.
 
-### 268
+### arriva-lo-smartphone
 W: Smartphone
 F: Apple: Apple reinvents the phone with iPhone (2007) | https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/
 F: Britannica: iOS | https://www.britannica.com/technology/iOS
@@ -1064,7 +1064,7 @@ Il 9 gennaio 2007 Steve Jobs presenta a San Francisco l'iPhone di Apple: un tele
 
 In pochi anni lo smartphone diventa l'oggetto più diffuso al mondo: macchina fotografica, mappa, banca, televisione, ufficio. Cambia il modo in cui le persone comunicano, lavorano, si informano, si incontrano, e porta Internet a miliardi di persone che non avevano mai avuto un computer.
 
-### 269
+### crisi-finanziaria-globale
 W: Crisi finanziaria del 2007-2008
 F: Britannica: Bankruptcy of Lehman Brothers | https://www.britannica.com/event/bankruptcy-of-Lehman-Brothers
 F: Federal Reserve History: The Great Recession and its aftermath | https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath
@@ -1073,7 +1073,7 @@ Nel settembre 2008 fallisce la banca d'affari americana Lehman Brothers. È il m
 
 Quando i prezzi delle case scendono, il sistema finanziario mondiale va nel panico. I governi spendono enormi somme per salvare le banche, le banche centrali tagliano i tassi. Segue la recessione più grave dalla Grande Depressione, che in Europa diventa crisi dei debiti pubblici, soprattutto per Grecia, Italia, Spagna e Portogallo.
 
-### 270
+### il-cern-scopre-il-bosone-di-higgs
 W: Bosone di Higgs
 F: CERN: The Higgs boson | https://home.cern/science/physics/higgs-boson/
 F: NobelPrize.org: Nobel per la fisica 2013 | https://www.nobelprize.org/prizes/physics/2013/popular-information/
@@ -1082,7 +1082,7 @@ Il 4 luglio 2012 i ricercatori del CERN di Ginevra annunciano di aver osservato,
 
 L'LHC è un anello di 27 chilometri sotto il confine tra Francia e Svizzera, dove i protoni si scontrano a velocità vicine a quella della luce. La scoperta completa il Modello standard, la teoria delle particelle elementari, ed è frutto del lavoro di migliaia di scienziati, molti italiani. Higgs ed Englert ricevono il Nobel nel 2013.
 
-### 271
+### pandemia-di-covid-19
 W: Pandemia di COVID-19
 F: OMS: 14,9 milioni di morti in eccesso nel 2020 e 2021 | https://www.who.int/news/item/05-05-2022-14.9-million-excess-deaths-were-associated-with-the-covid-19-pandemic-in-2020-and-2021
 F: OMS: dichiarazione del 5 maggio 2023 | https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing---5-may-2023
@@ -1091,7 +1091,7 @@ Alla fine del 2019 a Wuhan, in Cina, compaiono casi di una nuova polmonite causa
 
 Scuole e negozi chiudono, i viaggi si fermano, miliardi di persone restano in casa per settimane. Secondo le stime dell'OMS, solo nel 2020 e nel 2021 la pandemia causa, direttamente e indirettamente, circa 15 milioni di morti in più del normale. Cambiano il lavoro, con lo smart working, la scuola, la sanità. Nel maggio 2023 l'OMS dichiara terminata l'emergenza sanitaria internazionale.
 
-### 272
+### vaccini-a-mrna-contro-il-covid-19
 W: Vaccino a mRNA
 F: NobelPrize.org: Nobel per la medicina 2023 | https://www.nobelprize.org/prizes/medicine/2023/press-release/
 F: NobelPrize.org: Advanced information 2023 | https://www.nobelprize.org/prizes/medicine/2023/advanced-information/
@@ -1100,7 +1100,7 @@ Nel dicembre 2020, meno di un anno dopo l'identificazione del virus, vengono aut
 
 La rapidità è stata possibile grazie a decenni di ricerche precedenti, tra cui quelle della biochimica ungherese Katalin Karikó e dell'immunologo Drew Weissman, premiati con il Nobel per la medicina nel 2023. Miliardi di dosi sono state somministrate nel mondo. La tecnologia è ora studiata anche contro altre malattie, compresi alcuni tumori.
 
-### 273
+### invasione-russa-dell-ucraina
 W: Invasione russa dell'Ucraina
 F: OHCHR, missione ONU in Ucraina: rapporto del 13 agosto 2026 | https://ukraine.ohchr.org/en/UN-human-rights-monitors-report-the-highest-monthly-number-of-civilian-deaths-and-injuries-in-Ukraine-since-March-2022
 F: UN News: Civilian harm in Ukraine at highest level since early 2022 (dicembre 2026) | https://news.un.org/en/story/2026/12/1168969
@@ -1109,7 +1109,7 @@ Il 24 febbraio 2022 la Russia di Vladimir Putin invade l'Ucraina da nord, est e 
 
 La guerra diventa un lungo conflitto di logoramento, ancora in corso alla fine del 2026 nonostante brevi tregue e negoziati. Le perdite militari sono enormi da entrambe le parti; secondo la missione ONU per i diritti umani, ad agosto 2026 i civili uccisi verificati erano quasi 17.000, e il numero reale è probabilmente più alto. Milioni di persone sono state costrette a fuggire. L'Unione europea e gli Stati Uniti sostengono l'Ucraina con armi e aiuti e impongono sanzioni alla Russia. È la più grande guerra in Europa dalla Seconda guerra mondiale.
 
-### 274
+### l-intelligenza-artificiale-generativa
 W: Intelligenza artificiale generativa
 F: Commissione europea: AI Act enters into force | https://commission.europa.eu/news/ai-act-enters-force-2024-08-01_en
 F: Time: How ChatGPT managed to grow faster than TikTok or Instagram | https://time.com/6253615/chatgpt-fastest-growing/
@@ -1118,7 +1118,7 @@ Negli anni Venti del XXI secolo l'intelligenza artificiale generativa entra nell
 
 Questi sistemi si basano su grandi modelli linguistici, reti neurali addestrate su enormi quantità di testi, che imparano a prevedere e produrre linguaggio. Cambiano il modo di lavorare, studiare, programmare e cercare informazioni. Pongono anche nuove domande: errori e informazioni false, lavoro, diritti d'autore, sicurezza, consumo di energia, regole. L'Unione europea si è data una legge sull'IA, l'AI Act, entrato in vigore il 1° agosto 2024.
 
-### 275
+### attacco-di-hamas-contro-israele-7-ottobre-e-guerra-a-gaza
 W: Attacco di Hamas del 7 ottobre 2023
 F: Britannica: Israel-Hamas War | https://www.britannica.com/event/Israel-Hamas-War
 F: PBS/AP: Living hostages and Palestinian prisoners released (13 ottobre 2025) | https://www.pbs.org/newshour/world/living-hostages-and-palestinian-prisoners-released-as-part-of-gaza-ceasefire
@@ -1128,7 +1128,7 @@ Il 7 ottobre 2023 miliziani di Hamas e di altri gruppi armati palestinesi partit
 
 Israele risponde con una guerra contro Hamas a Gaza: bombardamenti e un'offensiva di terra che durano due anni, fino al cessate il fuoco del 10 ottobre 2025. Secondo il ministero della Salute di Gaza, guidato da Hamas, alla fine del 2026 i morti palestinesi sono quasi 75.000; quasi tutta la popolazione è stata sfollata e la crisi umanitaria è gravissima. Il conflitto si allarga al Libano, allo Yemen e all'Iran.
 
-### 276
+### cade-il-regime-di-assad-in-siria
 W: Caduta del regime di Assad
 F: PBS/AP: Syrian government falls to rebel offensive (8 dicembre 2024) | https://www.pbs.org/newshour/world/syrian-government-falls-to-rebel-offensive-in-stunning-end-to-assad-familys-50-year-rule
 F: VOA: How it happened, two weeks that toppled Syria's government | https://www.voanews.com/a/how-it-happened-two-seismic-weeks-that-toppled-syria-s-government/7891849.html
@@ -1137,7 +1137,7 @@ Alla fine di novembre del 2024 una coalizione di gruppi ribelli siriani guidata 
 
 Finisce così il regime della famiglia Assad, al potere da oltre cinquant'anni, e una guerra civile cominciata nel 2011 con la repressione delle proteste pacifiche, che aveva causato centinaia di migliaia di morti e milioni di profughi. Il crollo è favorito dall'indebolimento dei suoi alleati, Russia, Iran ed Hezbollah. Il paese entra in una difficile transizione.
 
-### 277
+### accordo-per-un-cessate-il-fuoco-a-gaza-ritorno-dei-dazi-nel-commercio
 W: Guerra Israele-Hamas
 F: PBS/AP: Living hostages and Palestinian prisoners released (13 ottobre 2025) | https://www.pbs.org/newshour/world/living-hostages-and-palestinian-prisoners-released-as-part-of-gaza-ceasefire
 F: Atradius: US trade evolution since Liberation Day | https://group.atradius.com/knowledge-and-research/reports/economic-research-liberation-day-us-trade-evolution-march-2026

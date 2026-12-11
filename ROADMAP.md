@@ -9,7 +9,6 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 
 ## Prossimi passi
 
-1. **Chiavi stabili per le voci**: dare a ogni data un identificativo fisso (lo slug) dentro `data.js`/`extra.json` e nei file delle voci, al posto del numero di posizione. Va fatto prima di aggiungere nuove date.
 2. ~~**Fonti nelle pagine delle voci**~~: fatto (righe `F:` e `V:` nei file delle voci). Resta da aggiungerle via via, capitolo per capitolo.
 3. **Modulo segnalazioni sul sito pubblico**: account Formspree (o simile) di Stefano, invio all'email senza mostrarla, protezione anti-spam.
 4. **Versione inglese, "Atlas of Time"**: prima l'interfaccia, il viaggio negli anni, le date e le voci; poi i capitoli uno alla volta.
@@ -25,6 +24,9 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 - **Come accettare contributi esterni**: solo segnalazioni oppure anche proposte di testo.
 
 ## Fatto
+
+- 2026-12-11 · Chiavi stabili: ogni data ha una chiave fissa (nono elemento in `data.js`/`extra.json`), usata per i blocchi delle voci e per gli indirizzi delle pagine. Ora si possono aggiungere date senza rinumerare nulla
+- 2026-12-10 · Rilettura completa dei 9 capitoli: tutte le 278 voci verificate, corrette dove serviva, con fonti
 
 - 2026-12-10 · Capitolo 1 riletto: 16 voci verificate (le 15 de "Le origini" più Ötzi), 12 correzioni, 2 fonti per voce, sezione "Fonti" e segno "verificata" nelle pagine
 

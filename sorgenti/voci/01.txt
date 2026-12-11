@@ -1,4 +1,4 @@
-### 0
+### primi-utensili-di-pietra-scheggiata
 W: Industria litica
 F: Smithsonian Magazine 2015: a Lomekwi 3 gli utensili di pietra più antichi | https://www.smithsonianmag.com/science-nature/oldest-known-stone-tools-unearthed-kenya-180955341/
 F: Lepre et al., Nature 2011: le amigdale più antiche, 1,76 milioni di anni | https://www.nature.com/articles/nature10372
@@ -7,7 +7,7 @@ Più di tre milioni di anni fa, in Africa orientale, qualcuno prende un sasso e 
 
 Con una scheggia si taglia la carne, si raschia una pelle, si spezza un osso per arrivare al midollo. È il primo passo di una lunga storia: la tecnica non nasce come lusso ma come modo per mangiare meglio. Per più di un milione e mezzo di anni gli utensili cambiano pochissimo; poi, circa 1,76 milioni di anni fa, con l'amigdala a due facce, compare un oggetto progettato in anticipo, con una forma in mente.
 
-### 1
+### lucy-australopiteca
 W: Lucy (paleoantropologia)
 F: Institute of Human Origins (Arizona State University): Lucy's Story | https://iho.asu.edu/node/15
 F: Britannica: Lucy | https://www.britannica.com/topic/Lucy-fossil
@@ -16,7 +16,7 @@ Nel 1974, nella regione di Afar in Etiopia, una spedizione trova il 40% circa de
 
 Lucy era alta poco più di un metro e aveva un cervello grande come quello di uno scimpanzé, ma il bacino e le ginocchia mostrano che camminava eretta. È la prova che nella nostra storia le gambe sono venute prima della testa: si è diventati bipedi molto prima di diventare intelligenti. Per una ventina d'anni la sua specie è stata la più antica antenata umana conosciuta; oggi conosciamo ominini ancora più antichi, ma Lucy resta un simbolo.
 
-### 2
+### controllo-del-fuoco
 W: Controllo del fuoco
 F: Berna et al., PNAS 2012: fuoco a Wonderwerk un milione di anni fa | https://pubmed.ncbi.nlm.nih.gov/22474385/
 F: Nature News 2012: la più antica prova dell'uso del fuoco | https://www.nature.com/articles/nature.2012.10372
@@ -25,7 +25,7 @@ Non sappiamo con esattezza quando gli esseri umani abbiano imparato a usare il f
 
 Il fuoco cambia tutto. Scalda e permette di vivere in climi freddi, tiene lontani i predatori, allunga il giorno. Soprattutto cuoce il cibo: la carne e i tuberi cotti sono più facili da digerire e danno più energia, e secondo molti studiosi questo ha aiutato la crescita del cervello. Intorno al fuoco, infine, ci si raduna: è forse il primo spazio sociale della storia.
 
-### 3
+### compare-homo-sapiens
 W: Homo sapiens
 F: Hublin et al., Nature 2017: i fossili di Jebel Irhoud | https://www.nature.com/articles/nature22336
 F: Max Planck Institute for Evolutionary Anthropology: The first of our kind | https://www.eva.mpg.de/homo-sapiens.html
@@ -34,7 +34,7 @@ I fossili più antichi della nostra specie vengono da Jebel Irhoud, in Marocco, 
 
 All'inizio i sapiens non erano soli: in Europa vivevano i Neanderthal, in Asia i Denisova e altre forme umane. Il nostro corpo moderno arriva prima della nostra cultura moderna: i segni di pensiero simbolico, come ornamenti e pigmenti, si moltiplicano solo dopo i 100.000 anni fa. Tutti gli esseri umani viventi discendono da queste popolazioni africane.
 
-### 4
+### blombos-il-primo-laboratorio-dell-ocra-rossa
 W: Grotta di Blombos
 F: Henshilwood et al., Science 2011: il laboratorio dell'ocra di Blombos | https://ui.adsabs.harvard.edu/abs/2011Sci...334..219H
 F: ScienceDaily 2011: kit dell'ocra di 100.000 anni | https://www.sciencedaily.com/releases/2011/10/111013141807.htm
@@ -43,7 +43,7 @@ Nella grotta di Blombos, sulla costa del Sudafrica, gli archeologi hanno trovato
 
 È una piccola officina: qualcuno ha raccolto materiali diversi, li ha pestati e mescolati secondo una ricetta, li ha conservati. Non sappiamo a cosa servisse la pittura rossa, se a dipingere corpi, pelli o oggetti, ma il colore rosso, quello del sangue, tornerà in moltissime culture come segno di vita, di forza e di rito. Blombos mostra che la pianificazione e l'uso dei colori sono molto più antichi dell'arte delle grotte europee.
 
-### 5
+### il-piu-antico-disegno-astratto-conosciuto-a-blombos
 W: Grotta di Blombos
 F: Henshilwood et al., Nature 2018: un disegno astratto di 73.000 anni | https://www.nature.com/articles/s41586-018-0514-3
 F: CNRS: la scoperta del disegno più antico | https://www.cnrs.fr/en/press/discovery-earliest-drawing
@@ -52,7 +52,7 @@ Sempre a Blombos, su una piccola scheggia di pietra, c'è un reticolo di linee i
 
 Non rappresenta niente di riconoscibile: né un animale né una persona. Proprio per questo è importante. Chi l'ha tracciato ha fatto un segno che non serve a nulla di pratico, un motivo da guardare. Nella stessa grotta ci sono pezzi d'ocra incisi con motivi simili. È uno dei primi indizi di pensiero simbolico, cioè della capacità, tipicamente umana, di far stare una cosa al posto di un'altra.
 
-### 6
+### i-sapiens-escono-dall-africa
 W: Origine africana recente dell'uomo moderno
 F: Università di Cambridge 2016: un'unica grande uscita dall'Africa | https://www.cam.ac.uk/research/news/ancient-trace-in-papuan-genomes-suggests-previously-unknown-expansion-out-of-africa
 F: National Geographic: il DNA di Neanderthal negli esseri umani di oggi | https://www.nationalgeographic.com/science/article/more-neanderthal-dna-than-you-think
@@ -61,7 +61,7 @@ Tra 70.000 e 60.000 anni fa piccoli gruppi di Homo sapiens lasciano l'Africa, pr
 
 In poche decine di millenni i sapiens raggiungono l'Asia meridionale, l'Australia (oltre 50.000 anni fa, attraversando braccia di mare), l'Europa e infine le Americhe. Lungo la strada incontrano altri umani e si incrociano con loro: quasi tutti i non africani hanno nel DNA una piccola percentuale di geni di Neanderthal, e gli abitanti della Nuova Guinea e dell'Oceania, insieme a molti asiatici, anche di Denisova. Per questo le differenze tra popoli di oggi sono piccole: siamo una specie giovane.
 
-### 7
+### mano-in-negativo-di-muna-la-pittura-rupestre-piu-antica
 W: Arte rupestre di Sulawesi
 F: Oktaviana et al., Nature 2026: arte rupestre di almeno 67.800 anni a Sulawesi | https://www.nature.com/articles/s41586-025-09968-y
 F: Oktaviana et al., Nature 2024: scena narrativa di almeno 51.200 anni | https://pubmed.ncbi.nlm.nih.gov/38961284/
@@ -70,7 +70,7 @@ Nella grotta di Liang Metanduno, sull'isola di Muna, al largo di Sulawesi in Ind
 
 La scoperta sposta lontano dall'Europa il racconto dell'arte delle origini. Già nel 2024, nella vicina grotta di Leang Karampuang, una scena con figure umane intorno a un maiale selvatico era stata datata ad almeno 51.200 anni. Le mani in negativo sono uno dei segni più diffusi del Paleolitico, dall'Indonesia alla Spagna all'Argentina: un modo semplice e universale per dire "io ero qui".
 
-### 8
+### l-uomo-leone-la-piu-antica-scultura-di-un-essere-immaginario
 W: Uomo-leone
 F: Museum Ulm, scheda del Löwenmensch (museum-digital) | https://bawue.museum-digital.de/object/2497
 F: Wikipedia (inglese): Lion-man | https://en.wikipedia.org/wiki/Lion-man
@@ -79,7 +79,7 @@ Nella grotta di Hohlenstein-Stadel, in Germania, sono stati ritrovati i framment
 
 È la più antica scultura conosciuta di un essere che non esiste in natura; in Indonesia sono ancora più antiche alcune figure dipinte con tratti insieme umani e animali. Qualcuno ha immaginato una creatura metà uomo e metà animale e ha passato forse centinaia di ore a scolpirla. È la prova di una mente capace di inventare, e forse di credere: molti studiosi pensano a uno spirito, un antenato o uno sciamano. Le creature ibride accompagneranno tutta la storia delle religioni, dall'Egitto alla Grecia.
 
-### 9
+### scompaiono-i-neanderthal-fiorisce-l-arte-rupestre
 W: Uomo di Neanderthal
 F: Higham et al., Nature 2014: tempi della scomparsa dei Neanderthal | https://www.nature.com/articles/nature13621
 F: Ministero della Cultura francese: la grotta Chauvet | https://archeologie.culture.gouv.fr/en/chauvet-cave
@@ -88,7 +88,7 @@ Tra 41.000 e 39.000 anni fa circa scompaiono gli ultimi Neanderthal, che avevano
 
 Negli stessi millenni esplode l'arte delle caverne: in Europa le grotte di Chauvet (circa 36.000 anni fa), poi Lascaux e Altamira, con cavalli, bisonti, leoni e mani; in Indonesia scene di caccia ancora più antiche. Sono immagini di grande abilità, spesso dipinte in punti bui e difficili da raggiungere, e fanno pensare a riti più che a decorazioni.
 
-### 10
+### le-prime-statuette-femminili-le-veneri
 W: Venere paleolitica
 F: Naturhistorisches Museum Wien: la Venere di Willendorf (Google Arts & Culture) | https://artsandculture.google.com/asset/venus-of-willendorf/EgHv9xkYFyYrIw
 F: Wikipedia (inglese): Venere di Hohle Fels | https://en.wikipedia.org/wiki/Venus_of_Hohle_Fels
@@ -97,7 +97,7 @@ In Europa, dai Pirenei alla Siberia, sono state trovate oltre un centinaio di st
 
 Molte hanno seni, ventre e fianchi molto accentuati e il volto appena accennato. Per lungo tempo sono state lette come dee della fertilità o della Grande Madre, ma è un'ipotesi: potevano essere amuleti, ritratti, oggetti legati alla gravidanza o all'iniziazione. Restano la prima immagine ricorrente del corpo umano, e del corpo femminile, nella storia.
 
-### 11
+### gobekli-tepe
 W: Göbekli Tepe
 F: UNESCO: Göbekli Tepe, patrimonio dell'umanità | https://whc.unesco.org/en/list/1572
 F: Istituto archeologico germanico (DAI): il progetto Göbekli Tepe | https://www.dainst.blog/the-tepe-telegrams/the-research-project/
@@ -106,7 +106,7 @@ Su una collina della Turchia sudorientale, intorno al 9600 a.C., gruppi di cacci
 
 La scoperta, avviata negli anni Novanta dall'archeologo Klaus Schmidt, ha rovesciato un'idea consolidata. Si pensava che prima venissero l'agricoltura e i villaggi, poi i templi. A Göbekli Tepe il monumento sembra precedere i campi: forse il bisogno di riunirsi, per riti o feste, ha spinto le persone a restare e poi a coltivare.
 
-### 12
+### nasce-l-agricoltura-nella-mezzaluna-fertile
 W: Rivoluzione neolitica
 F: Britannica: le origini dell'agricoltura | https://www.britannica.com/topic/agriculture/Early-development
 F: National Geographic: che cos'è la rivoluzione neolitica | https://www.nationalgeographic.com/culture/article/neolithic-agricultural-revolution
@@ -115,7 +115,7 @@ Intorno al 9500 a.C., nella Mezzaluna Fertile, l'arco di terre che va dalla Pale
 
 L'agricoltura nasce in modo indipendente anche in altre parti del mondo: in Cina (riso e miglio), in Nuova Guinea, in Africa, nelle Americhe (mais, fagioli, zucche). Le conseguenze sono enormi: villaggi stabili, più cibo e quindi più persone, ma anche lavoro più duro, nuove malattie trasmesse dagli animali, proprietà, disuguaglianze. È la base di tutto ciò che verrà dopo: città, scrittura, Stati.
 
-### 13
+### gobekli-tepe-pilastri-corpo-e-bestiario-scolpito
 W: Göbekli Tepe
 F: Istituto archeologico germanico (DAI): i pilastri a T di Göbekli Tepe | https://www.dainst.blog/the-tepe-telegrams/the-research-project/
 F: UNESCO: Göbekli Tepe, patrimonio dell'umanità | https://whc.unesco.org/en/list/1572
@@ -124,7 +124,7 @@ I pilastri di Göbekli Tepe non sono semplici sostegni. Alcuni hanno braccia e m
 
 È uno dei primi grandi programmi di immagini della storia. Non è una decorazione casuale: certi animali compaiono in certi recinti, e molti sono pericolosi o legati alla morte. Non conosciamo il significato preciso, ma il sito mostra che già prima della scrittura gli esseri umani usavano animali e forme per raccontare qualcosa di collettivo e di sacro.
 
-### 14
+### catalhoyuk-toro-corna-e-avvoltoi-nelle-case
 W: Çatalhöyük
 F: UNESCO: il sito neolitico di Çatalhöyük | https://whc.unesco.org/en/list/1405
 F: National Geographic: Çatalhöyük, i primi passi verso la città | https://www.nationalgeographic.com/history/magazine/2019/03-04/early-agricultural-settlement-catalhoyuk-turkey/
@@ -133,7 +133,7 @@ V: 2026-12-10
 
 Dentro le case ci sono pitture murali, rilievi e soprattutto corna di uro, il grande toro selvatico, incastonate nelle pareti e nelle panche. Alcune pitture mostrano avvoltoi accanto a corpi senza testa; i morti erano sepolti sotto i pavimenti. Il toro, forza selvaggia domata o venerata, diventerà uno degli animali simbolici più duraturi del Mediterraneo e del Vicino Oriente, da Creta all'Egitto.
 
-### 15
+### invenzione-della-ruota
 W: Ruota
 F: Scientific American: perché ci volle tanto per inventare la ruota | https://www.scientificamerican.com/article/why-it-took-so-long-to-inv/
 F: History of Information: la prima immagine di un carro a ruote (vaso di Bronocice) | https://historyofinformation.com/detail.php?id=3062
@@ -142,7 +142,7 @@ La ruota compare intorno al 3500 a.C. quasi contemporaneamente in Mesopotamia, n
 
 Sembra un'invenzione ovvia, ma non lo è: richiede un asse ben calibrato, legno lavorato con precisione, animali da tiro e strade percorribili. Infatti le civiltà americane, pur conoscendo la ruota nei giocattoli, non la usarono per i trasporti, perché non avevano grandi animali da traino. Più tardi arrivano le ruote a raggi, leggere e veloci, che rendono possibili i carri da guerra.
 
-### 16
+### otzi-nell-eta-del-rame
 W: Ötzi
 F: Museo archeologico dell'Alto Adige: la mummia | https://www.iceman.it/en/the-mummy/
 F: PBS Nova: chi era Ötzi | https://www.pbs.org/wgbh/nova/article/who-was-otzi-the-iceman/
@@ -151,7 +151,7 @@ Nel 1991 due escursionisti trovano sul ghiacciaio del Similaun, al confine tra I
 
 È un ritratto unico dell'età del rame. Ötzi aveva circa 45 anni, portava vestiti di pelle e un mantello d'erba, un'ascia con lama di rame, un arco non finito, frecce, un coltello di selce, un fungo forse usato come medicina, e aveva 61 tatuaggi, linee e croci in punti del corpo segnati dall'usura come articolazioni e schiena. Fu ucciso da una freccia che lo colpì alla spalla sinistra. Il suo DNA, il suo ultimo pasto e perfino il suo luogo d'origine sono stati ricostruiti dalla scienza.
 
-### 17
+### prime-tavolette-scritte-a-uruk
 W: Uruk
 F: Metropolitan Museum: le origini della scrittura | https://www.metmuseum.org/essays/the-origins-of-writing
 F: British Museum (Google Arts & Culture): la prima scrittura, razioni di birra | https://artsandculture.google.com/asset/the-first-writing-counting-beer-for-the-workers/fgF9ioy89DC2Uw
@@ -160,7 +160,7 @@ Intorno al 3200 a.C., a Uruk, nel sud della Mesopotamia, compaiono le prime tavo
 
 All'inizio i segni sono piccoli disegni; col tempo diventano tratti a forma di cuneo impressi con uno stilo di canna: la scrittura cuneiforme, usata per tremila anni da lingue diverse. Quasi contemporaneamente nasce la scrittura in Egitto, e più tardi, in modo indipendente, in Cina e in Mesoamerica. Con la scrittura comincia, per convenzione, la storia.
 
-### 18
+### newgrange-la-spirale-e-il-sole-del-solstizio
 W: Newgrange
 F: Britannica: Newgrange | https://www.britannica.com/topic/Newgrange
 F: Museo nazionale d'Irlanda: il solstizio d'inverno a Newgrange | https://museum.ie/en-IE/Collections-Research/Irish-Antiquities-Division-Collections/Irish-Antiquities-Articles/The-Winter-solstice-at-Newgrange
@@ -169,7 +169,7 @@ Newgrange, in Irlanda, è un grande tumulo costruito intorno al 3200 a.C., più 
 
 Sopra l'ingresso c'è una piccola apertura: all'alba del solstizio d'inverno, per circa 17 minuti, il sole vi entra e illumina il fondo della camera. La pietra davanti all'ingresso è scolpita con spirali, tra cui una famosa tripla spirale. Il monumento unisce la morte e il ritorno della luce nel giorno più buio dell'anno: la spirale diventerà uno dei segni più usati dell'arte celtica.
 
-### 19
+### la-stella-a-otto-punte-significa-dio-in-cuneiforme
 W: Dingir
 F: Wikipedia (inglese): Dingir | https://en.wikipedia.org/wiki/Dingir
 F: ORACC, Università della Pennsylvania: il dio An/Anu | https://oracc.museum.upenn.edu/amgg/listofdeities/an/
@@ -178,7 +178,7 @@ Tra i primi segni della scrittura sumerica c'è una stella a otto punte. Si legg
 
 È un caso esemplare di come un'immagine diventa un concetto. La stella è ciò che sta in alto, luminosa e irraggiungibile; da qui il passaggio a "divino". Nella stessa area la stella a otto punte sarà l'emblema di Inanna-Ishtar, la dea legata al pianeta Venere, e il motivo della stella come segno del sacro attraverserà molte culture fino ai nostri giorni.
 
-### 20
+### narmer-unifica-l-egitto
 W: Narmer
 F: Ministero egiziano del turismo e delle antichità: la Tavolozza di Narmer | https://egymonuments.gov.eg/collections/narmer-palette-1/
 F: National Geographic: chi fu il primo faraone | https://www.nationalgeographic.com/history/history-magazine/article/who-was-egypts-first-pharaoh
@@ -187,7 +187,7 @@ Intorno al 3100 a.C. l'Alto e il Basso Egitto, cioè la valle e il delta del Nil
 
 Il documento più famoso è la Tavolozza di Narmer, una lastra di pietra scolpita: su un lato il re porta la corona bianca dell'Alto Egitto e colpisce un nemico, sull'altro porta la corona rossa del Basso Egitto. Già qui ci sono le regole dell'arte egizia: il re più grande degli altri, le figure di profilo con il busto di fronte, la scena divisa in registri.
 
-### 21
+### stendardo-di-ur-e-tombe-reali-di-ur
 W: Stendardo di Ur
 F: British Museum: lo Stendardo di Ur | https://www.britishmuseum.org/collection/object/W_1928-1010-3
 F: National Geographic: le tombe reali di Ur | https://www.nationalgeographic.com/history/world-history-magazine/article/mesopotamia-ur-royal-tombs
@@ -196,7 +196,7 @@ Negli anni Venti l'archeologo Leonard Woolley scava a Ur, in Mesopotamia, le tom
 
 Tra gli oggetti c'è lo Stendardo di Ur, una cassetta decorata a mosaico, oggi al British Museum. Su un lato c'è la guerra, con carri che travolgono i nemici e prigionieri; sull'altro la pace, con un banchetto e animali portati in tributo. È uno dei primi esempi di arte che racconta il potere: la società è già divisa tra re, soldati, servitori e sconfitti.
 
-### 22
+### fase-matura-della-civilta-dell-indo
 W: Civiltà della valle dell'Indo
 F: World History Encyclopedia: la civiltà della valle dell'Indo | https://www.worldhistory.org/Indus_Valley_Civilization/
 F: EBSCO Research Starters: la civiltà della valle dell'Indo | https://www.ebsco.com/research-starters/history/indus-valley-civilization
@@ -205,7 +205,7 @@ Tra il 2600 e il 1900 a.C., lungo l'Indo, nell'attuale Pakistan e nel nord-ovest
 
 È la grande sconosciuta della storia antica: la sua scrittura, su migliaia di piccoli sigilli, non è ancora stata decifrata. Non ha lasciato palazzi sontuosi né tombe di re, e questo fa pensare a una società meno gerarchica di altre. Dopo il 1900 a.C. le città si spopolano, probabilmente per cambiamenti del clima e dei fiumi.
 
-### 23
+### grande-piramide-di-giza
 W: Piramide di Cheope
 F: Britannica: la Grande Piramide di Giza | https://britannica.com/place/Great-Pyramid-of-Giza
 F: History.com: quanto tempo servì per costruire la Grande Piramide | https://www.history.com/articles/how-long-did-it-take-to-build-the-great-pyramid
@@ -214,7 +214,7 @@ La Grande Piramide di Giza fu costruita per il faraone Cheope (Khufu) intorno al
 
 Non la costruirono schiavi, come si credeva, ma squadre di lavoratori organizzati, nutriti e alloggiati vicino al cantiere, per circa vent'anni. Servirono milioni di blocchi di pietra, rampe, slitte e una gestione impressionante del lavoro. La piramide era la tomba del re e una macchina per la sua vita eterna: la forma richiama i raggi del sole e il primo monticello di terra emerso dalle acque.
 
-### 24
+### sargon-di-akkad-primo-impero
 W: Sargon di Akkad
 F: Britannica: Sargon | https://www.britannica.com/biography/Sargon
 F: World History Encyclopedia: la leggenda di Sargon di Akkad | https://www.worldhistory.org/article/746/the-legend-of-sargon-of-akkad/
@@ -223,7 +223,7 @@ Intorno al 2300 a.C. Sargon, un uomo di origini oscure divenuto re della città 
 
 La leggenda racconta che da neonato fu messo in una cesta di giunchi e affidato al fiume, come più tardi Mosè. Sargon ha lasciato un modello: un esercito permanente, governatori fedeli al re, una lingua dell'amministrazione, l'accadico, che diventerà per secoli la lingua internazionale del Vicino Oriente.
 
-### 25
+### codice-di-hammurabi
 W: Codice di Hammurabi
 F: Museo del Louvre: il Codice di Hammurabi | https://www.louvre.fr/en/the-code-of-hammurabi
 F: CDLI, Università di Oxford: Codex Hammurapi | https://cdli.ox.ac.uk/wiki/codex_hammurapi
@@ -232,7 +232,7 @@ Hammurabi, re di Babilonia nel XVIII secolo a.C., fa incidere su una stele di ba
 
 Non è il primo codice della storia, ma il più completo dell'antichità che ci sia arrivato. Contiene il principio "occhio per occhio" e pene diverse a seconda che il colpevole o la vittima siano uomini liberi, dipendenti o schiavi. L'idea centrale è nuova e durerà: le regole sono scritte, pubbliche e valgono per tutti, anche se non nello stesso modo.
 
-### 26
+### l-epopea-di-gilgamesh
 W: Epopea di Gilgamesh
 F: Britannica: l'Epopea di Gilgamesh | https://www.britannica.com/topic/Epic-of-Gilgamesh
 F: British Museum: la Tavoletta del diluvio | https://www.britishmuseum.org/collection/object/W_K-3375
@@ -241,7 +241,7 @@ L'epopea di Gilgamesh è il più antico grande poema che conosciamo. Nasce da ra
 
 Gilgamesh è un re potente e arrogante che trova un amico, Enkidu, e con lui affronta mostri. Quando Enkidu muore, Gilgamesh parte alla ricerca dell'immortalità e scopre che non può ottenerla. Nel poema c'è anche il racconto di un diluvio universale molto simile a quello di Noè. È la prima grande storia sull'amicizia, sulla paura della morte e sul limite umano.
 
-### 27
+### civilta-micenea-in-grecia-i-palazzi-di-creta-cadono-verso-il-1450
 W: Civiltà micenea
 F: World History Encyclopedia: la civiltà micenea | https://www.worldhistory.org/Mycenaean_Civilization/
 F: Britannica: i testi in Lineare B | https://britannica.com/topic/Aegean-civilization/The-Linear-B-texts
@@ -250,7 +250,7 @@ Tra il 1600 e il 1200 a.C. in Grecia fioriscono regni guerrieri con centri forti
 
 Prima di loro, a Creta, la civiltà minoica aveva costruito palazzi come quello di Cnosso, pieni di affreschi colorati, legati al mito del Minotauro. Verso il 1450 a.C. i palazzi cretesi vengono distrutti o occupati, probabilmente proprio dai Micenei. Due secoli dopo crolla anche il mondo miceneo, insieme a molte altre civiltà del Mediterraneo.
 
-### 28
+### in-sardegna-si-costruiscono-migliaia-di-nuraghi
 W: Nuraghe
 F: UNESCO: Su Nuraxi di Barumini | https://whc.unesco.org/en/list/833/
 F: Ministero della Cultura: area archeologica Su Nuraxi | https://cultura.gov.it/luogo/area-archeologica-su-nuraxi
@@ -259,7 +259,7 @@ Tra il 1600 e il 1100 a.C. circa, in Sardegna, si costruiscono migliaia di nurag
 
 Non sappiamo con certezza a cosa servissero: residenze di capi, fortezze, luoghi di controllo del territorio, probabilmente più cose insieme. La civiltà nuragica ha lasciato anche i bronzetti, piccole statue di guerrieri e offerenti, e i Giganti di Mont'e Prama. È una delle culture più originali dell'Europa dell'età del bronzo.
 
-### 29
+### dinastia-shang
 W: Dinastia Shang
 F: Metropolitan Museum: Shang e Zhou, l'età del bronzo in Cina | https://www.metmuseum.org/en/essays/shang-and-zhou-dynasties-the-bronze-age-of-china
 F: Britannica: i bronzi della dinastia Shang | https://www.britannica.com/art/Chinese-bronzes/The-Shang-dynasty-c-1600-1046-bce
@@ -268,7 +268,7 @@ La dinastia Shang governa la valle del Fiume Giallo, in Cina, dal 1600 circa al 
 
 Quei caratteri sono gli antenati diretti della scrittura cinese di oggi: per questo la Cina è la civiltà con la tradizione scritta più continua del mondo. Gli Shang erano anche maestri del bronzo: grandi vasi rituali decorati con il motivo del taotie, una maschera animale. La loro ultima capitale, dal 1250 a.C. circa, era vicino all'odierna Anyang.
 
-### 30
+### il-libro-dei-morti-e-il-giudizio-dell-anima
 W: Libro dei morti
 F: British Museum: il Libro dei Morti di Nestanebetisheru, la pesatura del cuore | https://www.britishmuseum.org/collection/object/Y_EA10554-80
 F: Fitzwilliam Museum, Cambridge: il Libro dei Morti | https://fitzmuseum.cam.ac.uk/explore-our-collection/highlights/E921904
@@ -277,7 +277,7 @@ Dal XVI secolo a.C. gli Egizi mettono nelle tombe rotoli di papiro con formule e
 
 La scena più famosa è la pesatura del cuore. Nella sala del giudizio il cuore del morto viene messo su una bilancia, sull'altro piatto c'è la piuma di Maat, dea della verità e dell'ordine. Se il cuore è in equilibrio con la piuma, il defunto entra nel regno di Osiride; se è appesantito dalle colpe, lo divora Ammit, un mostro metà coccodrillo, metà leone e metà ippopotamo. È una delle prime immagini di un giudizio morale dopo la morte.
 
-### 31
+### si-diffonde-la-lavorazione-del-ferro
 W: Età del ferro
 F: Erb-Satullo, Journal of Archaeological Research 2019: la diffusione del ferro nel Vicino Oriente | https://link.springer.com/article/10.1007/s10814-019-09129-6
 F: Wikipedia (inglese): metallurgia del ferro | https://en.wikipedia.org/wiki/Ferrous_metallurgy
@@ -286,7 +286,7 @@ Il ferro si lavora già nel II millennio a.C., soprattutto in Anatolia, dove gli
 
 Dopo il 1200 a.C., con il crollo delle grandi reti di scambio che portavano rame e stagno, il ferro si diffonde in tutto il Mediterraneo e il Vicino Oriente. Ha un grande vantaggio: il minerale si trova quasi ovunque. Armi e attrezzi di ferro diventano più comuni ed economici, e cambiano sia l'agricoltura sia la guerra. Comincia l'età del ferro.
 
-### 32
+### il-primo-uroboro-nella-tomba-di-tutankhamon
 W: Uroboro
 F: Wikipedia (inglese): Uroboro | https://en.wikipedia.org/wiki/Ouroboros
 F: Wikipedia (inglese): il Libro enigmatico dell'oltretomba | https://en.wikipedia.org/wiki/Enigmatic_Book_of_the_Netherworld
@@ -295,7 +295,7 @@ Su uno dei sacrari dorati che avvolgevano il sarcofago di Tutankhamon, morto int
 
 Nel contesto egizio il serpente che si chiude in cerchio è legato al dio del sole e al suo viaggio notturno nell'oltretomba: il tempo che finisce e ricomincia. Nei secoli il simbolo passa ai Greci, agli gnostici e agli alchimisti, che lo usano per dire "uno è il tutto", fino agli usi moderni come segno dell'eterno ritorno e dei cicli della natura.
 
-### 33
+### la-porta-dei-leoni-di-micene
 W: Porta dei Leoni
 F: Wikipedia (inglese): la Porta dei Leoni | https://en.wikipedia.org/wiki/Lion_Gate
 F: Smarthistory: la Porta dei Leoni di Micene | https://smarthistory.org/?p=4927
@@ -304,7 +304,7 @@ Intorno al 1250 a.C. la cittadella di Micene riceve un nuovo ingresso monumental
 
 È l'unica scultura monumentale micenea giunta fino a noi, la più grande dell'Egeo nell'età del bronzo, ed è rimasta sempre al suo posto. I due animali fanno da guardiani: chi entra passa sotto la protezione del re e degli dèi. Lo schema dei due animali affrontati ai lati di un albero o di una colonna viene dal Vicino Oriente e avrà una lunghissima fortuna, fino agli stemmi araldici del Medioevo.
 
-### 34
+### crollo-dell-eta-del-bronzo-olmechi-in-messico
 W: Collasso dell'età del bronzo
 F: World History Encyclopedia: il collasso dell'età del bronzo | https://www.worldhistory.org/Bronze_Age_Collapse/
 F: Kaniewski et al., PLOS One 2013: le radici ambientali della crisi | https://pmc.ncbi.nlm.nih.gov/articles/PMC3743901
@@ -313,7 +313,7 @@ Intorno al 1200 a.C. il mondo del Mediterraneo orientale crolla in pochi decenni
 
 Ne nasce un'età più povera ma nuova, con il ferro, l'alfabeto fenicio, i piccoli regni di Israele e dei Filistei. Nello stesso periodo, dall'altra parte del mondo, sulla costa del Golfo del Messico, fioriscono gli Olmechi, prima grande civiltà della Mesoamerica, famosi per le loro gigantesche teste di pietra.
 
-### 35
+### primi-giochi-olimpici
 W: Giochi olimpici antichi
 F: Britannica: i Giochi olimpici antichi | https://www.britannica.com/sports/ancient-Olympic-Games
 F: Metropolitan Museum: i Giochi olimpici nell'antica Grecia | https://metmuseum.org/perspectives/articles/2021/7/ancient-greek-olympic-games
@@ -322,7 +322,7 @@ Secondo la tradizione, nel 776 a.C. si tengono a Olimpia, nel santuario di Zeus,
 
 I giochi si ripetevano ogni quattro anni e durante il loro svolgimento valeva una tregua sacra che permetteva agli atleti di viaggiare. Partecipavano solo uomini liberi di lingua greca, e il premio era una corona d'ulivo. Il calcolo del tempo per olimpiadi diventò uno dei modi in cui i Greci datavano gli eventi. I giochi furono aboliti alla fine del IV secolo d.C. e ripresi nel 1896.
 
-### 36
+### fondazione-di-roma-leggenda
 W: Fondazione di Roma
 F: Britannica: il mito della fondazione di Roma | https://www.britannica.com/place/ancient-Rome/Romes-foundation-myth
 F: History Today: la fondazione di Roma | https://www.historytoday.com/archive/months-past/foundation-rome
@@ -331,7 +331,7 @@ Secondo la leggenda, il 21 aprile del 753 a.C. Romolo traccia con l'aratro il so
 
 La data fu calcolata a posteriori da eruditi romani. L'archeologia mostra che sui colli lungo il Tevere esistevano villaggi già da secoli, e che tra VIII e VII secolo a.C. si unirono gradualmente in una città. La leggenda resta importante perché è il modo in cui i Romani si raccontavano: un popolo di origine divina e guerriera, destinato a governare.
 
-### 37
+### iliade-e-odissea
 W: Omero
 F: Britannica: Omero | https://www.britannica.com/biography/Homer-Greek-poet
 F: Wikipedia (inglese): la questione omerica | https://en.wikipedia.org/wiki/Homeric_Question
@@ -340,7 +340,7 @@ L'Iliade e l'Odissea sono i due poemi più antichi della letteratura greca. Furo
 
 L'Iliade racconta pochi giorni della guerra di Troia, l'ira di Achille e la morte di Ettore. L'Odissea racconta il lungo ritorno di Ulisse a Itaca, tra mostri, maghe e naufragi. Per i Greci furono una specie di enciclopedia e di Bibbia: si imparava a leggere su Omero. Ancora oggi sono un modello di come si racconta una storia.
 
-### 38
+### prime-monete-coniate-nel-regno-di-lidia
 W: Monetazione
 F: World History Encyclopedia: lo statere lidio, la prima moneta | https://www.worldhistory.org/article/797
 F: LBMA: lo statere di Creso, la prima moneta d'oro | https://www.lbma.org.uk/wonders-of-gold/items/croesus-stater
@@ -349,7 +349,7 @@ Nel VII secolo a.C., in Lidia, regno dell'attuale Turchia occidentale, vengono c
 
 La moneta è un'invenzione decisiva. Prima si pagava con metallo pesato, grano o bestiame; ora c'è un oggetto standard, facile da contare e da trasportare. In pochi decenni le monete si diffondono nelle città greche e diventano anche un mezzo di propaganda, con i simboli della città. Indipendentemente, la Cina sviluppa monete a forma di attrezzi.
 
-### 39
+### ciro-il-grande-fonda-l-impero-persiano
 W: Ciro il Grande
 F: British Museum: il Cilindro di Ciro | https://www.britishmuseum.org/explore/highlights/articles/c/cyrus_cylinder_-_translation.aspx
 F: Getty Museum: il Cilindro di Ciro e l'antica Persia | https://getty.edu/art/exhibitions/cyrus_cylinder
@@ -358,7 +358,7 @@ Nel VI secolo a.C. Ciro, re dei Persiani, conquista la Media, la Lidia di Creso 
 
 Ciro è ricordato per la sua politica verso i popoli vinti: rispettava i loro dèi e le loro usanze e permise agli Ebrei esiliati di tornare a Gerusalemme, tanto che la Bibbia lo chiama "unto del Signore". L'impero era diviso in province, le satrapie, collegate da strade con stazioni di posta: un modello di amministrazione che ispirerà Alessandro e i Romani.
 
-### 40
+### buddha-confucio-i-primi-filosofi-greci
 W: Età assiale
 F: Britannica: l'età assiale in cinque punti | https://www.britannica.com/list/the-axial-age-5-fast-facts
 F: Karl Jaspers, Origine e senso della storia, cap. 1 (Columbia University) | https://www.columbia.edu/itc/religion/f2001/docs/axial_age.html

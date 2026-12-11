@@ -1,5 +1,7 @@
 # Genera una pagina per ogni data della linea del tempo: ../sito/voce/<slug>.html
-# Testi in voci/*.txt (blocchi "### n", riga "W: titolo Wikipedia", poi paragrafi).
+# Testi in voci/*.txt (blocchi "### chiave", riga "W: titolo Wikipedia", poi paragrafi).
+# La chiave è il nono elemento di ogni data in data.js / extra.json: non cambia mai,
+# ed è anche l'indirizzo della pagina (sito/voce/<chiave>.html).
 import json, re, os, glob, html, math, unicodedata, urllib.parse
 
 H = html.escape
@@ -29,12 +31,12 @@ FONTI = {}
 MESI = ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre']
 def datait(d):
     y, m, g = d.split('-'); return '%d %s %s' % (int(g), MESI[int(m) - 1], y)
-# vecchi indirizzi di voci rinominate: vecchio slug -> titolo attuale
-ALIAS = {'l-uomo-leone-prima-figura-immaginaria': "L'uomo-leone, la più antica scultura di un essere immaginario"}
+# vecchi indirizzi di pagine spostate: vecchio indirizzo -> chiave attuale
+ALIAS = {'l-uomo-leone-prima-figura-immaginaria': 'l-uomo-leone-la-piu-antica-scultura-di-un-essere-immaginario'}
 for p in sorted(glob.glob('voci/*.txt')):
     for blk in re.split(r'^### ', open(p).read(), flags=re.M)[1:]:
         lines = blk.strip().split('\n')
-        n = int(lines[0]); w = ''
+        n = lines[0].strip(); w = ''
         rest = lines[1:]
         if rest and rest[0].startswith('W: '):
             w = rest[0][3:].strip(); rest = rest[1:]
@@ -42,10 +44,9 @@ for p in sorted(glob.glob('voci/*.txt')):
         ver = ([r[3:].strip() for r in rest if r.startswith('V: ')] or [''])[0]
         rest = [r for r in rest if not r.startswith(('F: ', 'V: '))]
         paras = [x.strip() for x in '\n'.join(rest).split('\n\n') if x.strip()]
+        assert n not in TX, 'voce doppia: %s' % n
         TX[n] = (w, paras)
         FONTI[n] = (fonti, ver)
-missing = [i for i in range(len(EV)) if i not in TX]
-assert not missing, 'mancano testi: %s' % missing
 
 N, K = 2026, 150
 f = lambda y: -math.log(N + K - y)
@@ -53,15 +54,14 @@ def capof(m):
     for i, c in enumerate(CAP):
         if m < c[1] or i == 8:
             return i
-SL = []
-seen = {}
-for e in EV:
-    s = slug(e[3]) or 'voce'
-    if s in seen:
-        seen[s] += 1; s = '%s-%d' % (s, seen[s])
-    else:
-        seen[s] = 1
-    SL.append(s)
+SL = [e[8] for e in EV]
+assert all(SL) and len(set(SL)) == len(SL), 'chiavi mancanti o doppie in data.js / extra.json'
+assert all(re.fullmatch(r'[a-z0-9-]+', k) for k in SL), 'chiave non valida'
+missing = [k for k in SL if k not in TX]
+assert not missing, 'mancano testi: %s' % missing
+extra_tx = [k for k in TX if k not in SL]
+assert not extra_tx, 'testi senza data: %s' % extra_tx
+TX = [TX[k] for k in SL]; FONTI = [FONTI[k] for k in SL]
 
 def links(d):
     out = []
@@ -124,7 +124,7 @@ def head(title, desc, url):
 
 os.makedirs('../sito/voce', exist_ok=True)
 def fonti_html(i):
-    fonti, ver = FONTI.get(i, ([], ''))
+    fonti, ver = FONTI[i]
     if not fonti and not ver:
         return ''
     out = '<section class="fonti"><h2>Fonti</h2>'
@@ -138,7 +138,7 @@ for old in glob.glob('../sito/voce/*.html'):
     os.remove(old)
 idx = []
 for i, e in enumerate(EV):
-    s, en, q, t, l, ar, al, d = e
+    s, en, q, t, l, ar, al, d, _k = e
     w, paras = TX[i]
     m = (s + en) / 2; fu = f(m); ci = capof(m)
     near = sorted([(abs(f((o[0] + o[1]) / 2) - fu), j) for j, o in enumerate(EV) if j != i and o[4] != l])
@@ -169,8 +169,8 @@ for ci, c in enumerate(CAP):
     pg += f'<section><h2>{ci+1}. {H(c[2])}</h2><ul class="ln same">' + ''.join(f'<li><a href="{SL[i]}.html" style="--x:var(--{EV[i][4]})"><span class="dot"></span><span class="d">{H(EV[i][2])}</span><b>{H(EV[i][3])}</b></a></li>' for i in items) + '</ul></section>'
 pg += '</main></body></html>'
 open('../sito/voce/index.html', 'w').write(pg)
-for old, tit in ALIAS.items():
-    new = SL[[e[3] for e in EV].index(tit)]
+for old, new in ALIAS.items():
+    assert new in SL, new
     open('../sito/voce/%s.html' % old, 'w').write('<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=%s.html"><link rel="canonical" href="%s.html"><title>Atlante del tempo</title></head><body><a href="%s.html">Questa voce si è spostata: vai alla nuova pagina</a></body></html>' % (new, new, new))
 json.dump(SL, open('slugs.json', 'w'))
 print('Voci generate:', len(EV))
