@@ -109,6 +109,7 @@ ul.same .dot{width:8px;height:8px;border-radius:50%;background:var(--x);flex:non
 .pn a{padding:14px 16px;border:1px solid var(--rule);border-radius:12px;text-decoration:none;background:var(--band)}.pn a:hover{border-color:var(--dawn)}
 .pn small{display:block;color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.08em}.pn .r{text-align:right;grid-column:2}
 .foot{margin-top:40px;display:flex;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--mute)}
+.vf{margin:0 0 30px}.vf img{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain;background:#05081a;border-radius:6px}.vf figcaption{margin-top:9px;font-size:13px;line-height:1.5;color:var(--mute)}.vf figcaption a{color:inherit}
 .lic{margin-top:22px;font-size:13px;color:var(--mute)}.lic a{color:inherit}
 .btn{display:inline-block;padding:10px 16px;border-radius:999px;border:1px solid var(--rule);text-decoration:none;color:var(--ink);background:var(--band)}
 .btn.main{background:var(--dawn);color:#1b1408;border-color:var(--dawn);font-weight:600}
@@ -137,6 +138,28 @@ def fonti_html(i):
 
 for old in glob.glob('../sito/voce/*.html'):
     os.remove(old)
+# immagini del compendio associate alle voci (immagini.json: chiave -> img/NNN.webp)
+FIG = {}
+for _src in ('read.json', 'summa.json'):
+    for _v in json.load(open(_src)).values():
+        _h = _v['html'] if isinstance(_v, dict) else str(_v)
+        for _m in re.finditer(r'<figure class="ph">(.*?)</figure>', _h, re.S):
+            _f = _m.group(1)
+            _img = re.search(r'src="(img/\d+\.webp)"', _f).group(1)
+            _alt = re.search(r'alt="([^"]*)"', _f).group(1)
+            _wh = re.search(r'width="(\d+)" height="(\d+)"', _f)
+            _cap = re.search(r'<figcaption>((?:<i>.*?</i>)+)', _f, re.S).group(1)
+            FIG[_img] = (_alt, _wh.groups() if _wh else ('', ''), _cap)
+IMGS = json.load(open('immagini.json'))
+for _k, _v in IMGS.items():
+    assert _v in FIG, (_k, _v)
+    assert _k in SL, ('immagine per una voce che non esiste', _k)
+
+def fig_html(key):
+    if key not in IMGS: return ''
+    alt, (w, h), cap = FIG[IMGS[key]]
+    return f'<figure class="vf"><img src="../{IMGS[key]}" alt="{alt}" width="{w}" height="{h}" loading="lazy" decoding="async"><figcaption>{cap}</figcaption></figure>'
+
 idx = []
 for i, e in enumerate(EV):
     s, en, q, t, l, ar, al, d, _k = e
@@ -151,7 +174,7 @@ for i, e in enumerate(EV):
     pg = head(f'{t} ({q}) · Atlante del tempo', desc, SL[i])
     pg += f'''<main style="--c:var(--{l})"><div class="kick"><span class="lab">{H(LANE[l])}</span><span>{H(al)}</span><span>Capitolo {ci+1}: {H(CAP[ci][2])}</span></div>
 <p class="when">{H(q)}</p><h1>{H(t)}</h1><div class="bar"></div>
-<div class="txt">{''.join('<p>%s</p>' % H(p) for p in paras)}</div>{fonti_html(i)}
+{fig_html(SL[i])}<div class="txt">{''.join('<p>%s</p>' % H(p) for p in paras)}</div>{fonti_html(i)}
 <section><h2>Per saperne di più</h2><ul class="ln">{''.join(f'<li><a href="{H(x[2])}"><b>{H(x[0])}</b><small>{H(x[1])}</small></a></li>' for x in lk)}
 <li><a href="{H(wk)}" target="_blank" rel="noopener"><b>Wikipedia ↗</b><small>{H(w or t)}</small></a></li></ul></section>
 <section><h2>Nello stesso tempo</h2>{'<ul class="ln same">' + ''.join(f'<li><a href="{SL[j]}.html" style="--x:var(--{EV[j][4]})"><span class="dot"></span><span class="d">{H(EV[j][2])}</span><b>{H(EV[j][3])}</b></a></li>' for j in near) + '</ul>' if near else '<p style="color:var(--mute)">Nella cronologia non ci sono altre date vicine.</p>'}</section>
