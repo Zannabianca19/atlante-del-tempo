@@ -25,6 +25,8 @@ sito/voce/*.html      una pagina per ogni data (generate)
 sito/img/             118 immagini del compendio (webp)
 sorgenti/             tutto ciò che genera il sito
 ROADMAP.md            lavori fatti, in corso, da fare
+LICENSE               licenza MIT del codice
+LICENZA-TESTI.md      licenza CC BY-SA 4.0 dei testi (le immagini hanno la loro)
 ```
 
 In `sorgenti/`:

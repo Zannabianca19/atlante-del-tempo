@@ -109,6 +109,7 @@ ul.same .dot{width:8px;height:8px;border-radius:50%;background:var(--x);flex:non
 .pn a{padding:14px 16px;border:1px solid var(--rule);border-radius:12px;text-decoration:none;background:var(--band)}.pn a:hover{border-color:var(--dawn)}
 .pn small{display:block;color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.08em}.pn .r{text-align:right;grid-column:2}
 .foot{margin-top:40px;display:flex;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--mute)}
+.lic{margin-top:22px;font-size:13px;color:var(--mute)}.lic a{color:inherit}
 .btn{display:inline-block;padding:10px 16px;border-radius:999px;border:1px solid var(--rule);text-decoration:none;color:var(--ink);background:var(--band)}
 .btn.main{background:var(--dawn);color:#1b1408;border-color:var(--dawn);font-weight:600}
 @media(max-width:560px){.top{gap:10px}.top .brand{white-space:nowrap;font-size:19px}.top nav{gap:12px;flex-wrap:nowrap;font-size:13px}.top nav a.hm{display:none}ul.same .d{min-width:86px;font-size:15px}ul.ln a{flex-wrap:wrap}ul.ln small{margin-left:0;text-align:left;width:100%}.pn{grid-template-columns:1fr}.pn .r{grid-column:1}}
@@ -156,6 +157,7 @@ for i, e in enumerate(EV):
 <section><h2>Nello stesso tempo</h2>{'<ul class="ln same">' + ''.join(f'<li><a href="{SL[j]}.html" style="--x:var(--{EV[j][4]})"><span class="dot"></span><span class="d">{H(EV[j][2])}</span><b>{H(EV[j][3])}</b></a></li>' for j in near) + '</ul>' if near else '<p style="color:var(--mute)">Nella cronologia non ci sono altre date vicine.</p>'}</section>
 <nav class="pn">{f'<a href="{SL[i-1]}.html"><small>← Prima</small>{H(EV[i-1][3])}</a>' if i else ''}{f'<a class="r" href="{SL[i+1]}.html"><small>Dopo →</small>{H(EV[i+1][3])}</a>' if i + 1 < len(EV) else ''}</nav>
 <div class="foot"><a class="btn main" href="../index.html#voce-{SL[i]}">Vedi sulla linea del tempo</a><a class="btn" href="../index.html#segnala-{SL[i]}">Segnala un errore o una correzione</a></div>
+<p class="lic">Testo con licenza <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" target="_blank" rel="license noopener">CC BY-SA 4.0</a>: puoi riusarlo citando l'Atlante del tempo e condividendolo con la stessa licenza.</p>
 </main></body></html>'''
     open('../sito/voce/%s.html' % SL[i], 'w').write(pg)
     idx.append((i, SL[i]))

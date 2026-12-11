@@ -4,7 +4,7 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 
 ## In corso
 
-- [ ] **Rilettura e fonti delle voci**, un capitolo alla volta (9 blocchi). Per ogni voce: verificare date e fatti su fonti affidabili, correggere, aggiungere 2 fonti e il segno "verificata".
+- [x] **Rilettura e fonti delle voci**, un capitolo alla volta (9 blocchi). Per ogni voce: verificare date e fatti su fonti affidabili, correggere, aggiungere 2 fonti e il segno "verificata".
   - [x] Cap. 1 Le origini · [x] 2 · [x] 3 · [x] 4 · [x] 5 · [x] 6 · [x] 7 (tutti 10 dic 2026) · [x] 8 · [x] 9 Ciò che siamo oggi
 
 - [x] **Rilettura dei testi lunghi del racconto** (capitoli del compendio, poi percorsi e Summa): verificare i fatti, correggere qui (`read.json`, con `racconto.py`) e nel compendio su Claude Docs, aggiungere le fonti.
@@ -20,12 +20,13 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 
 ## Decisioni da prendere (Stefano)
 
-- **Licenza dei testi**: consigliata CC BY-SA 4.0 (come Wikipedia: chiunque può riusarli citando la fonte e con la stessa licenza). Per il codice: MIT.
 - **Dominio proprio** (per esempio atlantedeltempo.it, circa 10 € l'anno), da collegare a GitHub Pages.
 - **Come accettare contributi esterni**: solo segnalazioni oppure anche proposte di testo.
 
 ## Fatto
 
+- 2026-12-11 · Licenza: testi CC BY-SA 4.0 (`LICENZA-TESTI.md`), codice MIT (`LICENSE`); nota nel piè di pagina del sito e in ogni pagina delle voci. Le immagini mantengono la loro licenza
+- 2026-12-11 · Riletti e verificati prologo, epilogo, 21 percorsi e i 9 volumi della Summa (una correzione: Newgrange e Stonehenge)
 - 2026-12-11 · Dieci nuove date fuori dall'Europa, con voce, fonti e verifica: Caral, terrecotte di Nok, Zhang Qian, Teotihuacan, Brahmagupta e lo zero, Grande Zimbabwe, Sundiata e il Mali, Cahokia, Zheng He, Timbuctù
 - 2026-12-11 · Controllato il refuso «1347-135 2» nella Cronologia del compendio: nel documento la data si legge già «1347-1352»
 - 2026-12-11 · Ricerca globale: pulsante «Cerca» (o tasto /) che cerca tra le 278 voci, i capitoli, i percorsi e la Summa, senza badare agli accenti; i risultati portano alla voce o alla sezione giusta del testo

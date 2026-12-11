@@ -61,3 +61,7 @@ Nel sito c'è il pulsante **Segnala o correggi**. Le segnalazioni arrivano al cu
 - Pubblicazione su GitHub Pages
 - Versione inglese, *Atlas of Time*
 - Nuovi approfondimenti: preistoria, Africa, Americhe prima del 1500
+
+## Licenza
+
+I testi sono distribuiti con licenza [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it) (vedi `LICENZA-TESTI.md`); il codice con licenza MIT (vedi `LICENSE`). Le immagini hanno ciascuna la propria licenza, indicata nella didascalia.
