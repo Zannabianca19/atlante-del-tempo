@@ -22,6 +22,7 @@ Progetto di Stefano Zanini. Un sito di riferimento sulla storia dell'umanità: s
 index.html            rimando a sito/
 sito/index.html       pagina principale (generata, non modificare a mano)
 sito/voce/*.html      una pagina per ogni data (generate)
+sito/en/voce/*.html   le voci tradotte in inglese (generate)
 sito/img/             118 immagini del compendio (webp)
 sorgenti/             tutto ciò che genera il sito
 ROADMAP.md            lavori fatti, in corso, da fare
@@ -40,6 +41,7 @@ In `sorgenti/`:
 - `app.js` (linea del tempo), `vtime.js` (Ripercorri gli anni), `site.js` (capitoli, percorsi, vite, fili), `reader.js` (pagine di lettura `#leggi-...`), `fb.js` (modulo Segnala o correggi), `cerca.html` + `cerca.js` (ricerca globale: voci da `sito/voce/cerca.json`, generato da `voci.py`; racconto, percorsi e Summa dai testi già nella pagina).
 - `read.json` e `summa.json`: i testi del compendio e della Summa, convertiti da Claude Docs con `conv.py` e `conv_summa.py`. Per correggerli: `racconto.py spec.json` (`{"cap-1": [[vecchio_html, nuovo_html], ...]}`), poi la stessa correzione nel documento su Claude Docs.
 - `tappe.js`: i 21 periodi di "Ripercorri gli anni".
+- `voci_en/*.txt`: le traduzioni inglesi delle voci. Blocchi `### chiave`, poi `T: titolo`, `D: data leggibile` (obbligatori), `W: titolo Wikipedia inglese`, poi i paragrafi. Le fonti sono quelle della voce italiana. `voci.py` genera `sito/en/voce/<chiave>.html` e l'indice inglese, e mette nella pagina italiana il link "English". Una voce non tradotta semplicemente non ha la pagina inglese. Se si corregge un fatto in una voce italiana, si corregge anche la traduzione.
 - `immagini.json`: chiave della voce → immagine del compendio (`img/NNN.webp`). `voci.py` la mette in cima alla pagina della voce, con alt e didascalia (autore, licenza, link a Commons) presi dalla figura in `read.json`/`summa.json`. Non usare foto di persone reali.
 
 Collegamenti interni utili: `index.html#leggi-cap-N` (anche `#leggi-cap-N/sK` per andare alla sezione K), `#cerca` (apre la ricerca; anche il tasto /), `#leggi-perc-N`, `#leggi-summa-N`, `#voce-<slug>` (seleziona la data sulla linea), `#segnala-<slug>` (apre il modulo per quella voce).

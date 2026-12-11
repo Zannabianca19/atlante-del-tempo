@@ -110,6 +110,7 @@ ul.same .dot{width:8px;height:8px;border-radius:50%;background:var(--x);flex:non
 .pn small{display:block;color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.08em}.pn .r{text-align:right;grid-column:2}
 .foot{margin-top:40px;display:flex;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--mute)}
 .vf{margin:0 0 30px}.vf img{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain;background:#05081a;border-radius:6px}.vf figcaption{margin-top:9px;font-size:13px;line-height:1.5;color:var(--mute)}.vf figcaption a{color:inherit}
+.lang{margin-left:auto;padding:2px 10px;border:1px solid var(--rule);border-radius:999px;text-decoration:none;font-size:12.5px}.lang:hover{border-color:var(--dawn)}.note{color:var(--mute);font-size:14.5px}
 .lic{margin-top:22px;font-size:13px;color:var(--mute)}.lic a{color:inherit}
 .btn{display:inline-block;padding:10px 16px;border-radius:999px;border:1px solid var(--rule);text-decoration:none;color:var(--ink);background:var(--band)}
 .btn.main{background:var(--dawn);color:#1b1408;border-color:var(--dawn);font-weight:600}
@@ -160,6 +161,20 @@ def fig_html(key):
     alt, (w, h), cap = FIG[IMGS[key]]
     return f'<figure class="vf"><img src="../{IMGS[key]}" alt="{alt}" width="{w}" height="{h}" loading="lazy" decoding="async"><figcaption>{cap}</figcaption></figure>'
 
+# versione inglese (voci_en/*.txt: "### chiave", "T: titolo", "D: data", "W: titolo Wikipedia inglese", poi paragrafi)
+EN = {}
+for p in sorted(glob.glob('voci_en/*.txt')):
+    for blk in re.split(r'^### ', open(p).read(), flags=re.M)[1:]:
+        lines = blk.strip().split('\n')
+        k = lines[0].strip(); meta = {}
+        rest = lines[1:]
+        while rest and re.match(r'^[TDW]: ', rest[0]):
+            meta[rest[0][0]] = rest[0][3:].strip(); rest = rest[1:]
+        assert k in SL, 'voce inglese senza data: %s' % k
+        assert k not in EN, 'voce inglese doppia: %s' % k
+        assert 'T' in meta and 'D' in meta, 'voce inglese senza T o D: %s' % k
+        EN[k] = (meta['T'], meta['D'], meta.get('W', meta['T']), [x.strip() for x in '\n'.join(rest).split('\n\n') if x.strip()])
+
 idx = []
 for i, e in enumerate(EV):
     s, en, q, t, l, ar, al, d, _k = e
@@ -172,7 +187,9 @@ for i, e in enumerate(EV):
     wk = 'https://it.wikipedia.org/w/index.php?search=' + urllib.parse.quote(w or t)
     desc = re.sub(r'\s+', ' ', paras[0])[:155].rsplit(' ', 1)[0] + '…'
     pg = head(f'{t} ({q}) · Atlante del tempo', desc, SL[i])
-    pg += f'''<main style="--c:var(--{l})"><div class="kick"><span class="lab">{H(LANE[l])}</span><span>{H(al)}</span><span>Capitolo {ci+1}: {H(CAP[ci][2])}</span></div>
+    if SL[i] in EN:
+        pg = pg.replace('</title>', '</title><link rel="alternate" hreflang="en" href="../en/voce/%s.html">' % SL[i], 1)
+    pg += f'''<main style="--c:var(--{l})"><div class="kick"><span class="lab">{H(LANE[l])}</span><span>{H(al)}</span><span>Capitolo {ci+1}: {H(CAP[ci][2])}</span>{f'<a class="lang" href="../en/voce/{SL[i]}.html" hreflang="en" lang="en">English</a>' if SL[i] in EN else ''}</div>
 <p class="when">{H(q)}</p><h1>{H(t)}</h1><div class="bar"></div>
 {fig_html(SL[i])}<div class="txt">{''.join('<p>%s</p>' % H(p) for p in paras)}</div>{fonti_html(i)}
 <section><h2>Per saperne di più</h2><ul class="ln">{''.join(f'<li><a href="{H(x[2])}"><b>{H(x[0])}</b><small>{H(x[1])}</small></a></li>' for x in lk)}
@@ -188,6 +205,7 @@ for i, e in enumerate(EV):
 # indice di tutte le voci
 pg = head('Tutte le voci · Atlante del tempo', 'Tutte le date della linea del tempo, ognuna con la sua spiegazione.', 'index')
 pg += '<main style="max-width:900px"><p class="when">%d voci</p><h1>Tutte le voci</h1><div class="bar" style="--c:var(--dawn)"></div>' % len(EV)
+pg += '<p class="note">Le voci tradotte sono anche <a href="../en/voce/index.html" hreflang="en">in inglese</a> (%d su %d).</p>' % (len(EN), len(EV))
 for ci, c in enumerate(CAP):
     items = [i for i in range(len(EV)) if capof((EV[i][0] + EV[i][1]) / 2) == ci]
     if not items: continue
@@ -201,3 +219,70 @@ json.dump(SL, open('slugs.json', 'w'))
 # indice per la ricerca globale (letto da cerca.js alla prima apertura)
 json.dump([[SL[i], e[3], e[2], e[4], ' '.join(TX[i][1])] for i, e in enumerate(EV)], open('../sito/voce/cerca.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 print('Voci generate:', len(EV))
+
+# ---------- pagine in inglese: ../sito/en/voce/<chiave>.html ----------
+LANE_EN = {'S': 'History and power', 'A': 'Art and architecture', 'P': 'Ideas, faiths and words', 'T': 'Science and discovery', 'Y': 'Symbols'}
+CAP_EN = ['Origins', 'The first civilisations', 'The Axial Age and the classical world', 'The millennium of faiths', 'The world grows wider', 'Reason and revolutions', 'The century of machines and nations', 'The short century', 'What we are today']
+MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December']
+def dateen(d):
+    y, m, g = d.split('-'); return '%d %s %s' % (int(g), MONTHS[int(m) - 1], y)
+os.makedirs('../sito/en/voce', exist_ok=True)
+for old in glob.glob('../sito/en/voce/*.html'):
+    os.remove(old)
+def head_en(title, desc, it_href):
+    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{H(title)}</title><meta name="description" content="{H(desc)}">{f'<link rel="alternate" hreflang="it" href="{it_href}">' if it_href else ''}
+<meta property="og:title" content="{H(title)}"><meta property="og:description" content="{H(desc)}"><meta property="og:type" content="article">
+{FONTS}<style>{CSS}</style></head><body>
+<header class="top"><a class="brand" href="../../index.html">Atlante del tempo</a><nav><a href="../../index.html#linea">Timeline <small>(IT)</small></a><a href="index.html">All entries</a>{f'<a href="{it_href}" hreflang="it" lang="it">Italiano</a>' if it_href else ''}</nav></header>'''
+LIC_EN = {'pubblico dominio': 'public domain'}
+def fig_en(key):
+    if key not in IMGS: return ''
+    alt, (w, h), cap = FIG[IMGS[key]]
+    href = re.search(r'href="(https://commons\.wikimedia\.org/[^"]+)"', cap)
+    lic = re.search(r'(CC[ -]BY(?:-SA)?(?: \d+(?:\.\d+)?)?|CC0|pubblico dominio)', cap)
+    who = re.search(r'Foto di ([^(<]+?)\s*(?:\(|,|<|$)', cap)
+    parts = []
+    if who: parts.append('Photo: ' + H(who.group(1).strip().rstrip(',')))
+    if href: parts.append(f'<a href="{href.group(1)}" target="_blank" rel="noopener">Wikimedia Commons</a>')
+    if lic: parts.append(LIC_EN.get(lic.group(1), lic.group(1)))
+    return f'<figure class="vf"><img src="../../{IMGS[key]}" alt="" width="{w}" height="{h}" loading="lazy" decoding="async"><figcaption>{" · ".join(parts)}</figcaption></figure>'
+def fonti_en(i):
+    fonti, ver = FONTI[i]
+    if not fonti and not ver: return ''
+    out = '<section class="fonti"><h2>Sources</h2>'
+    if ver: out += '<p class="ver">✓ Entry checked on %s</p>' % H(dateen(ver))
+    if fonti:
+        out += '<ul>' + ''.join('<li><a href="%s" target="_blank" rel="noopener">%s ↗</a> <small class="note">%s</small></li>' % (H(u), H(t.split(':')[0]), H(urllib.parse.urlparse(u).netloc.replace('www.', ''))) for t, u in fonti) + '</ul>'
+    return out + '</section>'
+ENI = [i for i in range(len(EV)) if SL[i] in EN]
+for n, i in enumerate(ENI):
+    e = EV[i]; k = SL[i]; s0, en_, q, t, l = e[:5]
+    T, D, W, paras = EN[k]
+    m = (s0 + en_) / 2; fu = f(m); ci = capof(m)
+    near = sorted([(abs(f((EV[j][0] + EV[j][1]) / 2) - fu), j) for j in ENI if j != i and EV[j][4] != l])
+    near = sorted([j for dd, j in near if dd < 0.09][:7], key=lambda j: EV[j][0])
+    desc = re.sub(r'\s+', ' ', paras[0])[:155].rsplit(' ', 1)[0] + '…'
+    pg = head_en(f'{T} ({D}) · Atlante del tempo', desc, f'../../voce/{k}.html')
+    wk = 'https://en.wikipedia.org/w/index.php?search=' + urllib.parse.quote(W)
+    prv = ENI[n - 1] if n else None; nxt = ENI[n + 1] if n + 1 < len(ENI) else None
+    pg += f'''<main style="--c:var(--{l})"><div class="kick"><span class="lab">{H(LANE_EN[l])}</span><span>Chapter {ci+1}: {H(CAP_EN[ci])}</span><a class="lang" href="../../voce/{k}.html" hreflang="it" lang="it">Italiano</a></div>
+<p class="when">{H(D)}</p><h1>{H(T)}</h1><div class="bar"></div>
+{fig_en(k)}<div class="txt">{''.join('<p>%s</p>' % H(p) for p in paras)}</div>{fonti_en(i)}
+<section><h2>Learn more</h2><ul class="ln"><li><a href="{H(wk)}" target="_blank" rel="noopener"><b>Wikipedia ↗</b><small>{H(W)}</small></a></li>
+<li><a href="../../index.html#leggi-cap-{ci+1}" lang="it"><b>Chapter {ci+1} of the story</b><small>in Italian</small></a></li></ul></section>
+<section><h2>At the same time</h2>{'<ul class="ln same">' + ''.join(f'<li><a href="{SL[j]}.html" style="--x:var(--{EV[j][4]})"><span class="dot"></span><span class="d">{H(EN[SL[j]][1])}</span><b>{H(EN[SL[j]][0])}</b></a></li>' for j in near) + '</ul>' if near else '<p class="note">No other translated entries are close in time yet.</p>'}</section>
+<nav class="pn">{f'<a href="{SL[prv]}.html"><small>← Earlier</small>{H(EN[SL[prv]][0])}</a>' if prv is not None else ''}{f'<a class="r" href="{SL[nxt]}.html"><small>Later →</small>{H(EN[SL[nxt]][0])}</a>' if nxt is not None else ''}</nav>
+<div class="foot"><a class="btn main" href="../../index.html#voce-{k}">See it on the timeline <small>(IT)</small></a><a class="btn" href="../../index.html#segnala-{k}">Report an error</a></div>
+<p class="lic">Text licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="license noopener">CC BY-SA 4.0</a>: you may reuse it if you credit Atlante del tempo and share it under the same licence. Translated from the Italian original.</p>
+</main></body></html>'''
+    open('../sito/en/voce/%s.html' % k, 'w').write(pg)
+pg = head_en('All entries in English · Atlante del tempo', 'Atlante del tempo in English: a timeline of human history, from the origins to today.', '../../voce/index.html')
+pg += '<main style="max-width:900px"><p class="when">%d of %d entries</p><h1>Atlante del tempo in English</h1><div class="bar" style="--c:var(--dawn)"></div><p class="note">A timeline of human history, from the first stone tools to today: power, art, ideas, science and symbols. The English translation is in progress; the rest of the site, including the interactive timeline, is in Italian for now.</p>' % (len(ENI), len(EV))
+for ci, c in enumerate(CAP_EN):
+    items = [i for i in ENI if capof((EV[i][0] + EV[i][1]) / 2) == ci]
+    if not items: continue
+    pg += f'<section><h2>{ci+1}. {H(c)}</h2><ul class="ln same">' + ''.join(f'<li><a href="{SL[i]}.html" style="--x:var(--{EV[i][4]})"><span class="dot"></span><span class="d">{H(EN[SL[i]][1])}</span><b>{H(EN[SL[i]][0])}</b></a></li>' for i in items) + '</ul></section>'
+pg += '</main></body></html>'
+open('../sito/en/voce/index.html', 'w').write(pg)
+print('Voci in inglese:', len(ENI))
