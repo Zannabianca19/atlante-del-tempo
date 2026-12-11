@@ -493,3 +493,48 @@ V: 2026-12-10
 Nel 1206 Temujin, unificate le tribù mongole, prende il nome di Gengis Khan. Lui e i suoi successori costruiscono in pochi decenni il più grande impero continuo della storia, dalla Corea all'Ungheria, con conquiste spesso brutalissime. Nel 1279 suo nipote Kublai Khan completa la conquista della Cina.
 
 Unificando l'Asia, i Mongoli rendono sicure le vie della seta: merci, idee e persone viaggiano come mai prima. Il veneziano Marco Polo arriva alla corte di Kublai e vi resta circa diciassette anni; il libro dei suoi viaggi, Il Milione, dettato in prigione a Genova nel 1298, fa conoscere all'Europa un Oriente ricchissimo.
+
+### teotihuacan-la-citta-degli-dei
+W: Teotihuacan
+F: UNESCO: Pre-Hispanic City of Teotihuacan | https://whc.unesco.org/en/list/414/
+F: Britannica: Teotihuacán | https://www.britannica.com/place/Teotihuacan
+V: 2026-12-11
+A una cinquantina di chilometri dall'attuale Città del Messico sorge, nei primi secoli dopo Cristo, una metropoli pianificata con cura. Un grande viale, oggi detto «Viale dei morti», attraversa la città ed è fiancheggiato dalle piramidi del Sole e della Luna e dal tempio del Serpente piumato. Al suo apice, verso il 500 d.C., Britannica stima tra 125.000 e 200.000 abitanti.
+
+Era una delle città più grandi del mondo di allora, e la sua influenza arrivava in tutta l'America centrale. Verso il 550 i grandi edifici vennero bruciati e la città decadde. Secoli dopo gli Aztechi ne trovarono le rovine e la chiamarono Teotihuacan, «il luogo dove sono nati gli dei»: il suo nome originale, e la lingua dei suoi abitanti, restano sconosciuti.
+
+### brahmagupta-scrive-le-regole-dello-zero
+W: Brahmagupta
+F: MacTutor (Università di St Andrews): Brahmagupta | https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/
+F: Britannica: Brahmagupta | https://www.britannica.com/biography/Brahmagupta
+V: 2026-12-11
+Nel 628, in India, l'astronomo e matematico Brahmagupta scrive un trattato in versi sanscriti, il Brahmasphutasiddhanta. Dentro c'è qualcosa di nuovo: lo zero trattato come un numero vero, con le sue regole. Lo zero è ciò che resta quando si sottrae un numero da se stesso; un numero più zero resta uguale; un numero per zero dà zero.
+
+Brahmagupta dà anche le regole dei numeri negativi, che chiama «debiti», contrapposti alle «fortune», i positivi: un debito tolto da zero diventa una fortuna. Il sistema indiano di numerazione, con lo zero e le cifre che cambiano valore secondo la posizione, passerà ai matematici del mondo islamico e da lì in Europa. Le cifre che usiamo ogni giorno vengono da qui.
+
+### grande-zimbabwe-la-citta-di-pietra
+W: Grande Zimbabwe
+F: UNESCO: Great Zimbabwe National Monument | https://whc.unesco.org/en/list/364/
+F: The Met: Great Zimbabwe (11th-15th Century) | https://www.metmuseum.org/en/essays/great-zimbabwe-11th-15th-century
+V: 2026-12-11
+Sull'altopiano dell'Africa australe gli antenati del popolo shona costruiscono, tra l'XI e il XV secolo, una capitale di pietra. Le mura, alte fino a 11 metri, sono fatte di blocchi di granito sovrapposti senza malta. Il Grande Recinto, con la sua torre conica, è la più grande costruzione antica dell'Africa a sud del Sahara. Nel Trecento la città contava, secondo il Metropolitan Museum, più di 10.000 abitanti.
+
+La ricchezza veniva dai commerci con la costa dell'oceano Indiano, e probabilmente dall'oro dell'altopiano. In epoca coloniale si negò a lungo che l'avessero costruita gli africani, e una vecchia leggenda la diceva capitale della regina di Saba. Oggi è il simbolo di un intero paese: lo Zimbabwe ha preso il suo nome, e gli uccelli di pietra trovati qui sono sulla sua bandiera.
+
+### sundiata-fonda-l-impero-del-mali
+W: Sundiata Keita
+F: Britannica: Sundiata Keita | https://www.britannica.com/biography/Sundiata-Keita
+F: World History Encyclopedia: Sundiata Keita | https://www.worldhistory.org/Sundiata_Keita/
+V: 2026-12-11
+Verso il 1235, a Kirina, nell'attuale Mali, il principe mandinka Sundiata Keita sconfigge Sumanguru, re di Sosso, che dominava la regione dopo il crollo dell'antico regno del Ghana. Sundiata unisce attorno a sé molti popoli e fonda un impero che controllerà gran parte dell'Africa occidentale per circa due secoli.
+
+L'impero del Mali si arricchisce con l'oro e con le carovane che attraversano il Sahara: un suo successore, Mansa Musa, diventerà famoso in tutto il mondo islamico. La storia di Sundiata è arrivata fino a noi soprattutto grazie ai griot, i cantastorie che la tramandano a voce da generazioni: un'epopea nazionale, come l'Iliade per i Greci.
+
+### cahokia-la-citta-dei-tumuli-sul-mississippi
+W: Cahokia
+F: UNESCO: Cahokia Mounds State Historic Site | https://whc.unesco.org/en/list/198/
+F: Britannica: Cahokia Mounds | https://www.britannica.com/place/Cahokia-Mounds
+V: 2026-12-11
+Sulle rive del Mississippi, di fronte all'attuale St. Louis, i popoli nativi costruiscono una città di tumuli di terra. Al suo apice, tra il 1050 e il 1150 circa, poteva contare secondo l'UNESCO tra 10.000 e 20.000 abitanti. Il tumulo più grande, oggi chiamato Monks Mound, è alto 30 metri e copre più di cinque ettari: fu costruito in quattordici fasi.
+
+Cahokia è il più grande insediamento precolombiano a nord del Messico, centro della cosiddetta cultura del Mississippi. Dopo il 1350 la città declina fino a svuotarsi, per ragioni ancora discusse. Solo alla fine dell'Ottocento si accettò davvero che quei tumuli fossero opera dei nativi americani: oggi Cahokia è patrimonio dell'umanità.

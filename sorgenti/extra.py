@@ -108,5 +108,15 @@ for r in [
 (1961,1961,"1961","Il panda diventa l'emblema del WWF","Y","mn","Mondo","summa VII","il-panda-diventa-l-emblema-del-wwf"),
 (-500,500,"circa 500 a.C. - 500 d.C.","Le linee di Nazca nel deserto","Y","am","Perù","summa IX","le-linee-di-nazca-nel-deserto"),
 (1976,1976,"1976","Il viaggio della canoa Hōkūleʻa riaccende la navigazione polinesiana","Y","mn","Oceania","summa IX","il-viaggio-della-canoa-hokulea-riaccende-la-navigazione-polinesiana"),
+(-3000,-1800,"circa 3000-1800 a.C.","Caral, la prima città delle Americhe","S","am","Perù","cap. 2","caral-la-prima-citta-delle-americhe"),
+(-500,200,"circa 500 a.C. - 200 d.C.","Le terrecotte di Nok in Nigeria","A","af","Nigeria","cap. 3","le-terrecotte-di-nok-in-nigeria"),
+(-138,-138,"138 a.C.","Zhang Qian e l'apertura della Via della seta","S","as","Cina","cap. 3","zhang-qian-e-l-apertura-della-via-della-seta"),
+(-100,550,"circa 100 a.C. - 550 d.C.","Teotihuacan, la città degli dei","A","am","Messico","cap. 4","teotihuacan-la-citta-degli-dei"),
+(628,628,"628","Brahmagupta scrive le regole dello zero","T","as","India","cap. 4","brahmagupta-scrive-le-regole-dello-zero"),
+(1100,1450,"XI-XV secolo","Grande Zimbabwe, la città di pietra","A","af","Zimbabwe","cap. 4","grande-zimbabwe-la-citta-di-pietra"),
+(1235,1235,"circa 1235","Sundiata fonda l'impero del Mali","S","af","Africa occidentale","cap. 4","sundiata-fonda-l-impero-del-mali"),
+(1050,1350,"circa 1050-1350","Cahokia, la città dei tumuli sul Mississippi","S","am","Nord America","cap. 4","cahokia-la-citta-dei-tumuli-sul-mississippi"),
+(1405,1433,"1405-1433","Le sette spedizioni dell'ammiraglio Zheng He","S","as","Cina","cap. 4","le-sette-spedizioni-dell-ammiraglio-zheng-he"),
+(1450,1600,"XV-XVI secolo","Timbuctù, capitale del sapere nel Sahel","P","af","Mali","cap. 5","timbuctu-capitale-del-sapere-nel-sahel"),
 ]: a(*r)
 json.dump(X,open('extra.json','w'),ensure_ascii=False);print(len(X))
