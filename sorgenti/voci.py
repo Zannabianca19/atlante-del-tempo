@@ -258,10 +258,7 @@ def fonti_en(i):
         out += '<ul>' + ''.join('<li><a href="%s" target="_blank" rel="noopener">%s ↗</a> <small class="note">%s</small></li>' % (H(u), H(t.split(':')[0]), H(urllib.parse.urlparse(u).netloc.replace('www.', ''))) for t, u in fonti) + '</ul>'
     return out + '</section>'
 ENI = [i for i in range(len(EV)) if SL[i] in EN]
-try:
-    READ_EN = json.load(open('en/read.json'))
-except Exception:
-    READ_EN = {}
+READ_EN = {os.path.basename(p)[:-5] for p in glob.glob('en/pagine/*.html')}
 for n, i in enumerate(ENI):
     e = EV[i]; k = SL[i]; s0, en_, q, t, l = e[:5]
     T, D, W, paras = EN[k]

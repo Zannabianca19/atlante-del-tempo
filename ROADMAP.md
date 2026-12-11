@@ -14,7 +14,7 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 
 2. ~~**Fonti nelle pagine delle voci**~~: fatto (righe `F:` e `V:` nei file delle voci). Resta da aggiungerle via via, capitolo per capitolo.
 3. **Modulo segnalazioni sul sito pubblico**: account Formspree (o simile) di Stefano, invio all'email senza mostrarla, protezione anti-spam.
-4. **Versione inglese, "Atlas of Time"**: in corso. Fatto: le 328 voci e la pagina principale inglese `sito/en/index.html` (interfaccia, linea del tempo, viaggio negli anni, sintesi di capitoli e percorsi, venti vite, cinque fili, ricerca). Da fare: i testi completi dei capitoli e dei percorsi (in `sorgenti/en/read.json`; quelli mancanti si vedono in italiano con un avviso), poi la Summa.
+4. **Versione inglese, "Atlas of Time"**: in corso. Fatto: le 328 voci e la pagina principale inglese `sito/en/index.html` (interfaccia, linea del tempo, viaggio negli anni, sintesi di capitoli e percorsi, venti vite, cinque fili, ricerca). Da fare: i testi completi dei capitoli e dei percorsi (in `sorgenti/en/pagine/`; quelli mancanti si vedono in italiano con un avviso), poi la Summa.
 5. **Nuovi approfondimenti**: preistoria, Africa, Americhe prima del 1500, Asia orientale, Oceania. Più date fuori dall'Europa (11 dicembre: 50 date nuove in cinque blocchi; l'Europa occidentale ha ancora circa 170 date su 328).
 6. **Immagini nelle voci**: 60 voci hanno l'immagine del compendio. Per le altre lo script `strumenti/commons.py` (fuori dal repository) cerca l'immagine principale su it.wikipedia con autore e licenza; l'11 dicembre Wikimedia rispondeva "troppe richieste" e non è stato possibile usarlo. Solo licenze libere, niente foto di persone reali.
 

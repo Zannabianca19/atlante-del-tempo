@@ -248,10 +248,15 @@ ROM = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX']
 NOTE = '<div style="border-left:3px solid var(--dawn);padding:8px 14px;background:rgba(255,199,122,.08);font-family:Inter,sans-serif;font-size:15px">This page has not been translated into English yet. Below is the Italian original.</div>'
 
 def read(rdj, site):
-    try:
-        tr = json.load(open('en/read.json'))
-    except FileNotFoundError:
-        tr = {}
+    # pagine tradotte: en/pagine/<chiave>.html, prima riga <!-- t: titolo | lab: etichetta -->
+    tr = {}
+    for p in glob.glob('en/pagine/*.html'):
+        k = p.split('/')[-1][:-5]; src = open(p).read()
+        m = re.match(r'<!-- t: (.*?) \| lab: (.*?) -->\n', src); assert m, 'manca la riga del titolo in ' + p
+        html = src[m.end():].strip()
+        toc = [[i, re.sub('<[^>]+>', '', h)] for i, h in re.findall(r'<h3 id="([^"]+)">(.*?)</h3>', html)]
+        assert [t[0] for t in toc] == [t[0] for t in rdj[k]['toc']], 'sezioni diverse dall\'originale in ' + p
+        tr[k] = {'t': m.group(1), 'lab': m.group(2), 'html': html, 'toc': toc}
     out = {}
     for k, d in rdj.items():
         d = dict(d)
