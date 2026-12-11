@@ -15,7 +15,7 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 2. ~~**Fonti nelle pagine delle voci**~~: fatto (righe `F:` e `V:` nei file delle voci). Resta da aggiungerle via via, capitolo per capitolo.
 3. **Modulo segnalazioni sul sito pubblico**: account Formspree (o simile) di Stefano, invio all'email senza mostrarla, protezione anti-spam.
 4. **Versione inglese, "Atlas of Time"**: prima l'interfaccia, il viaggio negli anni, le date e le voci; poi i capitoli uno alla volta.
-5. **Nuovi approfondimenti**: preistoria, Africa, Americhe prima del 1500, Asia orientale, Oceania. Più date fuori dall'Europa (11 dicembre: 40 date nuove in quattro blocchi; l'Europa ha ancora circa 170 date su 318).
+5. **Nuovi approfondimenti**: preistoria, Africa, Americhe prima del 1500, Asia orientale, Oceania. Più date fuori dall'Europa (11 dicembre: 50 date nuove in cinque blocchi; l'Europa occidentale ha ancora circa 170 date su 328).
 6. **Immagini nelle voci**: solo immagini libere (Wikimedia Commons, pubblico dominio), con autore e licenza.
 
 ## Decisioni da prendere (Stefano)
@@ -25,6 +25,7 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 
 ## Fatto
 
+- 2026-12-11 · Dieci date su Russia, Medio Oriente moderno e Americhe, con voce, fonti e verifica: battesimo della Rus', San Pietroburgo, fine della servitù della gleba, primo petrolio del Medio Oriente, rivoluzione messicana, nascita dell'ONU, nascita di Israele e guerra del 1948, diritti civili negli USA, Gagarin, rivoluzione iraniana
 - 2026-12-11 · Altre dieci date fuori dall'Europa, con voce, fonti e verifica: Tamerlano e Samarcanda, sultanato di Malacca, tratta atlantica, Akbar, prima flotta in Australia, abolizione della schiavitù in Brasile, Adua, marcia del sale, crisi di Suez, guerra del Vietnam
 - 2026-12-11 · Dieci date su Cina e Giappone, con voce, fonti e verifica: ceramica Jōmon, esami imperiali, Gran Canale, Grande Buddha di Nara, prima banconota di Stato, primo shogun, Città proibita, La grande onda di Hokusai, rivolta dei Taiping, fine dell'impero cinese
 - 2026-12-11 · Altre dieci date fuori dall'Europa, con voce, fonti e verifica: navigatori Lapita, Maya dell'età classica, Nalanda, al-Khwarizmi e l'algebra, chiese di Lalibela, Jikji, Pachacútec e l'impero inca, Taj Mahal, indipendenze dell'America latina, fine dell'apartheid

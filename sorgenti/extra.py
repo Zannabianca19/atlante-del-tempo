@@ -148,5 +148,15 @@ for r in [
 (1930,1930,"1930","Gandhi e la marcia del sale","S","as","India","cap. 8","gandhi-e-la-marcia-del-sale"),
 (1956,1957,"1956","La crisi di Suez","S","mo","Egitto","cap. 9","la-crisi-di-suez"),
 (1955,1975,"1955-1975","La guerra del Vietnam","S","as","Vietnam","cap. 9","la-guerra-del-vietnam"),
+(988,988,"988","Il battesimo della Rus' di Kiev","P","eu","Ucraina e Russia","cap. 4","il-battesimo-della-rus-di-kiev"),
+(1703,1712,"1703","Pietro il Grande fonda San Pietroburgo","S","eu","Russia","cap. 6","pietro-il-grande-fonda-san-pietroburgo"),
+(1861,1861,"1861","La Russia abolisce la servitù della gleba","S","eu","Russia","cap. 7","la-russia-abolisce-la-servitu-della-gleba"),
+(1908,1908,"1908","Il primo petrolio del Medio Oriente","T","mo","Iran","cap. 8","il-primo-petrolio-del-medio-oriente"),
+(1910,1920,"1910-1920","La rivoluzione messicana","S","am","Messico","cap. 8","la-rivoluzione-messicana"),
+(1945,1945,"1945","Nasce l'Organizzazione delle Nazioni Unite","S","mn","Mondo","cap. 8","nasce-l-organizzazione-delle-nazioni-unite"),
+(1948,1949,"1948","Nasce lo Stato di Israele e scoppia la prima guerra arabo-israeliana","S","mo","Israele e Palestina","cap. 9","nasce-lo-stato-di-israele-e-scoppia-la-prima-guerra-arabo-israeliana"),
+(1955,1965,"1955-1965","Il movimento per i diritti civili negli Stati Uniti","S","am","Stati Uniti","cap. 9","il-movimento-per-i-diritti-civili-negli-stati-uniti"),
+(1961,1961,"1961","Gagarin, il primo uomo nello spazio","T","eu","Unione Sovietica","cap. 9","gagarin-il-primo-uomo-nello-spazio"),
+(1979,1979,"1979","La rivoluzione iraniana","S","mo","Iran","cap. 9","la-rivoluzione-iraniana"),
 ]: a(*r)
 json.dump(X,open('extra.json','w'),ensure_ascii=False);print(len(X))
