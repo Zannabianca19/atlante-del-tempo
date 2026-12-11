@@ -138,5 +138,15 @@ for r in [
 (1831,1831,"circa 1831","Hokusai stampa La grande onda","A","as","Giappone","cap. 7","hokusai-stampa-la-grande-onda"),
 (1850,1864,"1850-1864","La rivolta dei Taiping","S","as","Cina","cap. 7","la-rivolta-dei-taiping"),
 (1911,1912,"1911-1912","Cade l'ultimo imperatore: nasce la Repubblica di Cina","S","as","Cina","cap. 7","cade-l-ultimo-imperatore-nasce-la-repubblica-di-cina"),
+(1370,1405,"1370-1405","Tamerlano fa di Samarcanda la capitale di un impero","S","as","Asia centrale","cap. 4","tamerlano-fa-di-samarcanda-la-capitale-di-un-impero"),
+(1400,1511,"circa 1400-1511","Il sultanato di Malacca, crocevia dei mari d'Asia","S","as","Sud-est asiatico","cap. 4","il-sultanato-di-malacca-crocevia-dei-mari-d-asia"),
+(1526,1866,"1526-1866","La tratta atlantica degli schiavi","S","af","Africa e Americhe","cap. 6","la-tratta-atlantica-degli-schiavi"),
+(1556,1605,"1556-1605","Akbar, l'imperatore che fece dialogare le religioni","P","as","India","cap. 5","akbar-l-imperatore-che-fece-dialogare-le-religioni"),
+(1788,1788,"1788","La prima flotta britannica arriva in Australia","S","mn","Australia","cap. 6","la-prima-flotta-britannica-arriva-in-australia"),
+(1888,1888,"1888","Il Brasile abolisce la schiavitù","S","am","Brasile","cap. 7","il-brasile-abolisce-la-schiavitu"),
+(1896,1896,"1896","La battaglia di Adua","S","af","Etiopia","cap. 7","la-battaglia-di-adua"),
+(1930,1930,"1930","Gandhi e la marcia del sale","S","as","India","cap. 8","gandhi-e-la-marcia-del-sale"),
+(1956,1957,"1956","La crisi di Suez","S","mo","Egitto","cap. 9","la-crisi-di-suez"),
+(1955,1975,"1955-1975","La guerra del Vietnam","S","as","Vietnam","cap. 9","la-guerra-del-vietnam"),
 ]: a(*r)
 json.dump(X,open('extra.json','w'),ensure_ascii=False);print(len(X))
