@@ -18,6 +18,8 @@ try:
         SUMMA[i + 1] = s.get('summa-%d' % (i + 1), {}).get('t', '')
 except Exception:
     pass
+# le pagine inglesi stanno solo sul sito pubblico (l'artifact su Claude ha un limite di 512 file)
+ENURL = 'https://zannabianca19.github.io/atlante-del-tempo/sito/en/voce/'
 COMP = 'https://claude.ai/artifact/JDcLJRC67oojRRnjmNW1Tu'
 
 def slug(t):
@@ -188,8 +190,8 @@ for i, e in enumerate(EV):
     desc = re.sub(r'\s+', ' ', paras[0])[:155].rsplit(' ', 1)[0] + '…'
     pg = head(f'{t} ({q}) · Atlante del tempo', desc, SL[i])
     if SL[i] in EN:
-        pg = pg.replace('</title>', '</title><link rel="alternate" hreflang="en" href="../en/voce/%s.html">' % SL[i], 1)
-    pg += f'''<main style="--c:var(--{l})"><div class="kick"><span class="lab">{H(LANE[l])}</span><span>{H(al)}</span><span>Capitolo {ci+1}: {H(CAP[ci][2])}</span>{f'<a class="lang" href="../en/voce/{SL[i]}.html" hreflang="en" lang="en">English</a>' if SL[i] in EN else ''}</div>
+        pg = pg.replace('</title>', '</title><link rel="alternate" hreflang="en" href="%s%s.html">' % (ENURL, SL[i]), 1)
+    pg += f'''<main style="--c:var(--{l})"><div class="kick"><span class="lab">{H(LANE[l])}</span><span>{H(al)}</span><span>Capitolo {ci+1}: {H(CAP[ci][2])}</span>{f'<a class="lang" href="{ENURL}{SL[i]}.html" hreflang="en" lang="en">English</a>' if SL[i] in EN else ''}</div>
 <p class="when">{H(q)}</p><h1>{H(t)}</h1><div class="bar"></div>
 {fig_html(SL[i])}<div class="txt">{''.join('<p>%s</p>' % H(p) for p in paras)}</div>{fonti_html(i)}
 <section><h2>Per saperne di più</h2><ul class="ln">{''.join(f'<li><a href="{H(x[2])}"><b>{H(x[0])}</b><small>{H(x[1])}</small></a></li>' for x in lk)}
@@ -205,7 +207,7 @@ for i, e in enumerate(EV):
 # indice di tutte le voci
 pg = head('Tutte le voci · Atlante del tempo', 'Tutte le date della linea del tempo, ognuna con la sua spiegazione.', 'index')
 pg += '<main style="max-width:900px"><p class="when">%d voci</p><h1>Tutte le voci</h1><div class="bar" style="--c:var(--dawn)"></div>' % len(EV)
-pg += '<p class="note">Le voci tradotte sono anche <a href="../en/voce/index.html" hreflang="en">in inglese</a> (%d su %d).</p>' % (len(EN), len(EV))
+pg += '<p class="note">Le voci tradotte sono anche <a href="'+ENURL+'index.html" hreflang="en">in inglese</a> (%d su %d).</p>' % (len(EN), len(EV))
 for ci, c in enumerate(CAP):
     items = [i for i in range(len(EV)) if capof((EV[i][0] + EV[i][1]) / 2) == ci]
     if not items: continue
