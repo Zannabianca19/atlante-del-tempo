@@ -20,6 +20,8 @@ except Exception:
     pass
 # le pagine inglesi stanno solo sul sito pubblico (l'artifact su Claude ha un limite di 512 file)
 ENURL = 'https://zannabianca19.github.io/atlante-del-tempo/sito/en/voce/'
+# le immagini di Commons stanno solo sul sito pubblico (la copia su Claude ha un limite di file): indirizzo assoluto
+IMGURL = 'https://zannabianca19.github.io/atlante-del-tempo/sito/'
 COMP = 'https://claude.ai/artifact/JDcLJRC67oojRRnjmNW1Tu'
 
 def slug(t):
@@ -158,7 +160,26 @@ for _k, _v in IMGS.items():
     assert _v in FIG, (_k, _v)
     assert _k in SL, ('immagine per una voce che non esiste', _k)
 
+# immagini prese da Wikimedia Commons (immagini_commons.json: chiave -> img, w, h, alt, artist, license, licenseurl, page),
+# scelte a mano tra quelle scaricate dalla procedura .github/workflows/immagini.yml
+IMGC = json.load(open('immagini_commons.json')) if os.path.exists('immagini_commons.json') else {}
+for _k, _v in IMGC.items():
+    assert _k in SL, ('immagine per una voce che non esiste', _k)
+    assert _k not in IMGS, ('voce con due immagini', _k)
+    assert os.path.exists('../sito/' + _v['img']), ('immagine mancante', _v['img'])
+def fig_commons(key, en=False, up='../'):
+    c = IMGC[key]
+    lic = H(c['license'] if en or c['license'] != 'Public domain' else 'Pubblico dominio')
+    if c.get('licenseurl'): lic = f'<a href="{H(c["licenseurl"])}" target="_blank" rel="noopener">{lic}</a>'
+    parts = []
+    if c.get('artist'): parts.append(('Author: ' if en else 'Autore: ') + H(c['artist']))
+    parts.append(lic)
+    parts.append(f'<a href="{H(c["page"])}" target="_blank" rel="noopener">Wikimedia Commons</a>')
+    alt = '' if en else H(c.get('alt', ''))
+    return f'<figure class="vf"><img src="{IMGURL}{c["img"]}" alt="{alt}" width="{c["w"]}" height="{c["h"]}" loading="lazy" decoding="async" onerror="this.parentNode.remove()"><figcaption>{" · ".join(parts)}</figcaption></figure>'
+
 def fig_html(key):
+    if key in IMGC: return fig_commons(key)
     if key not in IMGS: return ''
     alt, (w, h), cap = FIG[IMGS[key]]
     return f'<figure class="vf"><img src="../{IMGS[key]}" alt="{alt}" width="{w}" height="{h}" loading="lazy" decoding="async"><figcaption>{cap}</figcaption></figure>'
@@ -239,6 +260,7 @@ def head_en(title, desc, it_href):
 <header class="top"><a class="brand" href="../index.html">Atlante del tempo</a><nav><a href="../index.html#linea">Timeline</a><a href="index.html">All entries</a>{f'<a href="{it_href}" hreflang="it" lang="it">Italiano</a>' if it_href else ''}</nav></header>'''
 LIC_EN = {'pubblico dominio': 'public domain'}
 def fig_en(key):
+    if key in IMGC: return fig_commons(key, en=True, up='../../')
     if key not in IMGS: return ''
     alt, (w, h), cap = FIG[IMGS[key]]
     href = re.search(r'href="(https://commons\.wikimedia\.org/[^"]+)"', cap)
