@@ -14,7 +14,7 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 
 2. ~~**Fonti nelle pagine delle voci**~~: fatto (righe `F:` e `V:` nei file delle voci). Resta da aggiungerle via via, capitolo per capitolo.
 3. **Modulo segnalazioni sul sito pubblico**: account Formspree (o simile) di Stefano, invio all'email senza mostrarla, protezione anti-spam.
-4. **Versione inglese, "Atlas of Time"**: in corso. Fatto: le 328 voci e la pagina principale inglese `sito/en/index.html` (interfaccia, linea del tempo, viaggio negli anni, sintesi di capitoli e percorsi, venti vite, cinque fili, ricerca). Da fare: i testi completi dei capitoli e dei percorsi (in `sorgenti/en/pagine/`; quelli mancanti si vedono in italiano con un avviso), poi la Summa.
+4. **Versione inglese, "Atlas of Time"**: fatta. Tradotti in inglese le 328 voci, la pagina principale (`sito/en/index.html`), il racconto completo dal Prologo all'Epilogo, i 21 percorsi e i 9 volumi della Summa (testi in `sorgenti/en/pagine/`). Le correzioni future a una voce o a un testo italiano vanno riportate anche nella traduzione.
 5. **Nuovi approfondimenti**: preistoria, Africa, Americhe prima del 1500, Asia orientale, Oceania. Più date fuori dall'Europa (11 dicembre: 50 date nuove in cinque blocchi; l'Europa occidentale ha ancora circa 170 date su 328).
 6. **Immagini nelle voci**: 60 voci hanno l'immagine del compendio. Per le altre lo script `strumenti/commons.py` (fuori dal repository) cerca l'immagine principale su it.wikipedia con autore e licenza; l'11 dicembre Wikimedia rispondeva "troppe richieste" e non è stato possibile usarlo. Solo licenze libere, niente foto di persone reali.
 
@@ -31,6 +31,7 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 - 2026-12-11 · Versione inglese: tradotto il capitolo 7 (50 voci), totale 249 su 328.
 - 2026-12-11 · Versione inglese: tradotti i capitoli 8 e 9 (79 voci). Tutte le 328 voci sono ora anche in inglese.
 - 2026-12-11 · Pagina principale in inglese (`sito/en/index.html`), generata da `build.py` con `en_ui.py` (traduzioni dell'interfaccia), `en/site.json` e `en/tappe.js`.
+- 2026-12-12 · Versione inglese completa: tradotti i capitoli del racconto, i 21 percorsi e i 9 volumi della Summa.
 - 2026-12-11 · Immagini nelle pagine delle voci: 60 voci mostrano l'immagine del compendio che le riguarda, con autore e licenza (`sorgenti/immagini.json`). Per le altre servono immagini nuove da Wikimedia Commons: l'API di Commons dal workspace risponde "troppe richieste" e Wikipedia non è raggiungibile
 - 2026-12-11 · Dieci date su Russia, Medio Oriente moderno e Americhe, con voce, fonti e verifica: battesimo della Rus', San Pietroburgo, fine della servitù della gleba, primo petrolio del Medio Oriente, rivoluzione messicana, nascita dell'ONU, nascita di Israele e guerra del 1948, diritti civili negli USA, Gagarin, rivoluzione iraniana
 - 2026-12-11 · Altre dieci date fuori dall'Europa, con voce, fonti e verifica: Tamerlano e Samarcanda, sultanato di Malacca, tratta atlantica, Akbar, prima flotta in Australia, abolizione della schiavitù in Brasile, Adua, marcia del sale, crisi di Suez, guerra del Vietnam

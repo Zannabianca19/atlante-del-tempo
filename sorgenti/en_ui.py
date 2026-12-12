@@ -70,7 +70,7 @@ UI['site.tpl.html'] = [
  ('<li><b>Vedere le opere dal vivo.</b> Un museo, una chiesa, un sito archeologico insegnano più di cento pagine.</li>', '<li><b>See the works in person.</b> A museum, a church, an archaeological site teach more than a hundred pages.</li>'),
  ('<li><b>Leggere i classici, poco alla volta.</b> Un canto di Dante, un dialogo di Platone, una novella di Boccaccio bastano per sentirne la voce.</li>', '<li><b>Read the classics, a little at a time.</b> One canto of Dante, one dialogue of Plato, one tale of Boccaccio is enough to hear their voice.</li>'),
  ('<li><b>Collegare sempre.</b> Davanti a un quadro o a una notizia, chiediti in quale capitolo di questa storia si colloca.</li>', '<li><b>Always make connections.</b> In front of a painting or a news story, ask yourself which chapter of this story it belongs to.</li>'),
- (re.compile(r'<div class="wrap foot">.*?</div>\n</footer>', re.S), '<div class="wrap foot"><p style="margin:0 0 10px"><b style="color:var(--ink)">About this version.</b> Atlante del tempo is an Italian project; this is its English edition. All 328 timeline entries, the journey through time, the chapter and path summaries and the twenty lives are translated. The full story, from the Prologue to the Epilogue, and all twenty-one thematic paths are translated too. The Summa of symbols is being translated one volume at a time: the volumes not yet available are shown in the Italian original.</p>Texts, dates and paths come from the Italian compendium <a href="' + COMP + '" target="_blank" rel="noopener" hreflang="it">Da ciò che eravamo a ciò che siamo</a> (From what we were to what we are). Every report from readers is read and, if correct, goes into the next update.<p style="margin:10px 0 0"><b style="color:var(--ink)">Licence.</b> The texts of Atlante del tempo are released under the <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="license noopener">Creative Commons BY-SA 4.0</a> licence: you may copy, adapt and reuse them, even commercially, as long as you credit Atlante del tempo and share the result under the same licence. The site\'s code is free under the MIT licence. Each image has its own licence, given in its caption.</p></div>\n</footer>'),
+ (re.compile(r'<div class="wrap foot">.*?</div>\n</footer>', re.S), '<div class="wrap foot"><p style="margin:0 0 10px"><b style="color:var(--ink)">About this version.</b> Atlante del tempo is an Italian project; this is its English edition. All 328 timeline entries, the journey through time, the chapter and path summaries and the twenty lives are translated. The full story, from the Prologue to the Epilogue, and all twenty-one thematic paths are translated too. So are the nine volumes of the Summa of symbols.</p>Texts, dates and paths come from the Italian compendium <a href="' + COMP + '" target="_blank" rel="noopener" hreflang="it">Da ciò che eravamo a ciò che siamo</a> (From what we were to what we are). Every report from readers is read and, if correct, goes into the next update.<p style="margin:10px 0 0"><b style="color:var(--ink)">Licence.</b> The texts of Atlante del tempo are released under the <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="license noopener">Creative Commons BY-SA 4.0</a> licence: you may copy, adapt and reuse them, even commercially, as long as you credit Atlante del tempo and share the result under the same licence. The site\'s code is free under the MIT licence. Each image has its own licence, given in its caption.</p></div>\n</footer>'),
 ]
 
 UI['hero.svg'] = [
@@ -115,7 +115,7 @@ UI['site.js'] = [
  ('<b>Perché conta.</b>', '<b>Why it matters.</b>'),
  ('Leggi tutte le venti vite →', 'Read all twenty lives →'),
  ("<span class=\"n\">Filo ${['primo','secondo','terzo','quarto','quinto'][i]}</span>", "<span class=\"n\">${['First','Second','Third','Fourth','Fifth'][i]} thread</span>"),
- ('<small>${d.toc.length} capitoli · circa ${d.min} minuti</small>', '<small>${d.toc.length} chapters · about ${d.min} minutes · in Italian</small>'),
+ ('<small>${d.toc.length} capitoli · circa ${d.min} minuti</small>', '<small>${d.toc.length} chapters · about ${d.min} minutes</small>'),
 ]
 
 UI['vtime.html'] = [
@@ -131,15 +131,15 @@ UI['vtime.js'] = [
  ("toLocaleString('it-IT',{maximumFractionDigits:1})+' milioni di anni fa':a.toLocaleString('it-IT')+' anni fa'}return y<0?(-y)+' a.C.':y>=2026?'oggi':String(y)}", "toLocaleString('en-GB',{maximumFractionDigits:1})+' million years ago':a.toLocaleString('en-GB')+' years ago'}return y<0?(-y)+' BC':y>=2026?'today':String(y)}"),
  ("`${-t[0]} – ${-t[1]} a.C.`:t[0]<0?`${-t[0]} a.C. – ${t[1]} d.C.`", "`${-t[0]} – ${-t[1]} BC`:t[0]<0?`${-t[0]} BC – AD ${t[1]}`"),
  ('>Leggi il capitolo ${t[2]} →</a>', '>Read chapter ${t[2]} →</a>'),
- ('>I simboli: Summa, volume ${ROM[t[3]-1]} →</a><button id="vzoom">Apri sulla linea del tempo</button>', '>The symbols: Summa, volume ${ROM[t[3]-1]} (Italian) →</a><button id="vzoom">Open on the timeline</button>'),
+ ('>I simboli: Summa, volume ${ROM[t[3]-1]} →</a><button id="vzoom">Apri sulla linea del tempo</button>', '>The symbols: Summa, volume ${ROM[t[3]-1]} →</a><button id="vzoom">Open on the timeline</button>'),
  ("Ancora nessuna data in questo periodo.", "No dates in this period yet."),
  CIRCA,
 ]
 
 UI['summasec.html'] = [
- ('<p class="kicker">Il secondo libro</p>', '<p class="kicker">The second book · in Italian for now</p>'),
+ ('<p class="kicker">Il secondo libro</p>', '<p class="kicker">The second book</p>'),
  ('<h2 class="h2">Summa del simbolismo</h2>', '<h2 class="h2">Summa of symbolism</h2>'),
- (re.compile(r'<p class="intro">Come gli esseri umani.*?</p>', re.S), '<p class="intro">How human beings, from prehistory to today, have given visible form to what cannot be seen: gods, powers, fears, hopes. Nine volumes in order of time, one civilisation after another. The project grew out of a precise question, why in so many fountains water pours from a lion\'s mouth, which remains one of the book\'s case studies. The volumes have not been translated yet: they open in the Italian original.</p>'),
+ (re.compile(r'<p class="intro">Come gli esseri umani.*?</p>', re.S), '<p class="intro">How human beings, from prehistory to today, have given visible form to what cannot be seen: gods, powers, fears, hopes. Nine volumes in order of time, one civilisation after another. The project grew out of a precise question, why in so many fountains water pours from a lion\'s mouth, which remains one of the book\'s case studies.</p>'),
  (re.compile(r'<p class="snote">.*?</p>', re.S), '<p class="snote">The drawn plates of the Summa can for now be found in the <a href="https://claude.ai/artifact/YKuyJ96AMpxdseXoBkw1BA" target="_blank" rel="noopener" hreflang="it">original document</a>. The method: for each symbol it distinguishes what is seen, what is read in the texts, what is deduced and what is supposed; hypotheses are stated as such.</p>'),
 ]
 
@@ -163,7 +163,7 @@ UI['reader.js'] = [
  ("'<p>In questa pagina</p>'", "'<p>On this page</p>'"),
  ("<small>← Precedente</small>", "<small>← Previous</small>"),
  ("<small>Successivo →</small>", "<small>Next →</small>"),
- (re.compile(r"document\.getElementById\('rsrc'\)\.innerHTML=isS\?.*?;\n"), "document.getElementById('rsrc').innerHTML=isS?'Text from the Italian document <a href=\"https://claude.ai/artifact/YKuyJ96AMpxdseXoBkw1BA\" target=\"_blank\" rel=\"noopener\" hreflang=\"it\">Summa del simbolismo</a>; numbered notes refer to the sources at the end of each volume, and the drawn plates are in the document.':(d.it?'This page has not been translated yet: the text is the Italian original from the compendium <a href=\"" + COMP + "\" target=\"_blank\" rel=\"noopener\" hreflang=\"it\">Da ciò che eravamo a ciò che siamo</a>.':'Translated from the Italian compendium <a href=\"" + COMP + "\" target=\"_blank\" rel=\"noopener\" hreflang=\"it\">Da ciò che eravamo a ciò che siamo</a>, where the interactive charts and further-reading entries can be found. Images under free licences, credits in the captions.');\n"),
+ (re.compile(r"document\.getElementById\('rsrc'\)\.innerHTML=isS\?.*?;\n"), "document.getElementById('rsrc').innerHTML=isS?'Translated from the Italian document <a href=\"https://claude.ai/artifact/YKuyJ96AMpxdseXoBkw1BA\" target=\"_blank\" rel=\"noopener\" hreflang=\"it\">Summa del simbolismo</a>; numbered notes refer to the sources at the end of each volume, and the drawn plates are in the document.':(d.it?'This page has not been translated yet: the text is the Italian original from the compendium <a href=\"" + COMP + "\" target=\"_blank\" rel=\"noopener\" hreflang=\"it\">Da ciò che eravamo a ciò che siamo</a>.':'Translated from the Italian compendium <a href=\"" + COMP + "\" target=\"_blank\" rel=\"noopener\" hreflang=\"it\">Da ciò che eravamo a ciò che siamo</a>, where the interactive charts and further-reading entries can be found. Images under free licences, credits in the captions.');\n"),
  ("document.title=d.t+' · Da ciò che eravamo a ciò che siamo';", "document.title=d.t+' · " + TITLE + "';"),
 ]
 
@@ -203,7 +203,7 @@ UI['cerca.js'] = [
  (LNOBJ_IT, LNOBJ_EN),
  ("'<p class=\"tip\">Scrivi una o più parole: per esempio <i>peste</i>, <i>Giotto</i>, <i>leone</i>, <i>1789</i>. Si cercano tutte le parole, anche senza accenti.</p>'", "'<p class=\"tip\">Type one or more words: for example <i>plague</i>, <i>Giotto</i>, <i>lion</i>, <i>1789</i>. All the words are searched for, accents optional.</p>'"),
  (">Mostra altri ${Math.min(items.length-n,40)}</button>", ">Show ${Math.min(items.length-n,40)} more</button>"),
- ("group('v','Voci della linea del tempo',V,vf)+group('r','Il racconto',Rc,sf)+group('p','Percorsi',Ps,sf)+group('s','Summa dei simboli',Sm,sf)", "group('v','Timeline entries',V,vf)+group('r','The story',Rc,sf)+group('p','Paths',Ps,sf)+group('s','Summa of symbols (Italian)',Sm,sf)"),
+ ("group('v','Voci della linea del tempo',V,vf)+group('r','Il racconto',Rc,sf)+group('p','Percorsi',Ps,sf)+group('s','Summa dei simboli',Sm,sf)", "group('v','Timeline entries',V,vf)+group('r','The story',Rc,sf)+group('p','Paths',Ps,sf)+group('s','Summa of symbols',Sm,sf)"),
  ("`<p class=\"tip\">Nessun risultato per «${esc(raw)}». Prova con meno parole o con un sinonimo.</p>`", "`<p class=\"tip\">No results for “${esc(raw)}”. Try fewer words or a synonym.</p>`"),
  ("'<p class=\"tip\">Sto caricando i testi delle voci…</p>'", "'<p class=\"tip\">Loading the entry texts…</p>'"),
 ]
