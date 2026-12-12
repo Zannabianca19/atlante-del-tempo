@@ -159,4 +159,16 @@ for r in [
 (1961,1961,"1961","Gagarin, il primo uomo nello spazio","T","eu","Unione Sovietica","cap. 9","gagarin-il-primo-uomo-nello-spazio"),
 (1979,1979,"1979","La rivoluzione iraniana","S","mo","Iran","cap. 9","la-rivoluzione-iraniana"),
 ]: a(*r)
+for r in [
+(-65000,-50000,"almeno 50.000 anni fa, forse 65.000","I primi esseri umani arrivano in Australia","S","mn","Australia","cap. 1","i-primi-esseri-umani-arrivano-in-australia"),
+(-23000,-21000,"circa 23.000-21.000 anni fa","Le impronte di White Sands: esseri umani nelle Americhe","S","am","Nord America","cap. 1","le-impronte-di-white-sands-esseri-umani-nelle-americhe"),
+(-900,-200,"circa 900-200 a.C.","Chavín de Huántar, il santuario delle Ande","P","am","Perù","cap. 2","chavin-de-huantar-il-santuario-delle-ande"),
+(500,1000,"circa 500-1000","Tiwanaku, la città sul lago Titicaca","S","am","Bolivia","cap. 4","tiwanaku-la-citta-sul-lago-titicaca"),
+(671,1025,"VII-XI secolo","Srivijaya, il regno che dominava gli stretti","S","as","Sumatra","cap. 4","srivijaya-il-regno-che-dominava-gli-stretti"),
+(794,794,"794","Heian-kyō, l'odierna Kyoto, diventa capitale del Giappone","S","as","Giappone","cap. 4","heian-kyo-l-odierna-kyoto-diventa-capitale-del-giappone"),
+(1300,1500,"XIV-XV secolo","Kilwa e le città swahili dell'oceano Indiano","S","af","Africa orientale","cap. 4","kilwa-e-le-citta-swahili-dell-oceano-indiano"),
+(1493,1591,"1493-1591","Askia Muhammad e l'impero Songhai","S","af","Africa occidentale","cap. 5","askia-muhammad-e-l-impero-songhai"),
+(1598,1629,"1598","Shah Abbas fa di Isfahan la sua capitale","A","mo","Persia","cap. 6","shah-abbas-fa-di-isfahan-la-sua-capitale"),
+(1955,1955,"1955","La conferenza di Bandung","S","as af","Asia e Africa","cap. 9","la-conferenza-di-bandung"),
+]: a(*r)
 json.dump(X,open('extra.json','w'),ensure_ascii=False);print(len(X))
