@@ -1824,5 +1824,83 @@
   "licenseurl": "",
   "page": "https://commons.wikimedia.org/wiki/File:ZhangQianTravels.jpg",
   "file": "ZhangQianTravels.jpg"
+ },
+ "genocidio-in-ruanda": {
+  "img": "img/c/genocidio-in-ruanda.webp",
+  "w": 960,
+  "h": 638,
+  "alt": "Genocidio in Ruanda",
+  "artist": "Fanny Schertzer",
+  "license": "CC BY-SA 3.0",
+  "licenseurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Nyamata_Memorial_Site_13.jpg",
+  "file": "Nyamata_Memorial_Site_13.jpg",
+  "forte": "teschi delle vittime al memoriale di Nyamata",
+  "forte_en": "skulls of the victims at the Nyamata memorial"
+ },
+ "otzi-nell-eta-del-rame": {
+  "img": "img/c/otzi-nell-eta-del-rame.webp",
+  "w": 600,
+  "h": 428,
+  "alt": "Ötzi, nell'età del rame",
+  "artist": "",
+  "license": "CC BY-SA 3.0",
+  "licenseurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Otzi-Quinson.jpg",
+  "file": "Otzi-Quinson.jpg",
+  "forte": "ricostruzione del corpo mummificato di Ötzi",
+  "forte_en": "reconstruction of Ötzi's mummified body"
+ },
+ "la-guerra-del-vietnam": {
+  "img": "img/c/la-guerra-del-vietnam.webp",
+  "w": 437,
+  "h": 430,
+  "alt": "La guerra del Vietnam",
+  "artist": "",
+  "license": "Public domain",
+  "licenseurl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:VietnamMural-v1.jpg",
+  "file": "VietnamMural-v1.jpg",
+  "forte": "scene di guerra, con corpi di civili uccisi",
+  "forte_en": "war scenes, including the bodies of killed civilians"
+ },
+ "seconda-guerra-mondiale-e-shoah": {
+  "img": "img/c/seconda-guerra-mondiale-e-shoah.webp",
+  "w": 960,
+  "h": 904,
+  "alt": "Seconda guerra mondiale e Shoah",
+  "artist": "Oberiko",
+  "license": "Public domain",
+  "licenseurl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:WW2Montage.PNG",
+  "file": "WW2Montage.PNG",
+  "forte": "scene di guerra e di distruzione",
+  "forte_en": "scenes of war and destruction"
+ },
+ "attentati-dell-11-settembre": {
+  "img": "img/c/attentati-dell-11-settembre.webp",
+  "w": 960,
+  "h": 1654,
+  "alt": "Attentati dell'11 settembre",
+  "artist": "UpstateNYer",
+  "license": "CC BY-SA 3.0",
+  "licenseurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:September_11_Photo_Montage.jpg",
+  "file": "September_11_Photo_Montage.jpg",
+  "forte": "le Torri Gemelle in fiamme e le macerie degli attentati",
+  "forte_en": "the burning Twin Towers and the wreckage of the attacks"
+ },
+ "notte-dei-cristalli-in-germania": {
+  "img": "img/c/notte-dei-cristalli-in-germania.webp",
+  "w": 960,
+  "h": 774,
+  "alt": "Notte dei cristalli in Germania",
+  "artist": "",
+  "license": "Public domain",
+  "licenseurl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_day_after_Kristallnacht.jpg",
+  "file": "The_day_after_Kristallnacht.jpg",
+  "forte": "negozi ebraici distrutti il giorno dopo il pogrom",
+  "forte_en": "Jewish shops destroyed the day after the pogrom"
  }
 }
