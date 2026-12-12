@@ -4,6 +4,10 @@
 name: Immagini da Commons
 on:
   workflow_dispatch:
+    inputs:
+      modo:
+        description: 'principale (immagine principale delle voci senza immagine) oppure altre (fino a 6 candidate per voce)'
+        default: principale
 permissions:
   contents: write
 jobs:
@@ -16,7 +20,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install pillow
-      - run: python3 sorgenti/commons_ci.py
+      - run: |
+          if [ "${{ inputs.modo }}" = "altre" ]; then python3 sorgenti/commons_altre.py; else python3 sorgenti/commons_ci.py; fi
       - name: Salva nel ramo immagini-candidate
         run: |
           git config user.name "github-actions[bot]"

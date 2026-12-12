@@ -1902,5 +1902,93 @@
   "file": "The_day_after_Kristallnacht.jpg",
   "forte": "negozi ebraici distrutti il giorno dopo il pogrom",
   "forte_en": "Jewish shops destroyed the day after the pogrom"
+ },
+ "cade-l-ultimo-imperatore-nasce-la-repubblica-di-cina": {
+  "img": "img/c/cade-l-ultimo-imperatore-nasce-la-repubblica-di-cina.webp",
+  "w": 639,
+  "h": 400,
+  "alt": "Cade l'ultimo imperatore: nasce la Repubblica di Cina",
+  "artist": "",
+  "license": "Public domain",
+  "licenseurl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Xinhai_Revolution_in_Shanghai.jpg",
+  "file": "Xinhai_Revolution_in_Shanghai.jpg"
+ },
+ "concilio-vaticano-ii": {
+  "img": "img/c/concilio-vaticano-ii.webp",
+  "w": 960,
+  "h": 960,
+  "alt": "Concilio Vaticano II",
+  "artist": "Lothar Wolleh",
+  "license": "CC BY-SA 3.0",
+  "licenseurl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Second_Vatican_Council_by_Lothar_Wolleh_006.jpg",
+  "file": "Second_Vatican_Council_by_Lothar_Wolleh_006.jpg"
+ },
+ "crisi-finanziaria-globale": {
+  "img": "img/c/crisi-finanziaria-globale.webp",
+  "w": 960,
+  "h": 720,
+  "alt": "Crisi finanziaria globale",
+  "artist": "Lee Jordan",
+  "license": "CC BY-SA 2.0",
+  "licenseurl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Birmingham_Northern_Rock_bank_run_2007.jpg",
+  "file": "Birmingham_Northern_Rock_bank_run_2007.jpg"
+ },
+ "grande-depressione": {
+  "img": "img/c/grande-depressione.webp",
+  "w": 960,
+  "h": 1248,
+  "alt": "Grande Depressione",
+  "artist": "Dorothea Lange",
+  "license": "Public domain",
+  "licenseurl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg",
+  "file": "Lange-MigrantMother02.jpg"
+ },
+ "il-movimento-per-i-diritti-civili-negli-stati-uniti": {
+  "img": "img/c/il-movimento-per-i-diritti-civili-negli-stati-uniti.webp",
+  "w": 960,
+  "h": 637,
+  "alt": "Il movimento per i diritti civili negli Stati Uniti",
+  "artist": "Trikosko, Marion S., photographer",
+  "license": "Public domain",
+  "licenseurl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Marchers_with_signs_at_the_March_on_Washington,_1963.jpg",
+  "file": "Marchers_with_signs_at_the_March_on_Washington,_1963.jpg"
+ },
+ "marcia-su-roma": {
+  "img": "img/c/marcia-su-roma.webp",
+  "w": 915,
+  "h": 611,
+  "alt": "Marcia su Roma",
+  "artist": "",
+  "license": "Public domain",
+  "licenseurl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:March_on_Rome_1922_-_Alle_porte_di_Roma.png",
+  "file": "March_on_Rome_1922_-_Alle_porte_di_Roma.png"
+ },
+ "nasce-lo-stato-di-israele-e-scoppia-la-prima-guerra-arabo-israeliana": {
+  "img": "img/c/nasce-lo-stato-di-israele-e-scoppia-la-prima-guerra-arabo-israeliana.webp",
+  "w": 960,
+  "h": 683,
+  "alt": "Nasce lo Stato di Israele e scoppia la prima guerra arabo-israeliana",
+  "artist": "The Palmach, Israel Defense Forces",
+  "license": "Public domain",
+  "licenseurl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_20804_The_Palmach.jpg",
+  "file": "PikiWiki_Israel_20804_The_Palmach.jpg"
+ },
+ "rivoluzione-russa": {
+  "img": "img/c/rivoluzione-russa.webp",
+  "w": 960,
+  "h": 644,
+  "alt": "Rivoluzione russa",
+  "artist": "Williams, Albert Rhys, 1883-1962",
+  "license": "Public domain",
+  "licenseurl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Guardias_Rojos_junto_al_palacio_de_invierno,_oto%C3%B1o_de_1917.jpg",
+  "file": "Guardias_Rojos_junto_al_palacio_de_invierno,_otoño_de_1917.jpg"
  }
 }
