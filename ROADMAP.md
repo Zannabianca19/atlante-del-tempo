@@ -16,7 +16,7 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 3. **Modulo segnalazioni sul sito pubblico**: account Formspree (o simile) di Stefano, invio all'email senza mostrarla, protezione anti-spam.
 4. **Versione inglese, "Atlas of Time"**: fatta. Tradotti in inglese tutte le voci, la pagina principale (`sito/en/index.html`), il racconto completo dal Prologo all'Epilogo, i 21 percorsi e i 9 volumi della Summa (testi in `sorgenti/en/pagine/`). Le correzioni future a una voce o a un testo italiano vanno riportate anche nella traduzione.
 5. **Nuovi approfondimenti**: preistoria, Africa, Americhe prima del 1500, Asia orientale, Oceania. Più date fuori dall'Europa (11 dicembre: 50 date nuove in cinque blocchi; 12 dicembre: altre 10, da Australia, Americhe, Asia, Africa e Persia, con traduzione inglese; ora 338 date).
-6. **Immagini nelle voci**: fatto il 12 dicembre per 226 voci su 338 (60 dal compendio, 166 da Wikimedia Commons, scaricate con GitHub Actions e scelte a mano). Per le altre (foto di persone, immagini fuori tema o assenti) si può cercare un'alternativa voce per voce.
+6. **Immagini nelle voci**: 306 voci su 338 hanno un'immagine (60 dal compendio, 246 da Wikimedia Commons, scaricate con GitHub Actions e scelte a mano; le immagini forti hanno l'avviso). Restano senza: le voci dove c'erano solo ritratti fotografici di personaggi pubblici o immagini fuori tema.
 
 ## Decisioni da prendere (Stefano)
 
