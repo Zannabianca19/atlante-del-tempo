@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: 'principale (immagine principale delle voci senza immagine) oppure altre (fino a 6 candidate per voce)'
+        description: 'principale (immagine principale delle voci senza immagine) oppure altre (fino a 6 candidate per voce) oppure cerca (ricerche su Commons da sorgenti/cerca_immagini.json)'
         default: principale
 permissions:
   contents: write
@@ -21,7 +21,7 @@ jobs:
           python-version: '3.12'
       - run: pip install pillow
       - run: |
-          if [ "${{ inputs.modo }}" = "altre" ]; then python3 sorgenti/commons_altre.py; else python3 sorgenti/commons_ci.py; fi
+          if [ "${{ inputs.modo }}" = "altre" ]; then python3 sorgenti/commons_altre.py; elif [ "${{ inputs.modo }}" = "cerca" ]; then python3 sorgenti/commons_cerca.py; else python3 sorgenti/commons_ci.py; fi
       - name: Salva nel ramo immagini-candidate
         run: |
           git config user.name "github-actions[bot]"
