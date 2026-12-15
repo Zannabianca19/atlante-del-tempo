@@ -171,4 +171,16 @@ for r in [
 (1598,1629,"1598","Shah Abbas fa di Isfahan la sua capitale","A","mo","Persia","cap. 6","shah-abbas-fa-di-isfahan-la-sua-capitale"),
 (1955,1955,"1955","La conferenza di Bandung","S","as af","Asia e Africa","cap. 9","la-conferenza-di-bandung"),
 ]: a(*r)
+for r in [
+(-200,480,"II secolo a.C. - V secolo d.C.","Le grotte dipinte di Ajanta","A","as","India","cap. 3","le-grotte-dipinte-di-ajanta"),
+(668,676,"668-676","Silla unifica la Corea","S","as","Corea","cap. 4","silla-unifica-la-corea"),
+(1075,1290,"circa 1075-1290","Mapungubwe e il rinoceronte d'oro","S","af","Africa australe","cap. 4","mapungubwe-e-il-rinoceronte-d-oro"),
+(1190,1300,"circa 1190-1300","I villaggi nella roccia di Mesa Verde","A","am","Nord America","cap. 4","i-villaggi-nella-roccia-di-mesa-verde"),
+(1250,1500,"circa 1250-1500","I moai di Rapa Nui","A","mn","Isola di Pasqua","cap. 4","i-moai-di-rapa-nui"),
+(1351,1767,"1351-1767","Nasce Ayutthaya, capitale del Siam","S","as","Thailandia","cap. 5","nasce-ayutthaya-capitale-del-siam"),
+(1377,1377,"1377","Ibn Khaldun scrive la Muqaddima","P","mo af","Nord Africa","cap. 5","ibn-khaldun-scrive-la-muqaddima"),
+(1424,1449,"anni 1420","L'osservatorio di Ulugh Beg a Samarcanda","T","as","Asia centrale","cap. 5","l-osservatorio-di-ulugh-beg-a-samarcanda"),
+(1526,1526,"1526","Il re del Kongo scrive al re del Portogallo contro la tratta","S","af","Africa centrale","cap. 6","il-re-del-kongo-scrive-al-re-del-portogallo-contro-la-tratta"),
+(1701,1900,"1701","Lo Sgabello d'oro degli Ashanti","Y","af","Ghana","cap. 6","lo-sgabello-d-oro-degli-ashanti"),
+]: a(*r)
 json.dump(X,open('extra.json','w'),ensure_ascii=False);print(len(X))
