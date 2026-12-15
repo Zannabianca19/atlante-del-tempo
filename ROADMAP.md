@@ -15,7 +15,7 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 2. ~~**Fonti nelle pagine delle voci**~~: fatto (righe `F:` e `V:` nei file delle voci). Resta da aggiungerle via via, capitolo per capitolo.
 3. **Modulo segnalazioni sul sito pubblico**: account Formspree (o simile) di Stefano, invio all'email senza mostrarla, protezione anti-spam.
 4. **Versione inglese, "Atlas of Time"**: fatta. Tradotti in inglese tutte le voci, la pagina principale (`sito/en/index.html`), il racconto completo dal Prologo all'Epilogo, i 21 percorsi e i 9 volumi della Summa (testi in `sorgenti/en/pagine/`). Le correzioni future a una voce o a un testo italiano vanno riportate anche nella traduzione.
-5. **Nuovi approfondimenti**: preistoria, Africa, Americhe prima del 1500, Asia orientale, Oceania. Più date fuori dall'Europa (11 dicembre: 50 date nuove in cinque blocchi; 12 dicembre: altre 10, da Australia, Americhe, Asia, Africa e Persia, con traduzione inglese; ora 338 date; 15 dicembre: altre 10 tra Asia, Africa, Americhe e Oceania, ora 348).
+5. **Nuovi approfondimenti**: preistoria, Africa, Americhe prima del 1500, Asia orientale, Oceania. Più date fuori dall'Europa (11 dicembre: 50 date nuove in cinque blocchi; 12 dicembre: altre 10, da Australia, Americhe, Asia, Africa e Persia, con traduzione inglese; ora 338 date; 15 dicembre: altre 10 tra Asia, Africa, Americhe e Oceania, ora 348; poi altre 10 tra Egitto, Nubia, Messico, Vietnam, Birmania, Artico, India, Pacifico e Tibet, ora 358).
 6. **Immagini nelle voci**: 333 voci su 348 hanno un'immagine (60 dal compendio, 273 da Wikimedia Commons, scaricate con GitHub Actions e scelte a mano; le immagini forti hanno l'avviso). Restano senza: le voci dove c'erano solo ritratti fotografici di personaggi pubblici, immagini fuori tema o opere ancora protette (Picasso, Rivera, arte povera).
 
 ## Decisioni da prendere (Stefano)
@@ -31,6 +31,7 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 - 2026-12-11 · Versione inglese: tradotto il capitolo 7 (50 voci), totale 249 su 328.
 - 2026-12-11 · Versione inglese: tradotti i capitoli 8 e 9 (79 voci). Tutte le 328 voci sono ora anche in inglese.
 - 2026-12-11 · Pagina principale in inglese (`sito/en/index.html`), generata da `build.py` con `en_ui.py` (traduzioni dell'interfaccia), `en/site.json` e `en/tappe.js`.
+- 2026-12-15 · Altre dieci date: Hatshepsut, Abu Simbel, Monte Albán, Meroë, sorelle Trưng, Bagan, Thule, Guru Nanak, galeone di Manila, Potala (con traduzione inglese).
 - 2026-12-15 · Dieci date nuove: Ajanta, Silla, Mapungubwe, Mesa Verde, moai di Rapa Nui, Ayutthaya, Ibn Khaldun, Ulugh Beg, Afonso I del Kongo, Sgabello d'oro degli Ashanti (con traduzione inglese).
 - 2026-12-12 · Dieci date nuove fuori dall'Europa (primi Australiani, impronte di White Sands, Chavín, Tiwanaku, Srivijaya, Heian-kyō, Kilwa, Songhai, Isfahan, Bandung), già tradotte in inglese.
 - 2026-12-12 · Versione inglese completa: tradotti i capitoli del racconto, i 21 percorsi e i 9 volumi della Summa.

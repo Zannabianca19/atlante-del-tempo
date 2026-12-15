@@ -183,4 +183,16 @@ for r in [
 (1526,1526,"1526","Il re del Kongo scrive al re del Portogallo contro la tratta","S","af","Africa centrale","cap. 6","il-re-del-kongo-scrive-al-re-del-portogallo-contro-la-tratta"),
 (1701,1900,"1701","Lo Sgabello d'oro degli Ashanti","Y","af","Ghana","cap. 6","lo-sgabello-d-oro-degli-ashanti"),
 ]: a(*r)
+for r in [
+(-1479,-1458,"circa 1479-1458 a.C.","Hatshepsut, la donna faraone","S","af","Egitto","cap. 2","hatshepsut-la-donna-faraone"),
+(-1264,-1244,"circa 1264 a.C.","I templi di Ramses II ad Abu Simbel","A","af","Egitto","cap. 2","i-templi-di-ramses-ii-ad-abu-simbel"),
+(-500,750,"circa 500 a.C. - 750 d.C.","Monte Albán, la città degli Zapotechi","S","am","Messico","cap. 3","monte-alban-la-citta-degli-zapotechi"),
+(-300,350,"circa 300 a.C. - 350 d.C.","Meroë e le piramidi del regno di Kush","S","af","Sudan","cap. 3","meroe-e-le-piramidi-del-regno-di-kush"),
+(40,43,"40-43","La rivolta delle sorelle Trưng","S","as","Vietnam","cap. 3","la-rivolta-delle-sorelle-trung"),
+(1044,1287,"1044-1287","Bagan, la città dei templi","A","as","Birmania","cap. 4","bagan-la-citta-dei-templi"),
+(1000,1300,"circa 1000-1300","I Thule, antenati degli Inuit, attraversano l'Artico","S","am","Artico","cap. 4","i-thule-antenati-degli-inuit-attraversano-l-artico"),
+(1469,1539,"1469-1539","Guru Nanak e la nascita del sikhismo","P","as","India","cap. 5","guru-nanak-e-la-nascita-del-sikhismo"),
+(1565,1815,"1565-1815","Il galeone di Manila unisce Asia e Americhe","S","as am","Pacifico","cap. 6","il-galeone-di-manila-unisce-asia-e-americhe"),
+(1645,1694,"1645","Il Potala di Lhasa","A","as","Tibet","cap. 6","il-potala-di-lhasa"),
+]: a(*r)
 json.dump(X,open('extra.json','w'),ensure_ascii=False);print(len(X))
