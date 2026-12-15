@@ -29,7 +29,8 @@ for f in glob.glob('voci/*.txt'):
     for line in open(f, encoding='utf-8'):
         if line.startswith('### '): k = line[4:].strip()
         elif line.startswith('W: ') and k: W[k] = line[3:].strip()
-have = json.load(open('immagini.json'))
+have = set(json.load(open('immagini.json')))
+if os.path.exists('immagini_commons.json'): have |= set(json.load(open('immagini_commons.json')))
 todo = sorted(k for k in W if k not in have)
 print(len(todo), 'voci senza immagine', file=sys.stderr)
 
