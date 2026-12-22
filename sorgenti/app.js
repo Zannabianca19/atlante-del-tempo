@@ -13,7 +13,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const fmt=y=>{y=Math.round(y);if(y<=-10000){const a=-y;return a>=1e6?(a/1e6).toLocaleString('it-IT',{maximumFractionDigits:1})+' milioni di anni fa':a.toLocaleString('it-IT')+' anni fa'}return y<0?(-y)+' a.C.':y<1000?y+' d.C.':String(y)};
 const $=id=>document.getElementById(id);
 const tl=$('tl'),lanesEl=$('lanes'),axis=$('axis'),eras=$('eras'),bg=$('bg');
-let v=[f(-13000),U1],sel=null,onL=new Set(LANES.map(x=>x[0])),onA=new Set(),q='';
+let open1=false,v=[f(-13000),U1],sel=null,onL=new Set(LANES.map(x=>x[0])),onA=new Set(),q='';
 try{const s=JSON.parse(localStorage.getItem('tl-filtri')||'null');if(s){onL=new Set(s.l);onA=new Set(s.a)}}catch(e){}
 const save=()=>{try{localStorage.setItem('tl-filtri',JSON.stringify({l:[...onL],a:[...onA]}))}catch(e){}};
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
@@ -62,12 +62,14 @@ function list(y0,y1){
  const c0=capOf(Math.max(y0,-3.2e6)),c1=capOf(Math.min(y1,2025));
  $('lt').textContent=c0===c1?`In questa finestra: capitolo ${c0+1}, ${CAP[c0][2]}`:'In questa finestra';
  $('ls').textContent=`${vis.length} ${vis.length===1?'data':'date'}, da ${fmt(Math.max(y0,-3.2e6))} a ${fmt(Math.min(y1,2026))}.`;
- $('vis').innerHTML=vis.length?vis.map(e=>row(e)).join(''):'<p class="empty">Nessuna data qui con i filtri scelti.</p>';
+ const cut=open1?vis.length:12;$('vis').innerHTML=vis.length?vis.slice(0,cut).map(e=>row(e)).join(''):'<p class="empty">Nessuna data qui con i filtri scelti.</p>';
+ let mb=$('vmore');if(!mb){mb=document.createElement('button');mb.id='vmore';mb.className='btn more1';mb.onclick=()=>{open1=!open1;draw();if(!open1)$('tlist').scrollIntoView({block:'start'})};$('vis').after(mb)}
+ mb.hidden=vis.length<=12;mb.style.display=mb.hidden?'none':'';mb.textContent=document.documentElement.lang==='en'?(open1?'Show fewer':'Show all '+vis.length+' dates'):(open1?'Mostra meno':'Mostra tutte le '+vis.length+' date');
  $('hits').textContent=q?`${E.filter(e=>pass(e)&&hit(e)).length} risultati`:'';
 }
 const row=e=>`<button class="li${sel===e.i?' sel':''}" data-i="${e.i}" style="--c:var(--${e.l})"><span class="d">${esc(e.q.replace(/^circa /,'c. '))}</span><span class="t">${esc(e.t)}</span></button>`;
 function card(){
- const c=$('card');
+ const c=$('card');c.parentNode.hidden=sel==null;
  if(sel==null){c.style.setProperty('--c','var(--ink)');c.innerHTML='<p class="when">Scegli una data</p><h2>Tocca un punto sulla linea del tempo o una voce dell\'elenco qui sotto.</h2><p class="meta">Le barre indicano periodi, i punti momenti precisi. I numeri sulla fascia in alto sono i capitoli del racconto: toccali per ingrandire su quell\'epoca.</p>';$('same').innerHTML='';return}
  const e=E[sel],w=where(e.d),ci=capOf(e.m);
  c.style.setProperty('--c',`var(--${e.l})`);

@@ -25,6 +25,7 @@ Si lavora una cosa alla volta, in una conversazione dedicata. Quando un lavoro �
 
 ## Fatto
 
+- 2026-12-22 · Grande revisione del sito: mappa del mondo interattiva con 341 date collocate nel loro luogo, che segue i 21 periodi (e scorre i secoli da sola); copertine per i capitoli; "Dodici porte d'ingresso" e voce a caso; menu per telefono e pagina principale molto più corta; indice delle voci con immagini, ricerca, filtri e segno delle voci lette; nelle voci riquadro "Dove", immagini in "Nello stesso tempo", Condividi, frecce da tastiera; caratteri ospitati nel sito; sitemap, dati strutturati e anteprima per i link condivisi; corrette quattro immagini nere su fondo scuro che non si vedevano (chi-rho, VOC, penicillina, Bologna)
 - 2026-12-11 · Versione inglese, primo passo: 38 voci tradotte (capitoli 1 e 2) in `sito/en/voce/`, con indice inglese, link "English" nelle pagine italiane e nel menu del sito. Testi in `sorgenti/voci_en/`
 - 2026-12-11 · Versione inglese: tradotti i capitoli 3 e 4 (100 voci), totale 138 su 328.
 - 2026-12-11 · Versione inglese: tradotti i capitoli 5 e 6 (61 voci), totale 199 su 328.

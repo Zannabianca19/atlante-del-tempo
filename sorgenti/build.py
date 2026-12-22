@@ -1,6 +1,20 @@
 import subprocess;subprocess.run(['python3','voci.py'],check=True)
 import json,html as H,os,re
 import json as _j
+import miniature;miniature.fai()
+
+PUB='https://zannabianca19.github.io/atlante-del-tempo/sito/'
+def testa(EN):
+    B='../' if EN else ''
+    d='The history of humanity from the origins to today: a world map, an interactive timeline and a story in nine chapters.' if EN else "La storia dell'umanità dalle origini a oggi: una mappa del mondo, una linea del tempo interattiva e un racconto in nove capitoli."
+    n='Atlante del tempo · Atlas of Time' if EN else 'Atlante del tempo'
+    u=PUB+('en/index.html' if EN else 'index.html')
+    ld=json.dumps({'@context':'https://schema.org','@type':'WebSite','name':'Atlante del tempo','alternateName':'Atlas of Time','url':u,'inLanguage':'en' if EN else 'it','description':d,'license':'https://creativecommons.org/licenses/by-sa/4.0/'},ensure_ascii=False)
+    return f'''<link rel="icon" href="{B}img/icona.svg" type="image/svg+xml"><meta name="theme-color" content="#0a0f24"><link rel="canonical" href="{u}">
+<link rel="alternate" hreflang="it" href="{PUB}index.html"><link rel="alternate" hreflang="en" href="{PUB}en/index.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Atlante del tempo"><meta property="og:title" content="{n}"><meta property="og:description" content="{d}"><meta property="og:url" content="{u}"><meta property="og:image" content="{PUB}img/og.jpg"><meta name="twitter:card" content="summary_large_image">
+{'' if EN else f'<meta name="description" content="{d}">'}<script type="application/ld+json">{ld}</script>
+<link rel="stylesheet" href="{B}img/f/f.css">'''
 
 def make(lang):
     EN = lang == 'en'
@@ -33,7 +47,16 @@ def make(lang):
         import en_ui
         allev=en_ui.events(allev)
         rdj=en_ui.read(rdj,D)
-    t=t.replace('{{EV}}','const EV='+_j.dumps(allev,ensure_ascii=False)+';\nconst EVALL=EV;\n'+open('en/tappe.js' if EN else 'tappe.js').read()+'\nvar VSL='+open('slugs.json').read()+';').replace('{{SITE}}',json.dumps(D,ensure_ascii=False).replace('</','<\\/')).replace('{{APP}}',app).replace('{{SITEJS}}',s)
+    import mappa, miniature
+    LG=mappa.luoghi()
+    keys=[e[8] for e in allev]
+    assert not set(LG)-set(keys), 'luoghi senza voce: %s'%(set(LG)-set(keys))
+    mini=[int(os.path.exists('../sito/img/t/%s.webp'%k)) for k in keys]
+    lg=[[LG[k][2],LG[k][3],LG[k][1 if EN else 0]] if k in LG else 0 for k in keys]
+    B='../' if EN else ''
+    t=t.replace('{{TESTA}}',testa(EN)).replace('{{B}}',B).replace('{{NLUOGHI}}',str(len(LG))).replace('{{NDATE}}',str(len(allev)))
+    t=t.replace('{{MAPPAJS}}',open('mappa.js').read()).replace('{{CASAJS}}',open('casa.js').read())
+    t=t.replace('{{EV}}','const EV='+_j.dumps(allev,ensure_ascii=False)+';\nconst EVALL=EV;\n'+open('en/tappe.js' if EN else 'tappe.js').read()+'\nvar VSL='+open('slugs.json').read()+';\nconst LUOGO='+_j.dumps(lg,ensure_ascii=False,separators=(',',':'))+',MINI='+_j.dumps(mini,separators=(',',':'))+',COPERTINE='+_j.dumps(miniature.COPERTINE)+';').replace('{{SITE}}',json.dumps(D,ensure_ascii=False).replace('</','<\\/')).replace('{{APP}}',app).replace('{{SITEJS}}',s)
     t=t.replace('{{VTIME}}',rd('vtime.html')).replace('{{SUMMASEC}}',rd('summasec.html')).replace('{{FB}}',rd('fb.html')).replace('{{VTIMEJS}}',rd('vtime.js')).replace('{{FBJS}}',rd('fb.js')).replace('{{CERCA}}',rd('cerca.html')).replace('{{CERCAJS}}',rd('cerca.js'))
     t=t.replace('{{READER}}',rd('reader.html')).replace('{{READ}}',_j.dumps(rdj,ensure_ascii=False).replace('</','<\\/')).replace('{{READERJS}}',rd('reader.js'))
     out='../sito/en/index.html' if EN else '../sito/index.html'

@@ -4,10 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Atlante del tempo</title>
-<link rel="artifact-thumbnail" href="thumb.png">
-<meta name="claude:search" content="Atlante del tempo: sito notturno e illustrato di un compendio di cultura generale, Da ciò che eravamo a ciò che siamo: la storia dell'umanità dalle origini a oggi. Si apre con un cielo stellato in cui ogni stella è una data e un orizzonte di monumenti, poi presenta i nove capitoli, una linea del tempo interattiva da scorrere e ingrandire, venti percorsi tematici, venti vite e i cinque fili del racconto. Un viaggio nel tempo per periodi mostra insieme storia, arte, idee, scienza e simboli. Ogni capitolo e percorso si legge per intero in una pagina di lettura con indice, schede evidenziate e navigazione tra le pagine. Timeline, storia illustrata, atlante storico.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Spectral:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap">
+<meta name="claude:search" content="Atlante del tempo: sito notturno e illustrato di un compendio di cultura generale, Da ciò che eravamo a ciò che siamo: la storia dell'umanità dalle origini a oggi. Si apre con un cielo stellato in cui ogni stella è una data e un orizzonte di monumenti, poi presenta i nove capitoli, una linea del tempo interattiva da scorrere e ingrandire, venti percorsi tematici, venti vite e i cinque fili del racconto. Una mappa del mondo segue i periodi e mostra dove accadevano le cose. Ogni capitolo e percorso si legge per intero in una pagina di lettura con indice, schede evidenziate e navigazione tra le pagine. Timeline, storia illustrata, atlante storico.">
+{{TESTA}}
 <style>
 /* VOICE an evening at the museum: hushed, deep, precise
    IDEA a planetarium dome of history: every date a star, the horizon a skyline of what we built, night turning to dawn
@@ -19,7 +17,8 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;font-variant-numeric:lining-nums;overflow-x:clip}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--dawn);outline-offset:3px}
 h1,h2,h3,.disp{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:-.01em;line-height:1.05;margin:0}
 .read{font-family:Spectral,Georgia,serif;font-size:17px;line-height:1.65}
 a{color:var(--dawn)}
@@ -37,28 +36,43 @@ button,input{font:inherit;color:inherit}
 
 <style>
 .nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
-.nav .wrap{display:flex;align-items:center;gap:6px 22px;min-height:56px;overflow-x:auto;scrollbar-width:none;padding-inline:max(5vw,16px)}
-.nav .wrap::-webkit-scrollbar{display:none}
-.nav .home{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:21px;color:var(--ink);text-decoration:none;white-space:nowrap;margin-right:auto}
-.nav a{flex:none}
-.nav a.l{color:var(--mute);text-decoration:none;font-size:15px;white-space:nowrap;padding:14px 0}
-.nav a.l:hover{color:var(--ink)}
-.nav a.ext{color:var(--dawn);white-space:nowrap;font-size:15px;text-decoration:none}
-@media (max-width:760px){.nav .home{display:none}.nav .wrap{max-width:none}}
+.nav .wrap{display:flex;align-items:center;gap:0 22px;min-height:58px;padding-inline:max(5vw,16px);max-width:calc(1240px + 10vw)}
+.nav .home{display:flex;align-items:center;gap:10px;font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:23px;color:var(--ink);text-decoration:none;white-space:nowrap;margin-right:auto}
+.nav .home img{width:28px;height:28px}
+.nav a.l,.nav a.ext{color:#c4c7d6;text-decoration:none;font-size:15px;white-space:nowrap;padding:17px 0}
+.nav a.l:hover,.nav a.ext:hover{color:var(--ink)}
+.menu{display:flex;gap:0 20px;align-items:center}
+.menub{display:none;width:44px;height:44px;border:1px solid var(--rule);border-radius:10px;background:none;cursor:pointer;padding:12px 11px}
+.menub i{display:block;height:2px;background:var(--ink);border-radius:2px;margin-bottom:6px}.menub i:last-child{margin:0}
+.solom{display:none}
+@media (max-width:1180px){.menub{display:block}.nav .wrap{gap:0 10px}.menu{display:none;position:absolute;left:0;right:0;top:100%;background:#0d1430;border-bottom:1px solid var(--rule);box-shadow:0 30px 40px -10px rgba(0,0,0,.6);padding:8px max(5vw,16px) 18px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0 24px;max-height:calc(100vh - 58px);overflow:auto}.menu.open{display:grid}.menu a{border-bottom:1px solid var(--rule);font-size:17px!important;padding:14px 0!important}.solom{display:block}}
+.porte{display:grid;grid-auto-flow:column;grid-auto-columns:min(270px,72vw);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,16px));padding:4px max(5vw,16px) 16px;scroll-padding-left:max(5vw,16px);scrollbar-width:thin;scrollbar-color:#3a4475 transparent}
+.porte a{scroll-snap-align:start;color:var(--ink);text-decoration:none}
+.porte .th{border-radius:14px;margin-bottom:12px}
+.porte .th img{transition:transform .5s}.porte a:hover .th img{transform:scale(1.05)}
+.porte small{display:block;color:var(--dawn);font-size:14px;margin-bottom:3px}
+.porte b{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:23px;line-height:1.12;display:block}
+.ph2{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 24px;margin-bottom:24px}.ph2 .h2{margin:0}
+.ph2 div{display:flex;gap:8px;align-items:center}
+@media (max-width:760px){.ph2 .arrow{display:none}}
 </style>
 <nav class="nav" aria-label="Sezioni">
  <div class="wrap">
-  <a class="home" href="#inizio">Atlante del tempo</a>
+  <a class="home" href="#inizio"><img src="{{B}}img/icona.svg" alt="" width="28" height="28">Atlante del tempo</a>
+  <div class="menu" id="menu">
   <a class="l" href="#viaggio">Viaggio nel tempo</a>
   <a class="l" href="#racconto">Il racconto</a>
   <a class="l" href="#linea">Linea del tempo</a>
   <a class="l" href="#percorsi">Percorsi</a>
-  <a class="l" href="#vite">Venti vite</a>
   <a class="l" href="#summa">Summa dei simboli</a>
-  <a class="l" href="#fili">I cinque fili</a>
-  <a class="srch" href="#cerca" data-cerca aria-label="Cerca nell'Atlante">⌕ Cerca</a>
-  <a class="ext" href="https://claude.ai/artifact/JDcLJRC67oojRRnjmNW1Tu" target="_blank" rel="noopener">Compendio ↗</a>
+  <a class="l" href="voce/index.html">Tutte le voci</a>
+  <a class="l solom" href="#vite">Venti vite</a>
+  <a class="l solom" href="#fili">I cinque fili</a>
+  <a class="l solom" href="#inizio" data-segnala>Segnala o correggi</a>
   <a class="ext" href="https://zannabianca19.github.io/atlante-del-tempo/sito/en/index.html" hreflang="en" lang="en">English</a>
+  </div>
+  <a class="srch" href="#cerca" data-cerca aria-label="Cerca nell'Atlante">⌕ Cerca</a>
+  <button class="menub" id="menub" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
  </div>
 </nav>
 {{READER}}
@@ -67,11 +81,13 @@ button,input{font:inherit;color:inherit}
 .hero{background:#0a0f24;padding-top:clamp(40px,6vw,88px)}
 .hero .txt{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 56px;align-items:end;padding-inline:max(5vw,16px);max-width:calc(1240px + 10vw);margin:0 auto}
 .hero h1{font-size:clamp(46px,7.4vw,104px);line-height:.98;text-wrap:balance}
-.hero h1 em{font-style:italic;font-weight:600;color:var(--dawn)}
+.hero h1 em{display:block;font-style:italic;font-weight:600;color:var(--dawn)}
 .hero .lead{font-family:Spectral,Georgia,serif;font-size:clamp(17px,1.5vw,19px);color:#d9d3c6;margin:0 0 22px;max-width:46ch}
 .cta{display:flex;flex-wrap:wrap;gap:10px}
 .cta a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;text-decoration:none;font-weight:600;white-space:nowrap}
 .cta .p{background:var(--dawn);color:#1a1020}
+.cta a[hidden]{display:none}
+.cta a{max-width:100%;white-space:normal!important;padding-block:8px!important;line-height:1.3}
 .cta .s{border:1px solid #3a4475;color:var(--ink)}
 .cta a:hover{filter:brightness(1.08)}
 .skybox{position:relative;height:clamp(300px,40vw,560px);margin-top:clamp(8px,2vw,24px)}
@@ -89,11 +105,10 @@ button,input{font:inherit;color:inherit}
 </style>
 <header class="hero homeonly" id="inizio">
  <div class="txt">
-  <p class="kicker" style="color:var(--dawn);font-size:16px;margin-bottom:14px">Atlante del tempo</p>
   <h1>Da ciò che eravamo <em>a ciò che siamo</em></h1>
   <div>
    <p class="lead">{{PRO}}</p>
-   <div class="cta"><a class="p" href="#racconto">Inizia il racconto</a><a class="s" href="#viaggio">Viaggia nel tempo</a></div>
+   <div class="cta"><a class="p" href="#racconto">Inizia il racconto</a><a class="s" href="#viaggio">Viaggia nel tempo</a><a class="s" id="riprendi" href="#racconto" hidden></a></div>
   </div>
  </div>
  <div class="skybox">
@@ -102,11 +117,18 @@ button,input{font:inherit;color:inherit}
  </div>
  <div class="stats">
   <div><b>9</b><span>capitoli, dalle origini a oggi</span></div>
-  <div><b>358</b><span>date su cinque fasce, dalle origini a oggi</span></div>
-  <div><b>2</b><span>libri: il racconto e la Summa dei simboli</span></div>
+  <div><b>{{NDATE}}</b><span>date su cinque fasce, dalle origini a oggi</span></div>
+  <div><b>{{NLUOGHI}}</b><span>date collocate sulla mappa del mondo</span></div>
   <div><b>{{HOURS}}</b><span>ore di lettura in tutto il compendio</span></div>
  </div>
 </header>
+
+<section class="band homeonly" id="scopri" style="padding-bottom:clamp(36px,5vw,72px)">
+ <div class="wrap">
+  <div class="ph2"><h2 class="h2">Dodici porte d'ingresso</h2><div><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none;color:var(--ink);border-radius:999px;padding:0 18px" href="voce/index.html" data-caso>Aprine una a caso</a><button class="arrow" id="pprev" aria-label="Indietro">‹</button><button class="arrow" id="pnext" aria-label="Avanti">›</button></div></div>
+  <div class="porte" id="porte"></div>
+ </div>
+</section>
 
 {{VTIME}}
 
@@ -114,8 +136,14 @@ button,input{font:inherit;color:inherit}
 .quote{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(26px,3.2vw,38px);line-height:1.2;font-weight:600;max-width:40ch;margin:0 0 48px;text-wrap:balance}
 .quote span{color:var(--dawn)}
 .caps{border-top:1px solid var(--rule)}
-.cap{display:grid;grid-template-columns:110px minmax(0,1.5fr) minmax(0,1fr);gap:14px 40px;padding:34px 0;border-bottom:1px solid var(--rule)}
-.cap .num{font-family:"Cormorant Garamond",Georgia,serif;font-size:88px;line-height:.8;color:var(--dawn);font-weight:600}
+.cap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:18px clamp(24px,4vw,56px);padding:40px 0;border-bottom:1px solid var(--rule);align-items:start}
+.cap .cov{position:relative;display:block;border-radius:16px;overflow:hidden;aspect-ratio:3/2;background:var(--band2)}
+.cap .cov img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.cap .cov:hover img{transform:scale(1.04)}
+.cap .cov::after{content:"";position:absolute;inset:0;background:linear-gradient(20deg,rgba(6,9,28,.85) 0,rgba(6,9,28,0) 55%)}
+.cap .cred{display:block;font-size:13px;color:var(--mute);margin-top:8px;text-decoration:none}.cap .cred:hover{text-decoration:underline}
+.cap details{margin-top:12px;font-size:15px}.cap summary{cursor:pointer;color:#c4c7d6;padding:8px 0;min-height:40px}
+.cap .num{position:absolute;left:20px;bottom:18px;z-index:1;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(76px,9vw,120px);line-height:.7;color:var(--dawn);font-weight:600;font-variant-numeric:lining-nums}
 .cap h3{font-size:clamp(30px,3vw,38px);margin-bottom:6px}
 .cap .span{font-size:14px;color:var(--mute);margin:0 0 12px}
 .track{position:relative;height:6px;border-radius:3px;background:var(--band2);margin:0 0 16px;max-width:520px}
@@ -128,8 +156,7 @@ button,input{font:inherit;color:inherit}
 .cap li{padding:8px 0;border-bottom:1px solid var(--rule);font-size:15px;color:#d6d0c3}
 .cap li:last-child{border-bottom:0}
 .cap .rt{font-size:13px;color:var(--mute);margin-top:10px}
-@media (max-width:900px){.cap{grid-template-columns:72px minmax(0,1fr)}.cap .num{font-size:64px}.cap ul{grid-column:2}}
-@media (max-width:520px){.cap{grid-template-columns:minmax(0,1fr)}.cap ul{grid-column:auto}}
+@media (max-width:760px){.cap{grid-template-columns:minmax(0,1fr);padding:30px 0}}
 </style>
 <section class="band homeonly" id="racconto">
  <div class="wrap">
@@ -177,6 +204,8 @@ button,input{font:inherit;color:inherit}
 .ev.sel b{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink)}
 .ev.sel span{font-weight:600}
 .hint{font-size:14px;color:var(--mute);margin-top:10px;max-width:90ch}
+.below[hidden]{display:none}
+.more1{margin-top:14px}
 .below{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,3vw,48px);align-items:start;margin-top:40px}
 @media (max-width:760px){.below{grid-template-columns:minmax(0,1fr)}.btn{padding:0 10px}}
 .card{border-top:3px solid var(--c,var(--ink));padding-top:16px}
@@ -204,7 +233,7 @@ p.sub{margin:0 0 10px;font-size:14px;color:var(--mute)}
  <div class="wrap">
   <p class="kicker">Tutte le date della Cronologia</p>
   <h2 class="h2">La linea del tempo</h2>
-  <p class="intro">Trascina per spostarti, usa la rotella, le dita o i pulsanti per ingrandire, tocca una data per aprirne la scheda. Le quattro fasce scorrono insieme: così si vede che cosa accadeva nello stesso momento in mondi diversi.</p>
+  <p class="intro">Trascina per spostarti, usa la rotella, le dita o i pulsanti per ingrandire, tocca una data per aprirne la voce. Le cinque fasce scorrono insieme: così si vede che cosa accadeva nello stesso momento in mondi diversi.</p>
   <div class="ctl">
    <div class="grp" role="group" aria-label="Zoom">
     <button class="btn" id="out" aria-label="Riduci">−</button>
@@ -228,11 +257,11 @@ p.sub{margin:0 0 10px;font-size:14px;color:var(--mute)}
    <div class="lanes" id="lanes"></div>
   </div>
   <p class="hint">La scala è compressa come la memoria: i millenni lontani occupano poco spazio, gli ultimi secoli molto di più. Ingrandendo, ogni tratto torna quasi proporzionale.</p>
-  <div class="below">
+  <div class="below" hidden>
    <article class="card" id="card" aria-live="polite"></article>
    <aside class="side"><h4>Nello stesso tempo</h4><p class="sub">Che cosa accadeva altrove, più o meno negli stessi anni.</p><div id="same"></div></aside>
   </div>
-  <div class="list"><h4 id="lt">In questa finestra</h4><p class="sub" id="ls"></p><div id="vis" style="columns:2 420px;column-gap:40px"></div></div>
+  <div class="list" id="tlist"><h4 id="lt">In questa finestra</h4><p class="sub" id="ls"></p><div id="vis" style="columns:2 420px;column-gap:40px"></div></div>
  </div>
 </section>
 
@@ -294,7 +323,7 @@ p.sub{margin:0 0 10px;font-size:14px;color:var(--mute)}
 
 <style>
 .threads{width:100%;height:120px;display:block;margin:10px 0 30px}
-.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px 32px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:28px 24px}
 .fi{border-top:3px solid var(--c);padding-top:14px}
 .fi .n{font-family:"Cormorant Garamond",Georgia,serif;font-size:20px;color:var(--c)}
 .fi h3{font-size:27px;margin:4px 0 10px}
@@ -311,6 +340,7 @@ p.sub{margin:0 0 10px;font-size:14px;color:var(--mute)}
 </section>
 
 <style>
+@media (max-width:760px){.pgrid,.sgrid,.fgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,16px));padding:0 max(5vw,16px) 14px;scroll-padding-left:max(5vw,16px);scrollbar-width:thin;scrollbar-color:#3a4475 transparent}.pgrid{background:none;border:0;border-radius:0;gap:12px}.pc,.sgrid>a,.fi{flex:0 0 min(270px,76vw);scroll-snap-align:start}.pc{border:1px solid var(--rule);border-radius:14px}.sgrid{gap:12px!important}.fgrid{gap:20px!important}.cap .read{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}}
 .end{background:linear-gradient(180deg,var(--bg) 0%,#2a2350 55%,#6b3f55 100%);text-align:left}
 .end .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px 64px;align-items:end}
 .end h2{font-size:clamp(34px,4.4vw,54px);text-wrap:balance}
@@ -318,8 +348,9 @@ p.sub{margin:0 0 10px;font-size:14px;color:var(--mute)}
 .end li{counter-increment:c;padding:12px 0 12px 44px;position:relative;border-bottom:1px solid rgba(255,255,255,.14);font-family:Spectral,Georgia,serif}
 .end li::before{content:counter(c);position:absolute;left:0;top:6px;font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;color:var(--dawn)}
 .end li b{font-family:Inter,sans-serif;font-weight:600}
-.foot{font-size:14px;color:#cfc6cf;padding-top:40px;margin-top:56px;border-top:1px solid rgba(255,255,255,.14)}
+.end .foot{display:block;font-size:15px;line-height:1.65;color:#cfc6cf;padding-top:40px;margin-top:56px;border-top:1px solid rgba(255,255,255,.14)}
 .foot a{color:var(--ink)}
+.foot p{max-width:90ch;margin:0 0 14px}.fl{display:flex;flex-wrap:wrap;gap:4px 24px;margin-bottom:22px}.fl a{padding:8px 0}
 @media (max-width:760px){.end .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <footer class="band end">
@@ -335,7 +366,10 @@ p.sub{margin:0 0 10px;font-size:14px;color:var(--mute)}
    <li><b>Collegare sempre.</b> Davanti a un quadro o a una notizia, chiediti in quale capitolo di questa storia si colloca.</li>
   </ol>
  </div>
- <div class="wrap foot"><p style="margin:0 0 10px"><b style="color:var(--ink)">Aggiornamenti.</b> 10 dicembre 2026: nascono il sito, il viaggio nel tempo con 21 periodi, la linea del tempo con 278 date su cinque fasce, le pagine di lettura del compendio con 118 immagini e i nove volumi della Summa. 11 dicembre 2026: tutte le voci rilette e verificate con le loro fonti; arriva la ricerca in tutto il sito; dieci nuove date fuori dall'Europa (Caral, Nok, Zhang Qian, Teotihuacan, Brahmagupta, Grande Zimbabwe, Sundiata, Cahokia, Zheng He, Timbuctù) e altre dieci, dai navigatori Lapita del Pacifico alla fine dell'apartheid, e dieci su Cina e Giappone, dalla ceramica Jōmon alla fine dell'impero cinese; poi altre dieci, da Tamerlano alla guerra del Vietnam, e dieci tra Russia, Medio Oriente e Americhe, dal battesimo della Rus' alla rivoluzione iraniana. Il sito cresce nel tempo: ogni segnalazione dei lettori viene letta e, se corretta, entra nell'aggiornamento successivo.</p>Testi, date e percorsi vengono dal compendio <a href="https://claude.ai/artifact/JDcLJRC67oojRRnjmNW1Tu" target="_blank" rel="noopener">Da ciò che eravamo a ciò che siamo</a>. Il testo di ogni pagina è quello del documento; i grafici interattivi e gli approfondimenti restano nel compendio. Aggiornato l'11 dicembre 2026.<p style="margin:10px 0 0"><b style="color:var(--ink)">Licenza.</b> I testi dell'Atlante sono distribuiti con licenza <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" target="_blank" rel="license noopener">Creative Commons BY-SA 4.0</a>: puoi copiarli, modificarli e riusarli anche per scopi commerciali, purché citi l'Atlante del tempo e condivida il risultato con la stessa licenza. Il codice del sito è libero con licenza MIT. Le immagini hanno ciascuna la propria licenza, indicata nella didascalia.</p></div>
+ <div class="wrap foot"><nav class="fl" aria-label="Altre pagine"><a href="voce/index.html">Tutte le voci</a><a href="https://claude.ai/artifact/JDcLJRC67oojRRnjmNW1Tu" target="_blank" rel="noopener">Compendio ↗</a><a href="https://claude.ai/artifact/YKuyJ96AMpxdseXoBkw1BA" target="_blank" rel="noopener">Summa del simbolismo ↗</a><a href="https://github.com/Zannabianca19/atlante-del-tempo" target="_blank" rel="noopener">Codice e testi su GitHub ↗</a><a href="#inizio" data-segnala>Segnala o correggi</a></nav>
+<p><b style="color:var(--ink)">Novità del 22 dicembre 2026.</b> La mappa del mondo segue i periodi e colloca {{NLUOGHI}} date nel luogo in cui accaddero. Ogni capitolo ha la sua copertina, l'elenco di tutte le voci si filtra e mostra le immagini, e il sito ha un menu pensato per il telefono.</p>
+<p>Ogni voce è stata riletta e porta le sue fonti. Il sito cresce nel tempo: ogni segnalazione viene letta e, se corretta, entra nell'aggiornamento successivo.</p>
+<p><b style="color:var(--ink)">Licenza.</b> I testi dell'Atlante sono distribuiti con licenza <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" target="_blank" rel="license noopener">Creative Commons BY-SA 4.0</a>: puoi copiarli, modificarli e riusarli anche per scopi commerciali, purché citi l'Atlante del tempo e condivida il risultato con la stessa licenza. Il codice del sito è libero con licenza MIT. Le immagini hanno ciascuna la propria licenza, indicata nella pagina della voce. La mappa usa i confini di Natural Earth, di pubblico dominio.</p></div>
 </footer>
 {{FB}}
 {{CERCA}}
@@ -351,6 +385,9 @@ const SITE={{SITE}};
 const READ={{READ}};
 </script>
 <script>
+{{MAPPAJS}}
+</script>
+<script>
 {{SITEJS}}
 </script>
 <script>
@@ -364,6 +401,9 @@ const READ={{READ}};
 </script>
 <script>
 {{CERCAJS}}
+</script>
+<script>
+{{CASAJS}}
 </script>
 </body>
 </html>

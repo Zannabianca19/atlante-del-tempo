@@ -84,50 +84,40 @@ def links(d):
         out.append(('Approfondimenti', 'nel compendio originale', COMP))
     return out
 
-CSS = """:root{color-scheme:dark;--bg:#0a0f24;--ink:#efe8da;--mute:#a9adbf;--rule:#252d52;--band:#111938;--band2:#18214a;--S:#86a0ff;--A:#ff8d70;--P:#f0c25a;--T:#55d6bb;--Y:#c9a4ff;--dawn:#ffc77a}
-*{box-sizing:border-box}html,body{margin:0}
-body{background:radial-gradient(1200px 500px at 70% -10%,#1a2350 0,transparent 70%),var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;min-height:100vh}
-a{color:inherit}
-.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:18px;padding:12px clamp(16px,4vw,40px);background:rgba(10,15,36,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule);font-size:14px}
-.top .brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:21px;font-weight:700;text-decoration:none}
-.top nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}.top nav a{color:var(--mute);text-decoration:none}.top nav a:hover{color:var(--ink)}
-main{max-width:760px;margin:0 auto;padding:clamp(28px,6vw,64px) clamp(18px,4vw,32px) 40px}
-.kick{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:13px;color:var(--mute);margin-bottom:14px}
-.lab{color:var(--c);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:12px}
-.lab:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:7px;box-shadow:0 0 10px var(--c)}
-.when{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(22px,3vw,28px);color:var(--dawn);margin:0 0 4px}
-h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(36px,6vw,58px);line-height:1.02;letter-spacing:-.01em;margin:0 0 22px}
-.fonti ul{margin:0;padding-left:18px;color:var(--mute);font-size:14.5px}.fonti li{margin:6px 0}.fonti a{color:var(--ink);text-decoration-color:var(--rule);text-underline-offset:3px;overflow-wrap:anywhere}.fonti a:hover{text-decoration-color:var(--dawn)}.ver{display:inline-block;margin:0 0 14px;padding:4px 12px;border:1px solid #2f6d5f;border-radius:20px;color:var(--T);font-size:13.5px;background:rgba(85,214,187,.07)}
-.bar{height:3px;width:90px;background:var(--c);border-radius:2px;margin:0 0 28px;box-shadow:0 0 18px var(--c)}
-.txt{font-family:Spectral,Georgia,serif;font-size:19px;line-height:1.7}
-.txt p{margin:0 0 1.1em}.txt p:first-child:first-letter{font-family:"Cormorant Garamond",Georgia,serif;float:left;font-size:3.4em;line-height:.85;padding:.06em .08em 0 0;color:var(--c)}
-section{margin-top:44px;padding-top:24px;border-top:1px solid var(--rule)}
-h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:26px;margin:0 0 14px}
-ul.ln{list-style:none;padding:0;margin:0;display:grid;gap:8px}
-ul.ln a{display:flex;gap:12px;align-items:baseline;padding:12px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--band);text-decoration:none;transition:.15s}
-ul.ln a:hover{border-color:var(--c,var(--dawn));background:var(--band2)}
-ul.ln b{font-weight:600}ul.ln small{color:var(--mute);margin-left:auto;text-align:right;font-size:13px}
-ul.same a{--c:var(--x)}ul.same .d{color:var(--dawn);font-family:"Cormorant Garamond",Georgia,serif;font-size:17px;min-width:118px}
-ul.same .dot{width:8px;height:8px;border-radius:50%;background:var(--x);flex:none;align-self:center}
-.pn{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:44px}
-.pn a{padding:14px 16px;border:1px solid var(--rule);border-radius:12px;text-decoration:none;background:var(--band)}.pn a:hover{border-color:var(--dawn)}
-.pn small{display:block;color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.08em}.pn .r{text-align:right;grid-column:2}
-.foot{margin-top:40px;display:flex;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--mute)}
-.vf{margin:0 0 30px}.vf img{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain;background:#05081a;border-radius:6px}.vf figcaption{margin-top:9px;font-size:13px;line-height:1.5;color:var(--mute)}.vf figcaption a{color:inherit}.vf.forte .vfw{position:relative;overflow:hidden;border-radius:6px}.vf.forte img{filter:blur(26px) brightness(.45);transform:scale(1.08)}.vf.forte.on img{filter:none;transform:none}.vf .avv{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:18px;text-align:center;font-family:Inter,sans-serif;font-size:15px;color:#f3efe6}.vf .avv p{margin:0;max-width:30em}.vf .avv button{font:inherit;font-weight:600;padding:9px 18px;border-radius:999px;border:1px solid #ffc77a;background:rgba(10,15,36,.75);color:#ffc77a;cursor:pointer}.vf.forte.on .avv{display:none}
-.lang{margin-left:auto;padding:2px 10px;border:1px solid var(--rule);border-radius:999px;text-decoration:none;font-size:12.5px}.lang:hover{border-color:var(--dawn)}.note{color:var(--mute);font-size:14.5px}
-.lic{margin-top:22px;font-size:13px;color:var(--mute)}.lic a{color:inherit}
-.btn{display:inline-block;padding:10px 16px;border-radius:999px;border:1px solid var(--rule);text-decoration:none;color:var(--ink);background:var(--band)}
-.btn.main{background:var(--dawn);color:#1b1408;border-color:var(--dawn);font-weight:600}
-@media(max-width:560px){.top{gap:10px}.top .brand{white-space:nowrap;font-size:19px}.top nav{gap:12px;flex-wrap:nowrap;font-size:13px}.top nav a.hm{display:none}ul.same .d{min-width:86px;font-size:15px}ul.ln a{flex-wrap:wrap}ul.ln small{margin-left:0;text-align:left;width:100%}.pn{grid-template-columns:1fr}.pn .r{grid-column:1}}
-"""
-FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Spectral:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap">'
+PUB = 'https://zannabianca19.github.io/atlante-del-tempo/sito/'
+import mappa, shutil
+LUOGHI = mappa.luoghi()
+assert not set(LUOGHI) - set(SL), 'luoghi senza voce: %s' % (set(LUOGHI) - set(SL))
+HAMINI = {f[:-5] for f in os.listdir('../sito/img/t')}
+def th(j, up=''):
+    return '<span class="th">' + (f'<img src="{up}../img/t/{SL[j]}.webp" alt="" width="400" height="300" loading="lazy" decoding="async" onerror="this.remove()">' if SL[j] in HAMINI else '') + '</span>'
+def dove(k, en=False):
+    # piccola mappa centrata sul luogo della voce
+    if k not in LUOGHI: return ''
+    it, eng, x, y = LUOGHI[k]
+    n = eng if en else it
+    return (f'<section><h2>{"Where" if en else "Dove"}</h2><div class="dove" role="img" aria-label="{H(n)}" style="--w:1700px;--mx:{x/1000:.4f};--my:{y/1000:.4f}">'
+            f'<img src="{"../" if en else ""}../img/mappa.svg" alt="" width="2000" height="960" loading="lazy"><i></i><b>{H(n)}</b></div></section>')
+def metadati(k, title, desc, en, ver):
+    u = PUB + ('en/' if en else '') + f'voce/{k}.html'
+    img = PUB + 'img/og.jpg'
+    if k in IMGC and not IMGC[k].get('forte'): img = PUB + IMGC[k]['img']
+    elif k in IMGS: img = PUB + IMGS[k]
+    d = {'@context': 'https://schema.org', '@type': 'Article', 'headline': title, 'description': desc, 'inLanguage': 'en' if en else 'it', 'url': u, 'image': img,
+         'license': 'https://creativecommons.org/licenses/by-sa/4.0/', 'isPartOf': {'@type': 'WebSite', 'name': 'Atlante del tempo', 'url': PUB + ('en/index.html' if en else 'index.html')}}
+    if ver: d['dateModified'] = ver
+    alt = f'<link rel="alternate" hreflang="it" href="{PUB}voce/{k}.html"><link rel="alternate" hreflang="en" href="{PUB}en/voce/{k}.html">' if k in EN else ''
+    return f'<link rel="canonical" href="{u}">{alt}<meta property="og:url" content="{u}"><meta property="og:image" content="{H(img)}"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">' + json.dumps(d, ensure_ascii=False).replace('</', '<\\/') + '</script>\n'
+def coda(en=False):
+    return f'<script src="{"../" if en else ""}../voce/voce.js" defer></script></main></body></html>'
 
-def head(title, desc, url):
+def head(title, desc, url, meta=''):
+    up = ''
     return f'''<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{H(title)}</title><meta name="description" content="{H(desc)}">
-<meta property="og:title" content="{H(title)}"><meta property="og:description" content="{H(desc)}"><meta property="og:type" content="article">
-{FONTS}<style>{CSS}</style></head><body>
-<header class="top"><a class="brand" href="../index.html">Atlante del tempo</a><nav><a href="../index.html#linea">Linea del tempo</a><a class="hm" href="../index.html#viaggio">Viaggio nel tempo</a><a href="index.html">Tutte le voci</a></nav></header>'''
+{meta}<meta property="og:title" content="{H(title)}"><meta property="og:description" content="{H(desc)}"><meta property="og:type" content="article"><meta property="og:site_name" content="Atlante del tempo"><meta name="theme-color" content="#0a0f24">
+<link rel="icon" href="{up}../img/icona.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}../img/f/f.css"><link rel="stylesheet" href="{up}../voce/stile.css"></head><body>
+<header class="top"><a class="brand" href="../index.html"><img src="{up}../img/icona.svg" alt="" width="26" height="26">Atlante del tempo</a><nav><a href="../index.html#linea">Linea del tempo</a><a class="hm" href="../index.html#viaggio">Mappa</a><a href="index.html">Tutte le voci</a></nav></header>'''
 
 os.makedirs('../sito/voce', exist_ok=True)
 def fonti_html(i):
@@ -213,36 +203,43 @@ for i, e in enumerate(EV):
     w, paras = TX[i]
     m = (s + en) / 2; fu = f(m); ci = capof(m)
     near = sorted([(abs(f((o[0] + o[1]) / 2) - fu), j) for j, o in enumerate(EV) if j != i and o[4] != l])
-    near = sorted([j for dd, j in near if dd < 0.09][:7], key=lambda j: EV[j][0])
+    near = sorted([j for dd, j in near if dd < 0.09][:8], key=lambda j: EV[j][0])
     lk = links(d)
     lk.append(('Capitolo %d del racconto' % (ci + 1), CAP[ci][2] + ': l\'epoca di questa voce', '../index.html#leggi-cap-%d' % (ci + 1))) if not any(x[2].endswith('cap-%d' % (ci + 1)) for x in lk) else None
     wk = 'https://it.wikipedia.org/w/index.php?search=' + urllib.parse.quote(w or t)
     desc = re.sub(r'\s+', ' ', paras[0])[:155].rsplit(' ', 1)[0] + '…'
-    pg = head(f'{t} ({q}) · Atlante del tempo', desc, SL[i])
-    if SL[i] in EN:
-        pg = pg.replace('</title>', '</title><link rel="alternate" hreflang="en" href="%s%s.html">' % (ENURL, SL[i]), 1)
+    pg = head(f'{t} ({q}) · Atlante del tempo', desc, SL[i], metadati(SL[i], t, desc, False, FONTI[i][1]))
     pg += f'''<main style="--c:var(--{l})"><div class="kick"><span class="lab">{H(LANE[l])}</span><span>{H(al)}</span><span>Capitolo {ci+1}: {H(CAP[ci][2])}</span>{f'<a class="lang" href="{ENURL}{SL[i]}.html" hreflang="en" lang="en">English</a>' if SL[i] in EN else ''}</div>
 <p class="when">{H(q)}</p><h1>{H(t)}</h1><div class="bar"></div>
-{fig_html(SL[i])}<div class="txt">{''.join('<p>%s</p>' % H(p) for p in paras)}</div>{fonti_html(i)}
+{fig_html(SL[i])}<div class="txt">{''.join('<p>%s</p>' % H(p) for p in paras)}</div>{dove(SL[i])}{fonti_html(i)}
 <section><h2>Per saperne di più</h2><ul class="ln">{''.join(f'<li><a href="{H(x[2])}"><b>{H(x[0])}</b><small>{H(x[1])}</small></a></li>' for x in lk)}
 <li><a href="{H(wk)}" target="_blank" rel="noopener"><b>Wikipedia ↗</b><small>{H(w or t)}</small></a></li></ul></section>
-<section><h2>Nello stesso tempo</h2>{'<ul class="ln same">' + ''.join(f'<li><a href="{SL[j]}.html" style="--x:var(--{EV[j][4]})"><span class="dot"></span><span class="d">{H(EV[j][2])}</span><b>{H(EV[j][3])}</b></a></li>' for j in near) + '</ul>' if near else '<p style="color:var(--mute)">Nella cronologia non ci sono altre date vicine.</p>'}</section>
+<section><h2>Nello stesso tempo</h2>{'<ul class="near">' + ''.join(f'<li><a href="{SL[j]}.html" style="--x:var(--{EV[j][4]})">{th(j)}<span class="d">{H(EV[j][2])}</span><b>{H(EV[j][3])}</b></a></li>' for j in near) + '</ul>' if near else '<p style="color:var(--mute)">Nella cronologia non ci sono altre date vicine.</p>'}</section>
 <nav class="pn">{f'<a href="{SL[i-1]}.html"><small>← Prima</small>{H(EV[i-1][3])}</a>' if i else ''}{f'<a class="r" href="{SL[i+1]}.html"><small>Dopo →</small>{H(EV[i+1][3])}</a>' if i + 1 < len(EV) else ''}</nav>
-<div class="foot"><a class="btn main" href="../index.html#voce-{SL[i]}">Vedi sulla linea del tempo</a><a class="btn" href="../index.html#segnala-{SL[i]}">Segnala un errore o una correzione</a></div>
+<div class="foot"><a class="btn main" href="../index.html#voce-{SL[i]}">Vedi sulla linea del tempo</a><button class="btn" type="button" data-cond>Condividi</button><a class="btn" href="index.html" data-caso>Una voce a caso</a><a class="btn" href="../index.html#segnala-{SL[i]}">Segnala un errore o una correzione</a></div>
 <p class="lic">Testo con licenza <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" target="_blank" rel="license noopener">CC BY-SA 4.0</a>: puoi riusarlo citando l'Atlante del tempo e condividendolo con la stessa licenza.</p>
-</main></body></html>'''
+{coda()}'''
     open('../sito/voce/%s.html' % SL[i], 'w').write(pg)
     idx.append((i, SL[i]))
 
+LANE_EN = {'S': 'History and power', 'A': 'Art and architecture', 'P': 'Ideas, faiths and words', 'T': 'Science and discovery', 'Y': 'Symbols'}
+def filtri(en):
+    q = 'Search the entries' if en else 'Cerca tra le voci'; es = 'Rome, plague, 1789…' if en else 'Roma, peste, 1789…'
+    return (f'<div class="filt"><input id="fq" type="search" placeholder="{q}: {es}" aria-label="{q}" autocomplete="off"><div class="chips" id="fc">'
+      + ''.join(f'<button type="button" data-l="{k}" aria-pressed="false" style="--x:var(--{k})"><i></i>{n}</button>' for k, n in (LANE_EN if en else LANE).items())
+      + '</div><div class="note" id="fn" aria-live="polite"></div></div>')
+def salti(caps, lab):
+    return f'<nav class="chips" style="flex-wrap:wrap;margin-top:18px" aria-label="{lab}">' + ''.join(f'<a href="#c{i+1}">{i+1}. {H(n)}</a>' for i, n in enumerate(caps)) + '</nav>'
 # indice di tutte le voci
 pg = head('Tutte le voci · Atlante del tempo', 'Tutte le date della linea del tempo, ognuna con la sua spiegazione.', 'index')
-pg += '<main style="max-width:900px"><p class="when">%d voci</p><h1>Tutte le voci</h1><div class="bar" style="--c:var(--dawn)"></div>' % len(EV)
+pg += '<main class="idx" style="max-width:1080px"><p class="when">%d voci</p><h1>Tutte le voci</h1><div class="bar" style="--c:var(--dawn)"></div>' % len(EV)
 pg += '<p class="note">Le voci tradotte sono anche <a href="'+ENURL+'index.html" hreflang="en">in inglese</a> (%d su %d).</p>' % (len(EN), len(EV))
+pg += salti([c[2] for c in CAP], 'Capitoli') + filtri(False)
 for ci, c in enumerate(CAP):
     items = [i for i in range(len(EV)) if capof((EV[i][0] + EV[i][1]) / 2) == ci]
     if not items: continue
-    pg += f'<section><h2>{ci+1}. {H(c[2])}</h2><ul class="ln same">' + ''.join(f'<li><a href="{SL[i]}.html" style="--x:var(--{EV[i][4]})"><span class="dot"></span><span class="d">{H(EV[i][2])}</span><b>{H(EV[i][3])}</b></a></li>' for i in items) + '</ul></section>'
-pg += '</main></body></html>'
+    pg += f'<section id="c{ci+1}"><h2>{ci+1}. {H(c[2])}</h2><ul class="all">' + ''.join(f'<li data-l="{EV[i][4]}"><a href="{SL[i]}.html" style="--x:var(--{EV[i][4]})">{th(i)}<span><span class="d">{H(EV[i][2])}</span><b>{H(EV[i][3])}</b></span></a></li>' for i in items) + '</ul></section>'
+pg += coda()
 open('../sito/voce/index.html', 'w').write(pg)
 for old, new in ALIAS.items():
     assert new in SL, new
@@ -253,7 +250,6 @@ json.dump([[SL[i], e[3], e[2], e[4], ' '.join(TX[i][1])] for i, e in enumerate(E
 print('Voci generate:', len(EV))
 
 # ---------- pagine in inglese: ../sito/en/voce/<chiave>.html ----------
-LANE_EN = {'S': 'History and power', 'A': 'Art and architecture', 'P': 'Ideas, faiths and words', 'T': 'Science and discovery', 'Y': 'Symbols'}
 CAP_EN = ['Origins', 'The first civilisations', 'The Axial Age and the classical world', 'The millennium of faiths', 'The world grows wider', 'Reason and revolutions', 'The century of machines and nations', 'The short century', 'What we are today']
 MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December']
 def dateen(d):
@@ -261,12 +257,13 @@ def dateen(d):
 os.makedirs('../sito/en/voce', exist_ok=True)
 for old in glob.glob('../sito/en/voce/*.html'):
     os.remove(old)
-def head_en(title, desc, it_href):
+def head_en(title, desc, it_href, meta=''):
+    up = '../'
     return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{H(title)}</title><meta name="description" content="{H(desc)}">{f'<link rel="alternate" hreflang="it" href="{it_href}">' if it_href else ''}
-<meta property="og:title" content="{H(title)}"><meta property="og:description" content="{H(desc)}"><meta property="og:type" content="article">
-{FONTS}<style>{CSS}</style></head><body>
-<header class="top"><a class="brand" href="../index.html">Atlante del tempo</a><nav><a href="../index.html#linea">Timeline</a><a href="index.html">All entries</a>{f'<a href="{it_href}" hreflang="it" lang="it">Italiano</a>' if it_href else ''}</nav></header>'''
+<title>{H(title)}</title><meta name="description" content="{H(desc)}">
+{meta}<meta property="og:title" content="{H(title)}"><meta property="og:description" content="{H(desc)}"><meta property="og:type" content="article"><meta property="og:site_name" content="Atlante del tempo"><meta name="theme-color" content="#0a0f24">
+<link rel="icon" href="{up}../img/icona.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}../img/f/f.css"><link rel="stylesheet" href="{up}../voce/stile.css"></head><body>
+<header class="top"><a class="brand" href="../index.html"><img src="{up}../img/icona.svg" alt="" width="26" height="26">Atlante del tempo</a><nav><a href="../index.html#linea">Timeline</a><a href="index.html">All entries</a>{f'<a href="{it_href}" hreflang="it" lang="it">Italiano</a>' if it_href else ''}</nav></header>'''
 LIC_EN = {'pubblico dominio': 'public domain'}
 def fig_en(key):
     if key in IMGC: return fig_commons(key, en=True, up='../../')
@@ -295,29 +292,36 @@ for n, i in enumerate(ENI):
     T, D, W, paras = EN[k]
     m = (s0 + en_) / 2; fu = f(m); ci = capof(m)
     near = sorted([(abs(f((EV[j][0] + EV[j][1]) / 2) - fu), j) for j in ENI if j != i and EV[j][4] != l])
-    near = sorted([j for dd, j in near if dd < 0.09][:7], key=lambda j: EV[j][0])
+    near = sorted([j for dd, j in near if dd < 0.09][:8], key=lambda j: EV[j][0])
     desc = re.sub(r'\s+', ' ', paras[0])[:155].rsplit(' ', 1)[0] + '…'
-    pg = head_en(f'{T} ({D}) · Atlante del tempo', desc, f'../../voce/{k}.html')
+    pg = head_en(f'{T} ({D}) · Atlante del tempo', desc, f'../../voce/{k}.html', metadati(k, T, desc, True, FONTI[i][1]))
     wk = 'https://en.wikipedia.org/w/index.php?search=' + urllib.parse.quote(W)
     prv = ENI[n - 1] if n else None; nxt = ENI[n + 1] if n + 1 < len(ENI) else None
     pg += f'''<main style="--c:var(--{l})"><div class="kick"><span class="lab">{H(LANE_EN[l])}</span><span>Chapter {ci+1}: {H(CAP_EN[ci])}</span><a class="lang" href="../../voce/{k}.html" hreflang="it" lang="it">Italiano</a></div>
 <p class="when">{H(D)}</p><h1>{H(T)}</h1><div class="bar"></div>
-{fig_en(k)}<div class="txt">{''.join('<p>%s</p>' % H(p) for p in paras)}</div>{fonti_en(i)}
+{fig_en(k)}<div class="txt">{''.join('<p>%s</p>' % H(p) for p in paras)}</div>{dove(k, True)}{fonti_en(i)}
 <section><h2>Learn more</h2><ul class="ln"><li><a href="{H(wk)}" target="_blank" rel="noopener"><b>Wikipedia ↗</b><small>{H(W)}</small></a></li>
 <li><a href="../index.html#leggi-cap-{ci+1}"><b>Chapter {ci+1} of the story</b><small>{H(CAP_EN[ci]) if ('cap-%d' % (ci+1)) in READ_EN else 'in Italian for now'}</small></a></li></ul></section>
-<section><h2>At the same time</h2>{'<ul class="ln same">' + ''.join(f'<li><a href="{SL[j]}.html" style="--x:var(--{EV[j][4]})"><span class="dot"></span><span class="d">{H(EN[SL[j]][1])}</span><b>{H(EN[SL[j]][0])}</b></a></li>' for j in near) + '</ul>' if near else '<p class="note">No other translated entries are close in time yet.</p>'}</section>
+<section><h2>At the same time</h2>{'<ul class="near">' + ''.join(f'<li><a href="{SL[j]}.html" style="--x:var(--{EV[j][4]})">{th(j, "../")}<span class="d">{H(EN[SL[j]][1])}</span><b>{H(EN[SL[j]][0])}</b></a></li>' for j in near) + '</ul>' if near else '<p class="note">No other translated entries are close in time yet.</p>'}</section>
 <nav class="pn">{f'<a href="{SL[prv]}.html"><small>← Earlier</small>{H(EN[SL[prv]][0])}</a>' if prv is not None else ''}{f'<a class="r" href="{SL[nxt]}.html"><small>Later →</small>{H(EN[SL[nxt]][0])}</a>' if nxt is not None else ''}</nav>
-<div class="foot"><a class="btn main" href="../index.html#voce-{k}">See it on the timeline</a><a class="btn" href="../index.html#segnala-{k}">Report an error</a></div>
+<div class="foot"><a class="btn main" href="../index.html#voce-{k}">See it on the timeline</a><button class="btn" type="button" data-cond>Share</button><a class="btn" href="index.html" data-caso>Random entry</a><a class="btn" href="../index.html#segnala-{k}">Report an error</a></div>
 <p class="lic">Text licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="license noopener">CC BY-SA 4.0</a>: you may reuse it if you credit Atlante del tempo and share it under the same licence. Translated from the Italian original.</p>
-</main></body></html>'''
+{coda(True)}'''
     open('../sito/en/voce/%s.html' % k, 'w').write(pg)
 pg = head_en('All entries in English · Atlante del tempo', 'Atlante del tempo in English: a timeline of human history, from the origins to today.', '../../voce/index.html')
-pg += '<main style="max-width:900px"><p class="when">%d of %d entries</p><h1>Atlante del tempo in English</h1><div class="bar" style="--c:var(--dawn)"></div><p class="note">A timeline of human history, from the first stone tools to today: power, art, ideas, science and symbols. You can also explore every entry on the <a href="../index.html#linea">interactive timeline</a>.</p>' % (len(ENI), len(EV))
+pg += '<main class="idx" style="max-width:1080px"><p class="when">%d of %d entries</p><h1>Atlante del tempo in English</h1><div class="bar" style="--c:var(--dawn)"></div><p class="note">A timeline of human history, from the first stone tools to today: power, art, ideas, science and symbols. You can also explore every entry on the <a href="../index.html#linea">interactive timeline</a>.</p>' % (len(ENI), len(EV))
+pg += salti(CAP_EN, 'Chapters') + filtri(True)
 for ci, c in enumerate(CAP_EN):
     items = [i for i in ENI if capof((EV[i][0] + EV[i][1]) / 2) == ci]
     if not items: continue
-    pg += f'<section><h2>{ci+1}. {H(c)}</h2><ul class="ln same">' + ''.join(f'<li><a href="{SL[i]}.html" style="--x:var(--{EV[i][4]})"><span class="dot"></span><span class="d">{H(EN[SL[i]][1])}</span><b>{H(EN[SL[i]][0])}</b></a></li>' for i in items) + '</ul></section>'
-pg += '</main></body></html>'
+    pg += f'<section id="c{ci+1}"><h2>{ci+1}. {H(c)}</h2><ul class="all">' + ''.join(f'<li data-l="{EV[i][4]}"><a href="{SL[i]}.html" style="--x:var(--{EV[i][4]})">{th(i, "../")}<span><span class="d">{H(EN[SL[i]][1])}</span><b>{H(EN[SL[i]][0])}</b></span></a></li>' for i in items) + '</ul></section>'
+pg += coda(True)
 open('../sito/en/voce/index.html', 'w').write(pg)
 json.dump([[SL[i], EN[SL[i]][0], EN[SL[i]][1], EV[i][4], ' '.join(EN[SL[i]][3])] for i in ENI], open('../sito/en/voce/cerca.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 print('Voci in inglese:', len(ENI))
+
+# grafica e funzioni condivise dalle pagine; mappa del sito per i motori di ricerca
+shutil.copy('stile.css', '../sito/voce/stile.css'); shutil.copy('voce.js', '../sito/voce/voce.js')
+urls = [(PUB + p, '') for p in ('index.html', 'en/index.html', 'voce/index.html', 'en/voce/index.html')]
+urls += [(PUB + 'voce/%s.html' % k, FONTI[i][1]) for i, k in enumerate(SL)] + [(PUB + 'en/voce/%s.html' % SL[i], FONTI[i][1]) for i in ENI]
+open('../sito/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join('<url><loc>%s</loc>%s</url>\n' % (H(u), '<lastmod>%s</lastmod>' % d if d else '') for u, d in urls) + '</urlset>\n')

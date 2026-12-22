@@ -1,0 +1,343 @@
+# Un luogo per ogni voce che ne ha uno: chiave | nome italiano | nome inglese | latitudine | longitudine
+# È il luogo più rappresentativo, non l'unico possibile. Le voci senza un luogo solo non compaiono.
+primi-utensili-di-pietra-scheggiata | Lomekwi | Lomekwi | 3.9 | 35.8
+lucy-australopiteca | Hadar | Hadar | 11.1 | 40.6
+compare-homo-sapiens | Jebel Irhoud | Jebel Irhoud | 31.9 | -8.9
+blombos-il-primo-laboratorio-dell-ocra-rossa | Blombos | Blombos | -34.41 | 21.22
+il-piu-antico-disegno-astratto-conosciuto-a-blombos | Blombos | Blombos | -34.41 | 21.22
+mano-in-negativo-di-muna-la-pittura-rupestre-piu-antica | Muna | Muna | -4.9 | 122.6
+i-primi-esseri-umani-arrivano-in-australia | Madjedbebe | Madjedbebe | -12.5 | 132.9
+l-uomo-leone-la-piu-antica-scultura-di-un-essere-immaginario | Hohlenstein-Stadel | Hohlenstein-Stadel | 48.55 | 10.17
+le-prime-statuette-femminili-le-veneri | Hohle Fels | Hohle Fels | 48.38 | 9.75
+le-impronte-di-white-sands-esseri-umani-nelle-americhe | White Sands | White Sands | 32.8 | -106.3
+la-ceramica-jomon-in-giappone | Sannai-Maruyama | Sannai-Maruyama | 40.8 | 140.7
+gobekli-tepe | Göbekli Tepe | Göbekli Tepe | 37.22 | 38.92
+nasce-l-agricoltura-nella-mezzaluna-fertile | Mezzaluna Fertile | Fertile Crescent | 36.4 | 40.5
+gobekli-tepe-pilastri-corpo-e-bestiario-scolpito | Göbekli Tepe | Göbekli Tepe | 37.22 | 38.92
+catalhoyuk-toro-corna-e-avvoltoi-nelle-case | Çatalhöyük | Çatalhöyük | 37.67 | 32.83
+otzi-nell-eta-del-rame | Alpi Venoste | Ötztal Alps | 46.78 | 10.84
+prime-tavolette-scritte-a-uruk | Uruk | Uruk | 31.32 | 45.64
+newgrange-la-spirale-e-il-sole-del-solstizio | Newgrange | Newgrange | 53.69 | -6.48
+la-stella-a-otto-punte-significa-dio-in-cuneiforme | Uruk | Uruk | 31.32 | 45.64
+narmer-unifica-l-egitto | Ieracompoli | Hierakonpolis | 25.1 | 32.78
+caral-la-prima-citta-delle-americhe | Caral | Caral | -10.89 | -77.52
+stendardo-di-ur-e-tombe-reali-di-ur | Ur | Ur | 30.96 | 46.1
+fase-matura-della-civilta-dell-indo | Mohenjo-daro | Mohenjo-daro | 27.33 | 68.14
+grande-piramide-di-giza | Giza | Giza | 29.98 | 31.13
+sargon-di-akkad-primo-impero | Akkad | Akkad | 33.1 | 44.1
+codice-di-hammurabi | Babilonia | Babylon | 32.54 | 44.42
+l-epopea-di-gilgamesh | Ninive | Nineveh | 36.36 | 43.15
+civilta-micenea-in-grecia-i-palazzi-di-creta-cadono-verso-il-1450 | Micene | Mycenae | 37.73 | 22.76
+in-sardegna-si-costruiscono-migliaia-di-nuraghi | Barumini | Barumini | 39.71 | 8.99
+dinastia-shang | Anyang | Anyang | 36.13 | 114.3
+i-navigatori-lapita-popolano-le-isole-del-pacifico | Lapita | Lapita | -21 | 164.7
+il-libro-dei-morti-e-il-giudizio-dell-anima | Tebe | Thebes | 25.73 | 32.6
+si-diffonde-la-lavorazione-del-ferro | Hattusa | Hattusa | 40.02 | 34.61
+hatshepsut-la-donna-faraone | Tebe | Thebes | 25.73 | 32.6
+il-primo-uroboro-nella-tomba-di-tutankhamon | Tebe | Thebes | 25.73 | 32.6
+i-templi-di-ramses-ii-ad-abu-simbel | Abu Simbel | Abu Simbel | 22.34 | 31.63
+la-porta-dei-leoni-di-micene | Micene | Mycenae | 37.73 | 22.76
+chavin-de-huantar-il-santuario-delle-ande | Chavín | Chavín | -9.59 | -77.18
+primi-giochi-olimpici | Olimpia | Olympia | 37.64 | 21.63
+fondazione-di-roma-leggenda | Roma | Rome | 41.89 | 12.49
+prime-monete-coniate-nel-regno-di-lidia | Sardi | Sardis | 38.49 | 28.04
+ciro-il-grande-fonda-l-impero-persiano | Pasargade | Pasargadae | 30.2 | 53.18
+la-porta-di-ishtar-leoni-tori-e-draghi | Babilonia | Babylon | 32.54 | 44.42
+nasce-la-repubblica-romana | Roma | Rome | 41.89 | 12.49
+il-faravahar-sulle-pareti-di-persepoli | Persepoli | Persepolis | 29.93 | 52.89
+le-terrecotte-di-nok-in-nigeria | Nok | Nok | 9.5 | 8.02
+le-linee-di-nazca-nel-deserto | Nazca | Nazca | -14.74 | -75.13
+monte-alban-la-citta-degli-zapotechi | Monte Albán | Monte Albán | 17.04 | -96.77
+maratona-e-salamina | Maratona | Marathon | 38.12 | 23.97
+ippocrate-le-malattie-hanno-cause-naturali | Coo | Kos | 36.89 | 27.29
+costruzione-del-partenone-ad-atene | Atene | Athens | 37.97 | 23.73
+sofocle-edipo-re | Atene | Athens | 37.97 | 23.73
+la-repubblica-di-platone-e-la-politica-di-aristotele | Atene | Athens | 37.97 | 23.73
+morte-di-socrate | Atene | Athens | 37.97 | 23.73
+conquiste-di-alessandro-magno | Pella | Pella | 40.76 | 22.52
+ashoka-in-india | Pataliputra | Pataliputra | 25.61 | 85.14
+meroe-e-le-piramidi-del-regno-di-kush | Meroë | Meroë | 16.94 | 33.75
+guerre-puniche | Cartagine | Carthage | 36.85 | 10.32
+il-capitello-dei-leoni-di-sarnath | Sarnath | Sarnath | 25.38 | 83.02
+qin-shi-huang-unifica-la-cina | Xianyang | Xianyang | 34.33 | 108.71
+le-grotte-dipinte-di-ajanta | Ajanta | Ajanta | 20.55 | 75.7
+zhang-qian-e-l-apertura-della-via-della-seta | Chang'an | Chang'an | 34.34 | 108.94
+calcestruzzo-e-arco-romani-acquedotti-e-cupole | Roma | Rome | 41.89 | 12.49
+teotihuacan-la-citta-degli-dei | Teotihuacan | Teotihuacan | 19.69 | -98.84
+augusto-primo-imperatore | Roma | Rome | 41.89 | 12.49
+muore-virgilio-augusto-fa-pubblicare-l-eneide-incompiuta | Brindisi | Brindisi | 40.63 | 17.94
+ara-pacis-di-augusto | Roma | Rome | 41.89 | 12.49
+ovidio-metamorfosi | Roma | Rome | 41.89 | 12.49
+crocifissione-di-gesu | Gerusalemme | Jerusalem | 31.78 | 35.23
+la-rivolta-delle-sorelle-trung | Me Linh | Mê Linh | 21.18 | 105.72
+i-misteri-di-mitra-e-i-suoi-sette-gradi | Roma | Rome | 41.89 | 12.49
+la-carta-in-cina | Luoyang | Luoyang | 34.62 | 112.45
+galeno-e-la-teoria-dei-quattro-umori | Roma | Rome | 41.89 | 12.49
+ireneo-lega-i-quattro-viventi-ai-quattro-evangelisti | Lione | Lyon | 45.76 | 4.84
+il-physiologus-matrice-dei-bestiari | Alessandria d'Egitto | Alexandria | 31.2 | 29.92
+i-maya-dell-eta-classica-citta-scrittura-e-calendario | Tikal | Tikal | 17.22 | -89.62
+il-regno-di-aksum-in-etiopia-si-converte-al-cristianesimo | Aksum | Aksum | 14.13 | 38.72
+il-chi-rho-di-costantino | Roma | Rome | 41.89 | 12.49
+editto-di-milano | Milano | Milan | 45.46 | 9.19
+nalanda-la-grande-universita-buddhista | Nalanda | Nalanda | 25.14 | 85.44
+fine-dell-impero-romano-d-occidente | Ravenna | Ravenna | 44.42 | 12.2
+tiwanaku-la-citta-sul-lago-titicaca | Tiwanaku | Tiwanaku | -16.55 | -68.67
+santa-sofia-a-costantinopoli | Costantinopoli | Constantinople | 41.01 | 28.98
+nascono-in-cina-gli-esami-imperiali | Chang'an | Chang'an | 34.34 | 108.94
+il-gran-canale-cinese-unisce-il-nord-e-il-sud | Luoyang | Luoyang | 34.62 | 112.45
+dinastia-tang | Chang'an | Chang'an | 34.34 | 108.94
+egira-di-maometto | Medina | Medina | 24.47 | 39.61
+brahmagupta-scrive-le-regole-dello-zero | Bhinmal | Bhinmal | 25 | 72.26
+silla-unifica-la-corea | Gyeongju | Gyeongju | 35.84 | 129.21
+srivijaya-il-regno-che-dominava-gli-stretti | Palembang | Palembang | -2.99 | 104.76
+la-cupola-della-roccia-a-gerusalemme | Gerusalemme | Jerusalem | 31.78 | 35.23
+il-grande-buddha-del-todai-ji-a-nara | Nara | Nara | 34.69 | 135.84
+heian-kyo-l-odierna-kyoto-diventa-capitale-del-giappone | Kyoto | Kyoto | 35.01 | 135.77
+carlo-magno-imperatore | Roma | Rome | 41.89 | 12.49
+borobudur-a-giava | Borobudur | Borobudur | -7.61 | 110.2
+le-mille-e-una-notte | Baghdad | Baghdad | 33.31 | 44.37
+al-khwarizmi-scrive-il-libro-dell-algebra-a-baghdad | Baghdad | Baghdad | 33.31 | 44.37
+venezia-sceglie-il-leone-di-san-marco | Venezia | Venice | 45.43 | 12.34
+la-stampa-su-legno-in-cina-sutra-del-diamante-868 | Dunhuang | Dunhuang | 40.04 | 94.8
+il-battesimo-della-rus-di-kiev | Kiev | Kyiv | 50.45 | 30.52
+genji-monogatari-l-europa-rinasce | Kyoto | Kyoto | 35.01 | 135.77
+la-scuola-medica-salernitana | Salerno | Salerno | 40.68 | 14.76
+i-thule-antenati-degli-inuit-attraversano-l-artico | Artico canadese | Canadian Arctic | 74.7 | -94.9
+in-cina-nasce-la-prima-banconota-di-stato | Chengdu | Chengdu | 30.66 | 104.07
+il-canone-della-medicina-di-avicenna | Isfahan | Isfahan | 32.65 | 51.67
+bagan-la-citta-dei-templi | Bagan | Bagan | 21.17 | 94.86
+cahokia-la-citta-dei-tumuli-sul-mississippi | Cahokia | Cahokia | 38.66 | -90.06
+scisma-d-oriente | Costantinopoli | Constantinople | 41.01 | 28.98
+i-turchi-selgiuchidi-vincono-a-manzikert-ed-entrano-in-anatolia | Manzikert | Manzikert | 39.14 | 42.54
+mapungubwe-e-il-rinoceronte-d-oro | Mapungubwe | Mapungubwe | -22.21 | 29.39
+universita-di-bologna-data-tradizionale | Bologna | Bologna | 44.49 | 11.34
+prima-crociata | Clermont | Clermont | 45.78 | 3.08
+angkor-wat-in-cambogia | Angkor | Angkor | 13.41 | 103.87
+grande-zimbabwe-la-citta-di-pietra | Grande Zimbabwe | Great Zimbabwe | -20.27 | 30.93
+inizia-la-costruzione-di-notre-dame-di-parigi | Parigi | Paris | 48.86 | 2.35
+le-chiese-scavate-nella-roccia-di-lalibela | Lalibela | Lalibela | 12.03 | 39.04
+il-primo-shogun-nasce-il-governo-dei-samurai | Kamakura | Kamakura | 35.32 | 139.55
+i-villaggi-nella-roccia-di-mesa-verde | Mesa Verde | Mesa Verde | 37.18 | -108.49
+il-labirinto-della-cattedrale-di-chartres | Chartres | Chartres | 48.45 | 1.49
+impero-mongolo-marco-polo | Karakorum | Karakorum | 47.2 | 102.83
+magna-carta-in-inghilterra | Runnymede | Runnymede | 51.44 | -.56
+sundiata-fonda-l-impero-del-mali | Niani | Niani | 11.38 | -8.38
+i-moai-di-rapa-nui | Rapa Nui | Rapa Nui | -27.12 | -109.29
+firenze-conia-il-fiorino-d-oro | Firenze | Florence | 43.77 | 11.26
+i-mongoli-distruggono-baghdad-i-mamelucchi-li-fermano-ad-ain-jalut | Baghdad | Baghdad | 33.31 | 44.37
+i-polinesiani-raggiungono-la-nuova-zelanda | Wairau Bar | Wairau Bar | -41.51 | 174.07
+kilwa-e-le-citta-swahili-dell-oceano-indiano | Kilwa | Kilwa | -8.96 | 39.51
+dante-scrive-la-divina-commedia | Ravenna | Ravenna | 44.42 | 12.2
+giotto-affresca-la-cappella-degli-scrovegni-a-padova | Padova | Padua | 45.41 | 11.88
+pellegrinaggio-di-mansa-musa | La Mecca | Mecca | 21.42 | 39.83
+gli-aztechi-fondano-tenochtitlan | Città del Messico | Mexico City | 19.43 | -99.13
+petrarca-incoronato-poeta-in-campidoglio | Roma | Rome | 41.89 | 12.49
+peste-nera | Messina | Messina | 38.19 | 15.55
+boccaccio-scrive-il-decameron | Firenze | Florence | 43.77 | 11.26
+nasce-ayutthaya-capitale-del-siam | Ayutthaya | Ayutthaya | 14.35 | 100.57
+la-stella-di-davide-come-emblema-della-comunita-di-praga | Praga | Prague | 50.09 | 14.42
+la-corte-dei-leoni-dell-alhambra | Granada | Granada | 37.18 | -3.59
+tamerlano-fa-di-samarcanda-la-capitale-di-un-impero | Samarcanda | Samarkand | 39.65 | 66.98
+il-jikji-il-piu-antico-libro-stampato-a-caratteri-mobili-di-metallo | Cheongju | Cheongju | 36.64 | 127.47
+ibn-khaldun-scrive-la-muqaddima | Qal'at Ibn Salama | Qal'at Ibn Salama | 35.2 | 1.2
+il-sultanato-di-malacca-crocevia-dei-mari-d-asia | Malacca | Malacca | 2.19 | 102.25
+le-sette-spedizioni-dell-ammiraglio-zheng-he | Nanchino | Nanjing | 32.06 | 118.8
+la-citta-proibita-di-pechino | Pechino | Beijing | 39.92 | 116.39
+i-fratelli-limbourg-miniano-le-tres-riches-heures-del-duca-di-berry | Bourges | Bourges | 47.08 | 2.4
+brunelleschi-costruisce-la-cupola-di-santa-maria-del-fiore | Firenze | Florence | 43.77 | 11.26
+l-osservatorio-di-ulugh-beg-a-samarcanda | Samarcanda | Samarkand | 39.65 | 66.98
+pachacutec-crea-l-impero-inca | Cuzco | Cusco | -13.52 | -71.98
+il-re-sejong-promulga-l-alfabeto-coreano-hangul | Seul | Seoul | 37.57 | 126.98
+timbuctu-capitale-del-sapere-nel-sahel | Timbuctù | Timbuktu | 16.77 | -3.01
+caduta-di-costantinopoli | Costantinopoli | Constantinople | 41.01 | 28.98
+bibbia-di-gutenberg | Magonza | Mainz | 50 | 8.27
+guru-nanak-e-la-nascita-del-sikhismo | Nankana Sahib | Nankana Sahib | 31.45 | 73.71
+piero-della-francesca-dipinge-il-dittico-dei-duchi-di-urbino | Urbino | Urbino | 43.72 | 12.64
+botticelli-dipinge-la-nascita-di-venere | Firenze | Florence | 43.77 | 11.26
+colombo-arriva-in-america | San Salvador (Bahamas) | San Salvador (Bahamas) | 24.05 | -74.5
+askia-muhammad-e-l-impero-songhai | Gao | Gao | 16.27 | -.05
+luca-pacioli-descrive-la-partita-doppia | Venezia | Venice | 45.43 | 12.34
+leonardo-dipinge-l-ultima-cena-a-milano | Milano | Milan | 45.46 | 9.19
+nasce-la-persia-safavide-sciita | Tabriz | Tabriz | 38.08 | 46.29
+michelangelo-completa-il-david | Firenze | Florence | 43.77 | 11.26
+stampati-gli-hieroglyphica-di-orapollo | Venezia | Venice | 45.43 | 12.34
+volta-della-cappella-sistina | Vaticano | Vatican City | 41.9 | 12.45
+machiavelli-scrive-il-principe | Firenze | Florence | 43.77 | 11.26
+ariosto-orlando-furioso | Ferrara | Ferrara | 44.84 | 11.62
+le-95-tesi-di-lutero | Wittenberg | Wittenberg | 51.87 | 12.65
+caduta-degli-imperi-azteco-e-inca | Città del Messico | Mexico City | 19.43 | -99.13
+vittoria-ottomana-a-mohacs-babur-fonda-l-impero-moghul-in-india | Mohács | Mohács | 45.99 | 18.68
+il-re-del-kongo-scrive-al-re-del-portogallo-contro-la-tratta | Mbanza Kongo | Mbanza Kongo | -6.27 | 14.24
+la-tratta-atlantica-degli-schiavi | Ouidah | Ouidah | 6.36 | 2.09
+copernico | Frombork | Frombork | 54.36 | 19.68
+vesalio-pubblica-a-basilea-la-sua-anatomia-de-humani-corporis-fabrica | Basilea | Basel | 47.56 | 7.59
+il-rosarium-philosophorum-manuale-illustrato-di-alchimia | Francoforte | Frankfurt | 50.11 | 8.68
+akbar-l-imperatore-che-fece-dialogare-le-religioni | Fatehpur Sikri | Fatehpur Sikri | 27.09 | 77.66
+il-galeone-di-manila-unisce-asia-e-americhe | Manila | Manila | 14.59 | 120.97
+battaglia-di-lepanto | Lepanto | Lepanto | 38.2 | 21.3
+l-iconologia-di-cesare-ripa | Roma | Rome | 41.89 | 12.49
+shah-abbas-fa-di-isfahan-la-sua-capitale | Isfahan | Isfahan | 32.65 | 51.67
+caravaggio-dipinge-la-vocazione-di-san-matteo | Roma | Rome | 41.89 | 12.49
+shakespeare-amleto | Londra | London | 51.51 | -0.12
+nasce-la-compagnia-olandese-delle-indie-orientali | Amsterdam | Amsterdam | 52.37 | 4.9
+shogunato-tokugawa | Edo | Edo | 35.69 | 139.75
+cervantes-don-chisciotte | Madrid | Madrid | 40.42 | -3.7
+galileo-telescopio-e-metodo-sperimentale | Padova | Padua | 45.41 | 11.88
+la-fama-fraternitatis-e-il-mito-dei-rosacroce | Kassel | Kassel | 51.31 | 9.49
+guerra-dei-trent-anni | Praga | Prague | 50.09 | 14.42
+harvey-dimostra-la-circolazione-del-sangue | Londra | London | 51.51 | -0.12
+il-taj-mahal | Agra | Agra | 27.17 | 78.04
+cartesio-pubblica-il-discorso-sul-metodo | Leida | Leiden | 52.16 | 4.49
+i-manciu-conquistano-pechino-comincia-la-dinastia-qing | Pechino | Beijing | 39.92 | 116.39
+il-potala-di-lhasa | Lhasa | Lhasa | 29.66 | 91.12
+bernini-scolpisce-l-estasi-di-santa-teresa | Roma | Rome | 41.89 | 12.49
+il-leviatano-di-hobbes | Londra | London | 51.51 | -0.12
+vermeer-dipinge-la-lattaia | Delft | Delft | 52.01 | 4.36
+la-corte-di-luigi-xiv-si-trasferisce-a-versailles | Versailles | Versailles | 48.8 | 2.12
+fallisce-l-assedio-ottomano-di-vienna | Vienna | Vienna | 48.21 | 16.37
+principia-di-newton | Cambridge | Cambridge | 52.21 | 0.12
+due-trattati-sul-governo-di-locke | Londra | London | 51.51 | -0.12
+lo-sgabello-d-oro-degli-ashanti | Kumasi | Kumasi | 6.69 | -1.62
+pietro-il-grande-fonda-san-pietroburgo | San Pietroburgo | St Petersburg | 59.94 | 30.31
+nasce-la-prima-gran-loggia-massonica-a-londra | Londra | London | 51.51 | -0.12
+lo-spirito-delle-leggi-di-montesquieu | Ginevra | Geneva | 46.2 | 6.14
+il-classicismo-haydn-mozart-beethoven | Vienna | Vienna | 48.21 | 16.37
+brevetto-della-macchina-a-vapore-di-watt | Glasgow | Glasgow | 55.86 | -4.25
+indipendenza-americana | Filadelfia | Philadelphia | 39.95 | -75.15
+lavoisier-fonda-la-chimica-moderna | Parigi | Paris | 48.86 | 2.35
+kant-pubblica-la-critica-della-ragion-pura | Königsberg | Königsberg | 54.71 | 20.51
+canova-scolpisce-amore-e-psiche | Roma | Rome | 41.89 | 12.49
+la-prima-flotta-britannica-arriva-in-australia | Sydney | Sydney | -33.86 | 151.21
+rivoluzione-francese | Parigi | Paris | 48.86 | 2.35
+il-terrore-david-dipinge-la-morte-di-marat | Parigi | Paris | 48.86 | 2.35
+jenner-sperimenta-il-primo-vaccino-contro-il-vaiolo | Berkeley | Berkeley (England) | 51.69 | -2.46
+alessandro-volta-annuncia-l-invenzione-della-pila | Como | Como | 45.81 | 9.08
+napoleone-imperatore-indipendenza-di-haiti | Parigi | Paris | 48.86 | 2.35
+le-guerre-d-indipendenza-dell-america-latina | Ayacucho | Ayacucho | -13.16 | -74.22
+goethe-faust | Weimar | Weimar | 50.98 | 11.33
+waterloo-e-congresso-di-vienna | Waterloo | Waterloo | 50.68 | 4.41
+champollion-decifra-i-geroglifici | Parigi | Paris | 48.86 | 2.35
+manzoni-i-promessi-sposi | Milano | Milan | 45.46 | 9.19
+ferrovia-liverpool-manchester | Manchester | Manchester | 53.48 | -2.24
+hokusai-stampa-la-grande-onda | Edo | Edo | 35.69 | 139.75
+il-telegrafo-elettrico | Washington | Washington | 38.89 | -77.01
+prima-guerra-dell-oppio | Canton | Guangzhou | 23.13 | 113.26
+anestesia-con-l-etere | Boston | Boston | 42.36 | -71.06
+semmelweis-lavarsi-le-mani-salva-le-partorienti | Vienna | Vienna | 48.21 | 16.37
+rivoluzioni-in-europa-manifesto-di-marx-statuto-albertino | Parigi | Paris | 48.86 | 2.35
+la-rivolta-dei-taiping | Nanchino | Nanjing | 32.06 | 118.8
+grande-esposizione-nel-crystal-palace-di-londra | Londra | London | 51.51 | -0.12
+baudelaire-corrispondenze-la-foresta-di-simboli | Parigi | Paris | 48.86 | 2.35
+l-origine-delle-specie-di-darwin | Londra | London | 51.51 | -0.12
+pasteur-e-koch-fondano-la-teoria-dei-germi | Parigi | Paris | 48.86 | 2.35
+regno-d-italia-inizia-la-guerra-di-secessione-americana | Torino | Turin | 45.07 | 7.69
+la-russia-abolisce-la-servitu-della-gleba | San Pietroburgo | St Petersburg | 59.94 | 30.31
+mendel-e-le-leggi-dell-ereditarieta | Brno | Brno | 49.19 | 16.59
+dostoevskij-delitto-e-castigo | San Pietroburgo | St Petersburg | 59.94 | 30.31
+lister-introduce-l-antisepsi-in-chirurgia | Glasgow | Glasgow | 55.86 | -4.25
+restaurazione-meiji | Tokyo | Tokyo | 35.69 | 139.75
+mendeleev-e-la-tavola-periodica | San Pietroburgo | St Petersburg | 59.94 | 30.31
+proclamazione-dell-impero-tedesco-a-versailles | Versailles | Versailles | 48.8 | 2.12
+prima-mostra-degli-impressionisti | Parigi | Paris | 48.86 | 2.35
+il-telefono | Boston | Boston | 42.36 | -71.06
+wagner-inaugura-il-teatro-di-bayreuth-con-l-anello-del-nibelungo | Bayreuth | Bayreuth | 49.96 | 11.58
+la-regina-vittoria-proclamata-imperatrice-dell-india | Delhi | Delhi | 28.66 | 77.23
+la-lampadina-a-incandescenza | Menlo Park | Menlo Park | 40.56 | -74.34
+prime-centrali-elettriche-pearl-street-a-new-york-santa-radegonda-a-mi | New York | New York | 40.71 | -74.01
+conferenza-di-berlino | Berlino | Berlin | 52.52 | 13.4
+l-automobile-con-motore-a-scoppio | Mannheim | Mannheim | 49.49 | 8.47
+il-brasile-abolisce-la-schiavitu | Rio de Janeiro | Rio de Janeiro | -22.91 | -43.17
+torre-eiffel-van-gogh-dipinge-la-notte-stellata | Parigi | Paris | 48.86 | 2.35
+enciclica-rerum-novarum-di-leone-xiii | Vaticano | Vatican City | 41.9 | 12.45
+primo-cinema-dei-lumiere-esperimenti-radio-di-marconi | Parigi | Paris | 48.86 | 2.35
+rontgen-scopre-i-raggi-x | Würzburg | Würzburg | 49.79 | 9.93
+la-battaglia-di-adua | Adua | Adwa | 14.16 | 38.9
+il-saccheggio-di-benin-city-e-la-dispersione-dei-bronzi | Benin City | Benin City | 6.34 | 5.62
+pellizza-da-volpedo-dipinge-il-quarto-stato | Volpedo | Volpedo | 44.89 | 8.99
+marie-curie-e-la-radioattivita | Parigi | Paris | 48.86 | 2.35
+freud-l-interpretazione-dei-sogni | Vienna | Vienna | 48.21 | 16.37
+nasce-la-meccanica-quantistica | Copenaghen | Copenhagen | 55.68 | 12.57
+primo-volo-a-motore-dei-fratelli-wright | Kitty Hawk | Kitty Hawk | 36.02 | -75.67
+gaudi-costruisce-casa-batllo-e-casa-mila-a-barcellona | Barcellona | Barcelona | 41.39 | 2.16
+einstein-e-la-relativita | Berna | Bern | 46.95 | 7.45
+picasso-dipinge-les-demoiselles-d-avignon-nasce-il-cubismo | Parigi | Paris | 48.86 | 2.35
+il-primo-petrolio-del-medio-oriente | Masjed Soleyman | Masjed Soleyman | 31.94 | 49.3
+la-rivoluzione-messicana | Città del Messico | Mexico City | 19.43 | -99.13
+cade-l-ultimo-imperatore-nasce-la-repubblica-di-cina | Wuchang | Wuchang | 30.55 | 114.3
+prima-della-sagra-della-primavera-di-stravinskij-a-parigi | Parigi | Paris | 48.86 | 2.35
+proust-alla-ricerca-del-tempo-perduto | Parigi | Paris | 48.86 | 2.35
+prima-guerra-mondiale | Sarajevo | Sarajevo | 43.86 | 18.43
+saussure-e-la-scienza-dei-segni | Ginevra | Geneva | 46.2 | 6.14
+rivoluzione-russa | San Pietroburgo | St Petersburg | 59.94 | 30.31
+la-svastica-diventa-il-simbolo-del-partito-nazista | Monaco di Baviera | Munich | 48.14 | 11.58
+marcia-su-roma | Roma | Rome | 41.89 | 12.49
+in-messico-diego-rivera-dipinge-il-suo-primo-murale-nasce-il-muralismo | Città del Messico | Mexico City | 19.43 | -99.13
+joyce-ulisse | Dublino | Dublin | 53.35 | -6.26
+ataturk-fonda-la-repubblica-turca | Ankara | Ankara | 39.93 | 32.86
+andre-breton-pubblica-il-manifesto-del-surrealismo | Parigi | Paris | 48.86 | 2.35
+fleming-scopre-la-penicillina | Londra | London | 51.51 | -0.12
+primo-piano-quinquennale-di-stalin | Mosca | Moscow | 55.75 | 37.62
+grande-depressione | New York | New York | 40.71 | -74.01
+hubble-l-universo-si-espande | Mount Wilson | Mount Wilson | 34.22 | -118.06
+gandhi-e-la-marcia-del-sale | Dandi | Dandi | 20.89 | 72.8
+grande-carestia-in-urss-l-holodomor-in-ucraina | Kharkiv | Kharkiv | 49.99 | 36.23
+hitler-cancelliere-legge-dei-pieni-poteri | Berlino | Berlin | 52.52 | 13.4
+leggi-razziali-di-norimberga | Norimberga | Nuremberg | 49.45 | 11.08
+grande-terrore-staliniano | Mosca | Moscow | 55.75 | 37.62
+picasso-dipinge-guernica | Guernica | Guernica | 43.31 | -2.68
+notte-dei-cristalli-in-germania | Berlino | Berlin | 52.52 | 13.4
+seconda-guerra-mondiale-e-shoah | Danzica | Gdańsk | 54.35 | 18.65
+reattore-nucleare-e-bomba-atomica | Los Alamos | Los Alamos | 35.88 | -106.3
+accordi-di-bretton-woods | Bretton Woods | Bretton Woods | 44.26 | -71.44
+nasce-l-organizzazione-delle-nazioni-unite | San Francisco | San Francisco | 37.78 | -122.42
+repubblica-e-costituzione-italiana | Roma | Rome | 41.89 | 12.49
+indipendenza-dell-india | Delhi | Delhi | 28.66 | 77.23
+invenzione-del-transistor | Murray Hill | Murray Hill | 40.68 | -74.4
+nasce-lo-stato-di-israele-e-scoppia-la-prima-guerra-arabo-israeliana | Tel Aviv | Tel Aviv | 32.07 | 34.78
+cina-comunista | Pechino | Beijing | 39.92 | 116.39
+orwell-1984 | Londra | London | 51.51 | -0.12
+la-colomba-di-picasso-simbolo-della-pace | Parigi | Paris | 48.86 | 2.35
+dichiarazione-schuman-nasce-l-idea-della-ceca | Parigi | Paris | 48.86 | 2.35
+la-struttura-del-dna | Cambridge | Cambridge | 52.21 | 0.12
+il-vaccino-di-salk-contro-la-poliomielite | Pittsburgh | Pittsburgh | 40.44 | -79.99
+la-conferenza-di-bandung | Bandung | Bandung | -6.92 | 107.61
+il-movimento-per-i-diritti-civili-negli-stati-uniti | Montgomery | Montgomery | 32.38 | -86.31
+la-guerra-del-vietnam | Saigon | Saigon | 10.78 | 106.7
+la-crisi-di-suez | Suez | Suez Canal | 30.6 | 32.3
+trattati-di-roma | Roma | Rome | 41.89 | 12.49
+il-ghana-e-la-prima-colonia-dell-africa-subsahariana-indipendente | Accra | Accra | 5.56 | -.2
+sputnik-il-primo-satellite-artificiale | Bajkonur | Baikonur | 45.92 | 63.34
+rivoluzione-cubana-di-fidel-castro | L'Avana | Havana | 23.13 | -82.38
+il-panda-diventa-l-emblema-del-wwf | Morges | Morges | 46.51 | 6.5
+gagarin-il-primo-uomo-nello-spazio | Bajkonur | Baikonur | 45.92 | 63.34
+concilio-vaticano-ii | Vaticano | Vatican City | 41.9 | 12.45
+assassinio-di-john-f-kennedy-a-dallas | Dallas | Dallas | 32.78 | -96.8
+germano-celant-da-il-nome-all-arte-povera-pistoletto-venere-degli-stra | Genova | Genoa | 44.41 | 8.93
+primo-trapianto-di-cuore-a-citta-del-capo | Città del Capo | Cape Town | -33.93 | 18.46
+garcia-marquez-cent-anni-di-solitudine | Aracataca | Aracataca | 10.59 | -74.19
+l-uomo-sulla-luna | Cape Canaveral | Cape Canaveral | 28.6 | -80.6
+il-primo-microprocessore-fine-della-convertibilita-del-dollaro-in-oro | Santa Clara | Santa Clara | 37.35 | -121.96
+colpo-di-stato-di-pinochet-in-cile | Santiago del Cile | Santiago | -33.44 | -70.65
+le-dittature-militari-sudamericane-si-coordinano-nel-piano-condor | Santiago del Cile | Santiago | -33.44 | -70.65
+il-viaggio-della-canoa-hokulea-riaccende-la-navigazione-polinesiana | Tahiti | Tahiti | -17.54 | -149.57
+nasce-il-servizio-sanitario-nazionale | Roma | Rome | 41.89 | 12.49
+deng-xiaoping-avvia-le-riforme-di-mercato-in-cina | Pechino | Beijing | 39.92 | 116.39
+la-rivoluzione-iraniana | Teheran | Tehran | 35.69 | 51.42
+l-organizzazione-mondiale-della-sanita-dichiara-eradicato-il-vaiolo | Ginevra | Geneva | 46.2 | 6.14
+gorbacev-alla-guida-dell-unione-sovietica-perestrojka-e-glasnost | Mosca | Moscow | 55.75 | 37.62
+caduta-del-muro-di-berlino | Berlino | Berlin | 52.52 | 13.4
+fine-dell-urss-nasce-il-web | Mosca | Moscow | 55.75 | 37.62
+genocidio-in-ruanda | Kigali | Kigali | -1.95 | 30.06
+fine-dell-apartheid-mandela-presidente-del-sudafrica | Pretoria | Pretoria | -25.74 | 28.19
+apre-il-guggenheim-di-bilbao-di-frank-gehry | Bilbao | Bilbao | 43.27 | -2.93
+attentati-dell-11-settembre | New York | New York | 40.71 | -74.01
+il-progetto-genoma-umano | Bethesda | Bethesda | 38.98 | -77.1
+arriva-lo-smartphone | San Francisco | San Francisco | 37.78 | -122.42
+crisi-finanziaria-globale | New York | New York | 40.71 | -74.01
+il-cern-scopre-il-bosone-di-higgs | Ginevra | Geneva | 46.2 | 6.14
+pandemia-di-covid-19 | Wuhan | Wuhan | 30.59 | 114.3
+invasione-russa-dell-ucraina | Kiev | Kyiv | 50.45 | 30.52
+l-intelligenza-artificiale-generativa | San Francisco | San Francisco | 37.78 | -122.42
+attacco-di-hamas-contro-israele-7-ottobre-e-guerra-a-gaza | Gaza | Gaza | 31.45 | 34.4
+cade-il-regime-di-assad-in-siria | Damasco | Damascus | 33.51 | 36.29
+accordo-per-un-cessate-il-fuoco-a-gaza-ritorno-dei-dazi-nel-commercio | Gaza | Gaza | 31.45 | 34.4

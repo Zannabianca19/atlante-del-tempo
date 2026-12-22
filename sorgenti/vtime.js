@@ -14,14 +14,15 @@ function show(i,scroll){cur=Math.max(0,Math.min(TAPPE.length-1,i));try{localStor
  document.getElementById('vhead').innerHTML=`<p class="when2">${esc(rng(t))}</p><h3>${esc(t[4])}</h3><p>${esc(t[5])}</p>`;
  document.getElementById('vlinks').innerHTML=`<a href="#leggi-cap-${t[2]}">Leggi il capitolo ${t[2]} →</a><a href="#leggi-summa-${t[3]}">I simboli: Summa, volume ${ROM[t[3]-1]} →</a><button id="vzoom">Apri sulla linea del tempo</button>`;
  const evs=EVALL.map((e,i)=>({e,i})).filter(o=>o.e[1]>=t[0]&&o.e[0]<t[1]).sort((a,b)=>a.e[0]-b.e[0]);
- document.getElementById('vcols').innerHTML=LN.map(([k,n])=>{const L=evs.filter(o=>o.e[4]===k);return `<div class="colx" style="--c:var(--${k})"><h4>${n}<span>${L.length}</span></h4>${L.length?L.map(o=>`<button class="it" data-i="${o.i}"><span class="dd">${esc(o.e[2].replace(/^circa /,'c. '))}</span><span class="tt">${esc(o.e[3])}</span></button>`).join(''):'<p class="none">Ancora nessuna data in questo periodo.</p>'}</div>`}).join('');
+ document.getElementById('vcols').innerHTML=LN.map(([k,n])=>{const L=evs.filter(o=>o.e[4]===k);const im=L.find(o=>MINI[o.i]);return `<div class="colx" style="--c:var(--${k})">${im?mini(im.i):''}<h4>${n}<span>${L.length}</span></h4><div class="li2">${L.length?L.map(o=>`<a class="it" href="voce/${VSL[o.i]}.html"><span class="dd">${esc(o.e[2].replace(/^circa /,'c. '))}</span><span class="tt">${esc(o.e[3])}</span></a>`).join(''):'<p class="none">Ancora nessuna data in questo periodo.</p>'}</div></div>`}).join('');document.getElementById('vcols').scrollLeft=0;
+ window.mappaMostra(evs.map(o=>o.i),t[1]);
  document.getElementById('vprev').disabled=cur===0;document.getElementById('vnext').disabled=cur===TAPPE.length-1;
 }
-rail.onclick=e=>{const b=e.target.closest('[data-t]');if(b)show(+b.dataset.t)};
-document.getElementById('vprev').onclick=()=>show(cur-1);document.getElementById('vnext').onclick=()=>show(cur+1);
+window.vtShow=i=>show(i);window.vtCur=()=>cur;
+rail.onclick=e=>{window.mappaFerma();const b=e.target.closest('[data-t]');if(b)show(+b.dataset.t)};
+document.getElementById('vprev').onclick=()=>{window.mappaFerma();show(cur-1)};document.getElementById('vnext').onclick=()=>{window.mappaFerma();show(cur+1)};
 document.getElementById('viaggio').addEventListener('keydown',e=>{if(e.target.matches('input,textarea'))return;if(e.key==='ArrowLeft'){show(cur-1);e.preventDefault()}if(e.key==='ArrowRight'){show(cur+1);e.preventDefault()}});
 document.getElementById('viaggio').addEventListener('click',e=>{
- const it=e.target.closest('.it');if(it){if(window.VSL&&VSL[+it.dataset.i]){location.href='voce/'+VSL[+it.dataset.i]+'.html';return}window.tlPick&&window.tlPick(+it.dataset.i);document.getElementById('linea').scrollIntoView({behavior:'smooth'});return}
  if(e.target.id==='vzoom'){const t=TAPPE[cur];window.tlRange&&window.tlRange(t[0],t[1]);document.getElementById('linea').scrollIntoView({behavior:'smooth'})}});
 show(cur,false);
 }

@@ -1,13 +1,15 @@
 {
+const BASEU=document.documentElement.lang==='en'?'../':'';
 const DOC='https://claude.ai/artifact/JDcLJRC67oojRRnjmNW1Tu',RAC=DOC+'#c31e6f6c-d91d';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const SP=[['da 3,2 milioni di anni fa','al 3500 a.C.'],['dal 3500','all\'800 a.C.'],['dall\'800 a.C.','al I secolo'],['dal I','al XV secolo'],['dal 1400','al 1650 circa'],['dalla metà del Cinquecento','al 1815'],['dal 1815','al 1914'],['dal 1914','al 1991'],['dal 1945','a oggi']];
 const RANGE=[[-13000,-3500],[-3500,-800],[-800,30],[30,1450],[1450,1650],[1650,1815],[1815,1914],[1914,1991],[1991,2026]];
 const g=y=>-Math.log(2176-y),G0=g(-13000),G1=g(2030),pct=y=>(g(y)-G0)/(G1-G0)*100;
 document.getElementById('caps').innerHTML=SITE.caps.map((c,i)=>{const r=RANGE[i],a=pct(r[0]),b=pct(r[1]);
- return `<article class="cap" id="cap-${c.n}"><div class="num">${c.n}</div><div><h3>${esc(c.t)}</h3><p class="span">${SP[i][0]} ${SP[i][1]}</p><div class="track" aria-hidden="true"><i style="left:${a}%;width:${Math.max(b-a,1.5)}%"></i></div><p class="read">${esc(c.lead)}</p><div class="acts"><a href="#leggi-cap-${c.n}">Leggi il capitolo →</a><button data-cap="${i}">Vedi sulla linea del tempo</button></div></div><ul aria-label="Nel capitolo">${c.sub.map(s=>`<li>${esc(s)}</li>`).join('')}<li class="rt">Circa ${c.min} minuti di lettura</li></ul></article>`}).join('');
+ const im=EV.findIndex((e,j)=>VSL[j]===COPERTINE[i]);
+ return `<article class="cap" id="cap-${c.n}"><div><a class="cov" href="#leggi-cap-${c.n}" aria-hidden="true" tabindex="-1"><img src="${BASEU}img/cap/${c.n}.webp" alt="" loading="lazy" width="900" height="600"><span class="num">${c.n}</span></a>${im>=0?`<a class="cred" href="voce/${VSL[im]}.html">Nell'immagine: ${esc(EV[im][3])}</a>`:''}</div><div><h3>${esc(c.t)}</h3><p class="span">${SP[i][0]} ${SP[i][1]}</p><div class="track" aria-hidden="true"><i style="left:${a}%;width:${Math.max(b-a,1.5)}%"></i></div><p class="read">${esc(c.lead)}</p><div class="acts"><a href="#leggi-cap-${c.n}">Leggi il capitolo →</a><button data-cap="${i}">Vedi sulla linea del tempo</button></div><details><summary>Nel capitolo: ${c.sub.length} sezioni, circa ${c.min} minuti</summary><ul>${c.sub.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></details></div></article>`}).join('');
 document.getElementById('caps').addEventListener('click',e=>{const b=e.target.closest('[data-cap]');if(!b)return;document.getElementById('linea').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});window.tlCap&&window.tlCap(+b.dataset.cap)});
-const LN={S:'Storia e potere',A:'Arte e architettura',P:'Idee, fedi e parole',T:'Scienza e tecnica'};
+const LN={S:'Storia e potere',A:'Arte e architettura',P:'Idee, fedi e parole',T:'Scienza e scoperte'};
 let pf='';
 const first=s=>{const p=s.split(/(?<=[.!?])\s+(?=[A-ZÈ"«])/);return p[0].length<110&&p[1]?p[0]+' '+p[1]:p[0]};
 function percs(){document.getElementById('pgrid').innerHTML=SITE.percs.filter(p=>!pf||p.l===pf).map(p=>`<a class="pc" style="--c:var(--${p.l})" href="#leggi-perc-${p.n}"><span class="n">${p.n}</span><h3>${esc(p.t)}</h3><p>${esc(first(p.lead))}</p><span class="f"><b>${LN[p.l]}</b><span>${p.min} min</span></span></a>`).join('')}
