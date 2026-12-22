@@ -7,6 +7,7 @@ import json, re, os, glob, html, math, unicodedata, urllib.parse
 H = html.escape
 base = json.loads(open('data.js').read()[len('const EV='):].rstrip().rstrip(';'))
 EV = sorted(base + json.load(open('extra.json')), key=lambda e: (e[0], e[1]))
+LANE_EN = {'S': 'History and power', 'A': 'Art and architecture', 'P': 'Ideas, faiths and words', 'T': 'Science and discovery', 'Y': 'Symbols'}
 LANE = {'S': 'Storia e potere', 'A': 'Arte e architettura', 'P': 'Idee, fedi e parole', 'T': 'Scienza e scoperte', 'Y': 'Simboli'}
 CAP = [[-3.3e6, -3500, 'Le origini'], [-3500, -800, 'Le prime civiltà'], [-800, 30, "L'età assiale e il mondo classico"], [30, 1450, 'Il millennio delle fedi'], [1450, 1650, 'Il mondo si allarga'], [1650, 1815, 'La ragione e le rivoluzioni'], [1815, 1914, 'Il secolo delle macchine e delle nazioni'], [1914, 1991, 'Il secolo breve'], [1991, 2026, 'Ciò che siamo oggi']]
 PERC = ['Religioni', 'Miti', 'Filosofia', 'Musica', 'Scienza', "Come si guarda un'opera d'arte", 'Letteratura', "L'Italia in breve", 'Geografia', 'Le donne nella storia', 'La vita quotidiana', 'La lingua italiana', 'Architettura e città', 'Fotografia e cinema', "L'arte del mondo", 'Denaro, commercio e crisi', 'La tecnica', 'Le idee politiche', 'La medicina', 'Il mondo islamico e gli Ottomani', 'Il mondo islamico e gli Ottomani']
@@ -85,7 +86,7 @@ def links(d):
     return out
 
 PUB = 'https://zannabianca19.github.io/atlante-del-tempo/sito/'
-import mappa, shutil
+import mappa, shutil, collega
 LUOGHI = mappa.luoghi()
 assert not set(LUOGHI) - set(SL), 'luoghi senza voce: %s' % (set(LUOGHI) - set(SL))
 HAMINI = {f[:-5] for f in os.listdir('../sito/img/t')}
@@ -197,6 +198,31 @@ for p in sorted(glob.glob('voci_en/*.txt')):
         assert 'T' in meta and 'D' in meta, 'voce inglese senza T o D: %s' % k
         EN[k] = (meta['T'], meta['D'], meta.get('W', meta['T']), [x.strip() for x in '\n'.join(rest).split('\n\n') if x.strip()])
 
+# collegamenti tra le voci e, al contrario, le voci che ne parlano
+def testi(k, paras, L):
+    visti = {k}
+    return ''.join('<p>%s</p>' % collega.testo(p, L, visti, lambda x: x + '.html') for p in paras), visti - {k}
+assert not set(collega.NOMI['it'].values()) - set(SL), 'collegamenti.txt: voci che non esistono: %s' % (set(collega.NOMI['it'].values()) - set(SL))
+COLL = {'it': {k: testi(k, TX[i][1], 'it') for i, k in enumerate(SL)}, 'en': {k: testi(k, v[3], 'en') for k, v in EN.items()}}
+def citata(k, L):
+    c = [j for j, x in enumerate(SL) if x in COLL[L] and k in COLL[L][x][1]]
+    if not c: return ''
+    en = L == 'en'
+    r = ''.join('<li><a href="%s.html" style="--x:var(--%s)"><span class="dot"></span><span class="d">%s</span><b>%s</b></a></li>' % (SL[j], EV[j][4], H(EN[SL[j]][1] if en else EV[j][2]), H(EN[SL[j]][0] if en else EV[j][3])) for j in c)
+    return f'<section><h2>{"Mentioned in" if en else "Se ne parla anche in"}</h2><ul class="ln same">{r}</ul></section>'
+
+# prima e dopo sullo stesso tema (la fascia); per la storia, nella stessa area del mondo se ci sono abbastanza voci
+def filo(i, en):
+    ok = lambda j: EV[j][4] == EV[i][4] and (not en or SL[j] in EN)
+    ar = set(EV[i][5].split())
+    g = lambda c: ([j for j in range(i) if ok(j) and c(j)][-2:], [j for j in range(i + 1, len(EV)) if ok(j) and c(j)][:2])
+    a, b = g(lambda j: True)
+    if EV[i][4] == 'S' and 'mn' not in ar:
+        x, y = g(lambda j: ar & set(EV[j][5].split()))
+        if len(x) == len(a) and len(y) == len(b): a, b = x, y
+    r = ''.join('<li%s><a href="%s.html" style="--x:var(--%s)"><span class="dot"></span><span class="d">%s</span><b>%s</b></a></li>' % (' class="poi"' if n == len(a) and a else '', SL[j], EV[j][4], H(EN[SL[j]][1] if en else EV[j][2]), H(EN[SL[j]][0] if en else EV[j][3])) for n, j in enumerate(a + b))
+    return f'<section><h2>{"Before and after: " + LANE_EN[EV[i][4]].lower() if en else "Prima e dopo: " + LANE[EV[i][4]].lower()}</h2><ul class="ln same">{r}</ul></section>'
+
 idx = []
 for i, e in enumerate(EV):
     s, en, q, t, l, ar, al, d, _k = e
@@ -211,10 +237,10 @@ for i, e in enumerate(EV):
     pg = head(f'{t} ({q}) · Atlante del tempo', desc, SL[i], metadati(SL[i], t, desc, False, FONTI[i][1]))
     pg += f'''<main style="--c:var(--{l})"><div class="kick"><span class="lab">{H(LANE[l])}</span><span>{H(al)}</span><span>Capitolo {ci+1}: {H(CAP[ci][2])}</span>{f'<a class="lang" href="{ENURL}{SL[i]}.html" hreflang="en" lang="en">English</a>' if SL[i] in EN else ''}</div>
 <p class="when">{H(q)}</p><h1>{H(t)}</h1><div class="bar"></div>
-{fig_html(SL[i])}<div class="txt">{''.join('<p>%s</p>' % H(p) for p in paras)}</div>{dove(SL[i])}{fonti_html(i)}
+{fig_html(SL[i])}<div class="txt">{COLL['it'][SL[i]][0]}</div>{dove(SL[i])}{fonti_html(i)}
 <section><h2>Per saperne di più</h2><ul class="ln">{''.join(f'<li><a href="{H(x[2])}"><b>{H(x[0])}</b><small>{H(x[1])}</small></a></li>' for x in lk)}
 <li><a href="{H(wk)}" target="_blank" rel="noopener"><b>Wikipedia ↗</b><small>{H(w or t)}</small></a></li></ul></section>
-<section><h2>Nello stesso tempo</h2>{'<ul class="near">' + ''.join(f'<li><a href="{SL[j]}.html" style="--x:var(--{EV[j][4]})">{th(j)}<span class="d">{H(EV[j][2])}</span><b>{H(EV[j][3])}</b></a></li>' for j in near) + '</ul>' if near else '<p style="color:var(--mute)">Nella cronologia non ci sono altre date vicine.</p>'}</section>
+{citata(SL[i], 'it')}{filo(i, False)}<section><h2>Nello stesso tempo</h2>{'<ul class="near">' + ''.join(f'<li><a href="{SL[j]}.html" style="--x:var(--{EV[j][4]})">{th(j)}<span class="d">{H(EV[j][2])}</span><b>{H(EV[j][3])}</b></a></li>' for j in near) + '</ul>' if near else '<p style="color:var(--mute)">Nella cronologia non ci sono altre date vicine.</p>'}</section>
 <nav class="pn">{f'<a href="{SL[i-1]}.html"><small>← Prima</small>{H(EV[i-1][3])}</a>' if i else ''}{f'<a class="r" href="{SL[i+1]}.html"><small>Dopo →</small>{H(EV[i+1][3])}</a>' if i + 1 < len(EV) else ''}</nav>
 <div class="foot"><a class="btn main" href="../index.html#voce-{SL[i]}">Vedi sulla linea del tempo</a><button class="btn" type="button" data-cond>Condividi</button><a class="btn" href="index.html" data-caso>Una voce a caso</a><a class="btn" href="../index.html#segnala-{SL[i]}">Segnala un errore o una correzione</a></div>
 <p class="lic">Testo con licenza <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" target="_blank" rel="license noopener">CC BY-SA 4.0</a>: puoi riusarlo citando l'Atlante del tempo e condividendolo con la stessa licenza.</p>
@@ -222,7 +248,6 @@ for i, e in enumerate(EV):
     open('../sito/voce/%s.html' % SL[i], 'w').write(pg)
     idx.append((i, SL[i]))
 
-LANE_EN = {'S': 'History and power', 'A': 'Art and architecture', 'P': 'Ideas, faiths and words', 'T': 'Science and discovery', 'Y': 'Symbols'}
 def filtri(en):
     q = 'Search the entries' if en else 'Cerca tra le voci'; es = 'Rome, plague, 1789…' if en else 'Roma, peste, 1789…'
     return (f'<div class="filt"><input id="fq" type="search" placeholder="{q}: {es}" aria-label="{q}" autocomplete="off"><div class="chips" id="fc">'
@@ -299,10 +324,10 @@ for n, i in enumerate(ENI):
     prv = ENI[n - 1] if n else None; nxt = ENI[n + 1] if n + 1 < len(ENI) else None
     pg += f'''<main style="--c:var(--{l})"><div class="kick"><span class="lab">{H(LANE_EN[l])}</span><span>Chapter {ci+1}: {H(CAP_EN[ci])}</span><a class="lang" href="../../voce/{k}.html" hreflang="it" lang="it">Italiano</a></div>
 <p class="when">{H(D)}</p><h1>{H(T)}</h1><div class="bar"></div>
-{fig_en(k)}<div class="txt">{''.join('<p>%s</p>' % H(p) for p in paras)}</div>{dove(k, True)}{fonti_en(i)}
+{fig_en(k)}<div class="txt">{COLL['en'][k][0]}</div>{dove(k, True)}{fonti_en(i)}
 <section><h2>Learn more</h2><ul class="ln"><li><a href="{H(wk)}" target="_blank" rel="noopener"><b>Wikipedia ↗</b><small>{H(W)}</small></a></li>
 <li><a href="../index.html#leggi-cap-{ci+1}"><b>Chapter {ci+1} of the story</b><small>{H(CAP_EN[ci]) if ('cap-%d' % (ci+1)) in READ_EN else 'in Italian for now'}</small></a></li></ul></section>
-<section><h2>At the same time</h2>{'<ul class="near">' + ''.join(f'<li><a href="{SL[j]}.html" style="--x:var(--{EV[j][4]})">{th(j, "../")}<span class="d">{H(EN[SL[j]][1])}</span><b>{H(EN[SL[j]][0])}</b></a></li>' for j in near) + '</ul>' if near else '<p class="note">No other translated entries are close in time yet.</p>'}</section>
+{citata(k, 'en')}{filo(i, True)}<section><h2>At the same time</h2>{'<ul class="near">' + ''.join(f'<li><a href="{SL[j]}.html" style="--x:var(--{EV[j][4]})">{th(j, "../")}<span class="d">{H(EN[SL[j]][1])}</span><b>{H(EN[SL[j]][0])}</b></a></li>' for j in near) + '</ul>' if near else '<p class="note">No other translated entries are close in time yet.</p>'}</section>
 <nav class="pn">{f'<a href="{SL[prv]}.html"><small>← Earlier</small>{H(EN[SL[prv]][0])}</a>' if prv is not None else ''}{f'<a class="r" href="{SL[nxt]}.html"><small>Later →</small>{H(EN[SL[nxt]][0])}</a>' if nxt is not None else ''}</nav>
 <div class="foot"><a class="btn main" href="../index.html#voce-{k}">See it on the timeline</a><button class="btn" type="button" data-cond>Share</button><a class="btn" href="index.html" data-caso>Random entry</a><a class="btn" href="../index.html#segnala-{k}">Report an error</a></div>
 <p class="lic">Text licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="license noopener">CC BY-SA 4.0</a>: you may reuse it if you credit Atlante del tempo and share it under the same licence. Translated from the Italian original.</p>

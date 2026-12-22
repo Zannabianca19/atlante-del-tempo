@@ -47,6 +47,9 @@ def make(lang):
         import en_ui
         allev=en_ui.events(allev)
         rdj=en_ui.read(rdj,D)
+    import collega
+    for _k,_d in rdj.items():
+        _d=dict(_d);_d['html'],_=collega.pagina(_d['html'],'en' if EN and not _d.get('it') else 'it',lambda x:'voce/'+x+'.html');rdj[_k]=_d
     import mappa, miniature
     LG=mappa.luoghi()
     keys=[e[8] for e in allev]

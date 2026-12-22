@@ -22,7 +22,7 @@ ul.ln{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 ul.ln a{min-height:48px;display:flex;gap:12px;align-items:baseline;padding:12px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--band);text-decoration:none;transition:.15s}
 ul.ln a:hover{border-color:var(--c,var(--dawn));background:var(--band2)}
 ul.ln b{font-weight:600}ul.ln small{color:var(--mute);margin-left:auto;text-align:right;font-size:13px}
-ul.same a{--c:var(--x)}ul.same .d{color:var(--dawn);font-family:"Cormorant Garamond",Georgia,serif;font-size:17px;min-width:118px}
+ul.same a{--c:var(--x)}ul.same .d{color:var(--dawn);font-size:14.5px;min-width:118px}
 ul.same .dot{width:8px;height:8px;border-radius:50%;background:var(--x);flex:none;align-self:center}
 .pn{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:44px}
 .pn a{padding:14px 16px;border:1px solid var(--rule);border-radius:12px;text-decoration:none;background:var(--band)}.pn a:hover{border-color:var(--dawn)}
@@ -35,6 +35,8 @@ ul.same .dot{width:8px;height:8px;border-radius:50%;background:var(--x);flex:non
 .btn.main{background:var(--dawn);color:#1b1408;border-color:var(--dawn);font-weight:600}
 @media(max-width:560px){.top{gap:10px}.top .brand{white-space:nowrap;font-size:19px}.top nav{gap:12px;flex-wrap:nowrap;font-size:13px}.top nav a:first-child{display:none}.top nav a{white-space:nowrap}ul.same .d{min-width:86px;font-size:15px}ul.ln a{flex-wrap:wrap}ul.ln small{margin-left:0;text-align:left;width:100%}.pn{grid-template-columns:1fr}.pn .r{grid-column:1}}
 
+.vl{text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--dawn) 65%,transparent);text-decoration-thickness:1px;text-underline-offset:4px}.vl:hover{color:var(--dawn)}
+.same .poi{border-top:2px solid var(--dawn);padding-top:8px}
 h1{text-wrap:balance}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--dawn);outline-offset:3px}
 .th{display:block;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:linear-gradient(135deg,color-mix(in srgb,var(--x,var(--c)) 38%,#0e1530),#0e1530)}.th img{width:100%;height:100%;object-fit:cover;display:block}
 .near{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:22px 16px}

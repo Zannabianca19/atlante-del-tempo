@@ -1,0 +1,290 @@
+# Nomi che diventano link nei testi: chiave della voce | nomi in italiano ; separati | nomi in inglese ;
+# Maiuscole e minuscole contano. Si collega solo la prima volta in ogni pagina (vedi collega.py).
+lucy-australopiteca | Lucy | Lucy
+compare-homo-sapiens | Homo sapiens | Homo sapiens
+blombos-il-primo-laboratorio-dell-ocra-rossa | Blombos | Blombos
+l-uomo-leone-la-piu-antica-scultura-di-un-essere-immaginario | uomo-leone | Lion-Man;lion-man;Lion Man
+gobekli-tepe | Göbekli Tepe | Göbekli Tepe
+catalhoyuk-toro-corna-e-avvoltoi-nelle-case | Çatalhöyük | Çatalhöyük
+otzi-nell-eta-del-rame | Ötzi | Ötzi
+newgrange-la-spirale-e-il-sole-del-solstizio | Newgrange | Newgrange
+narmer-unifica-l-egitto | Narmer | Narmer
+stendardo-di-ur-e-tombe-reali-di-ur | Stendardo di Ur | Standard of Ur
+fase-matura-della-civilta-dell-indo | civiltà dell'Indo;Mohenjo-daro | Indus civilisation;Indus Valley civilisation;Mohenjo-daro
+grande-piramide-di-giza | Grande Piramide;piramide di Cheope;piramidi di Giza | Great Pyramid;pyramids of Giza
+sargon-di-akkad-primo-impero | Sargon | Sargon
+codice-di-hammurabi | Hammurabi | Hammurabi
+l-epopea-di-gilgamesh | Gilgamesh | Gilgamesh
+civilta-micenea-in-grecia-i-palazzi-di-creta-cadono-verso-il-1450 | Micenei;civiltà micenea | Mycenaeans;Mycenaean civilisation
+in-sardegna-si-costruiscono-migliaia-di-nuraghi | nuraghi | nuraghi;nuraghe
+dinastia-shang | dinastia Shang;Shang | Shang dynasty;Shang
+i-navigatori-lapita-popolano-le-isole-del-pacifico | Lapita | Lapita
+il-libro-dei-morti-e-il-giudizio-dell-anima | Libro dei Morti | Book of the Dead
+hatshepsut-la-donna-faraone | Hatshepsut | Hatshepsut
+il-primo-uroboro-nella-tomba-di-tutankhamon | Tutankhamon;uroboro | Tutankhamun;ouroboros
+i-templi-di-ramses-ii-ad-abu-simbel | Abu Simbel;Ramses II | Abu Simbel;Ramesses II
+la-porta-dei-leoni-di-micene | Porta dei Leoni | Lion Gate
+crollo-dell-eta-del-bronzo-olmechi-in-messico | Olmechi;crollo dell'età del bronzo | Olmecs;collapse of the Bronze Age;Bronze Age collapse
+chavin-de-huantar-il-santuario-delle-ande | Chavín | Chavín
+primi-giochi-olimpici | giochi olimpici;Olimpiadi antiche | Olympic Games
+iliade-e-odissea | Iliade;Odissea;Omero | Iliad;Odyssey;Homer
+ciro-il-grande-fonda-l-impero-persiano | Ciro il Grande;impero persiano;impero achemenide | Cyrus the Great;Persian Empire;Achaemenid Empire
+buddha-confucio-i-primi-filosofi-greci | Buddha;Confucio | Buddha;Confucius
+la-porta-di-ishtar-leoni-tori-e-draghi | Porta di Ishtar | Ishtar Gate
+nasce-la-repubblica-romana | repubblica romana | Roman Republic
+il-faravahar-sulle-pareti-di-persepoli | Persepoli | Persepolis
+le-linee-di-nazca-nel-deserto | Nazca | Nazca
+monte-alban-la-citta-degli-zapotechi | Monte Albán;Zapotechi | Monte Albán;Zapotecs
+maratona-e-salamina | Maratona;Salamina | Marathon;Salamis
+ippocrate-le-malattie-hanno-cause-naturali | Ippocrate | Hippocrates
+costruzione-del-partenone-ad-atene | Partenone | Parthenon
+sofocle-edipo-re | Sofocle;Edipo re | Sophocles;Oedipus Rex
+la-repubblica-di-platone-e-la-politica-di-aristotele | Platone;Aristotele | Plato;Aristotle
+morte-di-socrate | Socrate | Socrates
+conquiste-di-alessandro-magno | Alessandro Magno | Alexander the Great
+ashoka-in-india | Ashoka | Ashoka
+il-mahabharata | Mahabharata | Mahabharata
+meroe-e-le-piramidi-del-regno-di-kush | Meroë;Kush | Meroë;Kush
+guerre-puniche | guerre puniche;Annibale;Cartagine | Punic Wars;Hannibal;Carthage
+qin-shi-huang-unifica-la-cina | Qin Shi Huang;Shi Huangdi | Qin Shi Huang;Shi Huangdi
+le-grotte-dipinte-di-ajanta | Ajanta | Ajanta
+zhang-qian-e-l-apertura-della-via-della-seta | Via della seta;Zhang Qian | Silk Road;Zhang Qian
+teotihuacan-la-citta-degli-dei | Teotihuacan | Teotihuacan
+augusto-primo-imperatore | Augusto | Augustus
+muore-virgilio-augusto-fa-pubblicare-l-eneide-incompiuta | Virgilio;Eneide | Virgil;Aeneid
+ara-pacis-di-augusto | Ara Pacis | Ara Pacis
+ovidio-metamorfosi | Ovidio;Metamorfosi | Ovid;Metamorphoses
+i-misteri-di-mitra-e-i-suoi-sette-gradi | Mitra | Mithras
+la-carta-in-cina | Cai Lun | Cai Lun
+galeno-e-la-teoria-dei-quattro-umori | Galeno | Galen
+il-physiologus-matrice-dei-bestiari | Physiologus | Physiologus
+i-maya-dell-eta-classica-citta-scrittura-e-calendario | Maya | Maya
+il-regno-di-aksum-in-etiopia-si-converte-al-cristianesimo | Aksum | Aksum
+il-chi-rho-di-costantino | chi-rho | chi-rho;Chi-Rho
+editto-di-milano | Editto di Milano;editto di Milano | Edict of Milan
+nalanda-la-grande-universita-buddhista | Nalanda | Nalanda
+fine-dell-impero-romano-d-occidente | fine dell'impero romano d'Occidente;caduta dell'impero romano d'Occidente;Romolo Augustolo | fall of the Western Roman Empire;end of the Western Roman Empire;Romulus Augustulus
+tiwanaku-la-citta-sul-lago-titicaca | Tiwanaku | Tiwanaku
+santa-sofia-a-costantinopoli | Santa Sofia | Hagia Sophia
+nascono-in-cina-gli-esami-imperiali | esami imperiali | imperial examinations;imperial exams
+il-gran-canale-cinese-unisce-il-nord-e-il-sud | Gran Canale | Grand Canal
+dinastia-tang | dinastia Tang;Tang | Tang dynasty;Tang
+egira-di-maometto | Maometto;Egira | Muhammad;Hijra;Hegira
+brahmagupta-scrive-le-regole-dello-zero | Brahmagupta | Brahmagupta
+silla-unifica-la-corea | Silla | Silla
+srivijaya-il-regno-che-dominava-gli-stretti | Srivijaya | Srivijaya
+la-cupola-della-roccia-a-gerusalemme | Cupola della Roccia | Dome of the Rock
+carlo-magno-imperatore | Carlo Magno | Charlemagne
+borobudur-a-giava | Borobudur | Borobudur
+le-mille-e-una-notte | Mille e una notte;mille e una notte | Thousand and One Nights;Arabian Nights
+al-khwarizmi-scrive-il-libro-dell-algebra-a-baghdad | al-Khwarizmi;Al-Khwarizmi | al-Khwarizmi;Al-Khwarizmi
+la-stampa-su-legno-in-cina-sutra-del-diamante-868 | Sutra del diamante | Diamond Sutra
+il-battesimo-della-rus-di-kiev | Rus' di Kiev;Rus' | Kievan Rus';Kyivan Rus'
+la-scuola-medica-salernitana | Scuola medica salernitana | Salerno medical school;medical school of Salerno
+i-thule-antenati-degli-inuit-attraversano-l-artico | Thule | Thule
+il-canone-della-medicina-di-avicenna | Avicenna | Avicenna
+bagan-la-citta-dei-templi | Bagan | Bagan
+cahokia-la-citta-dei-tumuli-sul-mississippi | Cahokia | Cahokia
+scisma-d-oriente | Scisma d'Oriente;scisma d'Oriente;scisma del 1054 | Great Schism;East-West Schism
+i-turchi-selgiuchidi-vincono-a-manzikert-ed-entrano-in-anatolia | Selgiuchidi;selgiuchidi;Manzikert | Seljuk;Seljuks;Manzikert
+mapungubwe-e-il-rinoceronte-d-oro | Mapungubwe | Mapungubwe
+prima-crociata | prima crociata;crociate;Crociate | First Crusade;Crusades
+angkor-wat-in-cambogia | Angkor Wat | Angkor Wat
+grande-zimbabwe-la-citta-di-pietra | Grande Zimbabwe | Great Zimbabwe
+inizia-la-costruzione-di-notre-dame-di-parigi | Notre-Dame di Parigi;Notre-Dame | Notre-Dame de Paris;Notre-Dame
+le-chiese-scavate-nella-roccia-di-lalibela | Lalibela | Lalibela
+i-villaggi-nella-roccia-di-mesa-verde | Mesa Verde | Mesa Verde
+il-labirinto-della-cattedrale-di-chartres | Chartres | Chartres
+impero-mongolo-marco-polo | Gengis Khan;Marco Polo;impero mongolo | Genghis Khan;Marco Polo;Mongol Empire
+magna-carta-in-inghilterra | Magna Carta | Magna Carta
+sundiata-fonda-l-impero-del-mali | Sundiata;impero del Mali | Sundiata;Mali Empire
+i-moai-di-rapa-nui | moai;Rapa Nui | moai;Rapa Nui
+firenze-conia-il-fiorino-d-oro | fiorino | florin
+i-mongoli-distruggono-baghdad-i-mamelucchi-li-fermano-ad-ain-jalut | Mamelucchi;Ain Jalut | Mamluks;Ain Jalut
+kilwa-e-le-citta-swahili-dell-oceano-indiano | Kilwa;swahili | Kilwa;Swahili
+dante-scrive-la-divina-commedia | Dante;Divina Commedia;Commedia di Dante | Dante;Divine Comedy
+giotto-affresca-la-cappella-degli-scrovegni-a-padova | Giotto;Cappella degli Scrovegni | Giotto;Scrovegni Chapel
+pellegrinaggio-di-mansa-musa | Mansa Musa | Mansa Musa
+gli-aztechi-fondano-tenochtitlan | Tenochtitlan;Aztechi | Tenochtitlan;Aztecs
+petrarca-incoronato-poeta-in-campidoglio | Petrarca | Petrarch
+peste-nera | peste nera;Peste nera;peste del 1348 | Black Death
+boccaccio-scrive-il-decameron | Boccaccio;Decameron | Boccaccio;Decameron
+nasce-ayutthaya-capitale-del-siam | Ayutthaya | Ayutthaya
+la-corte-dei-leoni-dell-alhambra | Alhambra | Alhambra
+tamerlano-fa-di-samarcanda-la-capitale-di-un-impero | Tamerlano | Tamerlane;Timur
+il-jikji-il-piu-antico-libro-stampato-a-caratteri-mobili-di-metallo | Jikji | Jikji
+ibn-khaldun-scrive-la-muqaddima | Ibn Khaldun | Ibn Khaldun
+il-sultanato-di-malacca-crocevia-dei-mari-d-asia | Malacca | Malacca
+le-sette-spedizioni-dell-ammiraglio-zheng-he | Zheng He | Zheng He
+la-citta-proibita-di-pechino | Città proibita | Forbidden City
+i-fratelli-limbourg-miniano-le-tres-riches-heures-del-duca-di-berry | Très Riches Heures;Limbourg | Très Riches Heures;Limbourg
+brunelleschi-costruisce-la-cupola-di-santa-maria-del-fiore | Brunelleschi;Santa Maria del Fiore | Brunelleschi;Santa Maria del Fiore
+l-osservatorio-di-ulugh-beg-a-samarcanda | Ulugh Beg | Ulugh Beg
+pachacutec-crea-l-impero-inca | Pachacútec;Inca | Pachacuti;Pachacútec;Inca;Incas
+il-re-sejong-promulga-l-alfabeto-coreano-hangul | hangul | hangul;Hangul
+timbuctu-capitale-del-sapere-nel-sahel | Timbuctù | Timbuktu
+caduta-di-costantinopoli | caduta di Costantinopoli;Maometto II | fall of Constantinople;Mehmed II
+bibbia-di-gutenberg | Gutenberg | Gutenberg
+guru-nanak-e-la-nascita-del-sikhismo | Guru Nanak;sikhismo | Guru Nanak;Sikhism
+piero-della-francesca-dipinge-il-dittico-dei-duchi-di-urbino | Piero della Francesca | Piero della Francesca
+botticelli-dipinge-la-nascita-di-venere | Botticelli | Botticelli
+colombo-arriva-in-america | Colombo | Columbus
+askia-muhammad-e-l-impero-songhai | Songhai | Songhai
+luca-pacioli-descrive-la-partita-doppia | Luca Pacioli;partita doppia | Luca Pacioli;double-entry bookkeeping
+leonardo-dipinge-l-ultima-cena-a-milano | Leonardo da Vinci;Leonardo;Ultima Cena | Leonardo da Vinci;Leonardo;Last Supper
+nasce-la-persia-safavide-sciita | safavidi;Safavidi;safavide | Safavids;Safavid
+volta-della-cappella-sistina | Cappella Sistina | Sistine Chapel
+michelangelo-completa-il-david | Michelangelo | Michelangelo
+machiavelli-scrive-il-principe | Machiavelli | Machiavelli
+ariosto-orlando-furioso | Ariosto;Orlando furioso | Ariosto;Orlando furioso
+le-95-tesi-di-lutero | Lutero;95 tesi | Luther;Ninety-five Theses;95 Theses
+caduta-degli-imperi-azteco-e-inca | Hernán Cortés;Cortés;Pizarro | Hernán Cortés;Cortés;Pizarro
+vittoria-ottomana-a-mohacs-babur-fonda-l-impero-moghul-in-india | Moghul;Mohács | Mughal;Mughals;Mohács
+la-tratta-atlantica-degli-schiavi | tratta atlantica;tratta degli schiavi | Atlantic slave trade;transatlantic slave trade;slave trade
+copernico | Copernico | Copernicus
+vesalio-pubblica-a-basilea-la-sua-anatomia-de-humani-corporis-fabrica | Vesalio | Vesalius
+akbar-l-imperatore-che-fece-dialogare-le-religioni | Akbar | Akbar
+battaglia-di-lepanto | Lepanto | Lepanto
+l-iconologia-di-cesare-ripa | Cesare Ripa;Iconologia | Cesare Ripa;Iconologia
+caravaggio-dipinge-la-vocazione-di-san-matteo | Caravaggio | Caravaggio
+shakespeare-amleto | Shakespeare;Amleto | Shakespeare;Hamlet
+il-barocco-musicale-monteverdi-vivaldi-bach | Monteverdi;Vivaldi;Bach | Monteverdi;Vivaldi;Bach
+nasce-la-compagnia-olandese-delle-indie-orientali | Compagnia olandese delle Indie orientali;VOC | Dutch East India Company;VOC
+shogunato-tokugawa | Tokugawa | Tokugawa
+cervantes-don-chisciotte | Cervantes;Don Chisciotte | Cervantes;Don Quixote
+galileo-telescopio-e-metodo-sperimentale | Galileo | Galileo
+la-fama-fraternitatis-e-il-mito-dei-rosacroce | Rosacroce;Fama Fraternitatis | Rosicrucians;Rosicrucian;Fama Fraternitatis
+guerra-dei-trent-anni | guerra dei Trent'anni;Guerra dei Trent'anni | Thirty Years' War
+harvey-dimostra-la-circolazione-del-sangue | Harvey | Harvey
+il-taj-mahal | Taj Mahal | Taj Mahal
+cartesio-pubblica-il-discorso-sul-metodo | Cartesio | Descartes
+i-manciu-conquistano-pechino-comincia-la-dinastia-qing | Manciù;dinastia Qing;Qing | Manchus;Qing dynasty;Qing
+il-potala-di-lhasa | Potala | Potala
+bernini-scolpisce-l-estasi-di-santa-teresa | Bernini | Bernini
+il-leviatano-di-hobbes | Hobbes | Hobbes
+vermeer-dipinge-la-lattaia | Vermeer | Vermeer
+la-corte-di-luigi-xiv-si-trasferisce-a-versailles | Luigi XIV | Louis XIV
+fallisce-l-assedio-ottomano-di-vienna | assedio di Vienna;assedio ottomano di Vienna | siege of Vienna
+principia-di-newton | Newton | Newton
+due-trattati-sul-governo-di-locke | Locke | Locke
+pietro-il-grande-fonda-san-pietroburgo | Pietro il Grande | Peter the Great
+nasce-la-prima-gran-loggia-massonica-a-londra | massoneria;Massoneria | Freemasonry
+lo-spirito-delle-leggi-di-montesquieu | Montesquieu | Montesquieu
+il-classicismo-haydn-mozart-beethoven | Mozart;Beethoven;Haydn | Mozart;Beethoven;Haydn
+il-contratto-sociale-di-rousseau-dei-delitti-e-delle-pene-di-beccaria | Rousseau;Beccaria | Rousseau;Beccaria
+brevetto-della-macchina-a-vapore-di-watt | macchina a vapore;James Watt;Watt | steam engine;James Watt;Watt
+indipendenza-americana | Indipendenza americana;indipendenza americana;rivoluzione americana;Rivoluzione americana | American independence;American Revolution
+lavoisier-fonda-la-chimica-moderna | Lavoisier | Lavoisier
+kant-pubblica-la-critica-della-ragion-pura | Kant | Kant
+canova-scolpisce-amore-e-psiche | Canova | Canova
+rivoluzione-francese | Rivoluzione francese;rivoluzione francese | French Revolution
+il-terrore-david-dipinge-la-morte-di-marat | Terrore;Robespierre | Reign of Terror;Robespierre
+jenner-sperimenta-il-primo-vaccino-contro-il-vaiolo | Jenner | Jenner
+alessandro-volta-annuncia-l-invenzione-della-pila | Alessandro Volta;Volta | Alessandro Volta;Volta
+napoleone-imperatore-indipendenza-di-haiti | Napoleone | Napoleon
+le-guerre-d-indipendenza-dell-america-latina | Bolívar | Bolívar
+goethe-faust | Goethe | Goethe
+waterloo-e-congresso-di-vienna | Congresso di Vienna;congresso di Vienna;Waterloo | Congress of Vienna;Waterloo
+champollion-decifra-i-geroglifici | Champollion | Champollion
+manzoni-i-promessi-sposi | Manzoni;Promessi sposi;promessi sposi | Manzoni;The Betrothed
+hokusai-stampa-la-grande-onda | Hokusai | Hokusai
+il-telegrafo-elettrico | telegrafo | telegraph
+prima-guerra-dell-oppio | guerra dell'oppio;guerre dell'oppio | Opium War;Opium Wars
+anestesia-con-l-etere | anestesia | anaesthesia
+semmelweis-lavarsi-le-mani-salva-le-partorienti | Semmelweis | Semmelweis
+rivoluzioni-in-europa-manifesto-di-marx-statuto-albertino | Marx;Statuto Albertino | Marx;Statuto Albertino
+la-rivolta-dei-taiping | Taiping | Taiping
+grande-esposizione-nel-crystal-palace-di-londra | Crystal Palace;Grande Esposizione | Crystal Palace;Great Exhibition
+baudelaire-corrispondenze-la-foresta-di-simboli | Baudelaire | Baudelaire
+l-origine-delle-specie-di-darwin | Darwin | Darwin
+pasteur-e-koch-fondano-la-teoria-dei-germi | Pasteur;Koch | Pasteur;Koch
+regno-d-italia-inizia-la-guerra-di-secessione-americana | guerra di secessione;Regno d'Italia;Unità d'Italia;unità d'Italia | American Civil War;Kingdom of Italy;unification of Italy
+la-russia-abolisce-la-servitu-della-gleba | servitù della gleba in Russia | serfdom in Russia
+mendel-e-le-leggi-dell-ereditarieta | Mendel | Mendel
+dostoevskij-delitto-e-castigo | Dostoevskij | Dostoevsky
+lister-introduce-l-antisepsi-in-chirurgia | Lister | Lister
+restaurazione-meiji | Restaurazione Meiji;Meiji | Meiji Restoration;Meiji
+mendeleev-e-la-tavola-periodica | Mendeleev;tavola periodica | Mendeleev;periodic table
+prima-mostra-degli-impressionisti | Impressionisti;Impressionismo;impressionisti;Monet | Impressionists;Impressionism;Monet
+il-telefono | Alexander Graham Bell | Alexander Graham Bell
+wagner-inaugura-il-teatro-di-bayreuth-con-l-anello-del-nibelungo | Wagner | Wagner
+la-lampadina-a-incandescenza | Edison | Edison
+conferenza-di-berlino | Conferenza di Berlino;conferenza di Berlino | Berlin Conference
+l-automobile-con-motore-a-scoppio | Karl Benz | Karl Benz
+torre-eiffel-van-gogh-dipinge-la-notte-stellata | Torre Eiffel;Van Gogh | Eiffel Tower;Van Gogh
+enciclica-rerum-novarum-di-leone-xiii | Rerum novarum | Rerum novarum
+primo-cinema-dei-lumiere-esperimenti-radio-di-marconi | Lumière;Marconi | Lumière;Marconi
+rontgen-scopre-i-raggi-x | Röntgen;raggi X | Röntgen;X-rays
+la-battaglia-di-adua | Adua | Adwa
+il-saccheggio-di-benin-city-e-la-dispersione-dei-bronzi | bronzi del Benin;Benin City | Benin Bronzes;Benin bronzes;Benin City
+pellizza-da-volpedo-dipinge-il-quarto-stato | Quarto Stato;Pellizza da Volpedo | Fourth Estate;Pellizza da Volpedo
+marie-curie-e-la-radioattivita | Marie Curie | Marie Curie
+freud-l-interpretazione-dei-sogni | Freud | Freud
+nasce-la-meccanica-quantistica | meccanica quantistica | quantum mechanics
+primo-volo-a-motore-dei-fratelli-wright | fratelli Wright | Wright brothers
+gaudi-costruisce-casa-batllo-e-casa-mila-a-barcellona | Gaudí | Gaudí
+einstein-e-la-relativita | Einstein;relatività | Einstein;relativity
+picasso-dipinge-guernica | Guernica | Guernica
+picasso-dipinge-les-demoiselles-d-avignon-nasce-il-cubismo | Demoiselles d'Avignon;Cubismo;Picasso | Demoiselles d'Avignon;Cubism;Picasso
+la-rivoluzione-messicana | rivoluzione messicana;Rivoluzione messicana | Mexican Revolution
+prima-della-sagra-della-primavera-di-stravinskij-a-parigi | Stravinskij;Sagra della primavera | Stravinsky;Rite of Spring
+proust-alla-ricerca-del-tempo-perduto | Proust | Proust
+prima-guerra-mondiale | prima guerra mondiale;Prima guerra mondiale;Grande Guerra | First World War;Great War
+saussure-e-la-scienza-dei-segni | Saussure | Saussure
+rivoluzione-russa | Rivoluzione russa;rivoluzione russa;Lenin | Russian Revolution;Lenin
+marcia-su-roma | Marcia su Roma;marcia su Roma | March on Rome
+in-messico-diego-rivera-dipinge-il-suo-primo-murale-nasce-il-muralismo | Diego Rivera | Diego Rivera
+joyce-ulisse | Joyce | Joyce
+ataturk-fonda-la-repubblica-turca | Atatürk | Atatürk
+andre-breton-pubblica-il-manifesto-del-surrealismo | Surrealismo;André Breton;surrealisti | Surrealism;André Breton;Surrealists
+fleming-scopre-la-penicillina | Fleming;penicillina | Fleming;penicillin
+grande-depressione | Grande Depressione;crisi del 1929 | Great Depression
+hubble-l-universo-si-espande | Hubble | Hubble
+gandhi-e-la-marcia-del-sale | marcia del sale;Gandhi | Salt March;Gandhi
+grande-carestia-in-urss-l-holodomor-in-ucraina | Holodomor | Holodomor
+hitler-cancelliere-legge-dei-pieni-poteri | Hitler | Hitler
+leggi-razziali-di-norimberga | leggi di Norimberga;Leggi razziali di Norimberga | Nuremberg Laws
+grande-terrore-staliniano | Grande Terrore | Great Terror
+notte-dei-cristalli-in-germania | Notte dei cristalli;notte dei cristalli | Kristallnacht;Night of Broken Glass
+seconda-guerra-mondiale-e-shoah | seconda guerra mondiale;Seconda guerra mondiale;Shoah | Second World War;Holocaust;Shoah
+reattore-nucleare-e-bomba-atomica | bomba atomica;Hiroshima | atomic bomb;Hiroshima
+accordi-di-bretton-woods | Bretton Woods | Bretton Woods
+nasce-l-organizzazione-delle-nazioni-unite | Nazioni Unite;ONU | United Nations
+indipendenza-dell-india | indipendenza dell'India | Indian independence;India's independence
+invenzione-del-transistor | transistor | transistor
+cina-comunista | Mao Zedong;Mao | Mao Zedong;Mao
+orwell-1984 | Orwell | Orwell
+dichiarazione-schuman-nasce-l-idea-della-ceca | CECA;Schuman | ECSC;Schuman
+la-struttura-del-dna | DNA | DNA
+il-vaccino-di-salk-contro-la-poliomielite | Salk | Salk
+la-conferenza-di-bandung | Bandung | Bandung
+il-movimento-per-i-diritti-civili-negli-stati-uniti | Martin Luther King;diritti civili negli Stati Uniti | Martin Luther King;civil rights movement
+la-guerra-del-vietnam | guerra del Vietnam | Vietnam War
+la-crisi-di-suez | crisi di Suez | Suez Crisis
+trattati-di-roma | Trattati di Roma;trattati di Roma | Treaties of Rome
+il-ghana-e-la-prima-colonia-dell-africa-subsahariana-indipendente | Nkrumah | Nkrumah
+sputnik-il-primo-satellite-artificiale | Sputnik | Sputnik
+rivoluzione-cubana-di-fidel-castro | Fidel Castro;rivoluzione cubana;Rivoluzione cubana | Fidel Castro;Cuban Revolution
+gagarin-il-primo-uomo-nello-spazio | Gagarin | Gagarin
+concilio-vaticano-ii | Concilio Vaticano II;concilio Vaticano II | Second Vatican Council
+garcia-marquez-cent-anni-di-solitudine | García Márquez | García Márquez
+l-uomo-sulla-luna | Apollo 11;Neil Armstrong | Apollo 11;Neil Armstrong
+il-primo-microprocessore-fine-della-convertibilita-del-dollaro-in-oro | microprocessore | microprocessor
+colpo-di-stato-di-pinochet-in-cile | Pinochet | Pinochet
+le-dittature-militari-sudamericane-si-coordinano-nel-piano-condor | Piano Condor | Operation Condor
+il-viaggio-della-canoa-hokulea-riaccende-la-navigazione-polinesiana | Hōkūleʻa | Hōkūleʻa
+deng-xiaoping-avvia-le-riforme-di-mercato-in-cina | Deng Xiaoping | Deng Xiaoping
+la-rivoluzione-iraniana | rivoluzione iraniana;Khomeini | Iranian Revolution;Khomeini
+gorbacev-alla-guida-dell-unione-sovietica-perestrojka-e-glasnost | Gorbačëv;perestrojka | Gorbachev;perestroika
+caduta-del-muro-di-berlino | Muro di Berlino | Berlin Wall
+fine-dell-urss-nasce-il-web | fine dell'URSS;dissoluzione dell'URSS;Tim Berners-Lee | end of the USSR;Tim Berners-Lee
+genocidio-in-ruanda | genocidio del Ruanda;genocidio in Ruanda | Rwandan genocide;genocide in Rwanda
+fine-dell-apartheid-mandela-presidente-del-sudafrica | apartheid;Mandela | apartheid;Mandela
+apre-il-guggenheim-di-bilbao-di-frank-gehry | Frank Gehry;Guggenheim di Bilbao | Frank Gehry;Guggenheim Bilbao
+attentati-dell-11-settembre | 11 settembre 2001 | 11 September 2001;September 11
+il-progetto-genoma-umano | Progetto Genoma Umano;Progetto genoma umano | Human Genome Project
+il-cern-scopre-il-bosone-di-higgs | bosone di Higgs;CERN | Higgs boson;CERN
+pandemia-di-covid-19 | Covid-19 | Covid-19;COVID-19
+invasione-russa-dell-ucraina | invasione russa dell'Ucraina | Russian invasion of Ukraine
+# Righe che iniziano con «!»: espressioni da non collegare, perché sono altre persone o altre cose
+! Augusto Pinochet; Giuseppe Colombo; Harvey Oswald; Michelangelo Pistoletto; Michelangelo Antonioni; Leonardo Benevolo; Leonardo Fibonacci; Leonardo Bruni; Andrew Fleming; Lucy Riall; Saint Lucy; Sargon II; Volta della; Terrore indebolisce; regina Maya; Queen Maya; Maometto V; Muhammad V; Muhammad Ture; Askia Muhammad
