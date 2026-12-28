@@ -5,7 +5,7 @@ g={};ar={}
 for e in E:
     t=e.get('tags') or {};n=' '.join((t.get('name') or '').split())
     if n in('Stra','bus dal gat','Dario Tassoni'):continue
-    n=n.replace('Vivolo ','Vicolo ')
+    n=n.replace('Vivolo ','Vicolo ');n=n[:1].upper()+n[1:]
     if not n or not e.get('geometry') and e['type']!='relation':continue
     if t.get('highway') and not n.lower().startswith('cortile') and e.get('geometry'):
         l=pt(e['geometry']);

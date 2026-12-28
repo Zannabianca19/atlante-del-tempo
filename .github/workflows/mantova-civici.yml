@@ -1,7 +1,6 @@
 name: Numeri civici di Mantova
 
 # Scarica gli indirizzi di Mantova da OpenStreetMap (© OpenStreetMap contributors, licenza ODbL)
-# e dall'archivio nazionale ANNCSU (Agenzia delle Entrate e Istat, open data)
 # e li salva nel ramo dati-mantova-civici. Non modifica il sito.
 on:
   workflow_dispatch:
@@ -30,21 +29,11 @@ jobs:
           done
           [ $ok = 1 ]
           jq '.elements|length' civici.json; jq -c . civici.json | gzip -9 > civici.json.gz
-      - name: Scarica dall'ANNCSU
-        run: |
-          for k in INDIR STRAD; do
-            curl -sS -L -m 900 --retry 3 -o $k.zip -w "$k %{http_code} %{size_download} %{content_type}\n" "https://anncsu.open.agenziaentrate.gov.it/age-inspire/opendata/anncsu/getds.php?${k}_LOMB" || true
-            unzip -l $k.zip || { head -c 300 $k.zip; continue; }
-            unzip -p $k.zip > $k.csv || true
-            (head -1 $k.csv; grep -aE '(^|;)"?(E897|020030)"?;' $k.csv || true) | gzip -9 > anncsu_$k.csv.gz
-            head -2 $k.csv; zcat anncsu_$k.csv.gz | wc -l
-          done
-          ls -la
       - name: Salva nel ramo dati-mantova-civici
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir r && cd r && git init -q && git checkout -q -b dati-mantova-civici
-          cp ../civici.json.gz ../anncsu_*.gz . ;  echo "Dati © OpenStreetMap contributors, licenza ODbL 1.0 - https://www.openstreetmap.org/copyright" > LEGGIMI.txt
+          cp ../civici.json.gz . && echo "Dati © OpenStreetMap contributors, licenza ODbL 1.0 - https://www.openstreetmap.org/copyright" > LEGGIMI.txt
           git add . && git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" commit -q -m "Numeri civici di Mantova da OpenStreetMap"
           git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" dati-mantova-civici
