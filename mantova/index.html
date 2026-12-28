@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="it"><head><meta charset="utf-8">
 <title>Mantova in 3D</title>
-<meta name="description" content="Mappa 3D interattiva di Mantova: la città dal 1115 a oggi, i monumenti, la passeggiata a piedi, il giro in barca e la Camera degli Sposi.">
+<meta name="description" content="Mappa 3D interattiva di Mantova con le piante reali di oltre 7.500 edifici: la città dal 1115 a oggi, i monumenti, la passeggiata a piedi, il giro in barca e la Camera degli Sposi.">
 <link rel="canonical" href="https://zannabianca19.github.io/atlante-del-tempo/mantova/">
 <meta property="og:title" content="Mantova in 3D">
 <meta property="og:description" content="La città tra i laghi, dal 1115 a oggi, da esplorare in 3D.">
@@ -12,7 +12,6 @@
 @font-face{font-family:"Alegreya Sans";font-weight:400;font-display:swap;src:url(lib/alegreya-400.woff2) format("woff2")}
 @font-face{font-family:"Alegreya Sans";font-weight:500;font-display:swap;src:url(lib/alegreya-500.woff2) format("woff2")}
 @font-face{font-family:"Alegreya Sans";font-weight:700;font-display:swap;src:url(lib/alegreya-700.woff2) format("woff2")}
-
 :root{color-scheme:light;--ink:#2b1a14;--paper:#fff8ee;--brick:#a63d22;--lake:#1f6f78;--soft:#6b5147}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
@@ -49,7 +48,8 @@ header p{margin:6px 0 0;font-size:15px;background:#fff8eed9;border-radius:4px;pa
 .ticks button[aria-current=true]{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
 @media(max-width:600px){#card{top:auto;bottom:70px;right:12px;left:12px;width:auto;max-height:52%;padding:12px 14px}header{max-width:88%}header p{font-size:14px}#home{display:none}.now{min-height:72px;font-size:16px}.ticks{font-size:13px}#time{padding-inline:14px}}
 
-header{background:#fff8eeeb;border-radius:8px;padding:10px 14px 11px;left:16px}header p{background:none;padding:0;font-size:14px;line-height:1.35}header h1{font-size:clamp(28px,3.4vw,40px)}
+header{background:#fff8eeeb;border-radius:8px;padding:10px 14px 11px;left:16px}header a{color:inherit;pointer-events:auto}@media(min-width:900px){#card{max-height:calc(100% - 90px);overflow:auto}}#nota{font-weight:700;color:var(--brick)}#nota[hidden]{display:none}
+header p{background:none;padding:0;font-size:14px;line-height:1.35}header h1{font-size:clamp(28px,3.4vw,40px)}
 #card{padding:0}#card>div{padding:14px 18px 16px}#cf{margin:0}#cf[hidden]{display:none}#cf img{display:block;width:100%;height:170px;object-fit:cover;border-radius:8px 8px 0 0}
 #cf figcaption{font-size:13px;padding:4px 18px 0}#cf a{color:var(--soft)}#shut{background:var(--paper);border-radius:0 8px 0 8px}
 #tools{right:16px;align-items:center}.seg{display:flex;border-radius:6px;overflow:hidden;box-shadow:0 1px 5px #2b1a1444}#tools .seg button{border-radius:0;box-shadow:none}
@@ -67,7 +67,7 @@ header{background:#fff8eeeb;border-radius:8px;padding:10px 14px 11px;left:16px}h
 </style></head><body>
 <div id="app">
 <main id="view"><div id="wait">Costruisco la città…</div>
-<header><h1>Mantova in 3D</h1><p>Monumenti semplificati, collocati con coordinate reali. Case, strade e rive sono ricostruite.</p></header>
+<header><h1>Mantova in 3D</h1><p>Piante di edifici, strade e rive: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a>. Altezze e facciate stimate.</p><p id="nota" hidden>Le epoche passate usano la pianta di oggi: sono indicative.</p></header>
 <div id="labs"></div>
 <aside id="card" aria-live="polite" hidden><button id="shut" aria-label="Chiudi la scheda">×</button><figure id="cf" hidden><img id="ci" alt=""><figcaption><a id="cc" href="#"></a></figcaption></figure><div><h2 id="ct"></h2><b id="cd"></b><p id="az"><button id="vai">Vai a piedi</button><button id="entra" hidden>Entra nella Camera degli Sposi</button><button id="esci" hidden>Esci dalla stanza</button></p><p id="cx"></p></div></aside>
 <div id="mini"><canvas id="mc" role="img" aria-label="Minimappa: tocca un punto per andarci"></canvas></div>

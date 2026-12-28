@@ -1,4 +1,4 @@
-// Dati della mappa. Coordinate dei luoghi: Wikipedia (it). Laghi, mura e strade principali: tracciati approssimati.
+// Dati della mappa. Piante, strade, rive e verde: © OpenStreetMap contributors (ODbL), in base.json, edifici.json e monumenti.json.
 // ERE: anno, testo.  LUOGHI: id, nome, lon, lat, anno di comparsa, data, testo, altezza etichetta, raggio libero dalle case, distanza di vista, foto
 const ERE=[
 [1115,"Muore Matilde di Canossa e Mantova diventa libero comune. L'abitato è raccolto intorno all'attuale piazza Sordello, tra le paludi."],
@@ -35,24 +35,18 @@ const LUOGHI=[
 ["sebastiano","San Sebastiano",10.78840,45.15075,1460,"Dal 1460","Chiesa a croce greca di Leon Battista Alberti. Oggi custodisce i resti dei Martiri di Belfiore.",38,24,160],
 ["te","Palazzo Te",10.78640,45.14755,1535,"1525-1535","La villa dei piaceri di Federico II, opera di Giulio Romano. Nella Sala dei Giganti le pareti dipinte sembrano crollare su chi entra.",38,120,300],
 ["gradaro","Santa Maria del Gradaro",10.80000,45.14863,1256,"1256","Sorge dove, secondo la tradizione, Longino portò il Preziosissimo Sangue di Cristo e fu martirizzato.",48,28,190],
-["belfiore","Belfiore",10.7772,45.1553,1872,"1851-1855","Nella valletta fuori dalle mura gli austriaci misero a morte i patrioti ricordati come Martiri di Belfiore, tra cui don Enrico Tazzoli.",34,40,190],
+["belfiore","Belfiore",10.7725,45.1570,1872,"1851-1855","Nella valletta fuori dalle mura gli austriaci misero a morte i patrioti ricordati come Martiri di Belfiore, tra cui don Enrico Tazzoli.",34,40,190],
 ["mulini","Ponte dei Mulini",10.7884,45.1660,1190,"Fine del XII secolo","La diga-ponte di Pitentino, che tiene il lago Superiore più alto degli altri. Il ponte coperto ospitava dodici mulini, ognuno dedicato a un apostolo. Fu distrutto dai bombardamenti dell'estate 1944.",22,0,330],
 ["sgiorgio","Ponte di San Giorgio",10.8037,45.1614,1190,"Dal Medioevo","Separa il lago di Mezzo dall'Inferiore. Da qui si vede il profilo più celebre della città.",22,0,360,"profilo"]];
 const ACQUE=[["Lago Superiore",10.779,45.1655,1190],["Lago di Mezzo",10.798,45.1678,1190],["Lago Inferiore",10.8095,45.1545,1190],["Lago Paiolo",10.798,45.1448,1190,1800]];
 // torri e chiese minori, senza scheda: lon, lat, anno
-const TORRI=[[10.7975,45.15889,1200,42],[10.79673,45.15819,1200,30],[10.79389,45.15806,1250,34],[10.7996,45.15781,1250,30],[10.79338,45.1577,1200,28]];
-const CHIESE=[[10.78678,45.15409,.4],[10.79099,45.15315,1.2],[10.79394,45.15632,0],[10.79633,45.1556,.3],[10.79442,45.15333,1.5],[10.79687,45.1522,.8],[10.79287,45.16455,0],[10.78929,45.16374,.5],[10.78303,45.15721,1.4],[10.7887,45.15585,.2],[10.7917,45.14978,1.2],[10.78631,45.15767,.1],[10.79706,45.14972,.7],[10.79607,45.14913,0],[10.79143,45.16025,.3],[10.78953,45.15302,1]];
-const LAGHI={
-sup:[[10.745,45.166],[10.757,45.1715],[10.772,45.172],[10.781,45.1712],[10.7864,45.1682],[10.7899,45.1642],[10.786,45.1629],[10.7826,45.1613],[10.7785,45.1599],[10.768,45.1595],[10.758,45.1605]],
-mez:[[10.7903,45.1644],[10.7869,45.1685],[10.79,45.1712],[10.797,45.1715],[10.803,45.169],[10.8065,45.165],[10.8071,45.1617],[10.801,45.1616],[10.7986,45.1623],[10.7963,45.1643],[10.7936,45.1653]],
-inf:[[10.8014,45.1609],[10.8072,45.1613],[10.811,45.1585],[10.8165,45.153],[10.8185,45.149],[10.8125,45.1475],[10.808,45.1489],[10.8052,45.152],[10.8035,45.1543],[10.8026,45.157],[10.8019,45.1592]],
-pai:[[10.7785,45.1595],[10.771,45.153],[10.774,45.146],[10.783,45.1425],[10.795,45.142],[10.808,45.1435],[10.8125,45.1478],[10.808,45.1492],[10.8,45.1475],[10.793,45.1485],[10.7872,45.1492],[10.781,45.153],[10.7798,45.157],[10.7812,45.1604]]};
-const CITTA=[[10.7902,45.1639],[10.7935,45.1648],[10.7959,45.1637],[10.7982,45.1618],[10.8004,45.1614],[10.8009,45.16],[10.8018,45.1569],[10.8027,45.1541],[10.8044,45.1517],[10.807,45.1491],[10.8,45.1481],[10.793,45.1491],[10.7873,45.15],[10.7818,45.1533],[10.7807,45.157],[10.782,45.1602],[10.7862,45.1623]];
-const ISOLA_TE=[[10.783,45.1483],[10.787,45.1486],[10.7905,45.1479],[10.79,45.146],[10.786,45.1453],[10.7822,45.1464]];
-const ANTICA=[[10.7955,45.1632],[10.7985,45.1616],[10.8008,45.1605],[10.8003,45.1583],[10.7975,45.1574],[10.794,45.1577],[10.7938,45.16]];
-const RIO=[[10.7812,45.1589],[10.7865,45.1579],[10.79,45.1569],[10.79287,45.1562],[10.7965,45.1553],[10.803,45.1543]];
-const STRADE=[[[10.7807,45.1571],[10.7862,45.1569],[10.7905,45.1573],[10.7933,45.158],[10.7949,45.1587],[10.7957,45.1592],[10.7967,45.16],[10.7978,45.1608]],[[10.7925,45.1575],[10.7912,45.1549],[10.7893,45.152],[10.7876,45.1499],[10.7868,45.1483]],[[10.7949,45.1587],[10.7953,45.1565],[10.7965,45.1548],[10.8005,45.1522],[10.806,45.1495]],[[10.7905,45.1573],[10.7894,45.1605],[10.7902,45.164]]];
-const PIAZZE=[[[10.7956,45.1595],[10.7963,45.1592],[10.7978,45.1602],[10.797,45.1606]],[[10.7943,45.1587],[10.7950,45.1588],[10.7951,45.1577],[10.7945,45.1577]],[[10.7936,45.1626],[10.7953,45.1638],[10.7966,45.1629],[10.7948,45.1617]],[[10.7899,45.1577],[10.7911,45.1577],[10.7911,45.157],[10.7899,45.157]],[[10.7948,45.1593],[10.7954,45.1591],[10.79515,45.1586],[10.79455,45.15875]]];
+// Tracciati storici approssimati, in metri dal centro (est, sud)
+const PAIOLO=[[-1900,60],[-2120,300],[-1720,900],[-1020,1400],[0,1500],[700,1510],[1120,1270],[900,1010],[770,850],[620,1090],[160,1060],[-500,860],[-880,725],[-945,560],[-1015,125],[-1060,-70],[-1250,-60],[-1450,40]];
+const TE_ISOLA=[[-775,1005],[-655,862],[-340,945],[-40,1080],[-60,1190],[-300,1240],[-570,1190]];
+const ROTTE=[[[640,-150],[760,-430],[1050,-520],[1180,-200],[1300,200],[1400,700],[1100,900],[800,500],[640,150]],[[-250,-1120],[0,-1120],[250,-970],[600,-720],[950,-750],[1000,-950],[500,-1250],[100,-1530],[-280,-1580],[-400,-1350]],[[-700,-600],[-640,-900],[-700,-1350],[-1200,-1350],[-1700,-900],[-2300,-500],[-1700,-260],[-1100,-400]]];
+// da dove guardare i monumenti: direzione dall'alto, punto a terra (x, z, guarda x, guarda z)
+const DIR={sgiorgio:[.75,.3,.6],mulini:[.7,.45,.3],castello:[.75,.5,-.45],andrea:[-.6,.55,.62],duomo:[-.45,.5,.75],ragione:[-.25,.7,.8],orologio:[-.7,.5,-.5],sociale:[.8,.45,-.2],bonacolsi:[.7,.55,.4],gabbia:[.7,.5,.4],ducale:[-.75,.6,.2],te:[.75,.55,.45]};
+const PUNTI={castello:[604,-452,508,-486],andrea:[21,-219,40,-242],duomo:[272,-408,302,-462],ragione:[100,-232,124,-212],sgiorgio:[1060,-640,560,-480],mulini:[-440,-1190,-300,-900],ducale:[262,-392,312,-388]};
 const FOTO={
 profilo:["foto/profilo.jpg","Foto Massimo Telò, CC BY-SA 3.0","https://commons.wikimedia.org/wiki/File:Mantova_-_Profilo_di_Mantova.jpg"],
 oculo:["foto/oculo.jpg","Andrea Mantegna, 1465-1474. Pubblico dominio","https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_-_Ceiling_Oculus_-_WGA14023.jpg"],
