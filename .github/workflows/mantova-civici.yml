@@ -1,0 +1,39 @@
+name: Numeri civici di Mantova da OpenStreetMap
+
+# Scarica gli indirizzi di Mantova (dati © OpenStreetMap contributors, licenza ODbL)
+# e li salva nel ramo dati-mantova-civici. Non modifica il sito.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/mantova-civici.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  scarica:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica da Overpass
+        run: |
+          echo '[out:json][timeout:120];nwr["addr:housenumber"](45.138,10.752,45.177,10.826);out center tags;' > q.txt
+          ok=0
+          for u in https://overpass-api.de/api/interpreter https://overpass.private.coffee/api/interpreter; do
+            for i in 1 2 3; do
+              c=$(curl -sS -m 150 -o civici.json -w '%{http_code}' -A "AtlanteDelTempo-Mantova3D/1.0 (github.com/Zannabianca19/atlante-del-tempo)" --data-urlencode data@q.txt "$u" || true)
+              echo "$u $c"
+              if [ "$c" = 200 ] && jq -e '.elements|length>0' civici.json >/dev/null; then ok=1; break 2; fi
+              sleep 45
+            done
+          done
+          [ $ok = 1 ]
+          jq '.elements|length' civici.json; jq -c . civici.json | gzip -9 > civici.json.gz
+      - name: Salva nel ramo dati-mantova-civici
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir r && cd r && git init -q && git checkout -q -b dati-mantova-civici
+          cp ../civici.json.gz . && echo "Dati © OpenStreetMap contributors, licenza ODbL 1.0 - https://www.openstreetmap.org/copyright" > LEGGIMI.txt
+          git add . && git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" commit -q -m "Numeri civici di Mantova da OpenStreetMap"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" dati-mantova-civici
