@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>Rimpicciolisci le foto aeree</title><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light;--ink:#2b1a14;--paper:#fff8ee;--brick:#a63d22}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.5 system-ui,sans-serif}main{max-width:640px;margin:auto;padding:32px 16px 64px}
+h1{font:400 34px/1.15 Georgia,serif;margin:0 0 8px}p{margin:0 0 16px}
+#drop{display:block;border:2px dashed var(--brick);border-radius:8px;padding:36px 20px;text-align:center;cursor:pointer;font-weight:600;color:var(--brick);background:#fff}
+#drop.su,#drop:focus-within{background:#f3e3cd}#drop input{position:absolute;opacity:0;width:1px;height:1px}
+ul{list-style:none;padding:0;margin:24px 0}li{border-top:1px solid #2b1a1426;padding:14px 0;overflow-wrap:anywhere}li b{display:block}progress{width:100%;height:10px;accent-color:var(--brick)}
+li a,button{display:inline-block;margin-top:8px;background:var(--brick);color:#fff;text-decoration:none;border:0;border-radius:6px;padding:10px 16px;font:600 17px system-ui,sans-serif;cursor:pointer}
+.err{color:#9c1c10}#fine{background:#f3e3cd;border-radius:8px;padding:16px}
+</style></head><body><main>
+<h1>Rimpicciolisci le foto aeree</h1>
+<p>Scegli i 4 file .tif scaricati da AGEA. Restano sul tuo computer: la pagina li legge lì e ne crea copie leggere in JPG.</p>
+<label id="drop">Scegli i file, oppure trascinali qui<input type="file" id="f" multiple></label>
+<ul id="l" aria-live="polite"></ul>
+<div id="fine" hidden><p>Fatto. Le copie leggere sono nella cartella Download. Allegale in chat a Claude senza cambiare i nomi: contengono la posizione delle foto.</p><button id="tutti">Scaricale di nuovo</button></div>
+</main><script src="lib/geotiff.js"></script><script>
+const $=i=>document.getElementById(i),L=$('l'),PASSO=.4,fatti=[];let occupato=false;
+const pausa=()=>new Promise(r=>setTimeout(r)),base=n=>n.replace(/\.[^.]*$/,'').toLowerCase();
+const riga=n=>{const li=document.createElement('li'),b=document.createElement('b'),s=document.createElement('span');b.textContent=n;s.textContent='In attesa';li.append(b,s);L.append(li);return{li,s}};
+const scarica=o=>{const a=document.createElement('a');a.href=o.u;a.download=o.n;document.body.append(a);a.click();a.remove()};
+async function converti(file,tfw,r){
+  const pr=document.createElement('progress');pr.max=1;r.li.append(pr);r.s.textContent='Lettura in corso';
+  try{
+    const t=await GeoTIFF.fromBlob(file),im=await t.getImage(0),W=im.getWidth(),H=im.getHeight();let x0,y0,p,e='';
+    try{const o=im.getOrigin(),q=im.getResolution();x0=o[0];y0=o[1];p=Math.abs(q[0]);const k=im.getGeoKeys()||{};e=k.ProjectedCSTypeGeoKey||k.GeographicTypeGeoKey||''}catch(_){
+      if(!tfw)throw Error('Manca la posizione della foto. Se nella stessa cartella c’è un file .tfw con lo stesso nome, scegli insieme tutti i file.');
+      const v=(await tfw.text()).trim().split(/\s+/).map(s=>+s.replace(',','.'));p=Math.abs(v[0]);x0=v[4]-v[0]/2;y0=v[5]-v[3]/2}
+    const gradi=p<.001,pm=gradi?p*78500:p;
+    // copia ridotta già presente nel file, se c'è
+    let src=im,k0=1;const n=await t.getImageCount();for(let i=1;i<n;i++){const j=await t.getImage(i),f=W/j.getWidth(),d=j.fileDirectory,masc=(d.getValue?d.getValue('NewSubfileType'):d.NewSubfileType)&4;if(!masc&&j.getSamplesPerPixel()>=3&&Math.abs(f-H/j.getHeight())<.02*f&&f*pm<=PASSO*1.01&&f>k0){src=j;k0=f}}
+    const w=src.getWidth(),h=src.getHeight(),f=Math.max(1,Math.round(PASSO/(pm*k0)),Math.ceil(Math.max(w,h)/16000)),ow=Math.floor(w/f),oh=Math.floor(h/f),bande=src.getSamplesPerPixel(),bit=src.getBitsPerSample();
+    const c=document.createElement('canvas');c.width=ow;c.height=oh;const g=c.getContext('2d',{alpha:false});if(!g)throw Error('Il browser non ha abbastanza memoria. Riprova dal computer con Chrome o Edge.');
+    const passo=f*Math.max(1,Math.round((src.isTiled||src.getTileHeight()>1?Math.max(256,Math.min(1024,src.getTileHeight())):512)/f)),sh=bit>8?bit-8:0,fd=src.fileDirectory,ycc=(fd.getValue?fd.getValue('PhotometricInterpretation'):fd.PhotometricInterpretation)===6;
+    for(let y=0;y<oh*f;y+=passo){
+      const y1=Math.min(oh*f,y+passo),righe=(y1-y)/f,d=await src.readRasters({window:[0,y,ow*f,y1],samples:bande>=3?[0,1,2]:[0,0,0],interleave:true}),o=g.createImageData(ow,righe),q=o.data,L3=ow*f*3,ff=f*f;
+      for(let j=0,z=0;j<righe;j++)for(let i=0;i<ow;i++,z+=4){let a=0,b=0,e1=0;for(let v=0;v<f;v++){let s=(j*f+v)*L3+i*f*3;for(let u=0;u<f;u++,s+=3){a+=d[s];b+=d[s+1];e1+=d[s+2]}}if(ycc){const Y=a/ff,cb=b/ff-128,cr=e1/ff-128;q[z]=Y+1.402*cr;q[z+1]=Y-.344*cb-.714*cr;q[z+2]=Y+1.772*cb}else{q[z]=(a/ff)>>sh;q[z+1]=(b/ff)>>sh;q[z+2]=(e1/ff)>>sh;}q[z+3]=255}
+      g.putImageData(o,0,y/f);pr.value=y1/(oh*f);r.s.textContent='Lettura in corso: '+Math.round(pr.value*100)+'%';await pausa()}
+    let bl,qu=.85;do{bl=await new Promise(k=>c.toBlob(k,'image/jpeg',qu));if(!bl)throw Error('Il browser non ha abbastanza memoria. Riprova dal computer con Chrome o Edge.');qu-=.1}while(bl.size>24e6&&qu>.4);c.width=c.height=1;
+    const pp=p*k0*f,nome=`mantova_${base(file.name).replace(/[^a-z0-9]+/g,'-').slice(0,30)}_x${x0.toFixed(gradi?7:2)}_y${y0.toFixed(gradi?7:2)}_p${pp.toFixed(gradi?10:4)}_e${e}.jpg`,o={n:nome,u:URL.createObjectURL(bl)};
+    fatti.push(o);pr.remove();r.s.textContent=`Pronta: ${(bl.size/1e6).toFixed(1).replace('.',',')} MB. `;const a=document.createElement('a');a.href=o.u;a.download=o.n;a.textContent='Scarica';r.li.append(document.createElement('br'),a);scarica(o)
+  }catch(x){pr.remove();r.s.className='err';r.s.textContent='Non riesco a leggere questo file. '+(x&&x.message||x)}
+}
+async function avvia(fs){fs=[...fs];if(occupato||!fs.length)return;occupato=true;$('fine').hidden=true;
+  const tif=fs.filter(f=>/\.tiff?$/i.test(f.name)),tfw=fs.filter(f=>/\.(tfw|tifw|tiffw)$/i.test(f.name));
+  for(const f of fs)if(!tif.includes(f)&&!tfw.includes(f)){const r=riga(f.name);r.s.className='err';r.s.textContent=/\.(zip|7z|rar)$/i.test(f.name)?'È un archivio compresso. Aprilo con “Estrai tutto”, poi scegli i file .tif che contiene.':'Non è un file .tif.'}
+  const rr=tif.map(f=>riga(f.name));for(let i=0;i<tif.length;i++)await converti(tif[i],tfw.find(t=>base(t.name)===base(tif[i].name)),rr[i]);
+  occupato=false;if(fatti.length)$('fine').hidden=false}
+$('f').onchange=e=>{avvia(e.target.files);setTimeout(()=>e.target.value='')};
+const D=$('drop');for(const t of['dragenter','dragover'])addEventListener(t,e=>{e.preventDefault();D.classList.add('su')});for(const t of['dragleave','drop'])addEventListener(t,e=>{e.preventDefault();D.classList.remove('su')});addEventListener('drop',e=>avvia(e.dataTransfer.files));
+$('tutti').onclick=async()=>{for(const o of fatti){scarica(o);await new Promise(r=>setTimeout(r,600))}};
+</script></body></html>
