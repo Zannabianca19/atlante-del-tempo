@@ -1,0 +1,29 @@
+name: Altezze e tetti di Mantova dal database regionale
+
+# Scarica edifici, altezze e coperture dal Database Geo-Topografico
+# (© Regione Lombardia, licenza CC BY 4.0) e li salva nel ramo dati-mantova-dbgt. Non modifica il sito.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/mantova-dbgt.yml','sorgenti/mantova/scarica_dbgt.py']
+
+permissions:
+  contents: write
+
+jobs:
+  scarica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: sorgenti/mantova}
+      - run: mkdir d && cd d && python3 ../sorgenti/mantova/scarica_dbgt.py && ls -la
+      - name: Salva nel ramo dati-mantova-dbgt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd d && echo "Database Geo-Topografico, Regione Lombardia, licenza CC BY 4.0 - https://www.geoportale.regione.lombardia.it" > LEGGIMI.txt
+          git init -q && git checkout -q -b dati-mantova-dbgt && git add .
+          git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" commit -q -m "Edifici di Mantova dal database geotopografico"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" dati-mantova-dbgt
