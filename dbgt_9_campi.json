@@ -1,0 +1,1 @@
+{"name": "CS_EDI_CS_EDI_ME", "fields": [["OBJECTID", "OBJECTID", null], ["Shape", "Shape", null], ["CLASSREF", "CLASSREF", null], ["Shape_Length", "Shape_Length", null], ["Shape_Area", "Shape_Area", null], ["COD_CONS", "id consegna", null], ["DATA_FIN", "fine validita dato", null]]}
