@@ -12,6 +12,7 @@
 @font-face{font-family:"Alegreya Sans";font-weight:400;font-display:swap;src:url(lib/alegreya-400.woff2) format("woff2")}
 @font-face{font-family:"Alegreya Sans";font-weight:500;font-display:swap;src:url(lib/alegreya-500.woff2) format("woff2")}
 @font-face{font-family:"Alegreya Sans";font-weight:700;font-display:swap;src:url(lib/alegreya-700.woff2) format("woff2")}
+
 :root{color-scheme:light;--ink:#2b1a14;--paper:#fff8ee;--brick:#a63d22;--lake:#1f6f78;--soft:#6b5147}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
@@ -48,7 +49,7 @@ header p{margin:6px 0 0;font-size:15px;background:#fff8eed9;border-radius:4px;pa
 .ticks button[aria-current=true]{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
 @media(max-width:600px){#card{top:auto;bottom:70px;right:12px;left:12px;width:auto;max-height:52%;padding:12px 14px}header{max-width:88%}header p{font-size:14px}#home{display:none}.now{min-height:72px;font-size:16px}.ticks{font-size:13px}#time{padding-inline:14px}}
 
-header{background:#fff8eeeb;border-radius:8px;padding:10px 14px 11px;left:16px}header a{color:inherit;pointer-events:auto}@media(min-width:900px){#card{max-height:calc(100% - 90px);overflow:auto}}#nota{font-weight:700;color:var(--brick)}#nota[hidden]{display:none}
+header{background:#fff8eeeb;border-radius:8px;padding:10px 14px 11px;left:16px}header a{color:inherit;pointer-events:auto}@media(min-width:900px){#card{max-height:calc(100% - 90px);overflow:auto}}#li{display:flex;flex-direction:column}#li>*{flex:none}#li h3{margin:10px 0 4px;font-size:15px;color:var(--brick)}#labs button.via{background:#1746b8;color:#fff}#nota{font-weight:700;color:var(--brick)}#nota[hidden]{display:none}
 header p{background:none;padding:0;font-size:14px;line-height:1.35}header h1{font-size:clamp(28px,3.4vw,40px)}
 #card{padding:0}#card>div{padding:14px 18px 16px}#cf{margin:0}#cf[hidden]{display:none}#cf img{display:block;width:100%;height:170px;object-fit:cover;border-radius:8px 8px 0 0}
 #cf figcaption{font-size:13px;padding:4px 18px 0}#cf a{color:var(--soft)}#shut{background:var(--paper);border-radius:0 8px 0 8px}
@@ -71,9 +72,9 @@ header p{background:none;padding:0;font-size:14px;line-height:1.35}header h1{fon
 <div id="labs"></div>
 <aside id="card" aria-live="polite" hidden><button id="shut" aria-label="Chiudi la scheda">×</button><figure id="cf" hidden><img id="ci" alt=""><figcaption><a id="cc" href="#"></a></figcaption></figure><div><h2 id="ct"></h2><b id="cd"></b><p id="az"><button id="vai">Vai a piedi</button><button id="entra" hidden>Entra nella Camera degli Sposi</button><button id="esci" hidden>Esci dalla stanza</button></p><p id="cx"></p></div></aside>
 <div id="mini"><canvas id="mc" role="img" aria-label="Minimappa: tocca un punto per andarci"></canvas></div>
-<section id="elenco" aria-label="Elenco dei luoghi" hidden><div><input id="cerca" type="search" placeholder="Cerca un luogo" aria-label="Cerca un luogo"><button id="chiudi" aria-label="Chiudi l'elenco">×</button></div><div id="li"></div><p id="nulla" hidden>Nessun luogo con questo nome.</p></section>
+<section id="elenco" aria-label="Elenco dei luoghi" hidden><div><input id="cerca" type="search" placeholder="Cerca una via o un luogo" aria-label="Cerca una via o un luogo"><button id="chiudi" aria-label="Chiudi l'elenco">×</button></div><div id="li"></div><p id="nulla" hidden>Nessuna via e nessun luogo con questo nome.</p></section>
 <div id="passi" hidden><p>Trascina per guardarti intorno</p><button data-k="f" aria-label="Avanti">↑</button><button data-k="l" aria-label="A sinistra">←</button><button data-k="b" aria-label="Indietro">↓</button><button data-k="r" aria-label="A destra">→</button></div>
-<nav id="tools"><button id="nord" aria-label="Orienta a nord"><svg id="ago" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2l5 11H8z" fill="#a63d22"/><path d="M13 24l5-11H8z" fill="#2b1a14"/></svg></button><button id="lista" aria-pressed="false">Luoghi</button><button id="tour" aria-pressed="false">Visita</button><button id="walk" aria-pressed="false">A piedi</button><button id="boat" aria-pressed="false">In barca</button><div class="seg" role="group" aria-label="Luce"><button data-l="giorno">Giorno</button><button data-l="tramonto">Tramonto</button><button data-l="notte">Notte</button></div><button id="top">Dall'alto</button><button id="home">Inizio</button><button id="nomi" aria-pressed="true">Nomi</button><button id="suoni" aria-pressed="false">Suoni</button></nav>
+<nav id="tools"><button id="nord" aria-label="Orienta a nord"><svg id="ago" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2l5 11H8z" fill="#a63d22"/><path d="M13 24l5-11H8z" fill="#2b1a14"/></svg></button><button id="lista" aria-pressed="false">Cerca</button><button id="tour" aria-pressed="false">Visita</button><button id="walk" aria-pressed="false">A piedi</button><button id="boat" aria-pressed="false">In barca</button><div class="seg" role="group" aria-label="Luce"><button data-l="giorno">Giorno</button><button data-l="tramonto">Tramonto</button><button data-l="notte">Notte</button></div><button id="top">Dall'alto</button><button id="home">Inizio</button><button id="nomi" aria-pressed="true">Nomi</button><button id="suoni" aria-pressed="false">Suoni</button></nav>
 </main>
 <section id="time"><div><div class="now"><strong id="yl"></strong><span id="yt" aria-live="polite"></span><button id="play">Avvia il tempo</button></div>
 <input id="yr" type="range" min="0" max="8" step="1" aria-label="Epoca"><div class="ticks" id="tk"></div></div></section>

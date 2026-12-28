@@ -24,7 +24,7 @@ sito/index.html       pagina principale (generata, non modificare a mano)
 sito/voce/*.html      una pagina per ogni data (generate)
 sito/en/voce/*.html   le voci tradotte in inglese (generate)
 sito/img/             118 immagini del compendio (webp); sito/img/c/ immagini da Commons
-mantova/              Mantova in 3D: pagina autonoma, non passa da build.py (dati.js luoghi e testi, mappa.js modello 3D; base.json, edifici.json, monumenti.json: piante reali da OpenStreetMap, licenza ODbL, l'attribuzione nella pagina non si toglie; si rifanno con la procedura `.github/workflows/mantova-osm.yml` e gli script in sorgenti/mantova/: prepara.py, tetti.py, ritocchi.py)
+mantova/              Mantova in 3D: pagina autonoma, non passa da build.py (dati.js luoghi e testi, mappa.js modello 3D; base.json, edifici.json, monumenti.json, vie.json: piante e nomi delle vie reali da OpenStreetMap, licenza ODbL, l'attribuzione nella pagina non si toglie; si rifanno con la procedura `.github/workflows/mantova-osm.yml` e gli script in sorgenti/mantova/: prepara.py, tetti.py, ritocchi.py, vie.py)
 sorgenti/             tutto ciò che genera il sito
 ROADMAP.md            lavori fatti, in corso, da fare
 LICENSE               licenza MIT del codice
