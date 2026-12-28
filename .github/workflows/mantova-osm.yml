@@ -1,0 +1,50 @@
+name: Mappa di Mantova da OpenStreetMap
+
+# Scarica edifici, strade, acque e verde di Mantova (dati © OpenStreetMap contributors, licenza ODbL)
+# e li salva nel ramo dati-mantova. Non modifica il sito.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/mantova-osm.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  scarica:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica da Overpass
+        run: |
+          B="45.138,10.752,45.177,10.826"
+          cat > q.txt <<Q
+          [out:json][timeout:170];
+          (way["building"]($B);relation["building"]($B);way["building:part"]($B);
+          way["natural"="water"]($B);relation["natural"="water"]($B);way["waterway"]($B);
+          way["highway"]($B);way["railway"="rail"]($B);
+          way["leisure"~"^(park|garden|pitch|stadium)$"]($B);relation["leisure"="park"]($B);
+          way["landuse"~"^(grass|forest|cemetery)$"]($B);way["natural"~"^(wood|wetland|scrub)$"]($B);relation["natural"~"^(wood|wetland)$"]($B);
+          way["barrier"="city_wall"]($B);way["place"="square"]($B);node["natural"="tree"]($B););
+          out geom;
+          Q
+          ok=0
+          for u in https://overpass-api.de/api/interpreter https://overpass.private.coffee/api/interpreter; do
+            for i in 1 2 3; do
+              c=$(curl -sS -m 200 -o osm.json -w '%{http_code}' -A "AtlanteDelTempo-Mantova3D/1.0 (github.com/Zannabianca19/atlante-del-tempo)" --data-urlencode data@q.txt "$u" || true)
+              echo "$u $c $(stat -c %s osm.json 2>/dev/null)"
+              if [ "$c" = 200 ] && jq -e '.elements|length>500' osm.json >/dev/null; then ok=1; break 2; fi
+              sleep 45
+            done
+          done
+          [ $ok = 1 ]
+          jq -r '.osm3s.timestamp_osm_base, (.elements|length)' osm.json
+          jq -c . osm.json | gzip -9 > osm.json.gz; ls -la osm.json.gz
+      - name: Salva nel ramo dati-mantova
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir r && cd r && git init -q && git checkout -q -b dati-mantova
+          cp ../osm.json.gz . && echo "Dati © OpenStreetMap contributors, licenza ODbL 1.0 - https://www.openstreetmap.org/copyright" > LEGGIMI.txt
+          git add . && git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" commit -q -m "Dati OpenStreetMap di Mantova"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" dati-mantova
