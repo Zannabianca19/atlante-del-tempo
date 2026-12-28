@@ -15,6 +15,7 @@ Progetto di Stefano Zanini. Un sito di riferimento sulla storia dell'umanità: s
 5. **Stile delle voci**: italiano chiaro, frasi brevi, tono da buon divulgatore e mai da manuale. Due paragrafi: il primo dice cosa è successo, il secondo perché conta. Niente opinioni sui temi politici controversi: si riportano i fatti e le posizioni principali. Su guerre e conflitti recenti si usano numeri attribuiti a una fonte.
 6. **Commit** in italiano, con le righe di attribuzione richieste dalla sessione. Si pubblica su `main`.
 7. Dopo un cambiamento al sito si aggiorna anche l'artifact su Claude (publish_files: index.html e i file cambiati, massimo 256 per chiamata). Le miniature `sito/img/t/` non si pubblicano lì (al loro posto si vede il colore del tema). L'artifact può avere al massimo 512 file: per questo le pagine inglesi (`sito/en/`) **non** si pubblicano lì, stanno solo sul sito pubblico, e i link "English" sono assoluti (costante `ENURL` in `voci.py`).
+8. **Per ora il sito resta fuori dai motori di ricerca** (scelta di Stefano, 28 dicembre 2026): ogni pagina, compresa `mantova/index.html`, ha `<meta name="robots" content="noindex">`. Non si toglie, e chi rigenera una pagina controlla che ci sia ancora, finché Stefano non chiede di renderlo trovabile.
 
 ## Com'è fatto
 

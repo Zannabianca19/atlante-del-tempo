@@ -114,7 +114,7 @@ def coda(en=False):
 
 def head(title, desc, url, meta=''):
     up = ''
-    return f'''<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    return f'''<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{H(title)}</title><meta name="description" content="{H(desc)}">
 {meta}<meta property="og:title" content="{H(title)}"><meta property="og:description" content="{H(desc)}"><meta property="og:type" content="article"><meta property="og:site_name" content="Atlante del tempo"><meta name="theme-color" content="#0a0f24">
 <link rel="icon" href="{up}../img/icona.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}../img/f/f.css"><link rel="stylesheet" href="{up}../voce/stile.css"></head><body>
@@ -268,7 +268,7 @@ pg += coda()
 open('../sito/voce/index.html', 'w').write(pg)
 for old, new in ALIAS.items():
     assert new in SL, new
-    open('../sito/voce/%s.html' % old, 'w').write('<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=%s.html"><link rel="canonical" href="%s.html"><title>Atlante del tempo</title></head><body><a href="%s.html">Questa voce si è spostata: vai alla nuova pagina</a></body></html>' % (new, new, new))
+    open('../sito/voce/%s.html' % old, 'w').write('<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=%s.html"><link rel="canonical" href="%s.html"><title>Atlante del tempo</title></head><body><a href="%s.html">Questa voce si è spostata: vai alla nuova pagina</a></body></html>' % (new, new, new))
 json.dump(SL, open('slugs.json', 'w'))
 # indice per la ricerca globale (letto da cerca.js alla prima apertura)
 json.dump([[SL[i], e[3], e[2], e[4], ' '.join(TX[i][1])] for i, e in enumerate(EV)], open('../sito/voce/cerca.json', 'w'), ensure_ascii=False, separators=(',', ':'))
@@ -284,7 +284,7 @@ for old in glob.glob('../sito/en/voce/*.html'):
     os.remove(old)
 def head_en(title, desc, it_href, meta=''):
     up = '../'
-    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{H(title)}</title><meta name="description" content="{H(desc)}">
 {meta}<meta property="og:title" content="{H(title)}"><meta property="og:description" content="{H(desc)}"><meta property="og:type" content="article"><meta property="og:site_name" content="Atlante del tempo"><meta name="theme-color" content="#0a0f24">
 <link rel="icon" href="{up}../img/icona.svg" type="image/svg+xml"><link rel="stylesheet" href="{up}../img/f/f.css"><link rel="stylesheet" href="{up}../voce/stile.css"></head><body>
