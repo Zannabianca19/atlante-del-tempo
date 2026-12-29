@@ -1,0 +1,59 @@
+# Mantova in 3D: guida di lavoro
+
+Da leggere all'inizio di ogni sessione che tocca `mantova/`. Le cose da fare stanno in `PIANO.md`.
+
+## Il giro di lavoro
+
+1. `git pull --rebase`, poi leggere `PIANO.md`.
+2. `cd sorgenti/mantova && python3 prove/occhiod.py &` (una volta sola: tiene aperta la mappa; ci sono 2 processori e 8 GB, quindi un browser alla volta).
+3. Modificare i file in `pezzi/` (il codice della mappa diviso per argomento, circa 30 kB l'uno), poi `python3 monta.py`: ricompone `mantova/mappa.js`, controlla la sintassi e dice pezzo e riga dell'errore. **Mai modificare `mantova/mappa.js` a mano.**
+4. Guardare: `python3 prove/occhio.py /tmp/m.png "5:33,-91,60,-119" "4:-60,95,190,-60,40"`. Il primo numero e' l'epoca (0=1115, 1=1190, 2=1328, 3=1474, 4=1535, 5=1630, 6=1770, 7=1866, 8=oggi); poi `x,z,guarda_x,guarda_z` a piedi oppure `x,y,z,guarda_x,guarda_z` dall'alto. `--giro` scatta i 40 punti di "Cosa cercare".
+5. Raggruppare piu' migliorie, poi `prove/online.sh "Mantova 3D vNNN: ..."`: controlli veloci, commit, invio al ramo `prova`. GitHub fa le prove lunghe (computer, telefono, passeggiate, giro dei 40 punti) mentre si continua a lavorare. `prove/online.sh --esito` aspetta l'esito e, **solo se tutto passa**, mette online quella versione; il foglio dei 40 punti arriva in `/tmp/giro/giro.jpg` e va guardato.
+6. Aggiornare la copia su Claude (artifact `52c5a3f5-3bce-4826-8723-5caa387c9cfa`: mappa.js e i file cambiati) e `PIANO.md`.
+
+## Coordinate e regole del codice
+
+- x = (lon - 10.7935) * 78500, z = -(lat - 45.1565) * 111200, in metri; z cresce verso sud. `HT(x,z)` e' il terreno. In edifici.json, vie.json e case_antiche.json le misure sono in decimetri.
+- `python3 prove/pianta2.py out.png x0 x1 z0 z1 anno` disegna la pianta con numeri degli edifici e vie.
+- three.js r128. `rnd()` e' un generatore unico: non aggiungere ne' togliere chiamate, usare `hsh` o `casB`.
+- Un oggetto di un'epoca e' un gruppo con `userData.y` (anno d'inizio) e `userData.f` (anno di fine), messo in `S` e in `minori`. `griglia([[...]],altezza,anno,{f})` registra l'ingombro, `casa(x,z,m)` lo legge per l'anno `annoV`.
+- Fonte per le epoche passate: veduta di Bertazzolo (1628), su Google Arts & Culture. Rispetto alla mappa si guarda da est: in alto c'e' l'ovest, a sinistra il sud.
+- Niente immagini di Google Maps, Earth o Street View. Si dice sempre cosa e' documentato e cosa e' verosimile.
+- Ogni fatto nuovo si annota con la fonte in `verifica_schede.md`.
+
+## Note accumulate
+
+- pagina autonoma, non passa da build.py (dati.js luoghi e testi, mappa.js modello 3D
+- edifici.json, monumenti.json: volumi, altezze e portici misurati dal Database Geo-Topografico della Regione Lombardia, CC BY 4.0, completati con OpenStreetMap
+- base.json: strade, acque, verde da OpenStreetMap, ODbL, e rilievo del terreno dal DBGT
+- vie.json: vie e civici da OpenStreetMap
+- passeggiate.json: percorsi guidati a piedi, generati da sorgenti/mantova/passeggiate.py sulla rete stradale
+- le attribuzioni nella pagina (Regione, OpenStreetMap, AGEA) e il link a crediti.html non si tolgono
+- una foto nuova in foto/ va in FOTO dentro dati.js con autore, licenza e link, e LICENZE-DATI.md dice la licenza di ogni file
+- la voce narrante usa audio registrati in anticipo (`mantova/voce/<id>.mp3` ed elenco in `voci.js`, voce sintetica Piper "paola", registrazioni CC0
+- finche' voci.js e' vuoto parla la voce del dispositivo) e, se un file manca, la sintesi vocale del dispositivo: **se cambia il testo di una scheda o di una passeggiata si rifà il suo audio** con sorgenti/mantova/voce/registra.py, che registra solo le schede cambiate
+- `inParole` in mappa.js traduce i numeri romani per tutte e due
+- tempo, stagioni e luci notturne (`setMeteo`, `velo`, `vesti2`, `creaLuci` in mappa.js) si aggiungono ai materiali Lambert solo la prima volta che servono
+- nei frammenti si usa `uMC`, perché three r128 non passa `cameraPosition` a quei materiali
+- le foto di Commons usate come modello per le facciate si annotano in crediti.html con autore, licenza e link
+- volumi: `.github/workflows/mantova-dbgt.yml`, poi prepara_dbgt.py, tetti.py, acque_rilievo.py. Tetti e facciate sono stimati
+- si rifanno con la procedura `.github/workflows/mantova-osm.yml` e gli script in sorgenti/mantova/: prepara.py, tetti.py, ritocchi.py, vie.py, civici.py
+- i numeri civici arrivano da `.github/workflows/mantova-civici.yml`. ospedale Carlo Poma: il campo `os` in edifici.json dice il tipo di facciata, lo scrive sorgenti/mantova/poma.py (serve rilanciarlo se si rigenera edifici.json), il disegno è il blocco OSPEDALE CARLO POMA in mappa.js
+- le foto e la planimetria di Stefano sono solo un riferimento e non si pubblicano
+- case_antiche.json: case a schiera e muri di cinta verosimili dal 1450 all'Ottocento (il campo `n` le porta al 1190), generati da sorgenti/mantova/case_antiche.py dalle piante estratte con dump_epoca.py, seguendo la regola della veduta di Gabriele Bertazzolo del 1628 (isolati chiusi da file di case, corti e orti dentro): si rifanno se cambia edifici.json
+- il suolo del passato e' nello shader `foto` (`uPa`: 1 dal 1450, 2 prima, con i campi a sud del Rio), gli oggetti di strada in `curaRobe`
+- dopo case_antiche.py va rilanciato sorgenti/mantova/case_1628.py (toglie le case generiche dall'isolato di San Domenico e mette la fila lungo via Principe Amedeo)
+- San Domenico, Beccherie e portoni del ghetto sono il blocco SAN DOMENICO in mappa.js, ricavati dalla veduta del 1628
+- `minori.SDQ` e' l'isolato dove fino al Novecento non si disegnano gli edifici di oggi
+- prove veloci in `sorgenti/mantova/prove/`: `occhiod.py` in sottofondo tiene aperta la mappa (qui ci sono 2 processori e 8 GB: un solo browser alla volta), `occhio.py uscita.png "epoca:x,z,cx,cz"` scatta le viste a piedi, `"epoca:x,y,z,cx,cz"` dall'alto, `--giro` i 40 punti
+- `online.sh "messaggio"` controlla tutto e pubblica
+- il porto dell'Ancona (blocco PORTO DELL'ANCONA, acqua in `minori.ACQ`, 1190-1770) sta dove oggi c'e' piazza Virgiliana
+- il pannello "Cosa cercare" (blocco in fondo a mappa.js, elenco `IT`: cinque cose per epoca, con posizione e testo) si controlla guardando tutti i 40 punti
+- in case_antiche.json `solo` vale solo nel 1115 e `fi` dice quando la casa sparisce
+- le cerchie di mura (blocco CERCHIE DI MURA in mappa.js: prima dal Mille al 1300 lungo `minori.CV`, seconda sul Rio 1190-1401, terza e' il gruppo `mura`) hanno tracciato approssimato
+- nel 1115 si vedono solo case basse dentro `minori.CV` (gruppo `q:3`) e fuori campi e paludi (`uPa`=3 nello shader `foto`)
+- `FINE` in mappa.js dice l'anno in cui un luogo scompare (la scheda sparisce e la ricerca porta all'ultima epoca giusta)
+- negozi.json: tipo e posizione di negozi e locali da OpenStreetMap, senza nomi per scelta di Stefano, presi da `.github/workflows/mantova-negozi.yml` (ramo dati-negozi) e convertiti da sorgenti/mantova/negozi.py (negozi_pareti.json: parete trovata nel modello per i locali sotto i portici o su palazzi disegnati a mano)
+- le categorie seguono l'ordine di `NEG` in mappa.js
+- dove manca il dato la vetrina resta senza insegna
+- L'archivio nazionale ANNCSU non serve: a dicembre 2026 ha le coordinate solo per 267 civici di Mantova su 17.028)

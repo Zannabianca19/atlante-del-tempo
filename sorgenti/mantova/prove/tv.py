@@ -1,6 +1,7 @@
+import os;os.makedirs('/tmp/prove',exist_ok=True);BASE_=os.path.abspath(os.path.dirname(os.path.abspath(__file__))+'/../../..')
 from playwright.sync_api import sync_playwright
 import subprocess,time
-S=subprocess.Popen(['python3','-m','http.server','8127','--bind','127.0.0.1','-d','/home/claude/atlante-del-tempo'],stdout=-3,stderr=-3);time.sleep(1)
+S=subprocess.Popen(['python3','-m','http.server','8127','--bind','127.0.0.1','-d',BASE_],stdout=-3,stderr=-3);time.sleep(1)
 try:
   with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader'])

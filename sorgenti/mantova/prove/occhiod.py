@@ -1,8 +1,9 @@
+import os;os.makedirs('/tmp/prove',exist_ok=True);BASE_=os.path.abspath(os.path.dirname(os.path.abspath(__file__))+'/../../..')
 # demone: tiene aperta la mappa, la ricarica solo se i file cambiano; lavori in /tmp/oc/*.job
 import io,base64,subprocess,time,json,os,glob,math
 from playwright.sync_api import sync_playwright
 from PIL import Image
-D='/home/claude/atlante-del-tempo';os.makedirs('/tmp/oc',exist_ok=True)
+D=BASE_;os.makedirs('/tmp/oc',exist_ok=True)
 S=subprocess.Popen(['python3','-m','http.server','8140','--bind','127.0.0.1','-d',D],stdout=-3,stderr=-3);time.sleep(.6)
 F=[D+'/mantova/'+f for f in('mappa.js','dati.js','index.html','case_antiche.json','edifici.json','passeggiate.json')]
 with sync_playwright() as p:
