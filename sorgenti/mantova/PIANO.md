@@ -17,6 +17,7 @@
 Foto di piante e libri antichi (con titolo e pagina), foto delle facciate di oggi col nome della via, schermate di cio' che sembra finto. Per l'ospedale: ingresso del blocco A, blocco D, palazzine 8 e 11.
 
 ## Fatto
+- v119: notte del passato: prima del 1900 niente fari sui monumenti, botteghe quasi spente, rade lanterne a olio ai muri dal 1190 al 1866 (posizioni verosimili, `lanterne` in pezzi/290).
 - v118 (segnalazione di Stefano): dopo aver toccato Cielo i muri di mattoni sparivano (il nome `vMu` era usato sia da `vecchio` sia da `vesti2`; difetto presente dalla v110). `prove/cielo.py` prova tutti i cieli ed e' fra le prove obbligatorie su GitHub.
 - v118 anche: 517 fessure tra case vicine (via Scarsellini): il muro in comune era saltato tutto anche dove il vicino non arrivava. `fessure.py` calcola i tratti scoperti (campo `u` in edifici.json), pezzi/200 li chiude.
 - v118 anche: tetti e strade di oggi visti dall'alto senza macchie: entro 110-420 m la foto aerea lascia il posto ai coppi disegnati, con la luminosita' vera (in `foto`, pezzi/010). Prova dei cieli in un lavoro a parte su GitHub.

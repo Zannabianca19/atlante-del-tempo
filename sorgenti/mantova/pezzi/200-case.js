@@ -88,6 +88,7 @@ if(uAn>.5){float d=length(vWw-uCw);if(d<44.){vec3 md=mapTexelToLinear(textureLod
 {float d=length(vWw-uCw),v=1.-smoothstep(45.,130.,d);if(v>0.){float g=nW(vWw*19.)*.6+nW(vWw*41.)*.4,m=nW(vWw*.75+9.),c=nW(vec3(vWw.x*2.6,vWw.y*.22,vWw.z*2.6)),n=1.-smoothstep(5.,26.,d);diffuseColor.rgb*=1.+tk*v*((g-.5)*.2*n+(m-.5)*.2-smoothstep(.55,.95,c)*.13);diffuseColor.rgb=mix(diffuseColor.rgb,diffuseColor.rgb*vec3(.9,.86,.8),tk*v*smoothstep(.6,.85,m)*.6);}}`).replace('#include <emissivemap_fragment>',`#if __VERSION__>=300
 {vec3 E0=emissiveMapTexelToLinear(texture2D(emissiveMap,vUv)).rgb;
 if(emissive.r>.004){float ro=floor(vUv.y*24.),co=floor(vUv.x*6.),h1=hW(vec3(vPa,co*3.1+.7,ro*5.3)),h2=hW(vec3(co*7.7+1.3,vPa*1.3,ro*2.9)),h3=hW(vec3(ro*9.1,co*4.3,vPa*.7+3.));
+if(uMo<.5&&ro>9.5&&ro<11.5)E0*=.2;
 if(uAn>.5)E0*=step(h1,.62)*(.55+.6*h2);
 else if(ro<9.5||ro>11.5){
 // chi accende e chi spegne: ogni finestra cambia per conto suo, piano
