@@ -17,6 +17,7 @@
 Foto di piante e libri antichi (con titolo e pagina), foto delle facciate di oggi col nome della via, schermate di cio' che sembra finto. Per l'ospedale: ingresso del blocco A, blocco D, palazzine 8 e 11.
 
 ## Fatto
+- v118 (segnalazione di Stefano): dopo aver toccato Cielo i muri di mattoni sparivano (il nome `vMu` era usato sia da `vecchio` sia da `vesti2`; difetto presente dalla v110). `prove/cielo.py` prova tutti i cieli ed e' fra le prove obbligatorie su GitHub.
 - v117: riva del lago Paiolo ridisegnata sulla conca che si legge nelle altezze vere (scarpata di Belfiore a ovest, strada di Cerese a est; il limite sud e' ipotetico); case sepolte o sospese appoggiate al terreno.
 - v116: rilievo vero (`rilievo.py`): 67.000 punti del Database Geo-Topografico, di cui circa 29.000 a terra; griglia 40 m + blocchi fitti da 10 m; lago Paiolo piatto con le rive.
 - v115: mattoni nitidi anche da vicino (normale vera al posto delle derivate), 450 muretti monchi tolti dalle strade, ringhiera moderna di Porto Catena solo oggi; `prove/ronda.py` guarda vie a caso per cercare errori.

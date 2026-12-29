@@ -31,6 +31,7 @@ jobs:
             timeout 700 python3 -u v105.py ${{ matrix.che }} | grep --line-buffered -v "GPU stall" | tee r.txt
             grep -qE "errori \[" r.txt
             ! grep -E "Traceback|TypeError|ReferenceError|SyntaxError" r.txt
+            if [ ${{ matrix.che }} = tel ];then timeout 600 python3 -u cielo.py;fi
             if [ ${{ matrix.che }} = pc ];then grep -q '"guide"' r.txt;! grep -E '\[\[-?[0-9]+, -?[0-9]+\]' r.txt;fi ;;
           *)
             python3 -u occhiod.py &

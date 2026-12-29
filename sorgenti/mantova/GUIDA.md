@@ -66,3 +66,5 @@ Da leggere all'inizio di ogni sessione che tocca `mantova/`. Le cose da fare sta
 - Dati: procedura GitHub "Altezze del terreno di Mantova" (`scarica_rilievo.py`) -> ramo `dati-mantova-rilievo`. Il sito della Regione spesso e' lentissimo da GitHub: interrogare solo i servizi che servono, non tutto l'elenco.
 - `python3 rilievo.py <cartella dei dati>` riscrive `ril` in base.json: `h` griglia di 40 m, `fk`/`fv` blocchi fitti, `v` vecchia griglia stimata (tenuta attorno a Rio, porto Catena, peschiere e isole del Te, dove i modelli sono tarati su quella). Si puo' rilanciare quante volte si vuole.
 - Nel codice l'altezza e' sempre `HT(x,z)`; ogni cosa stesa a terra passa da `piano`, `nastro` o `taglia`, altrimenti affonda nei dossi.
+
+- Shader: ogni aggiunta usa nomi suoi per varying, uniform e funzioni. `vesti2` (cielo e stagioni) si somma a TUTTI i materiali Lambert solo dopo che si cambia il cielo: un nome doppio fa sparire il materiale, e le prove a cielo sereno non se ne accorgono. Dopo ogni modifica agli shader: `prove/cielo.py`.
