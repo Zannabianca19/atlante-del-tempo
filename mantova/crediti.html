@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<title>Crediti e licenze · Mantova in 3D</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:"Marcellus";font-weight:400;font-display:swap;src:url(lib/marcellus.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-weight:400;font-display:swap;src:url(lib/alegreya-400.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-weight:700;font-display:swap;src:url(lib/alegreya-700.woff2) format("woff2")}
+:root{color-scheme:light;--ink:#2b1a14;--paper:#fff8ee;--brick:#a63d22;--soft:#6b5147}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.5 "Alegreya Sans",system-ui,sans-serif}
+main{max-width:680px;margin:auto;padding:28px 18px 72px;overflow-wrap:break-word}
+h1,h2{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.15;text-wrap:balance}h1{font-size:clamp(32px,7vw,46px);margin:18px 0 10px}h2{font-size:27px;margin:44px 0 8px}
+p{margin:0 0 14px}a{color:var(--brick);text-underline-offset:3px}ul{margin:0;padding:0;list-style:none}li{border-top:1px solid #2b1a1426;padding:12px 0}li b{display:block}
+.torna{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+</style></head><body><main>
+<a class="torna" href="./">Torna alla mappa</a>
+<h1>Crediti e licenze</h1>
+<p>La mappa è un progetto personale, gratuito e senza pubblicità. È costruita con dati e immagini che altri hanno messo a disposizione di tutti.</p>
+<h2>I dati della città</h2>
+<ul>
+<li><b>Volumi, altezze, portici e rilievo del terreno</b><a href="https://www.geoportale.regione.lombardia.it">Regione Lombardia</a>, Database Geo-Topografico. Licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it">CC BY 4.0</a>. Dati semplificati e adattati al modello 3D.</li>
+<li><b>Strade, acque, verde, indirizzi e parte degli edifici</b><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>. Licenza <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>.</li>
+<li><b>Colori di tetti e terreno visti dall'alto</b><a href="https://geoportale.agea.gov.it">AGEA</a>, ortofoto 2024. Licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it">CC BY 4.0</a>. Immagini ridotte e rielaborate; da qui viene anche la posizione di molti alberi.</li>
+</ul>
+<p>I file che derivano da OpenStreetMap si possono riutilizzare con la stessa licenza ODbL: sono elencati nella <a href="https://github.com/Zannabianca19/atlante-del-tempo/blob/main/mantova/LICENZE-DATI.md">nota sulle licenze dei dati</a>.</p>
+<h2>Le immagini</h2>
+<ul id="foto"></ul>
+<h2>Le facciate e gli interni</h2>
+<p>Molte facciate e quasi tutti gli interni sono ridisegnati nel modello 3D, osservando fotografie con licenza libera su <a href="https://commons.wikimedia.org/wiki/Category:Mantua">Wikimedia Commons</a>. Le fotografie usate come riferimento non compaiono nella mappa. Grazie a chi le ha scattate e condivise.</p>
+<h2>Che cosa è ricostruito</h2>
+<p>Forma dei tetti, molte facciate, misure degli interni e aspetto della città nelle epoche passate sono stime o ricostruzioni verosimili. Servono a dare un'idea, non a documentare con precisione com'era un edificio. I dipinti degli interni sono evocati, tranne la parete della corte e l'oculo della Camera degli Sposi, che usano riproduzioni degli affreschi di Mantegna.</p>
+<h2>Codice e caratteri</h2>
+<ul>
+<li><b>three.js e geotiff.js</b>Librerie con licenza MIT.</li>
+<li><b>Marcellus e Alegreya Sans</b>Caratteri di Astigmatic e di Huerta Tipográfica, con licenza SIL Open Font License.</li>
+</ul>
+</main><script src="dati.js"></script><script>
+const T={profilo:'Il profilo della città',oculo:"L'oculo della Camera degli Sposi",bonacolsi:'La cacciata dei Bonacolsi',virgilio:'Virgilio in cattedra',erbe:'Piazza delle Erbe',bibiena:'Il Teatro Bibiena'},L=document.getElementById('foto');
+const riga=(t,c,u)=>{const l=document.createElement('li'),b=document.createElement('b');b.textContent=t;l.append(b,c.replace(/\.?$/,'. '));const a=document.createElement('a');a.href=u;a.textContent='Pagina su Wikimedia Commons';l.append(a);const m=c.match(/CC BY-SA (\d\.\d)/);if(m){const d=document.createElement('a');d.href=`https://creativecommons.org/licenses/by-sa/${m[1]}/deed.it`;d.textContent='Testo della licenza';l.append(' · ',d)}L.append(l)};
+for(const k in FOTO)riga(T[k]||k,FOTO[k][1],FOTO[k][2]);
+riga('La corte dei Gonzaga, Camera degli Sposi','Andrea Mantegna, 1465-1474. Pubblico dominio','https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_054.jpg');
+</script></body></html>
