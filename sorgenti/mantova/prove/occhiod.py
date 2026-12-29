@@ -21,7 +21,7 @@ with sync_playwright() as p:
       m=[os.path.getmtime(f) for f in F]
       if m!=ver:ver=None;apri();ver=m
       ta=time.time()-t;V=q['v']
-      if V==['--giro']:V=[f'{e}#{k}' for e in range(8) for k in range(5)]
+      if V[0]=='--giro':V=[f'{e}#{k}' for e in (range(8) if len(V)<2 else map(int,V[1])) for k in range(5)]
       for v in V:
         e,a=v.split('#') if '#' in v else v.split(':');e=int(e)
         if e!=er:

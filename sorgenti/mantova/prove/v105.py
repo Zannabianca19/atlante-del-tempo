@@ -7,7 +7,7 @@ LU="""(()=>{const r=[];LUOGHI.forEach((l,i)=>r.push([l[0],l[1],l[2],l[3],l[4]]))
 try:
   with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--enable-precise-memory-info'])
-    for n,k in(('pc',dict(viewport={'width':1280,'height':800})),('tel',dict(viewport={'width':390,'height':844},has_touch=True,is_mobile=True,device_scale_factor=1))):
+    for n,k in[q for q in(('pc',dict(viewport={'width':1280,'height':800})),('tel',dict(viewport={'width':390,'height':844},has_touch=True,is_mobile=True,device_scale_factor=1))) if len(sys.argv)<2 or q[0]==sys.argv[1]]:
       g=b.new_context(**k).new_page();g.set_default_timeout(170000);E=[];g.on('pageerror',lambda e:E.append('ERR '+str(e)[:300]));g.on('console',lambda m:E.append(m.type+' '+m.text[:300]) if m.type in('error','warning') else None);X=[];g.on('request',lambda r:X.append(r.url) if '127.0.0.1' not in r.url and not r.url.startswith(('blob','data')) else None);B=[0];g.on('response',lambda r:B.__setitem__(0,B[0]+int(r.headers.get('content-length',0))))
       t=time.time();g.goto('http://127.0.0.1:8127/mantova/');g.wait_for_function('window._m');print(n,'pronta in',round(time.time()-t,1),'s, scaricati MB',round(B[0]/1e6,1));g.wait_for_timeout(9000)
       print(g.evaluate("[_m.info().triangles,_m.info().calls,_m.R.info.memory.geometries,_m.R.info.memory.textures,Math.round(performance.memory.usedJSHeapSize/1e6),document.documentElement.scrollWidth,_m.H,_m.A]"));g.screenshot(path=f'/tmp/prove/q_{n}0.png')

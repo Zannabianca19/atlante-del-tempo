@@ -48,3 +48,7 @@ Tutte le altre: rilette, senza errori evidenti, ma non confrontate con una fonte
 - ghetto: 1612, lavori pagati dagli ebrei (libretto "Mantova, la citta' e gli ebrei", Comune di Mantova); portoni abbattuti nel 1797 (https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/mantua). Posizione dei portoni: lettura nostra della veduta di Bertazzolo 1628.
 - epoche: mura del 1190 e del 1401, ponte dei Mulini 1188-1190, Paiolo 1775-1780, demolizioni dal 1866 (libretto "Mantova fortezza", Comune di Mantova).
 - ancona: porto con questo nome nella veduta di Bertazzolo 1628; interramento nel Settecento e piazza del 1797 gia' nella scheda virgiliana. Ponte di San Giorgio coperto fino al 1634: libretto "Mantova fortezza".
+- andreani: confermata (1911-14, inaugurato il 1 ottobre 1914, fratello Arrigo pittore: catalogo Politecnico re.public.polimi.it, Tasselli 2015).
+- pensile: confermata (Pedemonte, 1579, duca Guglielmo: https://mantovaducale.beniculturali.it, depliant museo; altezza "circa 12 m" cultura.gov.it, "circa 14 m" depliant: resta "circa dodici").
+- mantegna: confermata (terreno donato da Ludovico II, lapide del 1476: https://lombardiabeniculturali.it/architetture/schede-complete/MN360-00730/).
+- bertani: confermata (1554-56, due colonne ioniche, lapidi su Vitruvio, libro del 1558: https://www.turismo.mantova.it/en_GB/risorse-turistiche/2388/casa-del-bertani, museionline.info).

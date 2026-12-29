@@ -4,9 +4,9 @@
 set -e
 cd "$(git -C "$(dirname "$0")" rev-parse --show-toplevel)"
 if [ "$1" = "--esito" ];then
-  C=$(git rev-parse origin/prova)
-  for i in $(seq 60);do R=$(gh run list -w mantova-prova.yml -b prova -L 5 --json headSha,status,conclusion,databaseId -q ".[]|select(.headSha==\"$C\")|[.status,.conclusion,.databaseId]|@tsv"|head -1);[ "${R%%	*}" = completed ]&&break;sleep 9;done
-  echo "$R";ID=${R##*	};rm -rf /tmp/giro;gh run download $ID -n giro -D /tmp/giro||true
+  C=$(git ls-remote origin refs/heads/prova|cut -f1)
+  for i in $(seq 62);do R=$(gh run list -w mantova-prova.yml -b prova -L 5 --json headSha,status,conclusion,databaseId -q ".[]|select(.headSha==\"$C\")|[.status,.conclusion,.databaseId]|@tsv"|head -1);[ "${R%%	*}" = completed ]&&break;sleep 9;done
+  echo "$R";ID=${R##*	};rm -rf /tmp/giro;gh run download $ID -D /tmp/giro||true
   case "$R" in *success*) git fetch -q;git push -q origin $C:main&&echo "ONLINE $(git log --oneline -1 $C)";; *) echo "NON PUBBLICATO";gh run view $ID --log-failed|tail -25;exit 1;; esac
   exit
 fi
@@ -16,4 +16,4 @@ grep -q noindex mantova/index.html||{ echo "MANCA noindex";exit 1; }
 if grep -rnE "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.(it|com|net)" mantova/*.{js,html,md} >/dev/null;then echo "C'E' UN INDIRIZZO EMAIL";exit 1;fi
 git add -A;git commit -qm "$1
 
-Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>";git pull -q --rebase;git push -q -f origin HEAD:prova;git log --oneline|head -1
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>";git pull -q --rebase;git push -q -f origin HEAD:prova 2>/dev/null;git log --oneline|head -1
