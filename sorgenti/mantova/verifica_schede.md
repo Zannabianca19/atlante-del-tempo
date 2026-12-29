@@ -23,6 +23,21 @@ Rilette tutte le 107 schede; cercati sul web i punti che sembravano più a risch
 
 mulini, podesta, stazione, belfiore, pontecatena, baratta, virgiliana, virgilio, gabbia, psebastiano, barnaba, delfini (posizione, marmo, incidente del 1976), ognissanti (1752-1755).
 
-### Da controllare ancora
+## Secondo giro, 29 dicembre 2026
 
-Tutte le altre: rilette, senza errori evidenti, ma non confrontate con una fonte in questo giro. Per prime: arrivabene (1481), bibiena (attribuzione del disegno a Piermarini), capitelli (209 colonne), leonardo (bomba del 14 luglio 1944), orsola (demolizione del 1930), cerese e pradella (date delle demolizioni), norsa, pescherie, sgiorgio, castello, francesco.
+### Corrette
+
+| Scheda | Era | Ora | Fonte |
+| --- | --- | --- | --- |
+| leonardo | bombe il 14 luglio 1944 | luglio 1944 (le fonti danno il 4 o il 14), quasi distrutta e ricostruita | https://sigecweb.beniculturali.it/sigec/item/print/ICCD10562853 ; https://lombardiabeniculturali.it/opere-arte/schede-complete/MN040-00595 |
+| pescherie | lettera del 26 ottobre 1536; "unico edificio pubblico" | ottobre 1536 (26 o 28); macello di Giulio Romano demolito nel 1877 | https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01091 |
+| capitelli | 209 colonne (numero non confermato) | "a decine" | nessuna fonte trovata |
+| sgiorgio | interrato nel 1922 | tra il 1919 e il 1922 | https://sigecweb.beniculturali.it/sigec/item/print/ICCD10613188 |
+
+### Confermate (nei punti cercati)
+
+orsola, cerese, pradella, arrivabene, rotonda, giustizia, francesco, vescovile, zuccaro, simone, sociale, bosco, pgiulia, norsa, maurizio, paola, bozzoli, alo.
+
+## Da controllare ancora
+
+Tutte le altre: rilette, senza errori evidenti, ma non confrontate con una fonte. Per prime: bibiena (attribuzione del disegno a Piermarini), sgiorgio (tetto demolito nel 1634), andreani, studi, stadio, lunetta, pensile, bertani, mantegna.

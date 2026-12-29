@@ -49,7 +49,8 @@ v=[e for e in E if e.get('n')=='Voltone di San Pietro'];c=unary_union([pol(e['r'
 SP=[(268,-430,'duomo'),(246,-385,'bonacolsi'),(206,-350,''),(194,-336,''),(178,-318,''),(169,-304,'podesta'),(96,-245,'ragione'),(76,-190,'rotonda'),(28,-222,'andrea')]
 W=[("Le tre piazze","Da piazza Sordello a Sant'Andrea, passando sotto i portici.",SP),
 ("La corte dei Gonzaga","Dal castello sul lago alla piazza della reggia.",[(585,-440,'castello'),(400,-520,'rigoletto'),(300,-440,'duomo'),(262,-385,'ducale'),(362,-170,'bibiena')]),
-("Sulle tracce di Giulio Romano","Dal centro a Palazzo Te, lungo i luoghi di Giulio Romano e di Mantegna.",[(28,-222,'andrea'),(-45,25,'pescherie'),(-414,241,'giulio'),(-430,600,'sebastiano'),(-450,590,'mantegna'),(-600,960,'te')])]
+("Sulle tracce di Giulio Romano","Dal centro a Palazzo Te, lungo i luoghi di Giulio Romano e di Mantegna.",[(28,-222,'andrea'),(-45,25,'pescherie'),(-414,241,'giulio'),(-430,600,'sebastiano'),(-450,590,'mantegna'),(-600,960,'te')]),
+("La città delle torri","Nel Medioevo: case-torri, palazzi del Comune e portici, dai Bonacolsi alla Rotonda.",[(258,-398,'uberti'),(226,-356,'acerbi'),(206,-350,'voltone'),(321,-261,'zuccaro'),(169,-304,'podesta'),(96,-245,'ragione'),(76,-190,'rotonda'),(0,-152,'boateri')])]
 out=[]
 for n,t,s in W:
     pts=[(round(x*10),round(z*10)) if not any(P[k].buffer(.8).contains(Point(x,z)) for k in T.query(Point(x,z).buffer(1))) else near(x,z) for x,z,_ in s];L=[];F=[]
