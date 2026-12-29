@@ -7,7 +7,7 @@
 4. Fortezza del 1866 (forti, bastioni) e bastioni del Cinquecento: serve la posizione certa della rondella di Gradaro.
 5. San Domenico: chiarire se la chiesa fu rifatta nel 1768.
 6. Passeggiata guidata nel 1535 (quella del 1630 c'e').
-7. Facciate piu' varie e gente piu' viva nelle epoche passate.
+7. Mattoni delle case (oggi una trama disegnata, piu' grossa) a misura vera come quelli di torri e chiese. Facciate piu' varie e gente piu' viva nelle epoche passate.
 8. Dopo: "dove sono" col GPS, apertura piu' semplice, prova con 5 persone, inglese, sito trovabile (solo se lo chiede Stefano).
 
 ## Cosa puo' dare Stefano
