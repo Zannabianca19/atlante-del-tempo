@@ -1,3 +1,8 @@
 __pycache__/
 *.pyc
 .DS_Store
+sorgenti/mantova/voce/*.onnx
+sorgenti/mantova/voce/*.bin
+sorgenti/mantova/voce/testi.json
+sorgenti/mantova/voce/*.onnx.json
+sorgenti/mantova/voce/sherpa-onnx-whisper-small
