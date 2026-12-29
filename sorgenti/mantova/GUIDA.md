@@ -61,3 +61,8 @@ Da leggere all'inizio di ogni sessione che tocca `mantova/`. Le cose da fare sta
 - `prove/doppie.py [epoche]`: cerca le case una dentro l'altra (da lanciare dopo ogni modifica alle case; chiudere prima il demone).
 - `prove/ronda.py out.png epoca seme [n]`: viste a caso dalle vie del centro (col demone acceso). Cambiare seme ogni volta: e' il modo piu' rapido per trovare errori.
 - `prove/labirinto.py`: controlla che il labirinto del Te si possa risolvere.
+
+## Rilievo del terreno
+- Dati: procedura GitHub "Altezze del terreno di Mantova" (`scarica_rilievo.py`) -> ramo `dati-mantova-rilievo`. Il sito della Regione spesso e' lentissimo da GitHub: interrogare solo i servizi che servono, non tutto l'elenco.
+- `python3 rilievo.py <cartella dei dati>` riscrive `ril` in base.json: `h` griglia di 40 m, `fk`/`fv` blocchi fitti, `v` vecchia griglia stimata (tenuta attorno a Rio, porto Catena, peschiere e isole del Te, dove i modelli sono tarati su quella). Si puo' rilanciare quante volte si vuole.
+- Nel codice l'altezza e' sempre `HT(x,z)`; ogni cosa stesa a terra passa da `piano`, `nastro` o `taglia`, altrimenti affonda nei dossi.
