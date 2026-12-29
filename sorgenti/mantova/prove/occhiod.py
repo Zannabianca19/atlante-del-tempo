@@ -30,7 +30,9 @@ with sync_playwright() as p:
           if g.evaluate(f"(()=>{{_m.minori.vaiA({a});const c=_m.C.position;return _m.occ(c.x,c.z,.5)}})()"):E.append(v+' dentro un muro')
         elif a.count(',')==3:g.evaluate(f"_m.vai({a})")
         else:
-          a=a.split(',');g.evaluate(f"(()=>{{const e=document.getElementById('pesci');if(document.body.classList.contains('pas'))e.click();_m.C.position.set({a[0]},{a[1]},{a[2]});_m.O.target.set({a[3]},0,{a[4]});_m.O.update()}})()")
+          a=a.split(',')
+          if g.evaluate("document.body.classList.contains('pas')"):g.evaluate("document.getElementById('pesci').click()");g.wait_for_timeout(1700)
+          g.evaluate(f"(()=>{{const e=document.getElementById('pesci');if(document.body.classList.contains('pas'))e.click();_m.C.position.set({a[0]},{a[1]},{a[2]});_m.O.target.set({a[3]},0,{a[4]});_m.O.update()}})()")
         ms,u=g.evaluate("new Promise(ok=>{let n=0;const t=performance.now(),f=()=>{n++;const d=performance.now()-t;if((n>3&&d>500)||d>8000)ok([Math.round(d/n),_m.R.domElement.toDataURL('image/jpeg',.9)]);else requestAnimationFrame(f)};requestAnimationFrame(f)})")
         MS.append(ms);R.append(Image.open(io.BytesIO(base64.b64decode(u.split(',')[1]))).convert('RGB'))
       c=5 if len(R)>8 else 2;w=380 if c==5 else 750;h=int(w*560/900);I=Image.new('RGB',(c*w,h*math.ceil(len(R)/c)))

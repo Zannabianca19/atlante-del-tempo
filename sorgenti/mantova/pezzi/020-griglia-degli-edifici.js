@@ -11,7 +11,7 @@ const luci=[mt.chiaro,mt.antico,mt.rosso,mt.brick,mt.cream,mt.stone,mt.lead,mt.r
 const vecchio=(m,forza=1)=>{m.onBeforeCompile=s=>{s.uniforms.uCam=FO.uCam;s.uniforms.uFo=FO.uFo;s.uniforms.uVe={value:forza};s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vMu;').replace('#include <begin_vertex>','#include <begin_vertex>\nvMu=(modelMatrix*vec4(position,1.)).xyz;');s.fragmentShader=s.fragmentShader.replace('#include <common>','#include <common>\nvarying vec3 vMu;uniform vec3 uCam;uniform float uFo,uVe;float hM(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}float nM(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hM(i),hM(i+vec2(1,0)),f.x),mix(hM(i+vec2(0,1)),hM(i+vec2(1,1)),f.x),f.y);}').replace('#include <color_fragment>',`#include <color_fragment>
 {float D=length(vMu-uCam),k=uVe*(1.-.5*uFo),u=vMu.x*.8+vMu.z*.7,ver=0.;
 #if __VERSION__>=300
-vec3 nr=cross(dFdx(vMu),dFdy(vMu));nr/=max(length(nr),1e-7);ver=1.-smoothstep(.35,.6,abs(nr.y));vec2 tn=vec2(-nr.z,nr.x)/max(length(nr.xz),.001);if(tn.x+tn.y*.37<0.)tn=-tn;if(ver>.5)u=dot(vMu.xz,tn);
+vec3 nr=cross(dFdx(vMu),dFdy(vMu));nr/=max(length(nr),1e-7);ver=1.-smoothstep(.35,.6,abs(nr.y));vec2 tn=vec2(-nr.z,nr.x)/max(length(nr.xz),.001);if(tn.x+tn.y*.37<0.)tn=-tn;if(ver>.5)u=dot(mod(vMu.xz,16.),tn);
 #endif
 float a=nM(vec2(u*.12,vMu.y*.25)),b=nM(vec2(u*1.3,vMu.y*.22)),c=nM(vec2(u*2.6,vMu.y*2.6)),l=dot(diffuseColor.rgb,vec3(.3,.59,.11));vec3 q=mix(diffuseColor.rgb,vec3(l)*vec3(1.16,1.,.78),.12+.32*a)*(.66+.3*b+.24*c);q=mix(q,vec3(.115,.12,.07),smoothstep(.62,.86,a*.55+c*.5)*.45);diffuseColor.rgb=mix(diffuseColor.rgb,q,k);
 #if __VERSION__>=300
