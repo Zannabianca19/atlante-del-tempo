@@ -1,7 +1,7 @@
 # Mantova in 3D: piano
 
 ## Prossime cose
-0. Dislivelli veri: fatti (v116). Restano: nelle epoche passate si vedono ancora gli argini e i rilevati moderni (ferrovia, lungolago); la conca vera del lago Paiolo si legge benissimo nelle altezze e potrebbe dare la riva giusta a `PAIOLO`.
+0. Dislivelli veri: fatti (v116-117). Resta: nelle epoche passate si vedono ancora alcuni rilevati moderni (ferrovia, tangenziale) fuori dal lago Paiolo.
 1. Voce narrante "paola": registrazione prevista nella notte del 30 dicembre (`voce/registra.py`), poi crediti.
 2. Verifica sul web delle 60 schede solo rilette (elenco in `verifica_schede.md`; prime: bibiena, studi, stadio, lunetta, catena, teresa, rocca, orsola, carmine).
 3. Dalla veduta del 1628: la chiesa di Sant'Agnese (l'orto c'e' gia'; manca la posizione certa della chiesa), altre chiese e conventi scomparsi, giardini dietro le case.
@@ -17,6 +17,7 @@
 Foto di piante e libri antichi (con titolo e pagina), foto delle facciate di oggi col nome della via, schermate di cio' che sembra finto. Per l'ospedale: ingresso del blocco A, blocco D, palazzine 8 e 11.
 
 ## Fatto
+- v117: riva del lago Paiolo ridisegnata sulla conca che si legge nelle altezze vere (scarpata di Belfiore a ovest, strada di Cerese a est; il limite sud e' ipotetico); case sepolte o sospese appoggiate al terreno.
 - v116: rilievo vero (`rilievo.py`): 67.000 punti del Database Geo-Topografico, di cui circa 29.000 a terra; griglia 40 m + blocchi fitti da 10 m; lago Paiolo piatto con le rive.
 - v115: mattoni nitidi anche da vicino (normale vera al posto delle derivate), 450 muretti monchi tolti dalle strade, ringhiera moderna di Porto Catena solo oggi; `prove/ronda.py` guarda vie a caso per cercare errori.
 - v114: isola del Te con labirinto percorribile, viali di pioppi, convento, colombara e bosco (veduta 1628); giardino chiuso e peschiere nel 1535; esedra e fruttiere solo dal Seicento; lago Paiolo non calpestabile, ponti di legno; mattoni non piu' strisciati; niente finestre sospese mentre le case crescono.

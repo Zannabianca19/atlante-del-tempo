@@ -84,7 +84,8 @@ float m=smoothstep(.38,.62,n2(w.xz*.018)*.6+n2(w.xz*.06)*.4);o=mix(o,vec3(.16,.2
 const water=acquaM({}),water2=acquaM({polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-14,side:T.DoubleSide});
 // ---- terra, acque, strade e verde: dati OpenStreetMap (coordinate in decimetri)
 const dm=a=>{const o=[];for(let i=0;i<a.length;i+=2)o.push([a[i]/10,a[i+1]/10]);return o},rg=r=>r.map(a=>a.map(p=>[p[0]/10,p[1]/10])),bb=p=>{let a=1e9,b=1e9,c=-1e9,d=-1e9;for(const[x,z]of p){a=Math.min(a,x);b=Math.min(b,z);c=Math.max(c,x);d=Math.max(d,z)}return[a,b,c,d]};
-const LP={};for(const k in BASE.laghi)LP[k]=BASE.laghi[k].map(p=>[p[0]/10,p[1]/10]);LP.pai=smooth(PAIOLO);const PAI0=smooth(PAIOLO.slice(0,3).concat([[-1020,1400],[0,1500]],PAIOLO.slice(9)));
+const LP={};for(const k in BASE.laghi)LP[k]=BASE.laghi[k].map(p=>[p[0]/10,p[1]/10]);LP.pai=smooth(PAIOLO);const PAI0=smooth([[-1900,60],[-2120,300],[-1720,900],[-1020,1400],[0,1500],[700,1510],[1120,1270],[900,1010],[770,850],[620,1090],[160,1060],[-500,860],[-880,725],[-945,560],[-1015,125],[-1060,-70],[-1250,-60],[-1450,40]]);// solo per non spostare le estrazioni a caso gia' fatte
+
 {const a=BASE.acque[4][0],i=a.findIndex(p=>p[0]===7905&&p[1]===-5597);if(i<0||a[i+1][0]!==8125)throw Error("argine");a.splice(i,2)}const AC=BASE.acque.map(rg),ACB=AC.map(r=>bb(r[0])),inA=(x,z)=>AC.some((r,i)=>{const b=ACB[i];return x>b[0]&&x<b[2]&&z>b[1]&&z<b[3]&&inP(x,z,r[0])&&!r.slice(1).some(h=>inP(x,z,h))}),vicA=(x,z,m)=>inA(x,z)||inA(x+m,z)||inA(x-m,z)||inA(x,z+m)||inA(x,z-m);
 const CT=BASE.CT,TE=smooth(TE_ISOLA),RI=new T.CatmullRomCurve3(BASE.RIO.map(p=>V(p[0],0,p[1]))).getPoints(50).map(v=>[v.x,v.z]);
 // il Rio di una volta: dove oggi e' aperto si vede quello vero (dati OpenStreetMap); i due tratti coperti si scavano solo per le epoche passate, agganciati ai capi di quelli aperti
