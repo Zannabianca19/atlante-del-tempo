@@ -57,3 +57,5 @@ Da leggere all'inizio di ogni sessione che tocca `mantova/`. Le cose da fare sta
 - le categorie seguono l'ordine di `NEG` in mappa.js
 - dove manca il dato la vetrina resta senza insegna
 - L'archivio nazionale ANNCSU non serve: a dicembre 2026 ha le coordinate solo per 267 civici di Mantova su 17.028)
+
+- `prove/doppie.py [epoche]`: cerca le case una dentro l'altra (da lanciare dopo ogni modifica alle case; chiudere prima il demone).

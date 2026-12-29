@@ -96,7 +96,7 @@ quattro(389.2,-391.7,-.683,9.4,8.2,7.4,6.2,0);vasca(389.2,-391.7,2.2);
 quattro(381.5,-452.1,-.685,7,7,5.4,5.4);vasca(381.5,-452.1,1.5);FR=null}}
 // ---- il Rio: muri di mattoni, ponti ad archi e camminamento delle Pescherie, guardando foto libere di Wikimedia Commons
 {const ponti={13:[0,8],15:[1,6],18:[2,9],19:[1,3],20:[3,7],21:[6,13],22:[0,4]},hr=(a,k)=>{const s=Math.sin(a*12.9898+k*78.233)*43758.5453;return s-Math.floor(s)},foglia=new T.SphereGeometry(1,7,5);
-g=new T.Group();g.position.set(0,HT(-60,30),0);g.userData.y=1950;
+g=new T.Group();g.position.set(0,HT(-60,30),0);g.userData.y=1190;
 for(const i of RIOT){const r=AC[i][0];r.forEach((p,k)=>{const q=r[(k+1)%r.length],y=HT((p[0]+q[0])/2,(p[1]+q[1])/2);let L=q0(p,q,y);if(L<.7)return;const t=mondo(L/2,.3);if(!inP(t[0],t[1],r))L=q0(q,p,y);const w=AQR-y,c=L/2;
 if(ponti[i].includes(k)){// spalla del ponte con uno o due archi bui sull'acqua
 const n=L>8.4?2:1,a=Math.min(4.4,L/n-1.1),ys=w+1.3,R=Math.min(a/2,-.75-ys);B(c,.1,L+.2,.24,-w+.5,'antico',w-.5);

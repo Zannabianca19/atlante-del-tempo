@@ -22,6 +22,12 @@ def dentro(b,x0,z0,x1,z1):
 for b in D['case']:
     if dentro(b,395,-542,610,-315) or dentro(b,318,-400,405,-278):b['solo']=1
     if dentro(b,-300,-178,-195,-85):b['fi']=1822 # piazza aperta davanti al Teatro Sociale
+# fra il Duomo e il Palazzo Ducale la veduta mostra una strada larga e vuota: niente case addossate
+DU=Polygon([(322,-428),(355,-424),(412,-505),(405,-540),(370,-535),(340,-480)]);
+for b in D['case']:
+    r=b['r'][0]
+    if DU.contains(Point(sum(p[0] for p in r)/len(r)/10,sum(p[1] for p in r)/len(r)/10)):b['solo']=1
+D['muri']=[m for m in D['muri'] if not DU.contains(Point((m[0]+m[2])/2,(m[1]+m[3])/2))]
 D['muri']=[m for m in D['muri'] if not(395<(m[0]+m[2])/2<610 and -542<(m[1]+m[3])/2<-315 or 318<(m[0]+m[2])/2<405 and -400<(m[1]+m[3])/2<-278)]
 # porto dell'Ancona (oggi piazza Virgiliana): acqua e rive aperte, niente case sul bacino
 ANC=Polygon([(-34,-690),(-42,-620),(-32,-566),(10,-541),(52,-546),(134,-617),(190,-684),(262,-700),(262,-770),(205,-800),(120,-905),(92,-872),(18,-742)])
