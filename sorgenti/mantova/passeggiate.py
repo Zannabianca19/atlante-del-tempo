@@ -50,9 +50,10 @@ SP=[(268,-430,'duomo'),(246,-385,'bonacolsi'),(206,-350,''),(194,-336,''),(178,-
 W=[("Le tre piazze","Da piazza Sordello a Sant'Andrea, passando sotto i portici.",SP),
 ("La corte dei Gonzaga","Dal castello sul lago alla piazza della reggia.",[(585,-440,'castello'),(400,-520,'rigoletto'),(300,-440,'duomo'),(262,-385,'ducale'),(362,-170,'bibiena')]),
 ("Sulle tracce di Giulio Romano","Dal centro a Palazzo Te, lungo i luoghi di Giulio Romano e di Mantegna.",[(28,-222,'andrea'),(-45,25,'pescherie'),(-414,241,'giulio'),(-430,600,'sebastiano'),(-450,590,'mantegna'),(-600,960,'te')]),
-("La città delle torri","Nel Medioevo: case-torri, palazzi del Comune e portici, dai Bonacolsi alla Rotonda.",[(258,-398,'uberti'),(226,-356,'acerbi'),(206,-350,'voltone'),(321,-261,'zuccaro'),(169,-304,'podesta'),(96,-245,'ragione'),(76,-190,'rotonda'),(0,-152,'boateri')])]
+("La città delle torri","Nel Medioevo: case-torri, palazzi del Comune e portici, dai Bonacolsi alla Rotonda.",[(258,-398,'uberti'),(226,-356,'acerbi'),(206,-350,'voltone'),(321,-261,'zuccaro'),(169,-304,'podesta'),(96,-245,'ragione'),(76,-190,'rotonda'),(0,-152,'boateri')]),
+("Mantova nel 1630","Peste, assedio e una città che cambierà per sempre: il porto, le piazze, il ghetto e i conventi che non ci sono più.",[(108,-607,'ancona'),(125,-614,''),(132,-607,''),(194,-533,''),(238,-496,''),(284,-462,''),(276,-436,'duomo'),(246,-385,'gabbia'),(206,-350,''),(194,-336,''),(178,-318,''),(169,-304,''),(96,-245,'ragione'),(76,-190,'rotonda'),(93,-152,'ghetto'),(68,-128,''),(37,-95,''),(22,-79,''),(-23,-18,''),(-41,23,'pescherie'),(-59,56,''),(-72,82,'sdomenico')],5)]
 out=[]
-for n,t,s in W:
+for n,t,s,*ep in W:
     pts=[(round(x*10),round(z*10)) if not any(P[k].buffer(.8).contains(Point(x,z)) for k in T.query(Point(x,z).buffer(1))) else near(x,z) for x,z,_ in s];L=[];F=[]
     for i,p in enumerate(pts):
         if i:
@@ -65,5 +66,5 @@ for n,t,s in W:
     for u,v in zip(L,L[1:]):
         k=muro((u[0]/10,u[1]/10),(v[0]/10,v[1]/10))
         if k>.5:print('   muro',u,v,round(k,1))
-    out.append(dict(n=n,t=t,m=round(l),p=[c for q in L for c in q],s=F))
+    out.append(dict(n=n,t=t,m=round(l),p=[c for q in L for c in q],s=F,**({'e':ep[0]} if ep else {})))
 json.dump(out,open('../../mantova/passeggiate.json','w'),ensure_ascii=False,separators=(',',':'))

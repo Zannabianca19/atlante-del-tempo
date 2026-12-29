@@ -6,7 +6,7 @@ cd "$(git -C "$(dirname "$0")" rev-parse --show-toplevel)"
 if [ "$1" = "--esito" ];then
   C=$(git ls-remote origin refs/heads/prova|cut -f1)
   for i in $(seq 62);do R=$(gh run list -w mantova-prova.yml -b prova -L 5 --json headSha,status,conclusion,databaseId -q ".[]|select(.headSha==\"$C\")|[.status,.conclusion,.databaseId]|@tsv"|head -1);[ "${R%%	*}" = completed ]&&break;sleep 9;done
-  echo "$R";ID=${R##*	};rm -rf /tmp/giro;gh run download $ID -D /tmp/giro||true
+  echo "$R";ID=${R##*	};rm -rf /tmp/giro;git fetch -q origin giro-prova&&mkdir -p /tmp/giro&&git archive FETCH_HEAD|tar x -C /tmp/giro||true
   case "$R" in *success*) git fetch -q;git push -q origin $C:main&&echo "ONLINE $(git log --oneline -1 $C)";; *) echo "NON PUBBLICATO";gh run view $ID --log-failed|tail -25;exit 1;; esac
   exit
 fi

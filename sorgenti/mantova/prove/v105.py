@@ -2,7 +2,8 @@ import os;os.makedirs('/tmp/prove',exist_ok=True);BASE_=os.path.abspath(os.path.
 from playwright.sync_api import sync_playwright
 import subprocess,time,json,sys
 S=subprocess.Popen(['python3','-m','http.server','8127','--bind','127.0.0.1','-d',BASE_],stdout=-3,stderr=-3);time.sleep(1)
-CK="""(()=>{const o={};o.guide=[0,1,2,3].map(k=>{_m.guida(k);const g=_m.g();if(!g)return'niente';let b=0,n=0,w=[];for(let i=1;i<g.p.length;i++){const a=g.p[i-1],c=g.p[i],l=Math.hypot(c[0]-a[0],c[1]-a[1]);for(let d=0;d<l;d+=.5){n++;const x=a[0]+(c[0]-a[0])*d/l,z=a[1]+(c[1]-a[1])*d/l;if(_m.occ(x,z,.15)){b++;if(b%4==1)w.push([Math.round(x),Math.round(z)])}}}return[n,b,w.slice(0,12)]});return o})()"""
+CK="""(()=>{const o={};o.guide=[...Array(NPASS).keys()].map(k=>{_m.guida(k);const g=_m.g();if(!g)return'niente';let b=0,n=0,w=[];for(let i=1;i<g.p.length;i++){const a=g.p[i-1],c=g.p[i],l=Math.hypot(c[0]-a[0],c[1]-a[1]);for(let d=0;d<l;d+=.5){n++;const x=a[0]+(c[0]-a[0])*d/l,z=a[1]+(c[1]-a[1])*d/l;if(_m.occ(x,z,.15)){b++;if(b%4==1)w.push([Math.round(x),Math.round(z)])}}}return[n,b,w.slice(0,12)]});return o})()"""
+CK=CK.replace("NPASS",str(len(json.load(open(BASE_+"/mantova/passeggiate.json")))))
 LU="""(()=>{const r=[];LUOGHI.forEach((l,i)=>r.push([l[0],l[1],l[2],l[3],l[4]]));return r})()"""
 try:
   with sync_playwright() as p:
