@@ -41,3 +41,9 @@ orsola, cerese, pradella, arrivabene, rotonda, giustizia, francesco, vescovile, 
 ## Da controllare ancora
 
 Tutte le altre: rilette, senza errori evidenti, ma non confrontate con una fonte. Per prime: bibiena (attribuzione del disegno a Piermarini), sgiorgio (tetto demolito nel 1634), andreani, studi, stadio, lunetta, pensile, bertani, mantegna.
+
+## 29 dicembre 2026, luoghi scomparsi e testi delle epoche
+- sdomenico: campanile 1466, demolizione 1925-26, orti fino a via Madonna dell'Orto (https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-SW2s1-0001635); chiusa in epoca napoleonica, magazzino della carne (https://www.italia.it/it/lombardia/mantova/pescherie-di-giulio-romano). Una scheda (IMM-2s010-0002975) riporta anche la data 1768 per la chiesa: da chiarire se fu rifatta.
+- beccherie: lettera del 28 ottobre 1536 (https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01091); crollo 1843 e demolizione 1877-78 (beniabbandonati.cultura.gov.it).
+- ghetto: 1612, lavori pagati dagli ebrei (libretto "Mantova, la citta' e gli ebrei", Comune di Mantova); portoni abbattuti nel 1797 (https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/mantua). Posizione dei portoni: lettura nostra della veduta di Bertazzolo 1628.
+- epoche: mura del 1190 e del 1401, ponte dei Mulini 1188-1190, Paiolo 1775-1780, demolizioni dal 1866 (libretto "Mantova fortezza", Comune di Mantova).
