@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        che: [pc, tel, giro-01, giro-23, giro-45, giro-67]
+        che: [cieli, pc, tel, giro-01, giro-23, giro-45, giro-67]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,8 +31,9 @@ jobs:
             timeout 700 python3 -u v105.py ${{ matrix.che }} | grep --line-buffered -v "GPU stall" | tee r.txt
             grep -qE "errori \[" r.txt
             ! grep -E "Traceback|TypeError|ReferenceError|SyntaxError" r.txt
-            if [ ${{ matrix.che }} = tel ];then timeout 600 python3 -u cielo.py;fi
             if [ ${{ matrix.che }} = pc ];then grep -q '"guide"' r.txt;! grep -E '\[\[-?[0-9]+, -?[0-9]+\]' r.txt;fi ;;
+          cieli)
+            timeout 700 python3 -u cielo.py ;;
           *)
             python3 -u occhiod.py &
             timeout 700 python3 occhio.py ${{ matrix.che }}.jpg --giro "$(echo ${{ matrix.che }}|cut -d- -f2)" | tee r.txt
