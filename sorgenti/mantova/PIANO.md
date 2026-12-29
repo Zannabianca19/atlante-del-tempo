@@ -1,6 +1,7 @@
 # Mantova in 3D: piano
 
 ## Prossime cose
+0. **Dislivelli veri (chiesto da Stefano il 29 dicembre 2026, soprattutto Belfiore e lungolago).** Oggi il rilievo c'e' ma e' ricavato dal piede degli edifici, su una griglia di 40 m: argini, scarpate e rive si perdono. Cercare il modello del terreno della Regione Lombardia (DTM 5 m, o LiDAR 1 m), scaricarlo con GitHub Actions come il DBGT, griglia piu' fitta (10 m in centro, lungolago e Belfiore), poi ricontrollare case, strade, acque, passeggiate e velocita' sul telefono. Nelle epoche passate valgono solo le forme che non sono moderne (argini e rilevati).
 1. Voce narrante "paola": registrazione prevista nella notte del 30 dicembre (`voce/registra.py`), poi crediti.
 2. Verifica sul web delle 60 schede solo rilette (elenco in `verifica_schede.md`; prime: bibiena, studi, stadio, lunetta, catena, teresa, rocca, orsola, carmine).
 3. Dalla veduta del 1628: la chiesa di Sant'Agnese (l'orto c'e' gia'; manca la posizione certa della chiesa), altre chiese e conventi scomparsi, giardini dietro le case.
