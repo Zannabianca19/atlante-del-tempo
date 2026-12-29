@@ -1,7 +1,7 @@
 // ---- alberi: 416 rilevati, gli altri nei parchi reali e lungo le rive
 const trees=BASE.alberi.map((t,i)=>[t[0]/10,t[1]/10,HT(t[0]/10,t[1]/10),1950,.75+hsh(i,1,2)*.5,t[2]]);annoV=2026;
 for(let i=0;i<900;i++){const p=LP[['sup','mez','inf'][i%3]],q=p[rnd()*p.length|0],a=rnd()*6.28,d=5+rnd()*32,x=q[0]+Math.cos(a)*d,z=q[1]+Math.sin(a)*d;if(!vicA(x,z,3)&&!occ(x,z,3)&&line(x,z,CW)>9)trees.push([x,z,HT(x,z),0,.8+rnd()*.7,rnd()<.45,CHI.length?1900:0])}
-for(let i=0;i<900;i++){const a=rnd()*6.28,d=1700+rnd()*3600,x=Math.cos(a)*d,z=Math.sin(a)*d;if(!vicA(x,z,8)&&!occ(x,z,4)&&!inP(x,z,LP.pai))trees.push([x,z,HT(x,z),0,1+rnd(),false,CHI.length?1900:0])}
+for(let i=0;i<900;i++){const a=rnd()*6.28,d=1700+rnd()*3600,x=Math.cos(a)*d,z=Math.sin(a)*d;if(!vicA(x,z,8)&&!occ(x,z,4)&&!inP(x,z,PAI0))trees.push([x,z,HT(x,z),0,1+rnd(),false,CHI.length?1900:0])}
 // giardini di Palazzo Te: nella foto non ci sono alberi
 const ALV=new Map();for(const t of BASE.alberi){const k=Math.floor(t[0]/50)*4096+Math.floor(t[1]/50),l=ALV.get(k);l?l.push(t):ALV.set(k,[t])}const PRATI=[[-591,934],[-422,991],[-407,1024],[-422,1057],[-452,1066],[-617,1009]];
 for(let i=0;i<CHI.length;i+=small?6:3){const x=CHI[i]/10,z=CHI[i+1]/10;if(Math.hypot(x-60,z-60)>(small?1150:1500)&&(small||Math.hypot(x-2350,z+480)>720&&Math.hypot(x+1850,z-800)>520&&Math.hypot(x+1650,z-150)>420)||inA(x,z)||casa(x,z,.5)||inP(x,z,PRATI))continue;let v=false;const A=Math.floor(x/5),E=Math.floor(z/5);for(let a=A-1;a<A+2&&!v;a++)for(let e=E-1;e<E+2&&!v;e++)for(const t of ALV.get(a*4096+e)||[])if(Math.abs(t[0]/10-x)<5&&Math.abs(t[1]/10-z)<5){v=true;break}if(!v)trees.push([x,z,HT(x,z),1950,CHI[i+2]/46*(.85+hsh(i,3,1)*.3),false])}

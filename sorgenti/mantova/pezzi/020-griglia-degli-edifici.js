@@ -15,7 +15,7 @@ vec3 nr=cross(dFdx(vMu),dFdy(vMu));nr/=max(length(nr),1e-7);ver=1.-smoothstep(.3
 #endif
 float a=nM(vec2(u*.12,vMu.y*.25)),b=nM(vec2(u*1.3,vMu.y*.22)),c=nM(vec2(u*2.6,vMu.y*2.6)),l=dot(diffuseColor.rgb,vec3(.3,.59,.11));vec3 q=mix(diffuseColor.rgb,vec3(l)*vec3(1.16,1.,.78),.12+.32*a)*(.66+.3*b+.24*c);q=mix(q,vec3(.115,.12,.07),smoothstep(.62,.86,a*.55+c*.5)*.45);diffuseColor.rgb=mix(diffuseColor.rgb,q,k);
 #if __VERSION__>=300
-float vi=(1.-smoothstep(16.,46.,D))*ver;if(vi>.01){float ro=vMu.y/.078,r0=floor(ro),w=fwidth(ro),uu=u/.275+mod(r0,2.)*.5,u0=floor(uu),wu=fwidth(uu);float ma=max(1.-smoothstep(.0,.1+w,min(fract(ro),1.-fract(ro))),1.-smoothstep(.0,.03+wu,min(fract(uu),1.-fract(uu))));float h=hM(vec2(u0,r0)),h2=hM(vec2(u0+7.,r0*1.7));vec3 mc=mix(diffuseColor.rgb*vec3(1.1,1.22,1.2)+.02,vec3(.3,.25,.19),.35),bc=diffuseColor.rgb*(.8+.55*h)*mix(vec3(1.),vec3(1.12,.93,.82),h2*.8);bc=mix(bc,bc*.55,step(.94,h2));diffuseColor.rgb=mix(diffuseColor.rgb,mix(bc,mc*(.75+.35*c),ma*.6),vi*(1.-smoothstep(.6,1.3,w)));}
+float vi=(1.-smoothstep(16.,46.,D))*ver;if(vi>.01){float ro=vMu.y/.078,r0=floor(ro),w=fwidth(ro),uu=u/.275+mod(r0,2.)*.5,u0=floor(uu),wu=fwidth(uu);float ma=max(1.-smoothstep(.0,.1+w,min(fract(ro),1.-fract(ro))),1.-smoothstep(.0,.03+wu,min(fract(uu),1.-fract(uu))));float vb=1.-smoothstep(.14,.55,max(w,wu*2.)),h=mix(.45,hM(vec2(u0,r0)),.25+.75*vb),h2=mix(.4,hM(vec2(u0+7.,r0*1.7)),.15+.85*vb);vec3 mc=mix(diffuseColor.rgb*vec3(1.1,1.22,1.2)+.02,vec3(.3,.25,.19),.35),bc=diffuseColor.rgb*(.8+.55*h)*mix(vec3(1.),vec3(1.12,.93,.82),h2*.8);bc=mix(bc,bc*.55,step(.94,h2));diffuseColor.rgb=mix(diffuseColor.rgb,mix(bc,mc*(.75+.35*c),ma*.6),vi*(1.-smoothstep(.6,1.3,w)));}
 #endif
 }`)}};for(const k of['brick','antico'])vecchio(mt[k]);let g,FR=null;const ad=(geo,m,x,y,z,ry=0,s)=>{if(FR){const c=Math.cos(FR[2]),q=Math.sin(FR[2]);[x,z]=[FR[0]+x*c+z*q-g.position.x,FR[1]-x*q+z*c-g.position.z];ry+=FR[2];y+=FR[3]||0}const o=new T.Mesh(geo,mt[m]);o.position.set(x,y,z);o.rotation.y=ry;if(s)o.scale.set(...s);o.userData.m=m;g.add(o);return o};
 const B=(x,z,w,d,h,m='brick',y=0,ry=0)=>ad(box,m,x,y,z,ry,[w,h,d]);
@@ -81,7 +81,7 @@ const ringh=(x,y,w,d)=>{B(x,d,w,.06,.07,'iron',y+1);for(const e of[-1,1])B(x+e*w
 const balG=new Map(),balcone=(x,y,w,d)=>{B(x,d/2,w+.2,d+.1,.22,'stone',y-.22);for(let k=0;k<4;k++)B(x-w/2+.2+k*(w-.4)/3,d*.35,.25,d*.7,.5,'stone',y-.7);ringh(x,y,w,d)};
 const statua=(x,z,y,h,ped=1)=>{B(x,z,.95,.95,ped,'stone',y);const y1=y+ped;ad(new T.CylinderGeometry(h*.12,h*.19,h*.8,9),'stone',x,y1+h*.4,z);ad(new T.SphereGeometry(h*.15,9,7),'stone',x,y1+h*.72,z,0,[1.15,1,.8]);ad(new T.SphereGeometry(h*.085,9,7),'stone',x,y1+h*.93,z);ad(new T.CylinderGeometry(h*.04,h*.05,h*.4,6).rotateZ(x<0?.9:-.9),'stone',x+(x<0?-1:1)*h*.2,y1+h*.62,z+h*.08)};
 const vetri=(x,y,z,w,h,a,b,m='lead')=>{RQ(x,y,z,w,h);for(let i=1;i<a;i++)RQ(x-w/2+w*i/a,y,z+.03,.07,h,0,m);for(let i=1;i<b;i++)RQ(x,y+h*i/b,z+.03,w,.07,0,m)};
-let mercante,torreD;const rioG=[];// ---- piazza Erbe e Sant'Andrea, ridisegnate guardando foto libere di Wikimedia Commons
+let mercante,torreD;let gEse;const rioG=[];// ---- piazza Erbe e Sant'Andrea, ridisegnate guardando foto libere di Wikimedia Commons
 const presso=(l,d=.6)=>(x,z)=>l.some(p=>Math.hypot(p[0]-x,p[1]-z)<d);
 const apreR=(x,y,z,w,h,r,m,ry)=>{const o=apre(x,y,z,w,h,r,m);o.rotation.y+=ry;return o};
 const finR=(x,y,z,w,h,m='dark',cor=1)=>{RQ(x,y-.15,z,w+.36,h+.3,0,'rosso');RQ(x,y,z+.03,w,h,0,m);RQ(x,y,z+.05,.05,h,0,'lead');if(cor)B(x,z+.1,w+.7,.3,.16,'stone',y+h+.2);B(x,z+.05,w+.5,.22,.12,'stone',y-.24)};

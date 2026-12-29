@@ -144,4 +144,4 @@ for(const k of[-3.4,-1.2,1.2,3.4]){B(c+k,-.35,.75,.7,.35,'stone',0);CY(c+k,-.35,
 for(const y of[4.75,10.2]){B(c,.02,L+.1,.24,1.35,'chiaro',y);B(c,.1,L+.2,.4,.25,'rosso',y+1.35);B(c,.06,L+.1,.3,.12,'rosso',y);for(let k=0;k<18;k++){const x=.2+(k+.5)*(L-.4)/18;ghiera(x,y+.85,.16,.3,.16,.08,1,'rosso');B(x-.2,.15,.06,.08,.85,'rosso',y+.1)}}
 for(const[y,h,m]of[[6.4,3,'rosso'],[11.85,2.5,'rosso']])for(const k of[-2.2,0,2.2]){RQ(c+k,y-.05,.04,1.6,h+.15,0,m);RQ(c+k,y,.07,1.1,h-.25,0,'chiaro');apre(c+k,y,.1,.78,h-.55,.72);ghiera(c+k,y+h-1.27,.12,.78,.72,.14,3,'rosso');RQ(c+k,y,.13,.05,h-1.2,0,'lead');B(c+k,.12,1.8,.25,.14,'rosso',y+h)}
 RQ(c+.9,14.9,.05,.45,.6);B(c,-1,L+1.1,3.9,.22,'wood',16.2);B(c,-1.1,L+.9,3.6,.12,'coppo',16.42);FR=null;S.add(g);mercante=g}
-minori.push(mercante,torreD);const modErbe=new T.Group();S.add(modErbe);
+minori.push(mercante,torreD,gEse);const modErbe=new T.Group();S.add(modErbe);
