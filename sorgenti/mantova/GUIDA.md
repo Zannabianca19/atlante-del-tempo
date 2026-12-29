@@ -68,3 +68,4 @@ Da leggere all'inizio di ogni sessione che tocca `mantova/`. Le cose da fare sta
 - Nel codice l'altezza e' sempre `HT(x,z)`; ogni cosa stesa a terra passa da `piano`, `nastro` o `taglia`, altrimenti affonda nei dossi.
 
 - Shader: ogni aggiunta usa nomi suoi per varying, uniform e funzioni. `vesti2` (cielo e stagioni) si somma a TUTTI i materiali Lambert solo dopo che si cambia il cielo: un nome doppio fa sparire il materiale, e le prove a cielo sereno non se ne accorgono. Dopo ogni modifica agli shader: `prove/cielo.py`.
+- Muri in comune: `p` in edifici.json dice quali lati toccano un vicino (non si disegnano), `u` quali tratti restano scoperti. Se cambiano le piante si rilancia `fessure.py`.
