@@ -20,4 +20,10 @@ for e in d['l']:
     x=round((e['o']-10.7935)*78500,1);z=round(-(e['a']-45.1565)*111200,1)
     if (round(x),round(z),c) in vis:continue
     vis.add((round(x),round(z),c));o.append([x,z,c])
+# pareti trovate nel modello per i locali che non cadono su una casa comune (portici, palazzi disegnati a mano): negozi_pareti.json
+import os
+q=os.path.join(os.path.dirname(os.path.abspath(__file__)),'negozi_pareti.json')
+if os.path.exists(q):
+    pa={(e[0],e[1],e[2]):e[3:8] for e in json.load(open(q))}
+    for v in o:v+=pa.get(tuple(v),[])
 o.sort();open(sys.argv[2],'w').write('[\n'+',\n'.join(json.dumps(v,separators=(',',':')) for v in o)+'\n]');print(len(o),d['data'],collections.Counter(v[2] for v in o));print('tralasciati',no)
