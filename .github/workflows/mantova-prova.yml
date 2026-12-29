@@ -35,8 +35,8 @@ jobs:
           cieli)
             timeout 700 python3 -u cielo.py ;;
           *)
-            python3 -u occhiod.py &
-            timeout 700 python3 occhio.py ${{ matrix.che }}.jpg --giro "$(echo ${{ matrix.che }}|cut -d- -f2)" | tee r.txt
+            giro(){ python3 -u occhiod.py & timeout 390 python3 occhio.py ${{ matrix.che }}.jpg --giro "$(echo ${{ matrix.che }}|cut -d- -f2)" | tee r.txt; }
+            giro || { pkill -f occhiod;pkill -f chrome;sleep 2;giro; }
             grep -q "viste" r.txt
             ! grep -E "FALLITO|dentro un muro|Error" r.txt ;;
           esac

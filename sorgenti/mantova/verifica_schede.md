@@ -52,3 +52,6 @@ Tutte le altre: rilette, senza errori evidenti, ma non confrontate con una fonte
 - pensile: confermata (Pedemonte, 1579, duca Guglielmo: https://mantovaducale.beniculturali.it, depliant museo; altezza "circa 12 m" cultura.gov.it, "circa 14 m" depliant: resta "circa dodici").
 - mantegna: confermata (terreno donato da Ludovico II, lapide del 1476: https://lombardiabeniculturali.it/architetture/schede-complete/MN360-00730/).
 - bertani: confermata (1554-56, due colonne ioniche, lapidi su Vitruvio, libro del 1558: https://www.turismo.mantova.it/en_GB/risorse-turistiche/2388/casa-del-bertani, museionline.info).
+- bibiena, studi, teresa, orsola: confermate (cultura.gov.it; festivaletteratura.it e skuola.net 1753-1763; https://lombardiabeniculturali.it/opere-arte/schede-complete/MN040-00873 e en.wikipedia Santa Teresa, Mantua; artsandculture.google.com/story/FQVBzPlEtHpaIw per la demolizione del 1930).
+- carmine: la facciata e' data al 1780, 1786 o 1788 secondo la fonte: ora "di fine Settecento".
+- Restano per prime: stadio, lunetta, catena (nascita del bacino a meta' Trecento non ritrovata con una ricerca).
