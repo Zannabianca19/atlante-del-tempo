@@ -16,6 +16,7 @@
 Foto di piante e libri antichi (con titolo e pagina), foto delle facciate di oggi col nome della via, schermate di cio' che sembra finto. Per l'ospedale: ingresso del blocco A, blocco D, palazzine 8 e 11.
 
 ## Fatto
+- v115: mattoni nitidi anche da vicino (normale vera al posto delle derivate), 450 muretti monchi tolti dalle strade, ringhiera moderna di Porto Catena solo oggi; `prove/ronda.py` guarda vie a caso per cercare errori.
 - v114: isola del Te con labirinto percorribile, viali di pioppi, convento, colombara e bosco (veduta 1628); giardino chiuso e peschiere nel 1535; esedra e fruttiere solo dal Seicento; lago Paiolo non calpestabile, ponti di legno; mattoni non piu' strisciati; niente finestre sospese mentre le case crescono.
 - v113 (segnalazioni di Stefano): Rio scavato davvero nelle epoche passate, con sponde, ponti e parapetti; via 780 case inventate dentro case di oggi (`prove/doppie.py` le trova: deve dare circa 14 per epoca, quasi tutte nel castello); piazza Broletto; strada libera fra Duomo e Palazzo Ducale come nel 1628; niente zaini e gonne corte prima di oggi; archi delle Pescherie a conci.
 - v112 mattoni delle case a misura vera, orto di Sant'Agnese. v111 passeggiata nel 1630, codice in pezzi, prove su GitHub. v110 mattoni a misura vera. v109 porto dell'Ancona, "Cosa cercare", allora e oggi. v108 cerchie di mura e 1115. v107 San Domenico, Beccherie, ghetto, tetti antichi. v106 isolati chiusi e strade selciate.

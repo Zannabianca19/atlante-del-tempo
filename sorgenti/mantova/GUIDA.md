@@ -59,3 +59,5 @@ Da leggere all'inizio di ogni sessione che tocca `mantova/`. Le cose da fare sta
 - L'archivio nazionale ANNCSU non serve: a dicembre 2026 ha le coordinate solo per 267 civici di Mantova su 17.028)
 
 - `prove/doppie.py [epoche]`: cerca le case una dentro l'altra (da lanciare dopo ogni modifica alle case; chiudere prima il demone).
+- `prove/ronda.py out.png epoca seme [n]`: viste a caso dalle vie del centro (col demone acceso). Cambiare seme ogni volta: e' il modo piu' rapido per trovare errori.
+- `prove/labirinto.py`: controlla che il labirinto del Te si possa risolvere.
