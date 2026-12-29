@@ -16,4 +16,15 @@ while s<L-8:
     if sum(a[0]*b[1]-b[0]*a[1] for a,b in zip(c,c[1:]+c[:1]))<0:c=[c[1],c[0],c[3],c[2]]
     m=lambda a,b,k:(a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k);s0,s1=m(c[0],c[3],.5),m(c[1],c[2],.5);S0,S1=m(s0,s1,.03),m(s0,s1,.97);hs=round(dp*.5*.42/.37*10)
     D['case'].append(dict(c=random.randrange(8),h=round(h*10),r=[[[round(p[0]*10),round(p[1]*10)] for p in c]],s=[round(S0[0]*10),round(S0[1]*10),hs,round(S1[0]*10),round(S1[1]*10),hs],f=[[0,4,3],[1,5,4,0],[2,5,1],[3,4,5,2]],sd=1));s+=w
+# dentro il Palazzo Ducale (piazza Castello, Santa Barbara, Lega Lombarda) e sotto il castello niente case: solo nel 1115, prima del palazzo
+def dentro(b,x0,z0,x1,z1):
+    r=b['r'][0];x=sum(p[0] for p in r)/len(r)/10;z=sum(p[1] for p in r)/len(r)/10;return x0<x<x1 and z0<z<z1
+for b in D['case']:
+    if dentro(b,395,-542,610,-315) or dentro(b,318,-400,405,-278):b['solo']=1
+    if dentro(b,-300,-178,-195,-85):b['fi']=1822 # piazza aperta davanti al Teatro Sociale
+D['muri']=[m for m in D['muri'] if not(395<(m[0]+m[2])/2<610 and -542<(m[1]+m[3])/2<-315 or 318<(m[0]+m[2])/2<405 and -400<(m[1]+m[3])/2<-278)]
+# porto dell'Ancona (oggi piazza Virgiliana): acqua e rive aperte, niente case sul bacino
+ANC=Polygon([(-34,-690),(-42,-620),(-32,-566),(10,-541),(52,-546),(134,-617),(190,-684),(262,-700),(262,-770),(205,-800),(120,-905),(92,-872),(18,-742)])
+cen=lambda b:Point(sum(p[0] for p in b['r'][0])/len(b['r'][0])/10,sum(p[1] for p in b['r'][0])/len(b['r'][0])/10)
+D['case']=[b for b in D['case'] if not ANC.contains(cen(b))];D['muri']=[m for m in D['muri'] if not ANC.buffer(3).contains(Point((m[0]+m[2])/2,(m[1]+m[3])/2))]
 print(len(D['case']),len(D['muri']));json.dump(D,open(F,'w'),separators=(',',':'))
