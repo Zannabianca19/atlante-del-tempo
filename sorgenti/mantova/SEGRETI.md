@@ -1,6 +1,6 @@
 # Segreti di Mantova (pezzi/298-segreti.js)
 
-Trentaquattro curiosità in punti precisi. Chi cammina vede una luce dorata; a 5 metri si apre la storia, che resta nel taccuino (solo nel browser di chi gioca). "Guarda" gira lo sguardo verso l'oggetto e lo avvicina se è lontano.
+Trentacinque curiosità in punti precisi. Chi cammina vede una luce dorata; a 5 metri si apre la storia, che resta nel taccuino (solo nel browser di chi gioca). "Guarda" gira lo sguardo verso l'oggetto e lo avvicina se è lontano.
 Regola: entra solo ciò che ha una fonte. Ciò che la fonte dà come racconto si scrive come racconto.
 
 | id | fonte | dubbi |
@@ -28,6 +28,7 @@ Regola: entra solo ciò che ha una fonte. Ciò che la fonte dà come racconto si
 | sale | SIRBeC 1A060-00452 (deposito dal 1566); italia-italy.org da Wikipedia (Davari, "sücar brüsc", fino al 1769); IMM-2s030-0000548 (nome dalla famiglia) | due ipotesi sul nome, entrambe riportate; sacchi verosimili |
 | gatto | Atlas Obscura, "Palazzo Aldegatti Cat" (1540, leggenda del miagolio) | miagolio sintetico in `300`, solo di notte, a piedi e con i suoni accesi; posizione del portone indicativa |
 | liberta | SIRBeC IMM-SW2s1-0001622 (Gazzetta di Mantova 26/4/1959: inaugurazione, il prefetto taglia il nastro), IMM-SW2s1-0001637 | la scheda cita il XIV anniversario della Liberazione: 25 aprile 1959 |
+| agnese | siviaggia.it (atti del processo all'Archivio di Stato), cittadimantova.it e vannamignoli.it (lapide in piazza Pallone), en.wikipedia Agnese Visconti (7/2/1391; eta' 27-28, altre fonti dicono 23), Google Arts & Culture | "oggi molti pensano" riassume: Wikipedia "may not have been guilty", siviaggia "opinione comune che fosse una montatura"; piazza Pallone = piazza Lega Lombarda (it.wikipedia, mantovastoria.it); figura e sospiro di fantasia, solo di notte; muro della lapide indicativo |
 
 Casa del pescatore: posto e interno di fantasia, zona di Porto Catena. Zone di pesca tirate a sorte nel dopoguerra: Teatro Magro e Palazzo Te, "Storie tra Te e terra", cap. 1.6 (racconto di Bianca Riviera).
 
