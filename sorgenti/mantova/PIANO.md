@@ -1,5 +1,14 @@
 # Mantova in 3D: piano
 
+## Programma lungo (deciso da Stefano il 30 dicembre 2026: "la migliore rappresentazione 3D, anche se ci vorranno mesi")
+Ordine di lavoro. Prima di aggiungere dettagli, ogni voce parte da una fonte.
+1. **Verita'**: etichette di certezza (v141, `pezzi/296`); poi verificare le schede rimaste e ogni facciata contro una foto; correggere i giudizi in `C1`.
+2. **Prova dal vero**: riscontri di Stefano con Seguimi (precisione, fluidita' sul telefono, case sbagliate). Hanno la precedenza su tutto.
+3. **Un quartiere alla volta**, via per via, oggi e nel passato: piazze centrali, Palazzo Ducale, ghetto, porto, San Leonardo, Te, Fiera Catena, Valletta. Finito un quartiere: foto confrontate, giro con ronda.py in 9 epoche, elenco dei dubbi.
+4. **Luoghi scomparsi** con una fonte (Fondo Defendi, vedute del 1628 e 1852, catasto se accessibile).
+5. **Resa**: acqua, alberi, luce, tetti, gente; sempre misurando i fotogrammi sul telefono.
+6. **Apertura al pubblico**: caricamento veloce, inglese, prove con persone. Trovabile sui motori solo se lo chiede Stefano.
+
 ## Prossime cose
 0. Dislivelli veri: fatti (v116-117). Resta: nelle epoche passate si vedono ancora alcuni rilevati moderni (ferrovia, tangenziale) fuori dal lago Paiolo.
 1. Voce narrante: SOSPESA (29 dicembre: a Stefano la voce non convince). Non registrare finche' non lo chiede lui.
