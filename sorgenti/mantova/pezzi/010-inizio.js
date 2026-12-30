@@ -9,7 +9,13 @@ let sd=11;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;
 const hsh=(a,b,c)=>{const v=Math.sin(a*127.1+b*311.7+c*74.7)*43758.5453;return v-Math.floor(v)};
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches,small=Math.min(innerWidth,innerHeight)<500;
 
-const start=(BASE,EDI,MONU,VIE,PASS,CHI=[])=>{for(let i=EDI.length;i--;)if(EDI[i].os==='pens')EDI.splice(i,1);else if(EDI[i].os)delete EDI[i].o;for(let i=EDI.length;i--;){const p=EDI[i].r[0][0];if([[-4236,6059],[-4149,6101],[-3956,6270],[-4019,6092],[-4108,-3894],[2807,1578],[2814,1778],[2876,1781]].some(q=>q[0]===p[0]&&q[1]===p[1]))EDI.splice(i,1)}
+const start=(BASE,EDI,MONU,VIE,PASS,CHI=[])=>{
+// isolato nuovo fra via Bertani e via Scuola Grande: palazzi del Novecento, al posto delle case del ghetto demolite (foto IMM-2s020-0002781 e 0002784 di Lombardia Beni Culturali)
+for(const b of EDI){const p=b.r[0][0];if([[969,-567],[1067,-754],[1195,-778],[1101,-875],[1110,-744]].some(q=>q[0]===p[0]&&q[1]===p[1])){b.y=1950;b.nv=1}}
+// le case alte e strette del ghetto attorno a due cortili: piante verosimili sull'isolato di oggi
+if(BASE.antiche){const U=[.7292,-.6843],V1=[.6843,.7292],W=(u,v)=>[Math.round((79.6+U[0]*u+V1[0]*v)*10),Math.round((-75.6+U[1]*u+V1[1]*v)*10)],ca=(u0,u1,v0,v1,h,c,lungo)=>{const r=lungo?[W(u1,v0),W(u1,v1),W(u0,v1),W(u0,v0)]:[W(u0,v0),W(u1,v0),W(u1,v1),W(u0,v1)],m=(a,b)=>[(a[0]+b[0])/2|0,(a[1]+b[1])/2|0],t=Math.round((lungo?u1-u0:v1-v0)*2.1);BASE.antiche.case.push({c,h,r:[r],s:[...m(r[0],r[3]),t,...m(r[1],r[2]),t],f:[[0,4,3],[1,5,4,0],[2,5,1],[3,4,5,2]]})};
+let u=0;[[6.5,148,3],[7.5,131,5],[5.8,160,2],[8,139,6],[6.4,155,1],[7.2,143,7],[9.6,162,4]].forEach(([w,h,c])=>{ca(u,u+w,0,8.2,h,c);u+=w});u=0;[[7.8,141,6],[6,157,1],[6.8,133,3],[7.4,150,0],[6.2,162,5],[8.1,137,2],[8.7,153,7]].forEach(([w,h,c])=>{ca(u,u+w,17.3,25.5,h,c);u+=w});ca(0,7.4,8.2,17.3,146,2,1);ca(22,27,8.2,17.3,128,5,1);ca(43.4,51,8.2,13.4,150,1,1)}
+for(let i=EDI.length;i--;)if(EDI[i].os==='pens')EDI.splice(i,1);else if(EDI[i].os)delete EDI[i].o;for(let i=EDI.length;i--;){const p=EDI[i].r[0][0];if([[-4236,6059],[-4149,6101],[-3956,6270],[-4019,6092],[-4108,-3894],[2807,1578],[2814,1778],[2876,1781]].some(q=>q[0]===p[0]&&q[1]===p[1]))EDI.splice(i,1)}
 const V=(x,y,z)=>new T.Vector3(x,y,z),col=c=>new T.Color(c).convertSRGBToLinear();
 // curva da fotografia su tutti i materiali della scena: ombre piu' fonde, luci che non bruciano, colori un filo piu' pieni
 T.ShaderLib.lambert.fragmentShader=T.ShaderLib.lambert.fragmentShader.replace('#include <tonemapping_fragment>',`#include <tonemapping_fragment>

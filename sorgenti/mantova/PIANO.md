@@ -41,3 +41,5 @@ Foto di piante e libri antichi (con titolo e pagina), foto delle facciate di ogg
 - v112 mattoni delle case a misura vera, orto di Sant'Agnese. v111 passeggiata nel 1630, codice in pezzi, prove su GitHub. v110 mattoni a misura vera. v109 porto dell'Ancona, "Cosa cercare", allora e oggi. v108 cerchie di mura e 1115. v107 San Domenico, Beccherie, ghetto, tetti antichi. v106 isolati chiusi e strade selciate.
 
 - [x] 30 dic (v131): Porto Catena (banchine continue, impianto idrovoro del 1929, ponte Arlotto ad archi fino al 1930, ponte mobile in piano, sponde d'erba), edera vera sui muri del Rio, orti che non escono piu' sull'acqua. Da sapere: il punto del vecchio ponte e' stimato; il catasto direbbe se il bacino a ovest dell'idrovora esisteva prima del 1929.
+
+- [x] 30 dic (v132): ghetto (isolato di via Bertani con case alte e cortile visitabile, Casa del Rabbino); prove/buchi.py trova le case a cui manca un muro.
