@@ -36,15 +36,33 @@ for(const[a,b,z]of[[W(62,0),W(5,0),0],[W(5,17),W(62,17),1]]){const L=fr(a,b),m=7
 if(!z){const x=L*.36;apre(x,-.1,.1,3,5,1.5,'stone');apre(x,-.1,.15,2.2,4.3,1.1,'wood');anello(2.2,1.1,3.1,x,.42,.24,'rosso',.1)}}
 // testata verso il Rio e testata a sud, a capanna, con il finestrone
 for(const[a,b]of[[W(5,0),W(5,17)],[W(62,17),W(62,0)]]){const L=fr(a,b);spes([[0,13.2],[L/2,19.4],[L,13.2]],.35,'cotL',0,0,-.3);for(const e of[-1,1]){const l=Math.hypot(L/2,6.2);ad(new T.BoxGeometry(l,.36,.5).rotateZ(-e*Math.atan2(6.2,L/2)),'rosso',L/2+e*L/4,16.35,.05)}occhio(L/2,14.6,1.5);if(a[0]>-75){apre(12.6,4.6,.05,2.5,6.6,1.25,'rosso');apre(12.6,4.9,.09,1.9,6.05,.95)}else for(const e of[-4,4]){apre(L/2+e,5,.05,1.75,5.9,.88,'rosso');apre(L/2+e,5.2,.09,1.25,5.45,.63)}}
+g.userData.f=1768;fine();
+// la chiesa rifatta nel 1768 da Pietro Torelli: facciata a due ordini di lesene, finestrone e timpano, contrafforti di mattoni sui fianchi
+// (fotografie dell'Archivio Storico del Comune, 1925-26, schede IMM-2s010-0002975 e 0003013 di Lombardia Beni Culturali; misure stimate dalle foto)
+g=nasce(...W(40,20),1768);g.userData.f=1925;asse();const I='intonaco';
+B(33.5,8.5,56.6,17,8.7,I,-.7);F(33.5,8.5,56.4,18,1.5,7.95,0,'coppo');B(33.5,8.5,56.6,12.6,16.6,I,-.7);F(33.5,8.5,56.9,13.9,3.3,15.85,0,'coppo');
+{B(1.5,4.4,7.2,8.8,11.7,I,-.7);const e=new T.CylinderGeometry(4.4,4.4,11.7,10,1);e.translate(0,5.15,0);ad(e,I,-2.1,0,4.4);const t=new T.ConeGeometry(4.95,2.6,10);t.translate(0,1.3,0);ad(t,'coppo',-2.1,10.95,4.4);F(1.5,4.4,7.2,9.9,2.6,10.95,0,'coppo');for(const a of[-2.2,-1.57,-.94]){ad(new T.PlaneGeometry(1.9,3.1),'stone',-2.1+Math.sin(a)*4.4,8.2,4.4+Math.cos(a)*4.4,a);ad(new T.PlaneGeometry(1.4,2.6),'dark',-2.1+Math.sin(a)*4.44,8.2,4.4+Math.cos(a)*4.44,a)}}
+for(let k=0;k<7;k++)for(const b of[.75,16.25]){const a=9+k*8.2,e=b<8?1:-1;B(a,b+e*.35,.95,2.3,13.6,'cotL',-.7);B(a,b+e*.35,1.15,2.5,.3,'cotto',12.9);B(a,b+e*1.1,.95,1,1.3,'cotL',13.1)}
+for(const[a,b,z]of[[W(61.6,2.2),W(5.4,2.2),0],[W(5.4,14.8),W(61.6,14.8),1]]){const L=fr(a,b);B(L/2,.14,L,.3,.45,'stone',15.1);for(let k=0;k<6;k++){const x=z?7.7+k*8.2:L-7.7-k*8.2;apre(x,10.6,.05,3,2.6,.7,'stone');apre(x,10.85,.09,2.4,2.1,.55)}}
+{const L=fr(W(5,0),W(5,17));B(L/2,.1,L,.3,.4,'stone',7.4);spes([[2.2,15.6],[L/2,19],[L-2.2,15.6]],.3,I,0,0,-.2);tondo(L/2,12.4,.1,1.3)}
+{const L=fr(W(62,17),W(62,0)),c=L/2,ris=(x,y,w,h)=>{RQ(x,y,.03,w,h,0,'stone');RQ(x,y+.16,.05,w-.32,h-.32,0,I)},les=(x,y,h,z)=>{B(x,z,1.5,.16,h,I,y);B(x,z+.1,.95,.22,h,I,y);B(x,z+.14,1.15,.3,.5,'stone',y);B(x,z+.14,1.2,.32,.42,'stone',y+h-.42)};
+B(c,-.25,L,.6,9.6,I,-.7);B(c,.18,L+.2,.4,1.7,'stone',-.7);for(const x of[.85,5,L-5,L-.85])les(x,1,7.3,.12);for(const x of[2.95,L-2.95])ris(x,2,1.9,5.3);
+RQ(c,1,.06,3.3,5,0,'stone');RQ(c,.2,.1,2.3,4.9,0,'dark');B(c,.3,3.7,.5,.3,'stone',5.75);ris(c,6.25,2.9,1.7);
+B(c,.26,L+.4,.5,.4,'stone',8.3);B(c,.12,L+.1,.3,.7,I,8.7);B(c,.42,L+.9,.85,.32,'stone',9.35);B(c,.3,L+.5,.6,.2,'stone',9.15);
+B(c,-.25,14.4,.6,6.4,I,9.6);for(const x of[c-6.35,c-2.95,c+2.95,c+6.35])les(x,9.9,5.6,.1);for(const x of[c-4.65,c+4.65])ris(x,10.8,1.25,3.7);
+apre(c,10.7,.08,2.9,4.1,.6,'stone');apre(c,11,.13,2.2,3.5,.45);B(c,.22,3.5,.45,.28,'stone',14.85);
+B(c,.24,14.9,.5,.35,'stone',15.5);B(c,.38,15.5,.8,.28,'stone',15.95);spes([[c-7.5,16.2],[c,19.5],[c+7.5,16.2]],.5,I,0,0,-.35);
+for(const e of[-1,1])ad(new T.BoxGeometry(8.5,.34,.85).rotateZ(-e*Math.atan2(3.3,7.5)),'stone',c+e*3.8,18.02,.3);apre(c,16.7,.18,.9,1.35,.45,'stone');apre(c,16.8,.2,.6,1.1,.3)}
+fine();g=nasce(...W(40,20),1450);g.userData.f=1925;
 // chiostro: portici ad archi su tre lati, piano superiore con finestrelle
 const portico=(a,b,k,P,H,su)=>{const L=fr(a,b),p=L/k,bu=[];for(let i=0;i<k;i++)bu.push([(i+.5)*p,p-.85,2.35,(p-.85)/2]);foro(L,5.1,bu,.55,'intonaco');for(const t of bu)anello(t[1],t[3],2.35,t[0],.2,.08,'rosso');for(let i=0;i<=k;i++)B(Math.min(L-.3,Math.max(.3,i*p)),-.27,.8,.75,.22,'stone',2.2);B(L/2,.06,L,.2,.16,'rosso',5);RQ(L/2,-.4,-P+.05,L,5.2,0,'intonaco');
 if(su){B(L/2,-P/2-.02,L,P,H-5,'intonaco',5);for(let i=0;i<k;i++)if(i%2===0){RQ((i+.5)*p,6.6,.05,1.15,1.55,0,'rosso');RQ((i+.5)*p,6.7,.08,.85,1.25,0,'dark')}}else F(L/2,-P/2,L+.6,P+.9,1.5,5.1,0,'coppo')};
 portico(W(7,21),W(61,21),11,4,5.1,0);portico(W(61,53),W(9,53),11,4,8.6,1);portico(W(62,21),W(62,53),7,4,8.6,1);
 asse();B(35,56.8,54,3.8,9.3,'intonaco',-.7);F(35,55,55,8.6,2.6,8.55,0,'coppo');sol(7,62,53,59,9);sol(6,62,17,21,6);
 // corpo grande del convento, di traverso, con la testata su via Mazzini
-B(68.5,29,13,60,11.7,'cotL',-.7);F(68.5,29,60.1,14,4,10.95,Math.PI/2,'coppo');sol(62,75,-1,59,13);
-{let L=fr(W(75,-1),W(62,-1));spes([[0,10.9],[L/2,14.9],[L,10.9]],.35,'cotL',0,0,-.25);apre(L/2,0,.1,3.3,5.4,1.65,'stone');apre(L/2,0,.14,2.6,4.8,1.3,'dark');for(const x of[1.7,L-1.7]){RQ(x,7,.05,1.3,1.9,0,'rosso');RQ(x,7.15,.08,.95,1.6,0,'dark')}
-L=fr(W(75,59),W(75,-1));for(let k=0;k<13;k++){const x=(k+.5)*L/13;RQ(x,6.9,.05,1.35,1.95,0,'rosso');RQ(x,7.05,.08,1,1.65,0,'dark');if(k%3===1){apre(x,0,.06,1.7,3,.85,'rosso');apre(x,0,.09,1.3,2.7,.65,'wood')}else{RQ(x,2.6,.05,1,1.1,0,'rosso');RQ(x,2.7,.08,.7,.9,0,'dark')}}B(L/2,.1,L+.2,.4,.3,'rosso',10.55)}
+B(68.5,29,13,60,9.8,'cotL',-.7);F(68.5,29,60.1,14,2.6,9,Math.PI/2,'coppo');sol(62,75,-1,59,11.5);
+{let L=fr(W(75,-1),W(62,-1));spes([[0,9],[L/2,11.6],[L,9]],.35,'cotL',0,0,-.25);apre(L/2,0,.1,3.3,5.4,1.65,'stone');apre(L/2,0,.14,2.6,4.8,1.3,'dark');for(const x of[1.7,L-1.7]){RQ(x,6,.05,1.3,1.9,0,'rosso');RQ(x,6.15,.08,.95,1.6,0,'dark')}
+L=fr(W(75,59),W(75,-1));for(let k=0;k<13;k++){const x=(k+.5)*L/13;RQ(x,6.2,.05,1.35,1.95,0,'rosso');RQ(x,6.35,.08,1,1.65,0,'dark');if(k%3===1){apre(x,0,.06,1.7,3,.85,'rosso');apre(x,0,.09,1.3,2.7,.65,'wood')}else{RQ(x,2.6,.05,1,1.1,0,'rosso');RQ(x,2.7,.08,.7,.9,0,'dark')}}B(L/2,.1,L+.2,.4,.3,'rosso',8.65)}
 // muri di cinta dell'orto e del cortile verso le Beccherie
 const muro=(a,b,H)=>{const L=lato0(a,b);FR[3]=0;const k=Math.max(1,Math.round(L/14));for(let i=0;i<k;i++){const m=mondo((i+.5)*L/k,0),y=HT(...m)-g.position.y;B((i+.5)*L/k,0,L/k+.05,.4,H+.5,'antico',y-.5);F((i+.5)*L/k,0,L/k+.05,.75,.3,y+H,0,'coppo')}blocca(0,L,-.3,.3,H,1450)};
 muro(W(202,3),W(75,3),2.9);muro([-152,29],[-131,10.5],2.8);muro([-184,90],[-152,29],2.8);muro(W(9,59),W(4,18),3.6);muro(W(202,3),[-228.5,186],2.9);
