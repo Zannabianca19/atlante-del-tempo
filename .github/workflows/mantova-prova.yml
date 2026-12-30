@@ -57,5 +57,5 @@ jobs:
       - name: fogli dei 40 punti nel ramo giro-prova
         run: |
           mkdir /tmp/g && cp fogli/*.jpg /tmp/g/ && cd /tmp/g && git init -q -b giro-prova && git add . 
-          git -c user.name=prova -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Fogli della prova ${{ github.sha }}"
+          git -c user.name=prova -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit --allow-empty -qm "Fogli della prova ${{ github.sha }}"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" giro-prova
