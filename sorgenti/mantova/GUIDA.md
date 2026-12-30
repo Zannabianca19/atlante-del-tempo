@@ -82,3 +82,8 @@ Da leggere all'inizio di ogni sessione che tocca `mantova/`. Le cose da fare sta
 
 ## Seguimi (v139)
 `pezzi/295-seguimi-gps.js`: la mappa segue posizione e bussola del telefono. Serve https (sito pubblico; nell'artifact il browser la blocca). Prova con posizione finta: `python3 prove/gps.py`. La posizione non si salva e non si invia: resti cosi'.
+
+## Fluidità (pezzi/299-fluido.js) e locali (045, 220, 297)
+- `minori.fluido()` divide le mesh grandi in quadrati e registra gli InstancedMesh fermi; `minori.sfoltisci()` tiene solo le istanze vicine e davanti a chi cammina. Chi cambia le istanze da fuori (`setMatrixAt`) le toglie da solo dal registro. `prove/peso.py` misura quanti triangoli si disegnano.
+- `045-locali-vari.js`: 16 vetrine disegnate per bar, ristoranti, gelaterie, pasticcerie, pasta fresca. `minori.varia` sceglie la meno usata nei dintorni. Posto e tipo da OpenStreetMap, aspetto di fantasia, mai nomi veri.
+- `297-fuori-dai-locali.js`: gli oggetti davanti ai locali (botti, coni, agrumi, biciclette). Sedie e ombrelloni prendono il colore del locale in `220`.
