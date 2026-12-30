@@ -79,7 +79,7 @@ buche=(L,h0,h1)=>{for(let y=h0;y<h1;y+=2.3)for(let k=0;k<3;k++)RQ((k+.5)*L/3+(hs
 tor("Torre di Sant'Alò",23,1370,(L,H)=>{buche(L,3,19);for(const y of[6,11.5,16])RQ(L/2+(y>11?.6:-.5),y,.05,.16,.95,0,'dark');const n=Math.max(2,Math.round(L/1.5));B(L/2,.16,L+.3,.34,.35,'cotto',19.9);for(let k=0;k<n*2;k++)B((k+.5)*L/n/2,.1,.18,.24,.45,'cotto',19.45);pann(-.15,L+.15,20.2,23,.33,.3,'brick');for(let k=0;k<n;k++)RQ((k+.5)*L/n,21.2,.36,L/n*.42,1.45,0,'dark');B(L/2,.4,L+1.3,.9,.16,'coppo',23)});
 tor("Torre degli Zuccaro",42.3,1143,(L,H)=>{buche(L,4,40);for(const y of[13,21,29,36.5])RQ(L/2+(y%3-1)*.4,y,.05,.2,1.2,0,'dark');apre(L/2,32,.05,.8,1.7,.4,'dark')});
 tor("Torre dei Gambulini",27,1200,(L,H)=>{buche(L,4,25);for(const y of[9,15,23.5])RQ(L/2,y,.05,.2,1,0,'dark')});
-tor("Torre del Salaro",27,1250,(L,H)=>{buche(L,4,22);const w=Math.min(1.1,L*.2);for(const e of[-1,1])RQ(L/2+e*L*.23,H-3,.05,w,.75,0,'dark');griglie(L/2,8,.05,Math.min(1.6,L*.3),1.7)})}
+tor("Torre del Salaro",27,1320,(L,H)=>{buche(L,4,22);const w=Math.min(1.1,L*.2);for(const e of[-1,1])RQ(L/2+e*L*.23,H-3,.05,w,.75,0,'dark');griglie(L/2,8,.05,Math.min(1.6,L*.3),1.7)})}
 // ======== v40: STADIO DANILO MARTELLI, 1949: gradinate sulle piante vere, tribuna coperta, campo con righe e porte; colori dei posti, fari e panchine verosimili
 {for(const[n,c]of[['sdC','#c8ab9b'],['sdG','#aeb2b3']])nuovo(n,c,1);nuovo('sdR','#b8322c');nuovo('sdF','#d5dadc');mt.sdF.emissive=col('#f4f7ff');mt.sdF.emissiveIntensity=0;nuovo('sdW','#eeece4');nuovo('sdY','#d9b23c');for(const n of['sdC','sdG','sdR','sdW','sdY'])mt[n].emissive=mt[n].color.clone();
 g=nasce(48,1136,1949);const X0=48,Z0=1136,Y0=HT(48,1136)-g.position.y;

@@ -86,3 +86,11 @@ Tutte le altre: rilette, senza errori evidenti, ma non confrontate con una fonte
 - mercante: confermata (1455). salaro: due fonti dicono torre "medievale" o del XIV secolo: la data 1250 nella mappa resta approssimativa.
 - apollonia: 1155 circa, rifatta 1781-99 da Pozzo, facciata 1834 (https://turismo.mantova.it/en_GB/risorse-turistiche/537/chiesa-di-santa-apollonia ; ICCD5616490).
 - egidio: confermata (1721-1787, cappella 1777). pescherie: confermata (1536: MN360-01091). martino: rilievo 1697 confermato. Non trovate conferme oggi: caterina (inizio 1737), aldegatti, guerrieri.
+
+## Verifica del 30 dicembre 2026
+- caterina: confermata (8/9/1737: ICCD2843145; rifacimento 1738, origine medievale, campanile, statua trecentesca: turismo.mantova.it 2229).
+- aldegatti: corretta la data (1540: SIRBeC MN360-00723; testa di gatto, 1540, leggenda: Atlas Obscura; salone di Ippolito Andreasi: turismo.mantova.it 2407).
+- salaro: corretta la data (sec. XIV, funzione difensiva: SIRBeC 1A060-00449; casa del 1455 addossata: turismo.mantova.it 957). Che vi si conservasse il sale non ha trovato una fonte: ora il testo dice solo che il nome lo fa pensare. Attenzione: la torre diventata deposito del sale nel 1566 (SIRBeC 1A060-00452) e' la Torre degli Zuccaro in via Tazzoli: aggiunto alla sua scheda e ai segreti.
+- frattini5: confermata e ampliata (SIRBeC M0230-00085; ICCD12337345).
+- franchetti: confermata per Equicola e contrada della Croce Bianca (Google Arts & Culture, 3AHGLroots2aSQ); prigioni non ricontrollate.
+- bronzetti: confermati casa al n. 6 (MN360-01165) e Narciso ferito a Treponti il 15/6/1859 (IMM-2s010-0001984); lapide del 1961 non trovata.

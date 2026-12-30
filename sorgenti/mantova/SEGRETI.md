@@ -1,6 +1,6 @@
 # Segreti di Mantova (pezzi/298-segreti.js)
 
-Trentuno curiosità in punti precisi. Chi cammina vede una luce dorata; a 5 metri si apre la storia, che resta nel taccuino (solo nel browser di chi gioca). "Guarda" gira lo sguardo verso l'oggetto e lo avvicina se è lontano.
+Trentadue curiosità in punti precisi. Chi cammina vede una luce dorata; a 5 metri si apre la storia, che resta nel taccuino (solo nel browser di chi gioca). "Guarda" gira lo sguardo verso l'oggetto e lo avvicina se è lontano.
 Regola: entra solo ciò che ha una fonte. Ciò che la fonte dà come racconto si scrive come racconto.
 
 | id | fonte | dubbi |
@@ -25,6 +25,7 @@ Regola: entra solo ciò che ha una fonte. Ciò che la fonte dà come racconto si
 | triglifi | atlasobscura.com | uno su tre abbassato, numero indicativo |
 | purgo | italia.it, "Piazza Marconi" | telai e stoffe verosimili; data di fine (1449) stimata |
 | dipinte | Google Arts & Culture, "Facciate dipinte", Mantova Museo Urbano Diffuso | fregi ridisegnati sotto la gronda (`180-duomo.js`), misure indicative; "chi poteva" è una sintesi: non tutte le case erano dipinte |
+| sale | SIRBeC 1A060-00452 (Torre dello Zuccaro, via Tazzoli: deposito del sale nel 1566) | la fonte da' solo l'anno; caro, asciutto e sotto chiave sono considerazioni generali; sacchi verosimili |
 
 Casa del pescatore: posto e interno di fantasia, zona di Porto Catena. Zone di pesca tirate a sorte nel dopoguerra: Teatro Magro e Palazzo Te, "Storie tra Te e terra", cap. 1.6 (racconto di Bianca Riviera).
 
