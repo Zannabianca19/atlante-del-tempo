@@ -87,3 +87,7 @@ Da leggere all'inizio di ogni sessione che tocca `mantova/`. Le cose da fare sta
 - `minori.fluido()` divide le mesh grandi in quadrati e registra gli InstancedMesh fermi; `minori.sfoltisci()` tiene solo le istanze vicine e davanti a chi cammina. Chi cambia le istanze da fuori (`setMatrixAt`) le toglie da solo dal registro. `prove/peso.py` misura quanti triangoli si disegnano.
 - `045-locali-vari.js`: 16 vetrine disegnate per bar, ristoranti, gelaterie, pasticcerie, pasta fresca. `minori.varia` sceglie la meno usata nei dintorni. Posto e tipo da OpenStreetMap, aspetto di fantasia, mai nomi veri.
 - `297-fuori-dai-locali.js`: gli oggetti davanti ai locali (botti, coni, agrumi, biciclette). Sedie e ombrelloni prendono il colore del locale in `220`.
+
+## Interni dei locali (294) e scene di vita (293)
+- `294`: sette tipi di sala (`TE`), collegati alle 16 vetrine (`VA`); la sala si costruisce al primo ingresso e resta in `SC3`. Il pulsante "Entra" compare a meno di 3,6 m dall'ingresso, solo oggi. Prova: `python3 prove/locali.py 32 41`.
+- `293`: `uomo()` crea persone ferme per scene e sale; ogni scena sta in `minori.scene` con centro, raggio e funzione di movimento.
