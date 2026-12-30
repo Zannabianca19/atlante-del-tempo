@@ -19,4 +19,6 @@ Regola: entra solo ciò che ha una fonte. Ciò che la fonte dà come racconto si
 
 Scene di vita (`pezzi/293-scene-di-vita.js`): lavandaie, pescivendoli, processione, e un fabbro verosimile senza fonte precisa (sta vicino a piazza Martiri perche' li' c'era spazio).
 
+Porte aperte nel passato (`pezzi/294b`): la Cervetta (MN360-00727: Groppelli, registro 1488, Fancelli ipotesi, bomba 3/8/1944; posizione all'angolo di piazza Mantegna, porta indicativa), Filippo Costa (G. Zanca, Accademia Nazionale Virgiliana, 2020: lato ovest di piazza Marconi, 1571-1587; contenuto del museo immaginato), Casa del Mercante (1455), taverna di fantasia. Prova: `python3 prove/antichi.py`.
+
 Da usare più avanti: edicola di Gazzetta, casa di Mario Equicola a Porto (M0230-00286), balconi angolari, panchine dei palazzi, capitelli con stemmi cancellati (articoli di mantovastoria.it ancora da leggere).
