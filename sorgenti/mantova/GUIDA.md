@@ -91,3 +91,8 @@ Da leggere all'inizio di ogni sessione che tocca `mantova/`. Le cose da fare sta
 ## Interni dei locali (294) e scene di vita (293)
 - `294`: sette tipi di sala (`TE`), collegati alle 16 vetrine (`VA`); la sala si costruisce al primo ingresso e resta in `SC3`. Il pulsante "Entra" compare a meno di 3,6 m dall'ingresso, solo oggi. Prova: `python3 prove/locali.py 32 41`.
 - `293`: `uomo()` crea persone ferme per scene e sale; ogni scena sta in `minori.scene` con centro, raggio e funzione di movimento.
+
+## Facciate dipinte (dal 1450)
+
+Tavola a parte `DT` (`finA(false,true,true)` in `200-case.js`): 8 disegni, 4 per le file 5 e 4 per le file 7 (`dipB`). Lo shader sceglie il disegno dal colore della casa (`vCa`) e consuma la pittura a chiazze. Motivi: Google Arts & Culture, "Facciate dipinte", Mantova Museo Urbano Diffuso (via Massari 11-13, palazzo Boldrini, via Fratelli Bandiera 17-23, casa Talarico, via Broletto 10, palazzo De Grado, via Governolo 7, via Govi 10). Le case del modello che li portano sono scelte a caso: disposizione verosimile, non documentata.
+Prima di `occhio.py`/`ronda.py` `occhiod.py` deve essere acceso, altrimenti ora si ferma con un errore.
