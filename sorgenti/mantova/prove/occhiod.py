@@ -25,7 +25,7 @@ with sync_playwright() as p:
       for v in V:
         e,a=v.split('#') if '#' in v else v.split(':');e=int(e)
         if e!=er:
-          g.evaluate("(e=>{if(document.body.classList.contains('pas'))document.getElementById('pesci').click();const r=document.getElementById('yr');r.value=e;r.dispatchEvent(new Event('input',{bubbles:true}))})("+str(e)+")");er=e;g.wait_for_timeout(1200)
+          g.evaluate("(e=>{if(document.body.classList.contains('pas'))document.getElementById('pesci').click();const r=document.getElementById('yr');r.value=e;r.dispatchEvent(new Event('input',{bubbles:true}))})("+str(e)+")");er=e;g.wait_for_timeout(2600)
         if '#' in v:
           if g.evaluate(f"(()=>{{_m.minori.vaiA({a});const c=_m.C.position;return _m.occ(c.x,c.z,.5)}})()"):E.append(v+' dentro un muro')
         elif a.count(',')==3:g.evaluate(f"_m.vai({a})")
