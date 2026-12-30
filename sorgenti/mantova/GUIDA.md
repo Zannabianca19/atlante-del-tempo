@@ -79,3 +79,6 @@ Da leggere all'inizio di ogni sessione che tocca `mantova/`. Le cose da fare sta
 
 ## Cavalli e carri (v136)
 `pezzi/291-cavalli-e-carri.js`: carretti e cavalieri dal 1115, carrozze dal 1770; percorsi sulle vie larghe (`tratti`), più `PIU` per piazze e viali senza vie disegnate. `minori.scosta` sposta chi cammina. In three.js r128 le geometrie non hanno `applyQuaternion`: usare `applyMatrix4`.
+
+## Seguimi (v139)
+`pezzi/295-seguimi-gps.js`: la mappa segue posizione e bussola del telefono. Serve https (sito pubblico; nell'artifact il browser la blocca). Prova con posizione finta: `python3 prove/gps.py`. La posizione non si salva e non si invia: resti cosi'.

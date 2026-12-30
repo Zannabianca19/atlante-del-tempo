@@ -75,7 +75,7 @@ const vel=new T.Vector2();let yT=0,pT2=0,meta1=null,guida=null,corri=false,passo
 const segno=new T.Mesh(new T.RingGeometry(.32,.5,28).rotateX(-Math.PI/2),new T.MeshBasicMaterial({color:'#ffffff',transparent:true,opacity:.85,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-8,polygonOffsetUnits:-80}));segno.visible=false;S.add(segno);
 const giraA=(a,b,k)=>{let d=(b-a)%(Math.PI*2);if(d>Math.PI)d-=Math.PI*2;if(d<-Math.PI)d+=Math.PI*2;return a+d*k};
 const cammina=dt=>{const p=C.position;let f=(keys.f||0)-(keys.b||0)-stk[1],l=(keys.r||0)-(keys.l||0)+stk[0];const gi=(keys.gl||0)-(keys.gr||0);if(gi)yT+=gi*dt*1.7;
-if(guida){if(f||l||gi)return fermaGuida(true);return segui(dt)}
+if(guida){if(f||l||gi)return fermaGuida(true);return segui(dt)}if(minori.gps&&minori.gps(dt))return;
 const m=Math.hypot(f,l);if(m>1){f/=m;l/=m}let vx=0,vz=0,V0=corri||keys.shift?9:4.3;if(m>.05){meta1=null;segno.visible=false;const sx=-Math.sin(yaw),sz=-Math.cos(yaw);vx=(sx*f-sz*l)*V0;vz=(sz*f+sx*l)*V0}
 else if(meta1){const dx=meta1[0]-p.x,dz=meta1[1]-p.z,d=Math.hypot(dx,dz);if(d<.5||meta1[2]>1.2){meta1=null;segno.visible=false}else{const v0=Math.min(V0*1.25,1+d*1.6);vx=dx/d*v0;vz=dz/d*v0}}
 const k=1-Math.exp(-dt*(m||meta1?8:11));vel.x+=(vx-vel.x)*k;vel.y+=(vz-vel.y)*k;const sp=vel.length();if(sp>.03){const x0=p.x,z0=p.z,n=Math.ceil(sp*dt/.35);for(let i=0;i<n;i++){const dx=vel.x*dt/n,dz=vel.y*dt/n;if(!occ(p.x+dx,p.z+dz,.55)){p.x+=dx;p.z+=dz}else if(!occ(p.x+dx,p.z,.55))p.x+=dx;else if(!occ(p.x,p.z+dz,.55))p.z+=dz}const r=Math.hypot(p.x-x0,p.z-z0);if(meta1)meta1[2]=r<sp*dt*.25?meta1[2]+dt:0;passo1(r)}
