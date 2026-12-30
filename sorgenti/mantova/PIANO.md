@@ -45,5 +45,5 @@ Foto di piante e libri antichi (con titolo e pagina), foto delle facciate di ogg
 - [x] 30 dic (v132): ghetto (isolato di via Bertani con case alte e cortile visitabile, Casa del Rabbino); prove/buchi.py trova le case a cui manca un muro.
 
 - [x] 30 dic (v133): intonaci caduti sui muri del 1770 e 1866 (shader delle case); tolta la seconda facciata del Palazzo del Rabbino messa per errore nella v132.
-- [ ] Porto Catena antico piu' ampio, fino a piazza Anconetta (veduta del 1628).
-- [ ] passeggiata guidata nel ghetto che entri nel cortile (1866).
+- [x] Porto Catena antico piu' ampio (v134; litografia di Marco Moro 1852, M0230-00200; riva verosimile).
+- [x] passeggiata guidata nel ghetto, 1770 (v134).

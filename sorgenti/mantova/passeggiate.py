@@ -51,14 +51,16 @@ W=[("Le tre piazze","Da piazza Sordello a Sant'Andrea, passando sotto i portici.
 ("La corte dei Gonzaga","Dal castello sul lago alla piazza della reggia.",[(585,-440,'castello'),(400,-520,'rigoletto'),(300,-440,'duomo'),(262,-385,'ducale'),(362,-170,'bibiena')]),
 ("Sulle tracce di Giulio Romano","Dal centro a Palazzo Te, lungo i luoghi di Giulio Romano e di Mantegna.",[(28,-222,'andrea'),(-45,25,'pescherie'),(-414,241,'giulio'),(-430,600,'sebastiano'),(-450,590,'mantegna'),(-600,960,'te')]),
 ("La città delle torri","Nel Medioevo: case-torri, palazzi del Comune e portici, dai Bonacolsi alla Rotonda.",[(258,-398,'uberti'),(226,-356,'acerbi'),(206,-350,'voltone'),(321,-261,'zuccaro'),(169,-304,'podesta'),(96,-245,'ragione'),(76,-190,'rotonda'),(0,-152,'boateri')]),
-("Mantova nel 1630","Peste, assedio e una città che cambierà per sempre: il porto, le piazze, il ghetto e i conventi che non ci sono più.",[(108,-607,'ancona'),(125,-614,''),(132,-607,''),(194,-533,''),(238,-496,''),(284,-462,''),(276,-436,'duomo'),(246,-385,'gabbia'),(206,-350,''),(194,-336,''),(178,-318,''),(169,-304,''),(96,-245,'ragione'),(76,-190,'rotonda'),(72.5,-184,''),(73.5,-178.5,''),(79,-168,''),(93,-152,'ghetto'),(68,-128,''),(37,-95,''),(22,-79,''),(-23,-18,''),(-41,23,'pescherie'),(-59,56,''),(-72,82,'sdomenico')],5)]
+("Mantova nel 1630","Peste, assedio e una città che cambierà per sempre: il porto, le piazze, il ghetto e i conventi che non ci sono più.",[(108,-607,'ancona'),(125,-614,''),(132,-607,''),(194,-533,''),(238,-496,''),(284,-462,''),(276,-436,'duomo'),(246,-385,'gabbia'),(206,-350,''),(194,-336,''),(178,-318,''),(169,-304,''),(96,-245,'ragione'),(76,-190,'rotonda'),(72.5,-184,''),(73.5,-178.5,''),(79,-168,''),(93,-152,'ghetto'),(68,-128,''),(37,-95,''),(22,-79,''),(-23,-18,''),(-41,23,'pescherie'),(-59,56,''),(-72,82,'sdomenico')],5),
+("Dentro il Ghetto, 1770","Un portone, un cortile con i panni stesi, un palazzo pieno di città di stucco. E alla fine il teatro dove suonò Mozart.",[(76,-190,'rotonda'),(72.5,-184,''),(73.5,-178.5,''),(79,-168,''),(93,-152,'ghetto'),(97,-141,''),(118,-116,''),(130.5,-102.3,''),(126.5,-98.6,''),(121.5,-94,''),(116.8,-88.6,'cortile'),(121.5,-94,''),(126.5,-98.6,''),(130.5,-102.3,''),(147,-79,'rabbino'),(118,-116,''),(97,-141,''),(93,-152,''),(79,-168,''),(73.5,-178.5,''),(72.5,-184,''),(76,-190,''),(96,-245,''),(169,-304,'podesta'),(211,-293,''),(298,-232,''),(362,-170,'bibiena')],6,(5,16))]
 out=[]
 for n,t,s,*ep in W:
-    pts=[(round(x*10),round(z*10)) if not any(P[k].buffer(.8).contains(Point(x,z)) for k in T.query(Point(x,z).buffer(1))) else near(x,z) for x,z,_ in s];L=[];F=[]
+    lib=ep[1] if len(ep)>1 else(9999,0)# tratti di epoche in cui le case erano diverse: si va dritti
+    pts=[(round(x*10),round(z*10)) if lib[0]<=j<=lib[1] or not any(P[k].buffer(.8).contains(Point(x,z)) for k in T.query(Point(x,z).buffer(1))) else near(x,z) for j,(x,z,_) in enumerate(s)];L=[];F=[]
     for i,p in enumerate(pts):
         if i:
             a,c=pts[i-1],p
-            q=[a,c] if muro((a[0]/10,a[1]/10),(c[0]/10,c[1]/10))<.1 and math.hypot(a[0]-c[0],a[1]-c[1])<1400 else [a]+via(near(a[0]/10,a[1]/10),near(c[0]/10,c[1]/10))+[c];L+=q[1:]
+            q=[a,c] if lib[0]<=i<=lib[1] or muro((a[0]/10,a[1]/10),(c[0]/10,c[1]/10))<.1 and math.hypot(a[0]-c[0],a[1]-c[1])<1400 else [a]+via(near(a[0]/10,a[1]/10),near(c[0]/10,c[1]/10))+[c];L+=q[1:]
         else:L=[p]
         if s[i][2]:F.append([len(L)-1,s[i][2]])
     m=sum(muro((u[0]/10,u[1]/10),(v[0]/10,v[1]/10)) for u,v in zip(L,L[1:]));l=sum(math.hypot(u[0]-v[0],u[1]-v[1]) for u,v in zip(L,L[1:]))/10
