@@ -17,6 +17,7 @@
 Foto di piante e libri antichi (con titolo e pagina), foto delle facciate di oggi col nome della via, schermate di cio' che sembra finto. Per l'ospedale: ingresso del blocco A, blocco D, palazzine 8 e 11.
 
 ## Fatto
+- v122: Giardino dei Semplici (`pezzi/286`), con scheda; grana di foglie su siepi e cespugli (`mt.foglie`).
 - v121: labirinto corretto sulle fonti (1607, torretta rustica al centro, scomparso dopo il sacco del 1630); scheda di San Domenico (1768, Torelli). Prove su GitHub: un lavoro per epoca.
 - v120: prima del 1900 botteghe di legno con vetri piccoli al posto delle vetrine moderne (le due file dei negozi nella tavola cambiano con l'epoca: `botteghe`, pezzi/200); piu' gente attorno a chi cammina, con ceste, sacchi e secchi d'acqua nel passato (`prove/gente.py` la conta).
 - v120 anche: curva da fotografia su tutti i materiali (in testa a pezzi/010), luce del cielo piu' fredda, fari dei monumenti che partono dal basso e sfumano (`uFa` in `vesti2`, pezzi/240).
