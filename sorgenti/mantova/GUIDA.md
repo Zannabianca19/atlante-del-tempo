@@ -76,3 +76,6 @@ Da leggere all'inizio di ogni sessione che tocca `mantova/`. Le cose da fare sta
 - Gli anni degli edifici (`y` in edifici.json) devono stare nell'elenco `GRP` di pezzi/200: un anno che manca lascia l'edificio senza tetto e senza muri, senza errori.
 - `prove/facciate_vuote.js` (da eseguire nella pagina) elenca le facciate disegnate a mano che non hanno una casa dietro, epoca per epoca. Innocui: mura del 1115, porta Pusterla nel 1535.
 - I vialetti di oggi in mezzo alle piazze (`APE` in pezzi/010) si vedono solo oggi.
+
+## Cavalli e carri (v136)
+`pezzi/291-cavalli-e-carri.js`: carretti e cavalieri dal 1115, carrozze dal 1770; percorsi sulle vie larghe (`tratti`), più `PIU` per piazze e viali senza vie disegnate. `minori.scosta` sposta chi cammina. In three.js r128 le geometrie non hanno `applyQuaternion`: usare `applyMatrix4`.

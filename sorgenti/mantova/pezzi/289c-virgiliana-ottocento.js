@@ -7,7 +7,9 @@ const ter=[],pra=[],P=4.25;for(let a=-68;a<150;a+=P)for(let o=-61.6;o<61.6;o+=P)
 stendi(ter,tx('#96885f',['#7f7a50','#a8976f','#8a8f58','#6f7446','#b3a37c'],3),12);stendi(pra,tx('#d6c9aa',['#c9bb9a','#e2d7bb','#cfc2a2','#bfb18f'],5),12);
 // due prati con le testate tonde, divisi da un vialetto
 const prato=(a0,a1,r)=>{const p=[];for(let k=0;k<=12;k++){const t=-Math.PI/2+k*Math.PI/12;p.push(W(a1-r+Math.cos(t)*r,Math.sin(t)*r))}for(let k=0;k<=12;k++){const t=Math.PI/2+k*Math.PI/12;p.push(W(a0+r+Math.cos(t)*r,Math.sin(t)*r))}return p};
-stendi([prato(-34,24,19),prato(31,96,19)],tx('#7d934f',['#6f8546','#8aa05a','#94a562','#657a3f','#a3ad6c'],7),14);S.add(G);(minori.dopo2=minori.dopo2||[]).push(G);minori.push(G);
+stendi([prato(-34,24,19),prato(31,96,19)],tx('#7d934f',['#6f8546','#8aa05a','#94a562','#657a3f','#a3ad6c'],7),14);// piazzale e viale di ghiaia davanti a Palazzo Te
+{const E=minori.te0;stendi([[E(-76,-34.5),E(4,-34.5),E(4,-46),E(-24,-49),E(-27,-60),E(-27,-114),E(-37,-114),E(-37,-60),E(-40,-49),E(-76,-46)],[[-536,893],[-524,889],[-531,874],[-564,861],[-568,872],[-541,884]]],tx('#cfc0a0',['#c2b291','#dccfb2','#b9a98a','#c9bb9b'],9),12)}
+S.add(G);(minori.dopo2=minori.dopo2||[]).push(G);minori.push(G);
 g=new T.Group();g.position.set(68,HT(68,-650),-650);g.userData={y:1800,f:1920};const r=Math.atan2(.7,.715);
 for(const s of[-1,1])for(let k=-7;k<16;k++){const a=k*8.5;{const p=W(a,s*26.6);if(minori.virOk(p[0],p[1],2)&&Math.hypot(p[0]-163,p[1]+743)>20){FR=[p[0],p[1],0,HT(...p)-g.position.y];CY(0,0,.17,.75,-.05,'stone');ad(new T.SphereGeometry(.17,8,5),'stone',0,.7,0)}}
 if(k%4){const p=W(a+4.25,s*28.2);if(minori.virOk(p[0],p[1],3)&&Math.hypot(p[0]-163,p[1]+743)>22){FR=[p[0],p[1],r,HT(...p)-g.position.y];B(0,0,7.2,.8,.85,'bosso',-.05);B(0,0,7,.6,.12,'bosso',.8)}}
