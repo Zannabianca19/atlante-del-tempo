@@ -1,6 +1,6 @@
 # Segreti di Mantova (pezzi/298-segreti.js)
 
-Trenta curiosità in punti precisi. Chi cammina vede una luce dorata; a 5 metri si apre la storia, che resta nel taccuino (solo nel browser di chi gioca). "Guarda" gira lo sguardo verso l'oggetto e lo avvicina se è lontano.
+Trentuno curiosità in punti precisi. Chi cammina vede una luce dorata; a 5 metri si apre la storia, che resta nel taccuino (solo nel browser di chi gioca). "Guarda" gira lo sguardo verso l'oggetto e lo avvicina se è lontano.
 Regola: entra solo ciò che ha una fonte. Ciò che la fonte dà come racconto si scrive come racconto.
 
 | id | fonte | dubbi |
@@ -24,6 +24,9 @@ Regola: entra solo ciò che ha una fonte. Ciò che la fonte dà come racconto si
 | carro | Lombardia Beni Culturali IMM-2s010-0002273, settembre 1943 | |
 | triglifi | atlasobscura.com | uno su tre abbassato, numero indicativo |
 | purgo | italia.it, "Piazza Marconi" | telai e stoffe verosimili; data di fine (1449) stimata |
+| dipinte | Google Arts & Culture, "Facciate dipinte", Mantova Museo Urbano Diffuso | fregi ridisegnati sotto la gronda (`180-duomo.js`), misure indicative; "chi poteva" è una sintesi: non tutte le case erano dipinte |
+
+Casa del pescatore: posto e interno di fantasia, zona di Porto Catena. Zone di pesca tirate a sorte nel dopoguerra: Teatro Magro e Palazzo Te, "Storie tra Te e terra", cap. 1.6 (racconto di Bianca Riviera).
 
 Stamperia di Estellina: Comune di Mantova, "Mantova, la città e gli ebrei" (primi caratteri ebraici, quartiere fra via Calvi e via Bertani); Wikipedia, Estellina Conat (attiva 1474-1477); Commedia del 1472: Manchester Digital Collections, ISTC id00023000. Porta indicativa. Tintoria: italia.it "La città che lavora" (tintorie lungo il Rio nel Cinquecento), posto e interno di fantasia.
 
