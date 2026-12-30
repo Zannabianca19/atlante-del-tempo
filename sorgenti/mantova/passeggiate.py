@@ -34,6 +34,7 @@ for n in N:
     if len(c)>len(best):best=c
 fuori=[n for n in best if not any(P[i].contains(Point(n[0]/10,n[1]/10)) for i in T.query(Point(n[0]/10,n[1]/10)))]
 near=lambda x,z:min(fuori,key=lambda n:math.hypot(n[0]/10-x,n[1]/10-z))
+CH=None# punto chiuso in quell'epoca (un muro d'orto attraversa la via di oggi)
 def via(a,c):
     D={a:0};pr={};h=[(0,a)]
     while h:
@@ -41,6 +42,7 @@ def via(a,c):
         if x==c:break
         if d>D[x]:continue
         for y,w in G[x]:
+            if CH and LineString([(x[0]/10,x[1]/10),(y[0]/10,y[1]/10)]).distance(Point(*CH))<5:continue
             if d+w<D.get(y,1e18):D[y]=d+w;pr[y]=x;heapq.heappush(h,(d+w,y))
     o=[c]
     while o[-1]!=a:o.append(pr[o[-1]])
@@ -52,9 +54,11 @@ W=[("Le tre piazze","Da piazza Sordello a Sant'Andrea, passando sotto i portici.
 ("Sulle tracce di Giulio Romano","Dal centro a Palazzo Te, lungo i luoghi di Giulio Romano e di Mantegna.",[(28,-222,'andrea'),(-45,25,'pescherie'),(-414,241,'giulio'),(-430,600,'sebastiano'),(-450,590,'mantegna'),(-600,960,'te')]),
 ("La città delle torri","Nel Medioevo: case-torri, palazzi del Comune e portici, dai Bonacolsi alla Rotonda.",[(258,-398,'uberti'),(226,-356,'acerbi'),(206,-350,'voltone'),(321,-261,'zuccaro'),(169,-304,'podesta'),(96,-245,'ragione'),(76,-190,'rotonda'),(0,-152,'boateri')]),
 ("Mantova nel 1630","Peste, assedio e una città che cambierà per sempre: il porto, le piazze, il ghetto e i conventi che non ci sono più.",[(108,-607,'ancona'),(125,-614,''),(132,-607,''),(194,-533,''),(238,-496,''),(284,-462,''),(276,-436,'duomo'),(246,-385,'gabbia'),(206,-350,''),(194,-336,''),(178,-318,''),(169,-304,''),(96,-245,'ragione'),(76,-190,'rotonda'),(72.5,-184,''),(73.5,-178.5,''),(79,-168,''),(93,-152,'ghetto'),(68,-128,''),(37,-95,''),(22,-79,''),(-23,-18,''),(-41,23,'pescherie'),(-59,56,''),(-72,82,'sdomenico')],5),
-("Dentro il Ghetto, 1770","Un portone, un cortile con i panni stesi, un palazzo pieno di città di stucco. E alla fine il teatro dove suonò Mozart.",[(76,-190,'rotonda'),(72.5,-184,''),(73.5,-178.5,''),(79,-168,''),(93,-152,'ghetto'),(97,-141,''),(118,-116,''),(130.5,-102.3,''),(126.5,-98.6,''),(121.5,-94,''),(116.8,-88.6,'cortile'),(121.5,-94,''),(126.5,-98.6,''),(130.5,-102.3,''),(147,-79,'rabbino'),(118,-116,''),(97,-141,''),(93,-152,''),(79,-168,''),(73.5,-178.5,''),(72.5,-184,''),(76,-190,''),(96,-245,''),(169,-304,'podesta'),(211,-293,''),(298,-232,''),(362,-170,'bibiena')],6,(5,16))]
+("Dentro il Ghetto, 1770","Un portone, un cortile con i panni stesi, un palazzo pieno di città di stucco. E alla fine il teatro dove suonò Mozart.",[(76,-190,'rotonda'),(72.5,-184,''),(73.5,-178.5,''),(79,-168,''),(93,-152,'ghetto'),(97,-141,''),(118,-116,''),(130.5,-102.3,''),(126.5,-98.6,''),(121.5,-94,''),(116.8,-88.6,'cortile'),(121.5,-94,''),(126.5,-98.6,''),(130.5,-102.3,''),(147,-79,'rabbino'),(118,-116,''),(97,-141,''),(93,-152,''),(79,-168,''),(73.5,-178.5,''),(72.5,-184,''),(76,-190,''),(96,-245,''),(169,-304,'podesta'),(211,-293,''),(298,-232,''),(362,-170,'bibiena')],6,(5,16)),
+("Dalla reggia al Te, 1535","Attraversa la Mantova di Federico II e Isabella d'Este, dal Duomo gotico fino all'isola dove Giulio Romano ha appena finito la villa dei piaceri.",[(276,-436,'duomo'),(246,-385,''),(206,-350,'voltone'),(194,-336,''),(178,-318,''),(169,-304,'podesta'),(96,-245,''),(76,-190,'orologio'),(28,-222,'andrea'),(-41,23,''),(-424,580,'mantegna'),(-446,610,'sebastiano'),(-460,619,''),(-478,662,'psebastiano'),(-497,687,''),(-510.8,710.2,'pusterla'),(-544,792,''),(-566,868,''),(-578,930,'te')],4,(11,99))]
 out=[]
 for n,t,s,*ep in W:
+    CH=(-153,235) if n.startswith('Dalla reggia') else None
     lib=ep[1] if len(ep)>1 else(9999,0)# tratti di epoche in cui le case erano diverse: si va dritti
     pts=[(round(x*10),round(z*10)) if lib[0]<=j<=lib[1] or not any(P[k].buffer(.8).contains(Point(x,z)) for k in T.query(Point(x,z).buffer(1))) else near(x,z) for j,(x,z,_) in enumerate(s)];L=[];F=[]
     for i,p in enumerate(pts):

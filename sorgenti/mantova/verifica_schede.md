@@ -76,3 +76,13 @@ Tutte le altre: rilette, senza errori evidenti, ma non confrontate con una fonte
 
 - catena: confermata (porto "degli Scoli", commerciale dal 1353 con la catena: https://re.public.polimi.it/retrieve/e0c31c0b-f3a9-4599-e053-1705fe0aef77/ARCHITETTURA%20A%20MANTOVA.pdf ; https://www.mantovatours.com/it/news/le-origini-di-porto-catena). Il bacino antico era piu' ampio, fino a piazza Anconetta (http://www.mantovafortezza.it/it/scheda_storia/la_signoria_gonzaghesca): da rivedere nella mappa.
 - rabbino: la facciata e la scheda c'erano gia' (pezzi/120). PRIMA di aggiungere un luogo cercare in dati.js e nei pezzi anche i nomi simili.
+
+## 30 dicembre 2026, pomeriggio
+- gradaro: confermata (1256, soppressione 1771-75, magazzino militare, restauri anni '60: https://sigecweb.beniculturali.it/sigec/item/print/ICCD11423631 ; riaperta 1966: IMM-2s030-0000601).
+- terremoto: sarto Pietro Stefani, 6 luglio 1693, rilievo sopra la porta (https://www.italia.it/it/lombardia/mantova/chiesa-della-madonna-del-terremoto).
+- canossa: confermata (dal 1659: https://www.italia.it/it/lombardia/mantova/piazza-canossa). sordi: confermata (1680, Geffels: MN360-01093). valenti: Odoardo affida a Geffels (Google Arts, Mantova Museo Urbano Diffuso).
+- cavriani: confermata (1756 Torreggiani, giardino 1824-26, Virgilio 1835: https://giardinigonzaga.comune.mantova.it/index.php/gardens/gardens-locations/palazzo-gonzaga-spolverini-later-cavriani-garden).
+- bagno: facciata 1857 (Cherubini), ristrutturazione 1537, affreschi 1730-1775, vendita 1919 (MN360-01023). seminario: 1825, Vergani (MN360-01014).
+- mercante: confermata (1455). salaro: due fonti dicono torre "medievale" o del XIV secolo: la data 1250 nella mappa resta approssimativa.
+- apollonia: 1155 circa, rifatta 1781-99 da Pozzo, facciata 1834 (https://turismo.mantova.it/en_GB/risorse-turistiche/537/chiesa-di-santa-apollonia ; ICCD5616490).
+- egidio: confermata (1721-1787, cappella 1777). pescherie: confermata (1536: MN360-01091). martino: rilievo 1697 confermato. Non trovate conferme oggi: caterina (inizio 1737), aldegatti, guerrieri.
