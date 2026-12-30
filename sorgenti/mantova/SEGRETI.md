@@ -1,0 +1,17 @@
+# Segreti di Mantova (pezzi/298-segreti.js)
+
+Quattordici curiosità in punti precisi. Chi cammina vede una luce dorata; a 5 metri si apre la storia, che resta nel taccuino (solo nel browser di chi gioca). "Guarda" gira lo sguardo verso l'oggetto e lo avvicina se è lontano.
+Regola: entra solo ciò che ha una fonte. Ciò che la fonte dà come racconto si scrive come racconto.
+
+| id | fonte | dubbi |
+|---|---|---|
+| misure | lombardiabeniculturali.it M0230-00331 | punto davanti al palazzo indicativo |
+| testa | mantovastoria.it, "5 particolari... naso all'insù" (24/9/2017) | faccia del campanile indicativa; ingrandita |
+| ladro, corda, ginori, merci | stesso articolo | il borseggiatore: l'articolo cita l'archivio senza segnatura; forma e numero degli anelli indicativi |
+| confini1, confini2 | M0230-00320 (editto del 1390, i sei punti); Comune di Mantova, libretto Virgilio 2026 (quali restano) | altezza sul muro indicativa |
+| fame | M0330-00012 | la casa non è identificata |
+| passaggio, portale, aquila | mantovastoria.it, "5 facciate" (18/6/2017) | posizione del passaggio lungo il vicolo indicativa |
+| cannone | libretto Virgilio 2026 | |
+| arlecchino | M0250-00828 | la casa di Martinelli a Mantova non è localizzata, per questo il punto è al museo |
+
+Da usare più avanti: edicola di Gazzetta, casa di Mario Equicola a Porto (M0230-00286), balconi angolari, panchine dei palazzi, capitelli con stemmi cancellati (articoli di mantovastoria.it ancora da leggere).
