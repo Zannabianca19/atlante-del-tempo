@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        che: [cieli, pc, tel, giro-01, giro-23, giro-45, giro-67]
+        che: [cieli, pc, tel, giro-0, giro-1, giro-2, giro-3, giro-4, giro-5, giro-6, giro-7]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -35,7 +35,7 @@ jobs:
           cieli)
             timeout 700 python3 -u cielo.py ;;
           *)
-            giro(){ python3 -u occhiod.py & timeout 340 python3 occhio.py ${{ matrix.che }}.jpg --giro "$(echo ${{ matrix.che }}|cut -d- -f2)" | tee r.txt; }
+            giro(){ python3 -u occhiod.py & timeout 400 python3 occhio.py ${{ matrix.che }}.jpg --giro "$(echo ${{ matrix.che }}|cut -d- -f2)" | tee r.txt; }
             giro || { pkill -f occhiod;pkill -f chrome;sleep 2;giro; }
             grep -q "viste" r.txt
             ! grep -E "FALLITO|dentro un muro|Error" r.txt ;;

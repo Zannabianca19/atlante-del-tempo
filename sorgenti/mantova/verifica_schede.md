@@ -55,3 +55,9 @@ Tutte le altre: rilette, senza errori evidenti, ma non confrontate con una fonte
 - bibiena, studi, teresa, orsola: confermate (cultura.gov.it; festivaletteratura.it e skuola.net 1753-1763; https://lombardiabeniculturali.it/opere-arte/schede-complete/MN040-00873 e en.wikipedia Santa Teresa, Mantua; artsandculture.google.com/story/FQVBzPlEtHpaIw per la demolizione del 1930).
 - carmine: la facciata e' data al 1780, 1786 o 1788 secondo la fonte: ora "di fine Settecento".
 - Restano per prime: stadio, lunetta, catena (nascita del bacino a meta' Trecento non ritrovata con una ricerca).
+
+## 30 dicembre 2026
+- labirinto: fatto da Bertazzolo nel 1607, circa 6 ettari, torretta rustica al centro, piu' uscite, probabilmente distrutto dopo il sacco del 1630 (https://rivista.inarcassa.it/-/labirinti-seducenti-architetture-di-verzura, letto dal risultato di ricerca: la pagina ora rimanda altrove; https://bibliotecadigitale.provincia.cremona.it/pianura/download/Pianura_37.pdf: "precocemente perduto"). Nella mappa: 1607-1631; il nostro e' di 3,6 ettari (190 m di lato, misura presa dalla veduta): da rivedere.
+- sdomenico: chiesa del 1768, architetto Pietro Torelli, demolita nel 1926 (https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-2s010-0002975). Il modello segue ancora la veduta del 1628 anche dopo il 1768: serve una foto della facciata.
+- Palazzo Te: giardini danneggiati dalle esercitazioni di tiro 1707-1781, giardini esterni distrutti nell'assedio 1796-97 (https://lombardiabeniculturali.it/architetture/schede-complete/MN240-00033).
+- semplici: giardino del 1603 di Zenobio Bocchi, 2.900 m2, perduto prima del 1775, rifatto nel 1981 (https://www.comune.mantova.it/70-da-organizzare/1486-mantova-palazzo-ducale-eng).
