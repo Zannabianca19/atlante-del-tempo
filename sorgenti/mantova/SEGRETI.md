@@ -1,6 +1,6 @@
 # Segreti di Mantova (pezzi/298-segreti.js)
 
-Quattordici curiosità in punti precisi. Chi cammina vede una luce dorata; a 5 metri si apre la storia, che resta nel taccuino (solo nel browser di chi gioca). "Guarda" gira lo sguardo verso l'oggetto e lo avvicina se è lontano.
+Diciassette curiosità in punti precisi. Chi cammina vede una luce dorata; a 5 metri si apre la storia, che resta nel taccuino (solo nel browser di chi gioca). "Guarda" gira lo sguardo verso l'oggetto e lo avvicina se è lontano.
 Regola: entra solo ciò che ha una fonte. Ciò che la fonte dà come racconto si scrive come racconto.
 
 | id | fonte | dubbi |
@@ -13,5 +13,10 @@ Regola: entra solo ciò che ha una fonte. Ciò che la fonte dà come racconto si
 | passaggio, portale, aquila | mantovastoria.it, "5 facciate" (18/6/2017) | posizione del passaggio lungo il vicolo indicativa |
 | cannone | libretto Virgilio 2026 | |
 | arlecchino | M0250-00828 | la casa di Martinelli a Mantova non è localizzata, per questo il punto è al museo |
+| lavandaie | IMM-SW2s1-0001649 e 0001635 (citano mantovastoria.it, "Il Rio", 17/10/2014) | scalinata, pontile e data d'inizio immaginati |
+| pesce | MN360-01091, IMM-2s020-0002690, italia.it, artsandculture (funzione originaria discussa) | banchi verosimili |
+| ascensione | museofrancescogonzaga.it, "I tondi di Sant'Andrea" | percorso, vesti e numero immaginati |
+
+Scene di vita (`pezzi/293-scene-di-vita.js`): lavandaie, pescivendoli, processione, e un fabbro verosimile senza fonte precisa (sta vicino a piazza Martiri perche' li' c'era spazio).
 
 Da usare più avanti: edicola di Gazzetta, casa di Mario Equicola a Porto (M0230-00286), balconi angolari, panchine dei palazzi, capitelli con stemmi cancellati (articoli di mantovastoria.it ancora da leggere).
