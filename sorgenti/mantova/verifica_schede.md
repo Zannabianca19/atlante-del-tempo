@@ -94,3 +94,7 @@ Tutte le altre: rilette, senza errori evidenti, ma non confrontate con una fonte
 - frattini5: confermata e ampliata (SIRBeC M0230-00085; ICCD12337345).
 - franchetti: confermata per Equicola e contrada della Croce Bianca (Google Arts & Culture, 3AHGLroots2aSQ); prigioni non ricontrollate.
 - bronzetti: confermati casa al n. 6 (MN360-01165) e Narciso ferito a Treponti il 15/6/1859 (IMM-2s010-0001984); lapide del 1961 non trovata.
+- zuccaro: confermata (1143: SIRBeC MN360-01034; 42 m: wanderlog/visitatori, fonte debole; sale 1566-1769).
+- municipio: confermata e precisata (Vergani, 1829-1832, municipio dal 1819: G. Rossi, "Tre municipi in territorio mantovano", 2024).
+- rionascosto: corretta (inaugurazione 25/4/1959: IMM-SW2s1-0001622 e 0001623).
+- teresiana: confermata (30/3/1780, globi Coronelli di 1 m, 1693: Google Arts & Culture, Biblioteca Teresiana). - guerrieri: confermata (museionline.info, Torre della Gabbia: 1281 Bonacolsi, inizio Cinquecento ai Guerrieri, facciata cinquecentesca). Finestre ovali non ricontrollate.
