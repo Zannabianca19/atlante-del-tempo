@@ -1,6 +1,6 @@
 # Segreti di Mantova (pezzi/298-segreti.js)
 
-Diciassette curiosità in punti precisi. Chi cammina vede una luce dorata; a 5 metri si apre la storia, che resta nel taccuino (solo nel browser di chi gioca). "Guarda" gira lo sguardo verso l'oggetto e lo avvicina se è lontano.
+Ventinove curiosità in punti precisi. Chi cammina vede una luce dorata; a 5 metri si apre la storia, che resta nel taccuino (solo nel browser di chi gioca). "Guarda" gira lo sguardo verso l'oggetto e lo avvicina se è lontano.
 Regola: entra solo ciò che ha una fonte. Ciò che la fonte dà come racconto si scrive come racconto.
 
 | id | fonte | dubbi |
@@ -16,6 +16,13 @@ Regola: entra solo ciò che ha una fonte. Ciò che la fonte dà come racconto si
 | lavandaie | IMM-SW2s1-0001649 e 0001635 (citano mantovastoria.it, "Il Rio", 17/10/2014) | scalinata, pontile e data d'inizio immaginati |
 | pesce | MN360-01091, IMM-2s020-0002690, italia.it, artsandculture (funzione originaria discussa) | banchi verosimili |
 | ascensione | museofrancescogonzaga.it, "I tondi di Sant'Andrea" | percorso, vesti e numero immaginati |
+| rosone, abside, coda | mantovastoria.it, "5 esempi di indigestione urbana" (9/4/2017) | altezza e misura del rosone stimate |
+| nido | "5 balconi angolari" (16/7/2017) | il pilastro è semplificato |
+| finestre, ghiaccio | "5 palazzi con panchine" (19/2/2017) | posizione dell'Albergo Reale lungo via Cavour indicativa |
+| mantello, catena2 | "5 porti della città vecchia" (18/9/2016) | |
+| fuga, diamanti | "5 scorci guardando in basso" (8/10/2017) | |
+| carro | Lombardia Beni Culturali IMM-2s010-0002273, settembre 1943 | |
+| triglifi | atlasobscura.com | nel modello i triglifi non ci sono |
 
 Scene di vita (`pezzi/293-scene-di-vita.js`): lavandaie, pescivendoli, processione, e un fabbro verosimile senza fonte precisa (sta vicino a piazza Martiri perche' li' c'era spazio).
 
