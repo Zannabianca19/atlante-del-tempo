@@ -65,3 +65,6 @@ Tutte le altre: rilette, senza errori evidenti, ma non confrontate con una fonte
 - sdomenico: domenicani a Mantova verso il 1233; nel 1460 demolita San Luca (https://lombardiabeniculturali.it/opere-arte/schede-complete/M0230-00382; Pedrazzini, "Il convento di San Domenico", Quaderni di San Lorenzo, 2007). Modello dal 1768 rifatto sulle foto IMM-2s010-0002975 (facciata), 0003013 (dall'alto, con il convento davanti), 0002968 (dal Rio).
 - stadio: confermata (lavori 1947-49, intitolato a Martelli: https://lombardiabeniculturali.it/architetture/schede-complete/p3010-00005). lunetta: confermata (piano del 5 maggio 1963, prime case gennaio 1968, festival dal 2016: https://www.arte.it/calendario-arte/mantova/mostra-without-frontiers-lunetta-a-colori-v-edizione-70531).
 - Archivio utile: le foto del Fondo Stennio Defendi su lombardiabeniculturali.it/fotografie (si guardano, non si copiano).
+- arcate del Duomo: veduta di Bertazzolo 1628 (Google Arts, x .5377 y .5506) e foto IMM-2s020-0001902 (demolizione 1901).
+- rotonda: case demolite nel 1907-08, foto IMM-2s020-0001904 e 0001905.
+- cerese: foto IMM-2s020-0001921 (1901). Pusterla: foto IMM-2s010-0003137, demolita nel 1905, ponte in muratura a cinque arcate sulla Fossa Magistrale. Sinagoga Grande in via Calvi: foto IMM-2s020-0002600, demolita nel 1938 (posto dell'albergo Rechigi).
