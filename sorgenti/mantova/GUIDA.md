@@ -96,3 +96,7 @@ Da leggere all'inizio di ogni sessione che tocca `mantova/`. Le cose da fare sta
 
 Tavola a parte `DT` (`finA(false,true,true)` in `200-case.js`): 8 disegni, 4 per le file 5 e 4 per le file 7 (`dipB`). Lo shader sceglie il disegno dal colore della casa (`vCa`) e consuma la pittura a chiazze. Motivi: Google Arts & Culture, "Facciate dipinte", Mantova Museo Urbano Diffuso (via Massari 11-13, palazzo Boldrini, via Fratelli Bandiera 17-23, casa Talarico, via Broletto 10, palazzo De Grado, via Governolo 7, via Govi 10). Le case del modello che li portano sono scelte a caso: disposizione verosimile, non documentata.
 Prima di `occhio.py`/`ronda.py` `occhiod.py` deve essere acceso, altrimenti ora si ferma con un errore.
+
+## Orizzonte delle case (30 dicembre 2026)
+
+In `299-fluido.js`: mentre si cammina, per ogni grado si misura quanto in alto coprono le case entro 60, 150 e 300 m; gli oggetti lontani sotto quella linea passano al layer 31 e non si disegnano. Il conto (circa 20 ms in tutto) e' sparso su piu' fotogrammi e si rifa' ogni 2,5 m. Disegni per fotogramma in formato telefono: piazza Erbe 1321 -> 285, triangoli 1,85 -> 1,04 milioni. `minori.oriz.tutte()` rimostra tutto; `minori.nascosti` da' [nascosti, totale]. Prova: `prove/orizzonte.py [n] [seme] [epoche]` confronta la vista con e senza. Un oggetto nuovo che si muove si esclude da solo; non usare i layer per altro.
