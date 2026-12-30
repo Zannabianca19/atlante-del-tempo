@@ -11,6 +11,9 @@ const still=matchMedia('(prefers-reduced-motion:reduce)').matches,small=Math.min
 
 const start=(BASE,EDI,MONU,VIE,PASS,CHI=[])=>{for(let i=EDI.length;i--;)if(EDI[i].os==='pens')EDI.splice(i,1);else if(EDI[i].os)delete EDI[i].o;for(let i=EDI.length;i--;){const p=EDI[i].r[0][0];if([[-4236,6059],[-4149,6101],[-3956,6270],[-4019,6092],[-4108,-3894]].some(q=>q[0]===p[0]&&q[1]===p[1]))EDI.splice(i,1)}
 const V=(x,y,z)=>new T.Vector3(x,y,z),col=c=>new T.Color(c).convertSRGBToLinear();
+// curva da fotografia su tutti i materiali della scena: ombre piu' fonde, luci che non bruciano, colori un filo piu' pieni
+T.ShaderLib.lambert.fragmentShader=T.ShaderLib.lambert.fragmentShader.replace('#include <tonemapping_fragment>',`#include <tonemapping_fragment>
+{vec3 k0=max(gl_FragColor.rgb,0.)*1.05;k0=min(k0,vec3(.7)+(1.-exp(-max(k0-.7,0.)/.34))*.34);vec3 k1=sqrt(k0);k1=mix(k1,k1*k1*(3.-2.*k1),.36);k0=k1*k1;gl_FragColor.rgb=mix(vec3(dot(k0,vec3(.3,.59,.11))),k0,1.05);}`);
 const view=$('view'),R=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
 R.setPixelRatio(Math.min(devicePixelRatio,small?1.6:2));R.outputEncoding=T.sRGBEncoding;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.shadowMap.autoUpdate=false;
 view.prepend(R.domElement);R.domElement.setAttribute('role','img');R.domElement.setAttribute('aria-label','Modello tridimensionale di Mantova tra i laghi del Mincio');
@@ -21,7 +24,7 @@ const hemi=new T.HemisphereLight('#fff','#777',.7),sun=new T.DirectionalLight('#
 sun.castShadow=true;sun.shadow.mapSize.setScalar(small?2048:4096);sun.shadow.bias=-.0005;sun.shadow.normalBias=.6;
 
 // ---- luce: giorno, tramonto, notte
-const LUCE={giorno:{top:'#4f94c4',hor:'#dfeae4',sun:'#fff0d2',si:1.15,sk:'#e8f1f5',gr:'#9a9468',hi:.72,dir:[-900,1150,760],wa:'#1f7480',win:0,flood:0,star:0},
+const LUCE={giorno:{top:'#4f94c4',hor:'#dfeae4',sun:'#fff0d6',si:1.2,sk:'#cde0f6',gr:'#a4927a',hi:.7,dir:[-900,1150,760],wa:'#1f7480',win:0,flood:0,star:0},
 tramonto:{top:'#5b6ea3',hor:'#ffc48a',sun:'#ff9a52',si:1.25,sk:'#ffd9c0',gr:'#7d5a58',hi:.6,dir:[-1350,330,520],wa:'#3d6f8a',win:.35,flood:.05,star:0},
 notte:{top:'#070d22',hor:'#27365e',sun:'#9db4e8',si:.3,sk:'#53679f',gr:'#1b1d30',hi:.5,dir:[700,1000,900],wa:'#0d2240',win:1.75,flood:.3,star:1}};
 const L={};for(const k in LUCE){const l=LUCE[k];L[k]={...l,top:col(l.top),hor:col(l.hor),sun:col(l.sun),sk:col(l.sk),gr:col(l.gr),wa:col(l.wa),dir:V(...l.dir).normalize()}}

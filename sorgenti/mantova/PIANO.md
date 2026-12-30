@@ -18,6 +18,7 @@ Foto di piante e libri antichi (con titolo e pagina), foto delle facciate di ogg
 
 ## Fatto
 - v120: prima del 1900 botteghe di legno con vetri piccoli al posto delle vetrine moderne (le due file dei negozi nella tavola cambiano con l'epoca: `botteghe`, pezzi/200); piu' gente attorno a chi cammina, con ceste, sacchi e secchi d'acqua nel passato (`prove/gente.py` la conta).
+- v120 anche: curva da fotografia su tutti i materiali (in testa a pezzi/010), luce del cielo piu' fredda, fari dei monumenti che partono dal basso e sfumano (`uFa` in `vesti2`, pezzi/240).
 - v119: notte del passato: prima del 1900 niente fari sui monumenti, botteghe quasi spente, rade lanterne a olio ai muri dal 1190 al 1866 (posizioni verosimili, `lanterne` in pezzi/290).
 - v118 (segnalazione di Stefano): dopo aver toccato Cielo i muri di mattoni sparivano (il nome `vMu` era usato sia da `vecchio` sia da `vesti2`; difetto presente dalla v110). `prove/cielo.py` prova tutti i cieli ed e' fra le prove obbligatorie su GitHub.
 - v118 anche: 517 fessure tra case vicine (via Scarsellini): il muro in comune era saltato tutto anche dove il vicino non arrivava. `fessure.py` calcola i tratti scoperti (campo `u` in edifici.json), pezzi/200 li chiude.
