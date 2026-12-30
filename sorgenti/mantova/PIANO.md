@@ -43,3 +43,7 @@ Foto di piante e libri antichi (con titolo e pagina), foto delle facciate di ogg
 - [x] 30 dic (v131): Porto Catena (banchine continue, impianto idrovoro del 1929, ponte Arlotto ad archi fino al 1930, ponte mobile in piano, sponde d'erba), edera vera sui muri del Rio, orti che non escono piu' sull'acqua. Da sapere: il punto del vecchio ponte e' stimato; il catasto direbbe se il bacino a ovest dell'idrovora esisteva prima del 1929.
 
 - [x] 30 dic (v132): ghetto (isolato di via Bertani con case alte e cortile visitabile, Casa del Rabbino); prove/buchi.py trova le case a cui manca un muro.
+
+- [x] 30 dic (v133): intonaci caduti sui muri del 1770 e 1866 (shader delle case); tolta la seconda facciata del Palazzo del Rabbino messa per errore nella v132.
+- [ ] Porto Catena antico piu' ampio, fino a piazza Anconetta (veduta del 1628).
+- [ ] passeggiata guidata nel ghetto che entri nel cortile (1866).

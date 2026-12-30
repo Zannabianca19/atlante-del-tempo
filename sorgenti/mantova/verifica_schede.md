@@ -73,3 +73,6 @@ Tutte le altre: rilette, senza errori evidenti, ma non confrontate con una fonte
 - lato nord e est: IMM-2s020-0001907 (1898: ponte di San Giorgio che parte accanto al castello, palazzina Paleologa), IMM-2s020-0000171 (alluvione del 1917: acqua sotto Palazzo Ducale), IMM-SW2s1-0001473 (1958, viale Mincio in costruzione), IMM-2s020-0000215 (mura fra via Fondamenta e lungolago). Riva antica dedotta da queste foto.
 - paleologa: pieghevole di Palazzo Ducale "I camerini della Paleologa" (1531, rivellino, giardino pensile, 1899, camerini rimontati a fine anni Venti); foto IMM-2s020-0001907 e IMM-2s010-0003130 (demolita 1898). ICCD10434889 dice 1903: scartata.
 - capitello San Giovanni Nepomuceno: foto IMM-2s020-0001907 e 0000171; anno di costruzione ignoto (nella mappa dal 1770).
+
+- catena: confermata (porto "degli Scoli", commerciale dal 1353 con la catena: https://re.public.polimi.it/retrieve/e0c31c0b-f3a9-4599-e053-1705fe0aef77/ARCHITETTURA%20A%20MANTOVA.pdf ; https://www.mantovatours.com/it/news/le-origini-di-porto-catena). Il bacino antico era piu' ampio, fino a piazza Anconetta (http://www.mantovafortezza.it/it/scheda_storia/la_signoria_gonzaghesca): da rivedere nella mappa.
+- rabbino: la facciata e la scheda c'erano gia' (pezzi/120). PRIMA di aggiungere un luogo cercare in dati.js e nei pezzi anche i nomi simili.
