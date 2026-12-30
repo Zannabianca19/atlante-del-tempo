@@ -17,6 +17,7 @@
 Foto di piante e libri antichi (con titolo e pagina), foto delle facciate di oggi col nome della via, schermate di cio' che sembra finto. Per l'ospedale: ingresso del blocco A, blocco D, palazzine 8 e 11.
 
 ## Fatto
+- v126: lato sud delle mura portato al posto vero (`SUD`, `CM` in pezzi/010; `CT` resta il confine largo per l'oggi): prima stava 65 m troppo a sud. Lago Paiolo fino alle mura, argine di Cerese, Porta Cerese spostata, Porta Pusterla e Fossa Magistrale (`pezzi/288`). Le superfici antiche in quella fascia vanno create con `mia(materiale)`, altrimenti il ritaglio le nasconde.
 - v125: `pezzi/287`: arcate curve fra Palazzo Ducale e Duomo (1600-1901), case attorno alla Rotonda dal 1579 al 1908 (prima si vedeva la chiesa intera anche nel 1630-1866).
 - v124: San Domenico dal 1768 rifatta sulle fotografie del 1925-26; corpo del convento abbassato.
 - v123: gli 84 edifici "minori" alti piu' di 5 m che danno sulla strada hanno finestre e porte (prima facciate cieche); pianterreno alzato al livello della strada su circa 2.300 facciate (`y0` in `muro`, pezzi/200); niente lanterne sopra i tetti bassi.

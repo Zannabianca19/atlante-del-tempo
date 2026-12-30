@@ -68,3 +68,4 @@ Tutte le altre: rilette, senza errori evidenti, ma non confrontate con una fonte
 - arcate del Duomo: veduta di Bertazzolo 1628 (Google Arts, x .5377 y .5506) e foto IMM-2s020-0001902 (demolizione 1901).
 - rotonda: case demolite nel 1907-08, foto IMM-2s020-0001904 e 0001905.
 - cerese: foto IMM-2s020-0001921 (1901). Pusterla: foto IMM-2s010-0003137, demolita nel 1905, ponte in muratura a cinque arcate sulla Fossa Magistrale. Sinagoga Grande in via Calvi: foto IMM-2s020-0002600, demolita nel 1938 (posto dell'albergo Rechigi).
+- pusterla, fossa: foto IMM-2s020-0001917 (torre dal lato citta'), 0001918 (ponte, fossa, bocche da fuoco), IMM-2s010-0003137; ICCD10566360 e ICCD10566383 (torre abbattuta nel 1903; Paiolo prosciugato nel Settecento, bonifica finita nel 1905); IMM-2s020-0002142 (interramento, oggi viale Risorgimento), 0002689 (inverno 1906-07); scheda MN360-01016 (porta e loggetta demolite 1902-03). Lato sud delle mura: 0002142, 0000176 e 0000173 (via Allende).
