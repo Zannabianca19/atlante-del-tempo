@@ -18,7 +18,7 @@ for(const o of[-3.05,3.05]){for(let k=0;k<=6;k++)B(k*L/6,o,.12,.12,1.05,'pBruna'
 for(let i=0;i<campate.length;i+=12){const t=campate.slice(i,i+12);apri((t[0][0]+t[t.length-1][1])/2,1417,1634);t.forEach(([a,b],k)=>{const L=asse(a,b),x=L/2;for(const e of[-1,1]){const z=e*(W-.22);for(const q of[0,L])B(q,z,1.5,.44,3.6,'antico',0);B(x,z,L,.44,1.3,'antico',.9);B(x,z,L+.02,.46,.95,'antico',2.75);B(x,z,L+.04,.56,.14,'cotto',3.6);for(const q of[-.55,.55])B(x+q*1.6,z,.3,.44,.6,'antico',2.15)}
 B(0,0,.24,2*W,.26,'pBruna',3.5);arto([0,3.7,0],[0,5.3,0],.09,'pBruna');for(const e of[-1,1]){ad(new T.BoxGeometry(L+.04,.1,4.95).rotateX(e*.418),'wood',x,4.66,e*2.25);ad(new T.BoxGeometry(L+.04,.14,5.05).rotateX(e*.418),'coppo',x,4.8,e*2.27)}});fine()}
 // torri merlate alle due testate del passaggio delle barche
-for(const s of[G0-3.5,G1+3.5]){const a=D(s,4.9),b=D(s,-4.9),p=D(s),q=Y(s);g=nasce(p[0],p[1],1390);g.userData.f=1700;const H=9.4;for(const t of[0,1]){const L=t?fronte([2*p[0]-a[0],2*p[1]-a[1]],[2*p[0]-b[0],2*p[1]-b[1]],q):fronte(a,b,q),c=L/2;arco(0,L,H,c,2,2.7,2.5,'antico',0,-5,12);spes(semi(c,2.7,2,2.45,0,Math.PI,12),.12,'cotto',0,0,2.5);B(c,2.62,L+.2,.3,.25,'cotto',H-1.5);merli(L,H,2.25,'antico');for(const e of[-1,1]){RQ(c+e*1,5.7,2.55,.2,1.7);apre(c+e*3.2,5.4,2.55,.7,1.5,.35)}}B(4.9,0,9.6,4.6,.3,'stone',H-.15);fine();
+for(const s of[S0-4,G0-3.5,G1+3.5]){const a=D(s,4.9),b=D(s,-4.9),p=D(s),q=Y(s);g=nasce(p[0],p[1],1390);g.userData.f=1700;const H=9.4;for(const t of[0,1]){const L=t?fronte([2*p[0]-a[0],2*p[1]-a[1]],[2*p[0]-b[0],2*p[1]-b[1]],q):fronte(a,b,q),c=L/2;arco(0,L,H,c,2,2.7,2.5,'antico',0,-5,12);spes(semi(c,2.7,2,2.45,0,Math.PI,12),.12,'cotto',0,0,2.5);B(c,2.62,L+.2,.3,.25,'cotto',H-1.5);merli(L,H,2.25,'antico');for(const e of[-1,1]){RQ(c+e*1,5.7,2.55,.2,1.7);apre(c+e*3.2,5.4,2.55,.7,1.5,.35)}}B(4.9,0,9.6,4.6,.3,'stone',H-.15);fine();
 for(const e of[-1,1])griglia([[D(s-2.5,e*2),D(s+2.5,e*2),D(s+2.5,e*4.9),D(s-2.5,e*4.9)]],9,1390,{f:1700})}
 
 // ======== i due portali del ponte levatoio, come nelle cartoline di primo Novecento
@@ -34,8 +34,8 @@ for(const e of[-1,1])griglia([[D(s-.9,e*2.15),D(s+.9,e*2.15),D(s+.9,e*4.7),D(s-.
 apri(141.5,1700,1922);{const L=asse(136.5,147.5),x=L/2,z=8.2;B(x,z,L,7.6,9.4,'pgI',-5);B(x,z,L+.6,8.2,.14,'cotto',4.35);F(x,z,L+.8,8.6,1.9,4.45,0,'coppo');for(const y of[1.1])for(let k=0;k<3;k++){RQ(1.9+k*3.6,y,z+3.84,1,1.4);B(1.9+k*3.6,z+3.86,1.3,.12,.12,'pgC',y-.12)}for(const e of[-1,1])ad(new T.CylinderGeometry(.25,1.2,4.6,4).rotateY(Math.PI/4),'luM',x+e*3.4,-2.8,z+3.8);apre(x,-4.4,z+3.86,2.6,3.3,1.3);RQ(x,0,4.36,1.1,2.2,Math.PI,'wood');B(x,z-3.86,L,.12,.3,'cotto',3.9);for(let k=0;k<7;k++)B(-.9-k*.55,z-1.6,.55,2.4,.4+(7-k)*.42,'pgC',-3.9)}fine();
 griglia([[D(136.5,4.4),D(147.5,4.4),D(147.5,12),D(136.5,12)]],5,1700,{f:1922});
 // padiglione del dazio e pilastri con le urne, sulla riva della citta'
-apri(5,1770,1922);{const L=asse(2,7.5),x=L/2,z=8.1;B(x,z,L,5,5.2,'pgI',-.4);B(x,z,L+.3,5.3,.6,'pgC',-.3);B(x,z,L+.5,5.5,.3,'pgC',4.8);HP(x,z,4.4,1.7,5.1,'coppo');apre(x,.8,z+2.53,2.2,3.5,1.1,'luS');RQ(x,.1,z-2.53,1.1,2.4,Math.PI,'wood');for(const e of[-1,1]){B(L-.4,e*4.3,1.1,1.1,4.6,'luM',0);B(L-.4,e*4.3,1.4,1.4,.25,'pgC',4.6);B(L-.4,e*4.3,1.35,1.35,.6,'pgC',0);urna(L-.4,4.85,e*4.3,'stone')}}fine();
-griglia([[D(2,5.6),D(7.5,5.6),D(7.5,10.6),D(2,10.6)]],5,1770,{f:1922});for(const e of[-1,1])griglia([[D(6.5,e*4.3-.6),D(7.7,e*4.3-.6),D(7.7,e*4.3+.6),D(6.5,e*4.3+.6)]],5,1770,{f:1922});
+apri(S0+5,1770,1922);{const L=asse(S0+2,S0+7.5),x=L/2,z=8.1;B(x,z,L,5,9.8,'pgI',-5);B(x,z,L+.3,5.3,.6,'pgC',-.3);B(x,z,L+.5,5.5,.3,'pgC',4.8);HP(x,z,4.4,1.7,5.1,'coppo');apre(x,.8,z+2.53,2.2,3.5,1.1,'luS');RQ(x,.1,z-2.53,1.1,2.4,Math.PI,'wood');for(const e of[-1,1]){B(L-.4,e*4.3,1.1,1.1,4.6,'luM',0);B(L-.4,e*4.3,1.4,1.4,.25,'pgC',4.6);B(L-.4,e*4.3,1.35,1.35,.6,'pgC',0);urna(L-.4,4.85,e*4.3,'stone')}}fine();
+griglia([[D(S0+2,5.6),D(S0+7.5,5.6),D(S0+7.5,10.6),D(S0+2,10.6)]],5,1770,{f:1922});for(const e of[-1,1])griglia([[D(S0+6.5,e*4.3-.6),D(S0+7.7,e*4.3-.6),D(S0+7.7,e*4.3+.6),D(S0+6.5,e*4.3+.6)]],5,1770,{f:1922});
 
 // ======== oggi: l'argine del 1922 con le scarpate, la strada, la ciclabile e il ponte sull'acqua
 const A0=50,oN=s=>-21.8+(s-45)*.0191,oS=s=>27.4-(s-51)*.0142,PL=2.55,
@@ -59,7 +59,7 @@ for(const z of[7.62,10.58]){for(let k=0;k<=20;k++)B(k*L/20,z,.09,.09,1.1,'pBruna
 for(let c=A0;c<S1;c+=70){const e=Math.min(S1,c+70);apri((c+e)/2,1922);for(let s=c;s<e-1;s+=7){const L=asse(s,Math.min(e,s+7));for(const z of[-4.6,4.6]){ad(new T.CylinderGeometry(.13,.17,.95,8),'pgC',0,.47,z);for(const y of[.4,.72])B(L/2,z,L,.045,.045,'iron',y)}for(const x of[0,L/2])B(x,10.9,.1,.1,1.05,'pBruna',0);for(const y of[.5,.95])B(L/2,10.9,L,.05,.1,'wood',y)}fine()}
 
 // dove si puo' camminare sull'acqua: x,z e anno
-minori.sg=(x,z,y)=>{if(y<1190)return false;const[s,o]=SO(x,z);if(s<9||s>S1+4||Math.abs(o)>26)return false;const k=Math.abs(o);if(y>=1922){if(s<A0+1)return k<4||o>7.8&&o<10.4;return o>oN(s)+7.4&&o<oS(s)-9.2}return k<(y<1390?2.8:3.3)};
+minori.sg=(x,z,y)=>{if(y<1190)return false;const[s,o]=SO(x,z);if(s<(y>=1922?9:S0-9)||s>S1+4||Math.abs(o)>26)return false;const k=Math.abs(o);if(y>=1922){if(s<A0+1)return k<4||o>7.8&&o<10.4;return o>oN(s)+7.4&&o<oS(s)-9.2}return k<(y<1390?2.8:3.3)};
 // alberi di oggi: filare fitto sulla riva nord, cespugli bassi verso il lago Inferiore
 minori.sgAlb=t=>{for(let i=t.length;i--;){const[s,o]=SO(t[i][0],t[i][1]);if(s>14&&s<S1-6&&o>-26&&o<30)t.splice(i,1)}let k=0;for(let s=A0+5;s<S1-4;s+=6.6,k++){const p=D(s+hsh(k,3,1)*2,oN(s)+5.2+hsh(k,4,1)*1.6);t.push([p[0],p[1],PL+2.1,1950,.52+hsh(k,5,1)*.24,false])}k=0;for(let s=A0+4;s<S1-3;s+=5.2,k++){if(hsh(k,9,2)<.22)continue;const p=D(s+hsh(k,6,1)*3,oS(s)-2.6-hsh(k,7,1)*2.4);t.push([p[0],p[1],PL+.35,1950,.17+hsh(k,8,1)*.13,false])}};
 FR=null}
@@ -71,7 +71,7 @@ area=a=>{let s=0;for(let i=0;i<a.length;i++){const p=a[i],q=a[(i+1)%a.length];s+
 porto=(x,z)=>x>285&&x<520&&z>20&&z<560||minori.dighe(x,z)||x>-560&&x<-490&&z>940&&z<1050;
 
 // scarpata: dal bordo del prato fin sotto il pelo dell'acqua, piu' larga dove la riva e' alta
-const canne=[],rivaN=(x,z)=>x>-922&&x<-428&&z>-905&&z<-296;/* riva di oggi del lago Superiore: prima del Novecento non c'era */{const v=[],uv=[],cl=[],pr=[.33,.42,.17],fg=[.27,.23,.14];
+const canne=[];{const v=[],uv=[],cl=[],pr=[.33,.42,.17],fg=[.27,.23,.14];
 AC.forEach((r,i)=>{if(Math.abs(area(r[0]))<9000||RIOT.includes(i))return;const W=BASE.liv[i]/10;r.forEach((a0,h)=>{const a=[];for(let k=0;k<a0.length;k++){const p=a0[k],q=a0[(k+1)%a0.length],l=Math.hypot(q[0]-p[0],q[1]-p[1]);if(l<.4)continue;const n=Math.max(1,Math.round(l/14));for(let j=0;j<n;j++)a.push([p[0]+(q[0]-p[0])*j/n,p[1]+(q[1]-p[1])*j/n])}
 const n=a.length,sg=(area(a0)>0?1:-1)*(h?-1:1);const N=k=>{const p=a[(k+n-1)%n],q=a[(k+1)%n],l=Math.hypot(q[0]-p[0],q[1]-p[1])||1;return[-(q[1]-p[1])/l*sg,(q[0]-p[0])/l*sg]};
 const S3=a.map((p,k)=>{const d=N(k),y=HT(p[0],p[1]),dh=y-W;if(dh<.25||porto(p[0],p[1]))return null;const w=Math.min(7,dh*(1.35+hsh(k,i,31)*.5)+.6);return[[p[0]-d[0]*.7,y+.05,p[1]-d[1]*.7],[p[0]+d[0]*w*.45,W+dh*.5,p[1]+d[1]*w*.45],[p[0]+d[0]*w,W-.25,p[1]+d[1]*w],d,w]});

@@ -128,7 +128,7 @@ for(const k of[0,2])griglia([[mv(N,k*LX/3,-.55),mv(N,(k+1)*LX/3,-.55),mv(N,(k+1)
 FR=null}
 // ---- Ponte di San Giorgio: di legno dal 1199, in muratura e poi coperto fino al 1634, con ponte levatoio fino al 1922, oggi argine; guardando foto e cartoline libere su Wikimedia Commons e la foto aerea; misure delle epoche passate verosimili
 {minori.nastri=[];const U=[.9437,-.3308],D=(s,o=0)=>[754.7+U[0]*s-U[1]*o,-524.1+U[1]*s+U[0]*o],SO=(x,z)=>{x-=754.7;z+=524.1;return[x*U[0]+z*U[1],z*U[0]-x*U[1]]},Y=s=>{const p=D(s);return HT(p[0],p[1])},
-S0=12,S1=472,G0=117,G1=133,W=4,
+S0=-126,S1=472,G0=117,G1=133,W=4,
 fronte=(a,b,q)=>{const L=lato0(a,b);FR[3]=q-g.position.y;return L},
 apri=(s,y,f)=>{const p=D(s);g=nasce(p[0],p[1],y);if(f)g.userData.f=f},
 fine=()=>{FR=null;g.userData.case=1;S.add(g);minori.push(g)},
