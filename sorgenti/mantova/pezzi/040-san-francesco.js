@@ -98,7 +98,7 @@ mt.foglie=m=>{m.onBeforeCompile=s=>{s.uniforms.uCam=FO.uCam;s.vertexShader=s.ver
 quattro(389.2,-391.7,-.683,9.4,8.2,7.4,6.2,0);vasca(389.2,-391.7,2.2);
 quattro(381.5,-452.1,-.685,7,7,5.4,5.4);vasca(381.5,-452.1,1.5);FR=null}}
 // ---- il Rio: muri di mattoni, ponti ad archi e camminamento delle Pescherie, guardando foto libere di Wikimedia Commons
-{const ponti={13:[0,8],15:[1,6],18:[2,9],19:[1,3],20:[3,7],21:[6,13],22:[0,4]},hr=(a,k)=>{const s=Math.sin(a*12.9898+k*78.233)*43758.5453;return s-Math.floor(s)},foglia=new T.SphereGeometry(1,7,5);
+{const ponti={13:[0,8],15:[1,6],18:[2,9],19:[1,3],20:[3,7],21:[6,13],22:[0,4]},hr=(a,k)=>{const s=Math.sin(a*12.9898+k*78.233)*43758.5453;return s-Math.floor(s)},foglia=(()=>{const v=[],n=[],u=[];for(let i=0;i<30;i++){const a=i*2.4,r=Math.sqrt((i+.5)/30),x=Math.cos(a)*r,y=Math.sin(a)*r,z=Math.sqrt(1-r*r)*.7+hr(i,3)*.4,t=hr(i,1)*6.3,s=.3+hr(i,2)*.16,e=[[-1,0],[0,-1.25],[1,0],[0,.8]].map(([p,q])=>{const X=p*Math.cos(t)*.8-q*Math.sin(t)*.35,Y=q*.9+p*Math.sin(t)*.35;return[x+X*s,y+Y*s,z+(hr(i+p*9,q*5+4)-.5)*.5]}),N=[(hr(i,5)-.5)*1.5+x*.4,.25+hr(i,6)*.9,.7+hr(i,7)*.5],l=Math.hypot(...N);for(const k of[0,1,2,0,2,3]){v.push(...e[k]);n.push(...N.map(q=>q/l));u.push(0,0)}}const G=new T.BufferGeometry();G.setAttribute('position',new T.Float32BufferAttribute(v,3));G.setAttribute('normal',new T.Float32BufferAttribute(n,3));G.setAttribute('uv',new T.Float32BufferAttribute(u,2));return G})();
 g=new T.Group();g.position.set(0,HT(-60,30),0);g.userData.y=1190;
 for(const i of RIOT){const r=AC[i][0];r.forEach((p,k)=>{const q=r[(k+1)%r.length],y=HT((p[0]+q[0])/2,(p[1]+q[1])/2);let L=q0(p,q,y);if(L<.7)return;const t=mondo(L/2,.3);if(!inP(t[0],t[1],r))L=q0(q,p,y);const w=AQR-y,c=L/2;
 if(ponti[i].includes(k)){// spalla del ponte con uno o due archi bui sull'acqua
@@ -110,8 +110,8 @@ const D=1.9,n=17,s=L/n,W=s-.55,R=W/2,ys=-.6-R,f=w+.3,bu=[];B(c,.05,L,.2,-w,'into
 for(const b of bu)anello(W,R,ys,b[0],.26,.07,'rosso');for(let j=0;j<=n;j++){const x=Math.min(L-.3,Math.max(.3,j*s));B(x,-.25,.62,.62,ys-f,'stone',f);B(x,-.25,.86,.86,.2,'stone',ys-.2);B(x,-.25,.8,.8,.25,'stone',f)}
 B(c,-D/2,L,D+.3,.22,'stone',-.2);B(c,.04,L,.2,.16,'stone',-.2);B(c,-.2,L,.36,.95,'antico',0);B(c,-.2,L+.1,.54,.13,'stone',.95);for(let j=0;j<=n;j+=4)B(Math.min(L-.3,Math.max(.3,j*s)),-.2,.6,.6,1.2,'stone',0);return}
 // muro di sponda: mattoni o intonaco, umido in basso, con un muretto verso le case
-const h=hr(p[0],k),m=h<.55?'antico':'intonaco';B(c,.08,L+.1,.24,-w+.5,h<.8?'antico':m,w-.5);B(c,.12,L+.1,.32,.95,'scarpa',w-.3);B(c,-.02,L+.1,.32,.85,m,0);B(c,-.02,L+.14,.46,.1,'stone',.85);
-for(let x=2,j=0;x<L-2;x+=7.5,j++){const e=hr(p[0]+x,j);if(e<.45)continue;for(let n=0;n<18;n++){const u=hr(e*99,n),v=hr(e*57,n+20);ad(foglia,'bosso',x+(u-.5)*4.4,.75-v*v*(e>.75?4.2:2.4),.2,0,[.3+u*.3,.2+v*.22,.24])}if(e>.8)ad(foglia,'bosso',x+1,w+.5,.4,0,[1.2,.6,.6])}})}
+const h=hr(p[0],k),m=h<.55?'antico':'intonaco';B(c,.08,L+.1,.24,-w+.5,h<.8?'antico':m,w-.5);B(c,.12,L+.1,.32,.95,'scarpa',w-.3);B(c,.24,L+.1,.16,.2,m==='antico'?'antico':'stone',-.14);B(c,-.02,L+.1,.32,.85,m,0);B(c,-.02,L+.14,.46,.1,'stone',.85);
+for(let x=2,j=0;x<L-2;x+=7.5,j++){const e=hr(p[0]+x,j);if(e<.45)continue;for(let n=0;n<18;n++){const u=hr(e*99,n),v=hr(e*57,n+20);ad(foglia,'bosso',x+(u-.5)*4.4,.75-v*v*(e>.75?4.2:2.4),.2,0,[.5+u*.35,.42+v*.3,.3])}if(e>.8)ad(foglia,'bosso',x+1,w+.5,.4,0,[1.4,.8,.7])}})}
 FR=null;rioG.push(g);
 // ---- torre campanaria di San Domenico
 const r=[[-75.2,43.9],[-71.2,47.9],[-74.5,51.3],[-78.6,47.7]],cx=-74.9,cz=47.7,y0=HT(cx,cz);g=new T.Group();g.position.set(cx,y0,cz);g.userData.y=1450;prisma(r,-1,30.4,'cotL');griglia([r],30,1450,{});let ang=0;
