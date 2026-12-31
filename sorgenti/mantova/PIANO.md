@@ -1,9 +1,9 @@
 # Mantova in 3D: piano
 
 ## Punto della situazione (31 dicembre 2026)
-Online: v173, 48 segreti. **Novita' pronte ma non pubblicate: 4 su 5** (1 Volto Oscuro; 2 arco di San Silvestro e corteo di Enrico III; 3 galleria delle meraviglie con l'ippopotamo e Passerino; 4 antro dell'alchimia) (aggiornare qui; regola in GUIDA.md).
+Online: v174 (31 dicembre), 52 segreti. **Novita' pronte ma non pubblicate: 0 su 5** (aggiornare qui; regola in GUIDA.md).
 Desideri di Stefano: informazioni a 360 gradi mentre si cammina, cose particolari che fanno venire voglia di esplorare, locali tutti diversi, un giorno gli interni, massima fedelta', e che resti fluida.
-Prossime idee: 1) Bartolomeo Stefani, cuoco dei Gonzaga (1662); 2) casa del boia a San Nicolo' (leggenda); 3) arco di Napoleone del 1805 sul corso (Marconi; fondazionebam.it); 4) festa di Virgilio del 21 marzo 1801 in piazza Virgiliana, busto sulla quadriga sotto un arco a tre fornici (SIRBeC M0230-00187). Poi: apertura piu' veloce, giro con ronda.py nelle epoche passate dentro la citta', altre vie piu' varie. Fonte di partenza per 2: mantovastoria.it, "5 luoghi per ritrovarsi in una Mantova oscura".
+Prossime idee: 1) casa del boia a San Nicolo' (leggenda); 2) arco di Napoleone del 1805 sul corso (Marconi; fondazionebam.it); 3) festa di Virgilio del 21 marzo 1801 in piazza Virgiliana, busto sulla quadriga sotto un arco a tre fornici (SIRBeC M0230-00187). Poi: apertura piu' veloce, giro con ronda.py nelle epoche passate dentro la citta', altre vie piu' varie. Fonte di partenza per 1: mantovastoria.it, "5 luoghi per ritrovarsi in una Mantova oscura".
 In attesa di Stefano: foto delle vie di oggi (le manda piano piano, vedi GUIDA.md), prova sul telefono vero (fluidita', Seguimi), foto dell'ospedale (non si pubblicano).
 Imprecisioni note: Pescherie gia' presenti nel 1535 (sono del 1536); posizioni indicative dove la scheda lo dice.
 
@@ -33,6 +33,7 @@ Ordine di lavoro. Prima di aggiungere dettagli, ogni voce parte da una fonte.
 Foto di piante e libri antichi (con titolo e pagina), foto delle facciate di oggi col nome della via, schermate di cio' che sembra finto. Per l'ospedale: ingresso del blocco A, blocco D, palazzine 8 e 11.
 
 ## Fatto
+- v174: Volto Oscuro e sacco del 1630 (`293h`), arco di San Silvestro e corteo di Enrico III (`293i`), galleria delle meraviglie e antro dell'alchimia (`294e`), banchetto di Cristina di Svezia (`294f`). Attrezzi `film.py` e `occ.py`.
 - v130: borghi del 1328 fuori dal Rio (`BORGHI` in pezzi/200, gruppo y 1310 q 3), ombre attaccate ai muri (campo di profondita' stretto in `ombra`, pezzi/240), banchi delle botteghe oltre il Rio solo dal 1450. Giro con ronda.py nelle epoche 1328-1770 dopo lo spostamento delle mura: nessun difetto.
 - v129: `pezzi/289`: palazzina di Margherita Paleologa (1531-1899) e capitello di San Giovanni Nepomuceno; erba in rilievo anche nelle epoche passate, fuori dalle mura (`minori.sent` = sentieri dove non cresce).
 - v128: mura a nord (viale Mincio) e a est (lungolago Gonzaga) al posto vero (`NORD`, `EST`), laghi di Mezzo e Inferiore fino alle mura (`NER`), ponte di San Giorgio che parte da sotto il castello (`S0=-126`), quota del rilievo corretta all'attacco del ponte (buco a 3,4 m), grana di erba e terra battuta da vicino. Da fare: palazzina di Margherita Paleologa davanti al castello (demolita nel 1898, foto IMM-2s020-0001907), capitello di San Giovanni Nepomuceno sul ponte, erba in rilievo anche nelle epoche passate.

@@ -3,7 +3,7 @@ import subprocess,time,sys
 from PIL import Image
 from playwright.sync_api import sync_playwright
 S=subprocess.Popen(['python3','-m','http.server','8152','--bind','127.0.0.1','-d','/home/claude/atlante-del-tempo'],stdout=-3,stderr=-3);time.sleep(.6)
-V=[('cervetta',4),('costa',5),('mercante',4),('taverna',5),('stampa',3),('tintoria',4),('pesca',4),('meraviglie',5),('alchimia',5)]
+V=[('cervetta',4),('costa',5),('mercante',4),('taverna',5),('stampa',3),('tintoria',4),('pesca',4),('meraviglie',5),('alchimia',5),('banchetto',5)]
 if len(sys.argv)>1:V=[v for v in V if v[0] in sys.argv[1:]]
 try:
   with sync_playwright() as p:
