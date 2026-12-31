@@ -122,3 +122,6 @@ In `299-fluido.js`: mentre si cammina, per ogni grado si misura quanto in alto c
 
 ### Campagna (31 dicembre 2026)
 `210` tiene `minori.campo(x,z)` = [coltura, verso] e l'erba vicina prende forma di grano, prato, orto o terra arata; `minori.poiCampi` sono funzioni chiamate quando i campi sono pronti. `293d` mette mietitori, aratri, greggi e tabernacoli lungo le strade. Il terreno ora arriva a 9800 m dal centro (prima 6500: piu' in la' si vedeva bianco).
+
+### Campagna e periferia di oggi (31 dicembre 2026)
+Gli alberi veri si disegnano tutti (prima solo entro 1500 m): lontano dal centro stanno in celle da 1140 m, cosi' i disegni per fotogramma restano pochi; sul telefono se ne tiene uno su quattro. `prove/chiome_bordi.py` ha aggiunto a `chiome.json` 8.813 alberi nelle fasce che mancavano, dalla foto larga (altezze stimate). L'erba fuori dal centro prende il colore dalla foto larga (`verdeL`).
