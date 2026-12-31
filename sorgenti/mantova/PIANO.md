@@ -1,17 +1,17 @@
 # Mantova in 3D: piano
 
 ## Punto della situazione (31 dicembre 2026)
-Online: v178 (31 dicembre), 68 segreti. **Novita' pronte ma non pubblicate: 0 su 5** (aggiornare qui; regola in GUIDA.md).
+Online: v178 (31 dicembre), 69 segreti. **Novita' pronte ma non pubblicate: 1 su 5**: il Rio al lavoro (`294p`). Corretti: selciato solo dove nell'epoca ci sono case (`viePrima` in 200), gente che camminava sul Rio, palazzo Arrivabene prima del 1481 (aggiornare qui; regola in GUIDA.md).
 **Fonti cliccabili**: tutti i 123 luoghi e i 68 segreti. Confermati solo in parte dalla pagina: poma (foto del 1928, pensilina), chiodi (vicolo Chiodare), gambulini (Giovanni dalle Bande Nere), ottobre. Da ricontrollare con una seconda fonte: martino (1697), canossa, borgo (1801 o 1808), triglifi, sgiorgio (la guida fortezza e la scheda ICCD10613188 non concordano), carmine (Dogana 1780 o 1783), bozzoli (Neolitico o eta' del Rame), piantata.
 Desideri di Stefano: informazioni a 360 gradi mentre si cammina, cose particolari che fanno venire voglia di esplorare, locali tutti diversi, un giorno gli interni, massima fedelta', e che resti fluida.
 Prossime idee (agente, 31 dicembre, con le pagine): 1) ponte di San Giorgio coperto da un tetto dal primo Quattrocento al 1634, tagliato nel 1690, minato nel 1945 (guida Mantova fortezza): verificare che cosa c'e' gia'; 2) statue degli apostoli del ponte dei Mulini, attribuite a G. Tivani, lavori del 1744-47 (M0250-00814): ci sono gia' dal 1752; 3) Andreas Hofer nella Torre del Vaso, 5-20 febbraio 1810 (stessa guida); 4) senza risultati utili: Bucintoro, mongolfiera, animali vivi, tram, Burattini; non cercate: giostra in piazza Sordello, piene del Mincio, bombe del 1944; ferrovia (1851 o 1853, fonti discordi).
 In attesa di Stefano: foto delle vie di oggi (le fa lui e le manda poco per volta; hanno la precedenza sulle novita' inventate, vedi GUIDA.md), prova sul telefono vero (fluidita', Seguimi), foto dell'ospedale (non si pubblicano).
-Prossimo giro all'aperto: acciottolato a strisce su campo aperto vicino al lago nel 1328 (circa 521,-547); piani terra ancora lunghi e uguali; statue o cose nuove una zona alla volta.
+Prossimo giro all'aperto: chiesa gialla barocca gia' nel 1190 (si vede da -100,-330 verso est); piani terra ancora lunghi e uguali; statue o cose nuove una zona alla volta.
 Imprecisioni note: Pescherie gia' presenti nel 1535 (sono del 1536); posizioni indicative dove la scheda lo dice.
 
 Regole di lavoro decise da Stefano: in cima a GUIDA.md (una sola chat costruisce, nessun traguardo finale, ricerche in parallelo, mai sovrascrivere `lavoro`, foto prima delle novita').
 
-## Domani: l'epoca futura (idea di Stefano, 31 dicembre 2026; ricerca fatta, costruzione DA DECIDERE CON LUI)
+## Domani: l'epoca futura (idea di Stefano, 31 dicembre 2026; ricerca fatta, DECISO da Stefano il 31 dicembre: si costruisce "La Mantova che poteva essere"; i progetti di domani restano in attesa)
 Regola: solo progetti veri o proposte documentate, ognuno con la fonte, etichetta "ipotesi", separata dalle altre epoche. Nessuna fantascienza.
 - **La Mantova che poteva essere** (il materiale migliore): concorso nazionale per Fiera Catena, bando 1982, 13 progetti; vinse il gruppo di Emilio Battisti (Esposito, Mainati, Piantaniga): case a schiera fino al lago e una spina di edifici quadrati di 5 piani parallela a corso Garibaldi; mai realizzato (altramantova.it, news 33083, prima parte; cercare la seconda e i disegni).
 - **Mantova Hub** (Boeri, 2016, studio di fattibilita', 130.563 m2 fra citta' e lago Inferiore): piazze dell'Acqua, della Terra, del Pensiero, del Paesaggio; una parte e' gia' stata fatta (palestra, capannoni): distinguere fatto e non fatto.

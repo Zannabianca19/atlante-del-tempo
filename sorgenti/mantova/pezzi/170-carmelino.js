@@ -22,6 +22,8 @@ vecchia=(a,b,q,H,y0,y1,m='antico',z=.5)=>{g=nasce((a[0]+b[0])/2,(a[1]+b[1])/2,y0
 
 // ======== PALAZZO DEL CARMINE, poi Dogana: bugnato di mattoni, piano nobile rosa, padiglioni e portale con colonne ioniche (1786)
 vecchia([294.4,-38.1],[268.5,9.2],7.4,12,1310,1786,'antico',1);
+// palazzo Arrivabene e' del 1481: prima, sulla stessa pianta, torre e case di mattoni (verosimili)
+vecchia([-227.5,-312.7],[-235.8,-315.3],8.1,25.2,1310,1480,'antico',.3);vecchia([-230.1,-304.4],[-227.5,-312.7],8.1,25.2,1310,1480,'antico',.3);vecchia([-235.8,-315.3],[-262.7,-324.1],8.1,16,1310,1480,'antico',.3);vecchia([-237.8,-280.1],[-230.1,-304.4],8.1,16,1310,1480,'antico',.3);
 g=nasce(281,-14,1786);{const L=fronte([294.4,-38.1],[268.5,9.2],7.4),A='cdR',S='cdS',M=46,c=23,z=1.05;pann(0,L,-1.4,5.35,z,.5,'cdD');
 const porte=[[3.25,1.5],[c,2.75],[42.75,1.5]];for(let r=0;r<12;r++){const y=.25+r*.43;let x=0;for(const[p,h]of[...porte.filter(d=>y<(d[1]>2?5.3:4.4)),[L+9,9]]){const e=Math.min(L,p-h);if(e>x)B((x+e)/2,z+.03,e-x,.14,.36,'cdB',y);x=p+h}}B(L/2,z+.08,L+.05,.32,1,S,-1);B(L/2,z+.1,L+.1,.36,.32,S,5.33);
 pann(0,M,5.6,11.5,z-.05,.45,A);pann(M,L,5.6,12.3,z-.12,.4,A);
