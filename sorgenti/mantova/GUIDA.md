@@ -240,3 +240,6 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - Aggiornare: `gh workflow run mantova-osm.yml --ref lavoro`, poi dal ramo `dati-mantova` prendere `osm.json.gz`, scompattarlo e lanciare `python3 -I strade_oggi.py osm.json` da questa cartella: scrive `mantova/strade.json`. Le strade si abbinano a quelle di `base.json` dai due estremi: se si rifa' `base.json`, rifare subito dopo anche questo.
 - `BASE.oggi` = strade.json. Nei pezzi: `VI[i].u` senso unico (1 nel verso della linea, -1 contro), `.cor` corsie, `.rot` rotonda; `minori.cicli` le ciclabili. Auto e autobus rispettano i sensi unici; le bici girano sulle ciclabili vere.
 - `strade.json` e' un file nuovo: va mandato anche alla copia su Claude.
+- Dopo `strade_oggi.py` lanciare SEMPRE anche `python3 -I parcheggi_oggi.py osm.json` (aggiunge `k`, i parcheggi; senza, spariscono). Se una fila e' girata male rispetto alla foto: una voce in `VERSO`.
+- `minori.inPK(x,z)` dice se un punto sta in un parcheggio; `minori.RT` le rotonde. Le auto ferme si aggiungono in 162 e si sfoltiscono da lontano (`sfollaDopo`).
+- three r128: non c'e' `geometry.applyQuaternion`; se due InstancedMesh usano lo stesso materiale e solo una ha i colori (`setColorAt`), i colori spariscono: un materiale per ciascuna.

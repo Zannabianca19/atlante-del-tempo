@@ -108,10 +108,8 @@ for(let k=0;k<=21;k++)for(const e of[-1,1])B(k*L/21,e*1.62,.06,.06,.8,'corten',y
 // barconi da carico, come nella cartolina: ci sono fino al 1950
 g=G0;for(const[x,z,a,k]of[[433,268,-1.42,1],[437.5,290,-1.5,0],[414,300,-1.62,1],[411,262,-1.5,0],[421,366,-1.4,1],[442,309,-1.35,1],[446,332,-1.42,0],[452,356,-1.2,1],[462,238,-1.25,1],[420,222,-.6,0]]){qui(x,z,a,AQ);scafo(12.5,3.1,1.3,k?'palP':'wood',1);for(let q=0;q<7;q++)B(-4.6+q*1.4,0,.3,2.7,.06,'tavP',1);CY(1.2,0,.09,8.5,.6,'palP');if(k){for(const e of[-1,1])ad(new T.BoxGeometry(4.6,.05,1.75).rotateX(e*.62),'barT',-2.2,2.15,e*.72);for(const q of[-4.2,-.2])CY(q,0,.05,1.7,.9,'palP')}else B(-1.5,0,4.2,1.9,.7,'larice',.9);CY(-5.6,0,.05,2.2,.4,'palP')}
 FR=null;for(const G of[G1,G0,GP,GR0,GP0]){G.userData.case=1;S.add(G);minori.push(G)}
-// parcheggio asfaltato dell'Anconetta con le righe, e prati lungo la riva
-inOggi(piano([[[[390,458],[394,456],[441,453],[448,451],[452,443],[441,413],[423,358],[410,302],[394,303],[391,303],[389,313],[387,334],[388,350]]]],5,lay(M('#93928d'),8),.05));
+// prati lungo la riva dell'Anconetta (il parcheggio e' in pezzi/150, da OpenStreetMap)
 inOggi(piano([[[[387,334],[379,332],[378,331],[384,301],[392,274],[392,252],[398,250],[400,274],[391,303]]],[[[391.2,213.5],[404.7,221.7],[417.7,235.4],[426.3,249.2],[441.3,350.5],[456.4,383.6],[483.1,431.7],[478,436],[452,387],[437.3,353],[422.4,251],[414,238],[402,225],[389,216.5]]],[[[378,339],[388,339],[388,350],[390,458],[387,470],[383,460],[382,434],[379,347]]]],5,lay(M('#8aa655'),9),.05));
-{const r=nasce(415,390,1950);g=r;const y=(x,z)=>HT(x,z)-g.position.y+.17;for(const[x0,z0,z1]of[[400,345,438],[405,345,438],[418,398,438],[423,412,438],[436,420,438]]){for(let z=z0;z<=z1;z+=2.5)B(x0+2.4-415,z-390,4.6,.11,.02,'rigaP',y(x0+2.4,z))}r.userData.case=1;S.add(r);minori.push(r)}
 FR=null}
 // ---- Gradaro: chiesa e chiostro guardando foto libere del 2024, fianco della Baratta da una foto libera; case di via Gradaro verosimili
 for(const[n,c,a]of[['matG','#d3a57c',.62],['matV','#c4a684',.68]]){mt[n]=new T.MeshLambertMaterial({map:tinta(c,a)});mt[n].emissiveMap=mt[n].map;mt[n].emissive=col('#ffd9a8');mt[n].emissiveIntensity=0;luci.push(mt[n])}
