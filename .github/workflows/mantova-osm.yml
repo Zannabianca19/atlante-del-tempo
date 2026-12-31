@@ -25,7 +25,8 @@ jobs:
           way["highway"]($B);way["railway"="rail"]($B);
           way["leisure"~"^(park|garden|pitch|stadium)$"]($B);relation["leisure"="park"]($B);
           way["landuse"~"^(grass|forest|cemetery)$"]($B);way["natural"~"^(wood|wetland|scrub)$"]($B);relation["natural"~"^(wood|wetland)$"]($B);
-          way["barrier"="city_wall"]($B);way["place"="square"]($B);node["natural"="tree"]($B););
+          way["barrier"="city_wall"]($B);way["place"="square"]($B);node["natural"="tree"]($B);
+          node["highway"~"^(crossing|traffic_signals|stop|give_way|bus_stop|mini_roundabout)$"]($B);node["amenity"~"^(bicycle_parking|bicycle_rental)$"]($B);way["amenity"="parking"]($B);way["area:highway"]($B);relation["route"="bicycle"]($B););
           out geom;
           Q
           ok=0
