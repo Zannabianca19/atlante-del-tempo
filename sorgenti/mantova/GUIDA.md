@@ -244,3 +244,4 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - `minori.inPK(x,z)` dice se un punto sta in un parcheggio; `minori.RT` le rotonde. Le auto ferme si aggiungono in 162 e si sfoltiscono da lontano (`sfollaDopo`).
 - three r128: non c'e' `geometry.applyQuaternion`; se due InstancedMesh usano lo stesso materiale e solo una ha i colori (`setColorAt`), i colori spariscono: un materiale per ciascuna.
 - `parcheggi_oggi.py` scrive anche `f`, l'arredo di strada (pezzi/163, panchine in 140). `minori.arr` ha le posizioni per tipo.
+- Specchi (294x): `CubeCamera` aggiornata una volta sola per epoca/notte quando ci si avvicina (pochi millisecondi, nessun costo dopo). L'altezza degli occhi di chi cammina e' HT+1,85: serve per le illusioni che funzionano da un punto solo.
