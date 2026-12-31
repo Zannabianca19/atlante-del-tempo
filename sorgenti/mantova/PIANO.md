@@ -7,6 +7,8 @@ Prossime idee: 1) casa del boia a San Nicolo' (leggenda); 2) arco di Napoleone d
 In attesa di Stefano: foto delle vie di oggi (le manda piano piano, vedi GUIDA.md), prova sul telefono vero (fluidita', Seguimi), foto dell'ospedale (non si pubblicano).
 Imprecisioni note: Pescherie gia' presenti nel 1535 (sono del 1536); posizioni indicative dove la scheda lo dice.
 
+Lavoro in pausa dal 31 dicembre 2026, chiesto da Stefano dopo la pubblicazione della v174: si riprende quando lo dice lui.
+
 ## Programma lungo (deciso da Stefano il 30 dicembre 2026: "la migliore rappresentazione 3D, anche se ci vorranno mesi")
 Ordine di lavoro. Prima di aggiungere dettagli, ogni voce parte da una fonte.
 1. **Verita'**: etichette di certezza (v141, `pezzi/296`); poi verificare le schede rimaste e ogni facciata contro una foto; correggere i giudizi in `C1`.

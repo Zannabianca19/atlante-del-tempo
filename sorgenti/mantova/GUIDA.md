@@ -30,7 +30,7 @@ Si copiano in /tmp all'inizio: `cp prove/attrezzi/* /tmp/`. Se il progetto non s
 - `q.py`: valuta /tmp/q.js nella pagina. `pc4.py "[[epoca,x,z,cx,cz]]"`: chiamate di disegno e triangoli in formato telefono (riferimento: circa 190 chiamate, 600-1000 mila triangoli).
 - `seg2.py` (`Q=[('chiave',epoca)]`): schermate di un segreto. `sch.py`: una scheda. `scena.py`: esempio di scena animata, anche di notte. `loctel.py`: interni sul telefono. `prof.py`: tempi di apertura (12,4 s in totale, nessuna voce dominante). `rid.py`: ciclista del velodromo.
 - Prima di pubblicare: `cd prove; python3 passi.py` (0-6 devono dare `[0, []]`), `python3 cielo.py` ("CIELI OK").
-- Artifact: con `publish_files`, base_version presa da `get_artifact`. Al 31 dicembre la copia e' la v173 (mappa.js e dati.js).
+- Artifact: con `publish_files`, base_version presa da `get_artifact`. Al 31 dicembre la copia e' la v174 (mappa.js).
 
 ## Coordinate e regole del codice
 
