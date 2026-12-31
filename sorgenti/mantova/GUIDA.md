@@ -253,3 +253,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - `minori.picc`: oggetti piccoli di oggi (auto ferme, arredo) che sopra i 520 m non si disegnano. Aggiungerli li' quando sono tanti.
 - Scene che appaiono solo a volte (pioggia, notte): il gruppo passato a `minori.scene` deve restare visibile, si nasconde un gruppo DENTRO (come in 294u e 295a), altrimenti la funzione non viene piu' chiamata. Tempo per le prove: `_m.setMeteo('pioggia',false)`.
 - Semafori: `minori.sem` (stato `s`: 0 rosso, 1 giallo, 2 verde), avanzati da `minori.semUp(dt)` dentro il traffico; `minori.stop5` gli stop; `VI[i].ms` e l'arco `e.ms` il limite in km/h. Prova: far girare `minori.traffico(.05,false)` migliaia di volte e contare chi passa col rosso e le sovrapposizioni.
+
+**Corteo che cammina** (`295c`): anello percorso a lunghezza d'arco (`pos(s)`), ogni figura ha solo un distacco e un lato; si ferma se il visitatore e' davanti. Per provarlo: `minori.paliiG.d` (posizione) e `minori.paliiG.pos(s)`. Riusabile per processioni.
