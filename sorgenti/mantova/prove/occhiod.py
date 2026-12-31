@@ -12,7 +12,7 @@ with sync_playwright() as p:
     global g,b,er
     if b:b.close()
     b=p.chromium.launch(args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']);g=b.new_page(viewport=dict(zip(('width','height'),map(int,os.environ.get('OCC','832x518').split('x')))));g.set_default_timeout(90000);E.clear();g.on('pageerror',lambda e:E.append(str(e)[:300]));g.on('console',lambda m:E.append(m.text[:600]) if m.type=='error' else None)
-    g.goto('http://127.0.0.1:8140/mantova/');g.wait_for_function('window._m',timeout=40000);g.add_style_tag(content='#passi>*,header,#tools,#time,#scx,#sco,#labs,#card{visibility:hidden!important}');er=None
+    g.goto('http://127.0.0.1:8140/mantova/');g.wait_for_function('window._m',timeout=120000);g.add_style_tag(content='#passi>*,header,#tools,#time,#scx,#sco,#labs,#card{visibility:hidden!important}');er=None
   while True:
     J=sorted(glob.glob('/tmp/oc/*.job'))
     if not J:time.sleep(.15);continue
