@@ -4,8 +4,21 @@
 Online: v174 (31 dicembre), 52 segreti. **Novita' pronte ma non pubblicate: 0 su 5** (aggiornare qui; regola in GUIDA.md).
 Desideri di Stefano: informazioni a 360 gradi mentre si cammina, cose particolari che fanno venire voglia di esplorare, locali tutti diversi, un giorno gli interni, massima fedelta', e che resti fluida.
 Prossime idee: 1) casa del boia a San Nicolo' (leggenda); 2) arco di Napoleone del 1805 sul corso (Marconi; fondazionebam.it); 3) festa di Virgilio del 21 marzo 1801 in piazza Virgiliana, busto sulla quadriga sotto un arco a tre fornici (SIRBeC M0230-00187). Poi: apertura piu' veloce, giro con ronda.py nelle epoche passate dentro la citta', altre vie piu' varie. Fonte di partenza per 1: mantovastoria.it, "5 luoghi per ritrovarsi in una Mantova oscura".
-In attesa di Stefano: foto delle vie di oggi (le manda piano piano, vedi GUIDA.md), prova sul telefono vero (fluidita', Seguimi), foto dell'ospedale (non si pubblicano).
+In attesa di Stefano: foto delle vie di oggi (le fa lui e le manda poco per volta; hanno la precedenza sulle novita' inventate, vedi GUIDA.md), prova sul telefono vero (fluidita', Seguimi), foto dell'ospedale (non si pubblicano).
 Imprecisioni note: Pescherie gia' presenti nel 1535 (sono del 1536); posizioni indicative dove la scheda lo dice.
+
+Regole di lavoro decise da Stefano: in cima a GUIDA.md (una sola chat costruisce, nessun traguardo finale, ricerche in parallelo, mai sovrascrivere `lavoro`, foto prima delle novita').
+
+## Difetti da sistemare (segnalati il 31 dicembre 2026; alla ripresa vengono per primi)
+- [ ] **Visitatori degli interni del passato**: gli uomini sono vestiti quasi come oggi (`pezzi/290`, funzione `ospiti3`). Servono tunica, cintura e colletto.
+- [ ] **Riva vicino alla torre del ponte dei Mulini**, epoche passate (circa x -270, z -940): si vede una striscia bianca, e manca la strada dalle mura al ponte.
+
+## Idee con una fonte, non ancora usate
+- Lapide della cagnolina Oriana, nel Cortile dei Cani di Palazzo Ducale: Catalogo generale dei Beni Culturali, scheda ICCD13095722.
+- Mastio sul ponte dei Mulini, 1544-1854: guida del Comune "Mantova fortezza".
+- Esecuzione di Calvi agli spalti di San Giorgio, 4 luglio 1855: guida del Comune "Mantova fortezza".
+
+(Fonti indicate da Stefano: da leggere prima di costruire.)
 
 Lavoro in pausa dal 31 dicembre 2026, chiesto da Stefano dopo la pubblicazione della v174: si riprende quando lo dice lui.
 

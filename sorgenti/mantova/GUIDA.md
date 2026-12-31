@@ -2,6 +2,22 @@
 
 Da leggere all'inizio di ogni sessione che tocca `mantova/`. Le cose da fare stanno in `PIANO.md`.
 
+## Decisioni di Stefano (31 dicembre 2026), valide in ogni chat
+
+1. **Una sola chat costruisce la mappa.** L'altra chat si e' fermata e il suo lavoro era un doppione: si ignora, non si recupera e non si unisce.
+2. **Nessun traguardo e nessuna "versione 1"**: si continua a migliorare come adesso.
+3. **Ricerche in parallelo**: per andare piu' veloci, un agente puo' cercare le notizie storiche con le fonti mentre si costruisce, ma solo se il lavoro resta solido. Alla mappa mette mano uno solo: l'agente non tocca nessun file della mappa, consegna solo fatti, fonti e dubbi, e le fonti si ricontrollano prima di usarle.
+4. **Mai sovrascrivere il ramo `lavoro`**: prima di ogni salvataggio si controlla che nessun altro ci abbia scritto (comandi qui sotto, "Salvare nel ramo lavoro").
+5. **Le foto delle vie le fa Stefano** e le manda poco per volta: hanno la precedenza sulle novita' inventate (vedi "Foto delle vie mandate da Stefano").
+
+### Salvare nel ramo lavoro
+```
+git fetch origin +refs/heads/lavoro:refs/remotes/origin/lavoro
+git log --oneline HEAD..origin/lavoro     # deve essere vuoto
+git push origin HEAD:lavoro               # senza -f
+```
+Se il secondo comando elenca qualcosa, o se il push viene rifiutato, qualcun altro ha scritto: fermarsi, guardare che cosa c'e' e dirlo a Stefano. Mai usare `-f` su `lavoro`.
+
 ## Il giro di lavoro
 
 1. `git pull --rebase`, poi leggere `PIANO.md`.
@@ -13,7 +29,7 @@ Da leggere all'inizio di ogni sessione che tocca `mantova/`. Le cose da fare sta
 
 ## Regola delle 5 novita' (Stefano, 31 dicembre 2026)
 
-**Si pubblica solo quando sono pronte 5 novita'**, non a ogni modifica. Fra una e l'altra: commit normale e copia di sicurezza con `git push -f origin HEAD:lavoro` (non mette online niente e non fa partire prove). Alla quinta: `prove/online.sh "..."`, `prove/online.sh --esito`, poi artifact. Il conto si tiene in cima a `PIANO.md`. Una correzione di un errore visibile non conta come novita' e viaggia con le altre.
+**Si pubblica solo quando sono pronte 5 novita'**, non a ogni modifica. Fra una e l'altra: commit normale e copia di sicurezza nel ramo `lavoro`, con il controllo descritto in "Salvare nel ramo lavoro" e senza `-f` (non mette online niente e non fa partire prove). Alla quinta: `prove/online.sh "..."`, `prove/online.sh --esito`, poi artifact. Il conto si tiene in cima a `PIANO.md`. Una correzione di un errore visibile non conta come novita' e viaggia con le altre.
 
 All'inizio di una chat: `git fetch`; se il ramo `lavoro` e' piu' avanti di `main`, si riparte da `lavoro` (ci sono novita' pronte e non ancora pubblicate).
 
