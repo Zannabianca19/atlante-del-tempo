@@ -10,17 +10,17 @@ Imprecisioni note: Pescherie gia' presenti nel 1535 (sono del 1536); posizioni i
 Regole di lavoro decise da Stefano: in cima a GUIDA.md (una sola chat costruisce, nessun traguardo finale, ricerche in parallelo, mai sovrascrivere `lavoro`, foto prima delle novita').
 
 ## Difetti da sistemare (segnalati il 31 dicembre 2026; alla ripresa vengono per primi)
-- [ ] **Visitatori degli interni del passato**: gli uomini sono vestiti quasi come oggi (`pezzi/290`, funzione `ospiti3`). Servono tunica, cintura e colletto.
-- [ ] **Riva vicino alla torre del ponte dei Mulini**, epoche passate (circa x -270, z -940): si vede una striscia bianca, e manca la strada dalle mura al ponte.
+- [x] (31 dicembre, nel ramo lavoro) **Visitatori degli interni del passato**: gli uomini sono vestiti quasi come oggi (`pezzi/290`, funzione `ospiti3`). Servono tunica, cintura e colletto.
+- [x] (31 dicembre, nel ramo lavoro) **Riva vicino alla torre del ponte dei Mulini**, epoche passate (circa x -270, z -940): si vede una striscia bianca, e manca la strada dalle mura al ponte.
 
 ## Idee con una fonte, non ancora usate
-- Lapide della cagnolina Oriana, nel Cortile dei Cani di Palazzo Ducale: Catalogo generale dei Beni Culturali, scheda ICCD13095722.
-- Mastio sul ponte dei Mulini, 1544-1854: guida del Comune "Mantova fortezza".
-- Esecuzione di Calvi agli spalti di San Giorgio, 4 luglio 1855: guida del Comune "Mantova fortezza".
+Ricerche fatte da un agente il 31 dicembre 2026 (lette attraverso un riassunto automatico: ricontrollare la scheda prima di incidere testi e misure).
+- **Lapide di Oriana** (PROSSIMA NOVITA'): schede sigecweb ICCD13095722 (lapide) e ICCD13079755 (cortile), rilette. Marmo bianco, circa 0,30 x 0,86 m, parete est sotto la seconda finestra in basso; ORIANAE CATELLAE COELESTI / CANICVLAE FORMA FIDE / IOCIS PRAEFERENDAE / MEMORIAE ERGO .P.; ai lati un motivo vegetale tipo giglio con cartigli, nessuna figura di cane citata. Data 1526; che sia la cagnolina morta di parto di Federico II e' un'ipotesi della critica. Cortile pensile circa 14,80 x 12,40, alto 12,50: ovest loggetta a serliana verso l'Appartamento di Troia, sud due nicchie con mosaici marini, nord finta finestra dipinta. Giardino aperto verso il 1536, chiuso da Bertani negli anni 1570; piano crollato fra fine Settecento e inizio Ottocento, rifatto nel 1930-31. Quindi: 1630, 1770 e oggi si'; 1535 non documentata li'; 1866 no. Aspetto e razza di Oriana sconosciuti.
+- **Mastio del ponte dei Mulini**: fortificava il "sorattore" (sfioratore fra lago Superiore e di Mezzo); 1544, rifatto nel 1743, demolito nel 1854 (guida "Mantova fortezza"). Quindi 1630 e 1770. Forma, altezza e distanza dalle mura non trovate: guardare il ponte dipinto nella Galleria dei Frutti (ICCD13695881) e la stampa del 1829 (lombardiabeniculturali.it/stampe/schede-complete/M0250-00010). Alla porta del ponte, sul muro di sinistra, la lapide del 1190 (100 x 200 cm, 29 esametri; al museo dal 1853; scheda M0250-00813).
+- **Calvi**: scena non rappresentata (nessuna testimonianza trovata su ora, folla, patibolo). Il cippo di oggi si': marmo rosa, 2,40 m, base 1,14, colonna e bandiera con LIBERTA', vicino alla rocca di Sparafucile (scheda M0250-00769). Giorno: 4 luglio per guida e schede, 5 per la Treccani.
 
 (Fonti indicate da Stefano: da leggere prima di costruire.)
 
-Lavoro in pausa dal 31 dicembre 2026, chiesto da Stefano dopo la pubblicazione della v174: si riprende quando lo dice lui.
 
 ## Programma lungo (deciso da Stefano il 30 dicembre 2026: "la migliore rappresentazione 3D, anche se ci vorranno mesi")
 Ordine di lavoro. Prima di aggiungere dettagli, ogni voce parte da una fonte.

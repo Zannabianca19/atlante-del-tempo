@@ -191,3 +191,8 @@ Attrezzi nuovi: `film.py file` (righe "epoca | javascript | attesa": scene in mo
 
 ### Stanze fatte a mano (31 dicembre 2026)
 `294e`: `galleria()` e `antro()`, agganciate a `minori.salaAnt` (stesso modo in `294f`, il banchetto del 1655); e' il modello da copiare per una stanza singola (`fine(...)` crea luci, testo e zone dove si cammina; `mov` = animazioni). `osp:-1` in `SALE` = nessun visitatore in piu'. Prova: `prove/antichi.py meraviglie alchimia`; la tenda si apre dopo circa 5 secondi e si richiude (giro di 22).
+
+## Strada del ponte dei Mulini (31 dicembre 2026, `pezzi/288b`)
+Dal 1190 al 1900: strada dalle mura alla torre sul tracciato di via dei Mulini, ponticello a tre archi (si cammina: `minori.ponteM`, letto da `suP` in `200`, quota in `minori.alto`), porta nelle mura 1450-1800 (varco [-377.5,-931.6,10.4] in `110`; nel muro basso dell'Ottocento la larghezza e' in `288`) e toppa d'erba dove il prato lasciava vedere il cielo. **Verosimili, non documentati**: forma della porta, ponticello e tracciato esatto.
+Visitatori degli interni (`290`, `ospiti3`): fino al 1700 tunica, cintura, borsa, colletto, berretto; Settecento falde e tricorno; Ottocento falde e cilindro.
+`passi.py` prova i 7 percorsi guidati (non i periodi).
