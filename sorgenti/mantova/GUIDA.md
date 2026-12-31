@@ -265,3 +265,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 **Navi che girano** (`295g`): anello percorso a lunghezza d'arco come il corteo dei palii; bandiere (`fiamma`) e corde (`corda`) si muovono da sole. Da prova: `minori.parata.d` e `.pos(s)`.
 
 **Porto della Catena** (`295h`): muro come `mb` (scatole con trama in metri), torri `torre`, trave che gira da sola quando `luce==='notte'` (9 secondi). Da prova: `minori.trave.k` (0 aperta, 1 chiusa).
+
+**Colonna di Longino e campanile del Gradaro** (`295i`): il campanile (1450-1775) copre la lanterna bianca di oggi; la campana dondola da sola.
