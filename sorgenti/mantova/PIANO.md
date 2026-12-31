@@ -33,7 +33,7 @@ Ricerche fatte da un agente il 31 dicembre 2026 (lette attraverso un riassunto a
 - Cantiere del ponte, 1190: FATTO (`293k`). **Errore della v175 corretto nel ramo lavoro**: i mulini c'erano gia' nel 1190 (lapide), la copertura dal 1250.
 - Corretto anche il segreto del cippo di Calvi, che aveva lo stesso nome interno (`liberta`) di un altro.
 
-Confronto: v174 = 80 minuti per 5 novita' (9:34-10:54), v175 = 44 minuti (11:36-12:20), pubblicazione compresa. Tempi: difetti 11:20-11:34; novita' 1, 2 e 3 insieme 11:36-11:48 (prima: 14-30 minuti a salvataggio, 1-2 novita'); novita' 4 e 5 insieme 11:51-12:12, compreso un difetto trovato e corretto (folle invisibili); v176 (5 novita', fonti comprese): 57 minuti; v177: 13:19-13:36 e 13:38-pubblicazione. v178 (citta' all'aperto): 14:06-14:52, di cui circa 5 minuti persi per un server lento di GitHub. v179: 14:54-pubblicazione (due progetti provati, uno scartato).
+Confronto: v174 = 80 minuti per 5 novita' (9:34-10:54), v175 = 44 minuti (11:36-12:20), pubblicazione compresa. Tempi: difetti 11:20-11:34; novita' 1, 2 e 3 insieme 11:36-11:48 (prima: 14-30 minuti a salvataggio, 1-2 novita'); novita' 4 e 5 insieme 11:51-12:12, compreso un difetto trovato e corretto (folle invisibili); v176 (5 novita', fonti comprese): 57 minuti; v177: 13:19-13:36 e 13:38-pubblicazione. v178 (citta' all'aperto): 14:06-14:52, di cui circa 5 minuti persi per un server lento di GitHub. v179: 14:54-16:00 (due progetti provati, uno scartato).
 
 - Fatte: Scala Santa e Orfeo (`294l`). La gabbia del 1576 e il cortile di Mantegna c'erano gia'. Statue degli apostoli sui mulini: manca la data.
 
