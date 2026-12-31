@@ -125,3 +125,7 @@ In `299-fluido.js`: mentre si cammina, per ogni grado si misura quanto in alto c
 
 ### Campagna e periferia di oggi (31 dicembre 2026)
 Gli alberi veri si disegnano tutti (prima solo entro 1500 m): lontano dal centro stanno in celle da 1140 m, cosi' i disegni per fotogramma restano pochi; sul telefono se ne tiene uno su quattro. `prove/chiome_bordi.py` ha aggiunto a `chiome.json` 8.813 alberi nelle fasce che mancavano, dalla foto larga (altezze stimate). L'erba fuori dal centro prende il colore dalla foto larga (`verdeL`).
+
+### Forte di Pietole (31 dicembre 2026)
+`196` = `FORTE` (tracciato, `H(x,z,anno)` quota aggiunta al terreno, `fosso`, `zona`, porte `G`); `minori.alto` la somma, quindi si cammina sui terrapieni. `289h` disegna. In `010` il rilievo ora ha 8 maglie in piu' per lato che si addolciscono (`PR`, `RL0` = griglia di prima, usata dai campi).
+Fluidita' (299): da lontano si saltano i pezzi piccoli (`gr`), sul telefono oltre 700 m anche gli arredi di oggi (`og`); le tessere del terreno sono piu' grandi (700 m, 1100 sul telefono). Guardando la citta' da fuori: da 2796 a 1140 disegni.

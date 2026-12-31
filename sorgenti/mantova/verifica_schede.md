@@ -99,3 +99,4 @@ Tutte le altre: rilette, senza errori evidenti, ma non confrontate con una fonte
 - rionascosto: corretta (inaugurazione 25/4/1959: IMM-SW2s1-0001622 e 0001623).
 - teresiana: confermata (30/3/1780, globi Coronelli di 1 m, 1693: Google Arts & Culture, Biblioteca Teresiana). - guerrieri: confermata (museionline.info, Torre della Gabbia: 1281 Bonacolsi, inizio Cinquecento ai Guerrieri, facciata cinquecentesca). Finestre ovali non ricontrollate.
 - 31 dicembre 2026: tolta da bronzetti la lapide del 1961 e da boateri l'anno 1952 del vincolo (non confermati; la torre e' in SIRBeC MN360-00776, via Calvi 49). Restano da verificare casatorre (1280) e chiosand (passaggio del 1994).
+- 31 dicembre 2026: casatorre 1280 confermata (Wikipedia en, Palazzo Bonacolsi). Nuove schede borgo e pietole, fonti in SEGRETI.md.

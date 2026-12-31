@@ -61,3 +61,8 @@ Da usare più avanti: edicola di Gazzetta, casa di Mario Equicola a Porto (M0230
 
 ## Campagna (pezzi 210 e 293d; 31 dicembre 2026)
 - Piantata, vite maritata: IGM, Atlante dei tipi geografici, tav. 142 (igmi.org); Pellizzari, Parco del Ticino, 22 aprile 2015 (alberi, legna, uva; scomparsa con le grandi macchine); cisge.it MapPaGis (campi divisi in fasce da filari di viti maritate). Per il Mantovano: tesi Onori, Politecnico di Milano 2021 ("piantata etrusca"). Posizione dei filari, campi, mietitori, aratore, greggi e tabernacoli: **di fantasia**.
+
+## Forte di Pietole e monte di Virgilio (pezzi 196, 289h; 31 dicembre 2026)
+- Accademia Nazionale Virgiliana, "Virgilio e Pietole nel tempo" (Mantova 2023, pietole.pdf): 1802 Chasseloup-Laubat; ampliamento austriaco fino al 1834; esplosione del 28 aprile 1917 ore 22.30; abbandono 1983; al Comune nel 2014; Mons Virgilii collina sul Mincio, batterie nel 1702 e 1797.
+- Comune di Mantova, "Sulle tracce di Virgilio": Napoleone fece spianare il Mons Virgilii con la casa della tradizione. museionline.info: 1808, terrapieni su tre lati, quattro bastioni, fossato. wanderlog (testo descrittivo, da confermare con SIRBeC MN360-02327): corona asimmetrica, casematte 1840-45, due porte con ponte levatoio sulle cortine, polveriera 1862-63 dietro il bastione centrale.
+- Sasso con iscrizioni: Quotidiano Nazionale, Itinerari. **Forma, segni e punto del sasso, misure del forte, posto della polveriera e del monticello, casa: indicativi.** Posizione del forte e delle casematte: foto aerea AGEA.
