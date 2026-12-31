@@ -113,3 +113,4 @@ In `299-fluido.js`: mentre si cammina, per ogni grado si misura quanto in alto c
 ### Fabbriche e capannoni di oggi
 - In `010` gli edifici fuori dal centro larghi piu' di 2400 m2 e bassi, e tutta la fabbrica della cartiera, diventano `t=2`, `cap=1`: muri ciechi e tetto piano, niente persiane. Il corpo sospeso di Nervi e' il pezzo `289e` (il palazzo della mappa e' tolto da `EDI`). I gruppi con `mesh` propri vanno creati dopo l'unione delle parti (pezzi dal 2xx in poi), altrimenti serve `userData.m`.
 - `online.sh --esito` dice ONLINE solo quando GitHub Pages ha pubblicato davvero quel commit (`--sito` per controllarlo da solo): il 30 dicembre 2026 una pubblicazione era fallita senza che ce ne accorgessimo.
+- three r128: due InstancedMesh con lo stesso materiale devono avere tutti e due i colori per istanza, oppure nessuno dei due; altrimenti il disegno si ferma (isInterleavedBufferAttribute di null).
