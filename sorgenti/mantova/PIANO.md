@@ -1,10 +1,10 @@
 # Mantova in 3D: piano
 
 ## Punto della situazione (31 dicembre 2026)
-Online: v176 (31 dicembre), 61 segreti. **Novita' pronte ma non pubblicate: 0 su 5** (aggiornare qui; regola in GUIDA.md).
-**Fonti cliccabili**: 119 luoghi su 123 e 59 segreti su 61. Mancano: gambulini, davide, capitelli, poma; chiodi, ottobre. Da ricontrollare con una seconda fonte: martino (1697), canossa, borgo (1801 o 1808), triglifi, sgiorgio (la guida fortezza e la scheda ICCD10613188 non concordano), carmine (Dogana 1780 o 1783), bozzoli (Neolitico o eta' del Rame), piantata.
+Online: v176 (31 dicembre), 61 segreti. **Novita' pronte ma non pubblicate: 2 su 5** (il Sangue ritrovato del 1048, la cella di Orsini; 63 segreti nel ramo lavoro) (aggiornare qui; regola in GUIDA.md).
+**Fonti cliccabili**: tutti i 123 luoghi e i 63 segreti nel ramo lavoro. Confermati solo in parte dalla pagina: poma (foto del 1928, pensilina), chiodi (vicolo Chiodare), gambulini (Giovanni dalle Bande Nere), ottobre. Da ricontrollare con una seconda fonte: martino (1697), canossa, borgo (1801 o 1808), triglifi, sgiorgio (la guida fortezza e la scheda ICCD10613188 non concordano), carmine (Dogana 1780 o 1783), bozzoli (Neolitico o eta' del Rame), piantata.
 Desideri di Stefano: informazioni a 360 gradi mentre si cammina, cose particolari che fanno venire voglia di esplorare, locali tutti diversi, un giorno gli interni, massima fedelta', e che resti fluida.
-Prossime idee: 1) mastio del ponte dei Mulini (guardare le immagini delle schede); 2) casa del boia a San Nicolo' (leggenda); poi apertura piu' veloce, giro con ronda.py nelle epoche passate dentro la citta', altre vie piu' varie.
+Prossime idee (agente, 31 dicembre, con le pagine): 1) ponte di San Giorgio coperto da un tetto dal primo Quattrocento al 1634, tagliato nel 1690, minato nel 1945 (guida Mantova fortezza): verificare che cosa c'e' gia'; 2) statue degli apostoli del ponte dei Mulini, attribuite a G. Tivani, lavori del 1744-47 (M0250-00814): ci sono gia' dal 1752; 3) Andreas Hofer nella Torre del Vaso, 5-20 febbraio 1810 (stessa guida); 4) piste non cercate: gioco della palla, Zecca, gas e tram, San Leonardo, Burattini, mongolfiera, Bucintoro; ferrovia (1851 o 1853, fonti discordi).
 In attesa di Stefano: foto delle vie di oggi (le fa lui e le manda poco per volta; hanno la precedenza sulle novita' inventate, vedi GUIDA.md), prova sul telefono vero (fluidita', Seguimi), foto dell'ospedale (non si pubblicano).
 Imprecisioni note: Pescherie gia' presenti nel 1535 (sono del 1536); posizioni indicative dove la scheda lo dice.
 

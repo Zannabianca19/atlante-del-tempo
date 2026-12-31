@@ -877,6 +877,30 @@
     "Comune di Mantova, guida Virgilio (PDF)",
     "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/virgilio_it_2026_low.pdf"
    ]
+  ],
+  "gambulini": [
+   [
+    "Lombardia Beni Culturali, Torre dei Gambulini",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01031"
+   ]
+  ],
+  "davide": [
+   [
+    "Lombardia Beni Culturali, Loggia di Davide",
+    "https://lombardiabeniculturali.it/opere-arte/schede-complete/MN020-00070"
+   ]
+  ],
+  "capitelli": [
+   [
+    "Google Arts & Culture, Exhibition of capitals",
+    "https://artsandculture.google.com/story/gAWB4ZslngLsJg"
+   ]
+  ],
+  "poma": [
+   [
+    "ASST Mantova, Carlo Poma",
+    "https://www.asst-mantova.it/documents/338413/0/Ma+il+pensier+a+un+vulcan+che+non+%C3%A8+spento+-+Carlo+Poma%2C+una+vita+spesa+per+la+libert%C3%A0+della+patria.pdf/bc87c58e-29e2-015b-2124-f73d1ebd5a2d"
+   ]
   ]
  },
  "segreti": {
@@ -1100,6 +1124,10 @@
   ],
   "fuga": [
    [
+    "Accademia Nazionale Virgiliana, la fuga di Orsini (PDF)",
+    "https://www.accademianazionalevirgiliana.org/ANV23/images/Mariangela/Multimedia/COVID19/2022/BARALDI-ORSINI.pdf"
+   ],
+   [
     "Mantovastoria, 5 scorci guardando in basso",
     "https://mantovastoria.it/2017/10/08/5-scorci-da-osservare-a-mantova-guardando-in-basso/"
    ]
@@ -1277,6 +1305,30 @@
     "Istituto Geografico Militare, tavola 142 (PDF)",
     "https://igmi.org/italia-atlante-dei-tipi-geografici/++theme++igm/atlante_tipi_geografici/pdf/142.pdf"
    ]
+  ],
+  "chiodi": [
+   [
+    "C.M. Belfanti, Le calze a maglia, SISE",
+    "https://www.sisenet.it/wp-content/uploads/2022/08/11_Belfanti.pdf"
+   ]
+  ],
+  "ottobre": [
+   [
+    "G. Thaon di Revel, Sette mesi al ministero",
+    "https://it.wikisource.org/wiki/Sette_mesi_al_ministero/II._Cessione_del_Veneto"
+   ]
+  ],
+  "sangue": [
+   [
+    "Museo Diocesano Francesco Gonzaga, il Preziosissimo Sangue",
+    "https://www.museofrancescogonzaga.it/it/esplora/qr-code/saletta-del-preziosissimo8"
+   ]
+  ],
+  "cella": [
+   [
+    "Accademia Nazionale Virgiliana, la fuga di Orsini (PDF)",
+    "https://www.accademianazionalevirgiliana.org/ANV23/images/Mariangela/Multimedia/COVID19/2022/BARALDI-ORSINI.pdf"
+   ]
   ]
  },
  "stanze": {
@@ -1288,6 +1340,7 @@
   "locbanchetto": "fragole",
   "locscalasanta": "nani",
   "locscalasantaoggi": "nani",
-  "locorfeo": "orfeo"
+  "locorfeo": "orfeo",
+  "loccella": "cella"
  }
 }
