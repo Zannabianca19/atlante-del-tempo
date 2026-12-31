@@ -15,6 +15,14 @@ Da leggere all'inizio di ogni sessione che tocca `mantova/`. Le cose da fare sta
 
 **Si pubblica solo quando sono pronte 5 novita'**, non a ogni modifica. Fra una e l'altra: commit normale e copia di sicurezza con `git push -f origin HEAD:lavoro` (non mette online niente e non fa partire prove). Alla quinta: `prove/online.sh "..."`, `prove/online.sh --esito`, poi artifact. Il conto si tiene in cima a `PIANO.md`. Una correzione di un errore visibile non conta come novita' e viaggia con le altre.
 
+All'inizio di una chat: `git fetch`; se il ramo `lavoro` e' piu' avanti di `main`, si riparte da `lavoro` (ci sono novita' pronte e non ancora pubblicate).
+
+## Foto delle vie mandate da Stefano
+
+Le mandera' poco per volta. Hanno la precedenza sulle novita' inventate: confrontare ogni facciata con la mappa e correggere colore, piani, finestre, portici, vetrine, pavimento. **Le foto non si pubblicano e non entrano nel repository**; si copia solo cio' che si vede dei palazzi, mai persone, targhe o nomi dei negozi. Tenere qui sotto l'elenco delle vie fatte, con la data.
+
+Vie fatte con le foto: nessuna.
+
 ## Attrezzi (`prove/attrezzi/`)
 
 Si copiano in /tmp all'inizio: `cp prove/attrezzi/* /tmp/`. Se il progetto non sta in `/home/claude/atlante-del-tempo`, correggere i percorsi. Serve playwright con chromium.
