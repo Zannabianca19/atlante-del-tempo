@@ -221,3 +221,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 
 **Mai costruita** (`298b`): i progetti mai realizzati si vedono solo oggi, uno alla volta, come plastici di carta. Per aggiungerne uno: una voce in `PR` (testo, cosa e' nostro, fonti, `alto`, `piedi`, `fai(k)` che disegna con `k.b` e restituisce le piante da non attraversare; `poly` se bisogna nascondere la citta' sotto). `libera` svuota quel pezzo di citta' e lo rimette com'era. Dopo ogni modifica: `python3 prove/mai.py` (la citta' deve tornare identica).
 **Selciato del passato**: `minori.viePrima` (200) lo mette solo dove in quell'epoca c'e' una casa vicina.
+
+**Anno delle facciate**: `python3 prove/primadi.py foto.png [da] [a]` mostra ogni luogo nell'epoca PRIMA della sua costruzione: non si deve vedere la facciata di dopo. Per correggere: cambiare l'anno nella voce di `strada(...)` e il gruppo `g=...[anno]` dei dettagli, poi aggiungere la riga con le stesse coordinate nell'elenco di `vecchia` in pezzi/170, altrimenti resta il muro vuoto.

@@ -53,7 +53,7 @@ busto=(q,X,Y,h,i)=>{const u=h/10,ve=['#8a2f2c','#3f6a55','#c79a3e','#34507a','#7
 macchie=(q,x,y,w,h,n,r)=>{for(let i=0;i<n;i++)E(q,'#000',x+rp()*w,y+rp()*h,r*(.4+rp()),r*(.3+rp()*.7),rp()*3)};
 const lunga=(L,H,m='dpL')=>{B(L/2,.55,L+.3,1.5,.14,m,H);B(L/2,.6,L+.4,1.7,.1,'coppo',H+.14);for(let k=0,n=Math.round(L/1.9);k<=n;k++){const x=.15+k*(L-.3)/n;B(x,.5,.16,1,.16,m,H-.16);B(x,.32,.16,.64,.16,m,H-.32);B(x,.18,.16,.36,.16,m,H-.48)}};
 // 1) via Fratelli Bandiera 17-23
-{const A1=[-168.9,-319.5],B1=[-151.7,-322.7],A2=[-148.9,-322.6],B2=[-129.8,-326.7],Hh=12.1;g=nasce(-149,-323,1190);
+{const A1=[-168.9,-319.5],B1=[-151.7,-322.7],A2=[-148.9,-322.6],B2=[-129.8,-326.7],Hh=12.1;g=nasce(-149,-323,1470);
 for(const[a,b,s]of[[A1,B1,0],[A2,B2,1]]){const L=lato0(a,b);pann(0,L,-1.2,Hh,.02,.4,'dpA');lunga(L,Hh);const n=5,p=L/n;for(let k=0;k<n;k++){const x=(k+.5)*p;tondo(x,11.1,.05,.32,'dpC');tondo(x,11.1,.07,.24);
 if(s&&k===1){apre(x,6.2,.05,1.9,3.5,1.35,'dpC');apre(x,6.35,.07,1.25,2.9,.95,'dpB');apre(x,6.35,.09,1,2.2,.7);B(x,.14,2.3,.3,.12,'stone',6.1)}else fin2(x,6.4,.05,1.15,2.5,'dpA');
 if(k===(s?3:2)){apre(x,-.1,.05,2.7,4,1.35,'stone');apre(x,-.1,.08,2,3.6,1,'wood');for(const e of[-.5,.5])B(x+e,.12,.05,.05,3,'pBruna',.1)}else{RQ(x,1.6,.05,1.3,1.75,0,'stone');RQ(x,1.72,.07,1.05,1.5,0,'dark');for(let e=-2;e<3;e++)B(x+e*.22,.13,.035,.035,1.6,'iron',1.66);for(const e of[2,2.6,3.05])B(x,.13,1.1,.035,.035,'iron',e)}

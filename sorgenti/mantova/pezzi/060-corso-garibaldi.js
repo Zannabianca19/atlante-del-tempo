@@ -102,7 +102,7 @@ const pom=strada(255,45,[
 [[254.8,24.9],[260.5,7.8],20.8,1310,[ca(9,'iCrema','pVerdeS','fps',3,13.4,'a',{b:[[.5,5.25,1.9]]}),ca(9,'iMatC','pBruna','spf',3,13.4,'c',{cam:[.6]})]],
 [[240.2,89.1],[241.3,74.8],20.8,1190,[ca(14.3,'iTort','pVerdeS','fspsf',5,13.4,'c',{cam:[.3]})]],
 [[240.1,97.9],[240.2,89.1],20.8,1190,[ca(8.8,'iGiallo','pVerdeS','fp',3,13.4,'a')]],
-[[236,109.6],[240.1,97.9],24.2,1190,[{w:12.4,c:'iMar',p:'pBruna',f:[]}]],
+[[236,109.6],[240.1,97.9],24.2,1697,[{w:12.4,c:'iMar',p:'pBruna',f:[]}]],
 [[238.7,143.1],[239.3,138.3],20.1,1310,[ca(4.8,'iPesca','pVerdeS','p',1,12.8,'c')]],
 [[238.8,159.6],[238.7,143.1],18.2,1190,[ca(8.2,'iAvor','pBruna','sp',3,11,'c'),ca(8.3,'iOro','pVerdeS','fps',3,11,'a',{cam:[.5]})]],
 [[283.1,-20.3],[281.1,-16.7],22.3,1190,[ca(4.1,'iCrema','pVerdeS','p',1,14.9,'c')]],
@@ -111,12 +111,12 @@ const pom=strada(255,45,[
 [[252.6,86.1],[252,92.5],17,1310,[ca(6.4,'iAvor','pVerdeS','pf',2,9.6,'c')]],
 [[252,92.5],[250.5,109.4],20.1,1310,[ca(8.5,'iOcra','pVerdeS','sps',3,12.7,'a',{b:[[.5,5.25,1.9]]}),ca(8.5,'iRosa','pBruna','fps',3,12.7,'c',{cam:[.5]})]],
 [[251,113.9],[248.1,139.4],17.1,1310,[ca(8.6,'iTort','pVerdeS','fpf',3,9.8,'c'),ca(8.5,'iCrema','pBruna','sps',3,9.8,'a',{t:'tEcru'}),ca(8.6,'iMatC','pVerdeS','pf',3,9.8,'c',{cam:[.5]})]],
-[[283.3,20.6],[266.9,13.4],20,1310,[{w:17.9,c:'iSor',p:'pNera',f:[]}]],
-[[266.9,13.4],[258.3,50.7],20,1310,[{w:38.3,c:'iSor',p:'pNera',f:[]}]],
-[[258.3,50.7],[255.9,61.5],23.5,1310,[{w:11.1,c:'iSor',p:'pNera',f:[]}]],
-[[255.9,61.5],[251.8,81.3],20,1310,[{w:20.2,c:'iSor',p:'pNera',f:[]}]],
-[[251.8,81.3],[269.2,88.4],20,1310,[{w:18.8,c:'iSor',p:'pNera',f:[]}]]]);
-g=pom[1310];
+[[283.3,20.6],[266.9,13.4],20,1680,[{w:17.9,c:'iSor',p:'pNera',f:[]}]],
+[[266.9,13.4],[258.3,50.7],20,1680,[{w:38.3,c:'iSor',p:'pNera',f:[]}]],
+[[258.3,50.7],[255.9,61.5],23.5,1680,[{w:11.1,c:'iSor',p:'pNera',f:[]}]],
+[[255.9,61.5],[251.8,81.3],20,1680,[{w:20.2,c:'iSor',p:'pNera',f:[]}]],
+[[251.8,81.3],[269.2,88.4],20,1680,[{w:18.8,c:'iSor',p:'pNera',f:[]}]]]);
+g=pom[1680];
 {// finestra del piano nobile: persiane di legno, stipiti a conci, balaustra, frontone a punta o curvo
 const P='pSor',ped=(x,y,w,cu)=>{const q=[];if(cu){for(let k=0;k<=8;k++){const a=Math.PI*k/8;q.push([-Math.cos(a)*w/2,Math.sin(a)*w*.27])}}else q.push([-w/2,0],[0,w*.27],[w/2,0]);spes(q,.3,P,x,y,0);spes(q.map(p=>[p[0]*.72,p[1]*.68]),.03,'iSor',x,y+.08,.3);B(x,.2,w+.12,.42,.13,P,y-.12)},
 conci=(x,y,h,w,k=5)=>{for(let j=0;j<k;j++)B(x,.06,j%2?w*.75:w,j%2?.16:.26,h/k-.05,P,y+j*h/k)},
@@ -138,7 +138,7 @@ RQ(c,5.3,.06,1.6,3,0,'pLeg');for(let k=0;k<11;k++)B(c,.08,1.5,.03,.05,'pBruna',5
 tondo(c,9.55,.12,.95,P);ad(new T.TorusGeometry(.86,.12,8,24),P,c,9.55,.18);tondo(c,9.55,.14,.75,'iSor');ad(new T.SphereGeometry(.34,9,7),P,c+.05,9.3,.2,0,[1,1.3,.5]);ad(new T.SphereGeometry(.17,8,6),P,c-.05,9.9,.26);ad(new T.SphereGeometry(.2,8,6),P,c+.3,9.45,.3,0,[.9,1.1,.7]);ad(new T.TorusGeometry(1.35,.14,6,14,Math.PI),P,c,9.7,.2);
 B(L/2,.1,L,.26,.3,P,12.75);for(const e of[-1,0,1]){const x=c+e*3.5;RQ(x,13.5,.04,2,1.35,0,P);RQ(x,13.65,.06,1.6,1.05,0,'dark');B(x,.08,.05,.04,1.05,P,13.65);B(x,.08,1.6,.04,.05,P,14.15)}for(const x of[.35,c-1.75,c+1.75,L-.35])B(x,.08,.6,.26,2.3,P,13);B(L/2,.2,L+.2,.5,.3,P,15.35);for(const x of[.4,L-.4]){B(x,-.4,.6,.6,.7,P,16.1);ad(new T.ConeGeometry(.35,.9,4).rotateY(Math.PI/4),P,x,17.25,-.4)}FR=null}
 // chiesa di San Martino: quattro paraste corinzie, statue, rilievo col santo a cavallo, frontone curvo
-g=pom[1190];{const L=lato0([236,109.6],[240.1,97.9]),c=L/2,P='pMar';B(c,.12,L+.1,.4,1.5,P,-.3);
+g=pom[1697];{const L=lato0([236,109.6],[240.1,97.9]),c=L/2,P='pMar';B(c,.12,L+.1,.4,1.5,P,-.3);
 for(const x of[.75,3.75,L-3.75,L-.75]){B(x,.3,1.55,.75,3,P,.6);B(x,.34,1.7,.85,.22,P,3.6);B(x,.34,1.7,.85,.25,P,.9);B(x,.2,1.35,.45,.3,P,3.82);B(x,.16,1.12,.36,8.7,P,4.1);B(x,.2,1.2,.42,.14,P,12.75);for(const y of[12.95,13.4])for(let e=-2;e<3;e++)ad(new T.SphereGeometry(.17,6,5),P,x+e*(.25+(y-12.95)*.06),y+.12,.36,0,[.85,1.35,.7]);for(const e of[-1,1])ad(new T.TorusGeometry(.17,.07,5,9),P,x+e*.58,13.85,.4);B(x,.24,1.5,.55,.22,P,14)}
 B(c,.2,L+.1,.5,.5,P,14.22);B(c,.17,L,.42,.75,'iMar',14.72);for(const x of[.75,3.75,L-3.75,L-.75])B(x,.26,1.3,.56,1.25,P,14.22);for(let k=0;k<34;k++)B((k+.5)*L/34,.42,.2,.35,.2,P,15.5);B(c,.4,L+.7,.9,.22,P,15.72);B(c,.55,L+1.1,1.25,.25,P,15.95);
 B(c,-.1,L-.2,.7,1.2,'iMar',16.6);B(c,-.05,L,.8,.18,P,17.75);{const q=[];for(let k=0;k<=12;k++){const a=.5+(Math.PI-1)*k/12;q.push([-Math.cos(a)*3.6,Math.sin(a)*3.6-1.72])}spes(q,.6,'iMar',c,17.85,-.4);for(let k=0;k<12;k++){const[x0,y0]=q[k],[x1,y1]=q[k+1];ad(new T.BoxGeometry(Math.hypot(x1-x0,y1-y0)+.06,.24,.85).rotateZ(Math.atan2(y1-y0,x1-x0)),P,c+(x0+x1)/2,17.9+(y0+y1)/2,-.05)}}
@@ -178,7 +178,7 @@ const fr=strada(60,370,[
 [[55.3,340.9],[58.4,349.3],15.3,1450,[ca(9,'iOcra','pBruna','pfp',3,7.9,'c')]],
 [[51.3,324.3],[60.6,338],19.6,1450,[ca(8.3,'iPagl','pVerdeS','fpf',3,12.1,'c',{cam:[.5]}),ca(8.3,'iPesca','pBruna','ff',3,12.1,'c')]]]);
 const f5=strada(35,280,[
-[[46.6,339.8],[32.1,298],30.4,1600,[{w:44.2,c:'iVal',p:'pBruna',lis:1,f:[],cam:[.15,.35,.65,.85]}]],
+[[46.6,339.8],[32.1,298],30.4,1680,[{w:44.2,c:'iVal',p:'pBruna',lis:1,f:[],cam:[.15,.35,.65,.85]}]],
 [[32.1,298],[27.3,284.3],21.9,1600,[{w:14.5,c:'iFanc',p:'pBruna',lis:1,f:[],cam:[.9]}]],
 [[27.3,284.3],[16.5,243.1],23.8,1600,[ca(10.6,'iCrema','pVerdeS','fpf',4,16.4,'c',{cam:[.4]}),ca(10.7,'iMatC','pBruna','fpff',4,16.4,'c',{b:[[.375,5.25,1.9]]}),ca(10.6,'iTort','pVerdeS','fpf',4,16.4,'a',{cam:[.6]}),ca(10.7,'iOcra','pVerdeS','spf',4,16.4,'c')]],
 [[45.1,307.1],[50.1,324.9],19.6,1450,[ca(9.2,'iAvor','pVerdeS','fps',3,12.1,'c'),ca(9.3,'iTerra','pBruna','fpf',4,12.1,'c',{cam:[.5]})]],
@@ -197,18 +197,19 @@ g=fr[1600];{const L=lato0([50.2,351],[46.6,339.8]);zoc(L,.17*L,2.5,.16,1.1,'iVal
 for(const r of[.12,.55,.89])RQ(r*L,11.55,.04,.45,.45,0,'dark');for(const r of[.63,.89]){const x=r*L;RQ(x,1.5,.05,1.15,2.6,0,'dark');corn(x,1.5,1.15,2.6,.12,'cotto');inf(x,1.4,1.45,2.8);B(x,.3,1.6,.6,.16,'pVal',1.25)}RQ(.43*L,1.5,.05,.7,1.9,0,'dark');for(const k of[-.18,0,.18])B(.43*L+k,.08,.03,.03,1.9,'iron',1.5);
 const x=.17*L;apre(x,-.1,.05,2.5,3.7,1.25,'cotto');apre(x,-.1,.08,1.85,3.35,.92,'wood');B(x,.11,.05,.05,3.1,'pBruna',0);for(const r of[.35,.8]){B(r*L,-.8,1,.8,1.5,'cotto',13);B(r*L,-.8,1.25,1.05,.18,'cotto',14.5);for(const e of[-1,0,1])B(r*L+e*.42,-.8,.25,1,.35,'cotto',14.68)}}
 // Palazzo Valenti Gonzaga: mattoni a vista, cornici bianche, cimase mosse, grande cornicione a mensole
-g=f5[1600];{const P='pVal',L=lato0([46.6,339.8],[32.1,298]),c=L/2,H=23,cima=(x,y,w)=>{B(x,.16,w+.75,.42,.16,P,y);const q=[];for(let k=0;k<=10;k++){const t=k/10*2-1;q.push([t*(w/2+.3),.16+.62*Math.pow(Math.cos(t*1.5),2)+(Math.abs(t)>.85?.12:0)])}spes(q,.28,P,x,y,0);ad(new T.SphereGeometry(.24,8,6),P,x,y+.62,.28,0,[1,1.25,.6])};
+g=f5[1680];{const P='pVal',L=lato0([46.6,339.8],[32.1,298]),c=L/2,H=23,cima=(x,y,w)=>{B(x,.16,w+.75,.42,.16,P,y);const q=[];for(let k=0;k<=10;k++){const t=k/10*2-1;q.push([t*(w/2+.3),.16+.62*Math.pow(Math.cos(t*1.5),2)+(Math.abs(t)>.85?.12:0)])}spes(q,.28,P,x,y,0);ad(new T.SphereGeometry(.24,8,6),P,x,y+.62,.28,0,[1,1.25,.6])};
 zoc(L,c,4,.3,1.4,P);for(const r of[.055,.185,.265,.41,.59,.735,.815,.945]){const x=r*L;if(r!==.41&&r!==.59||1){RQ(x,2,.05,1.35,2.5,0,'dark');corn(x,2,1.35,2.5,.24,P);inf(x,2,1.35,2.5);RQ(x,.35,.215,1,.5,0,'dark')}
 vano(x,7.3,1.4,3,'dark');corn(x,7.3,1.4,3,.28,P);cima(x,10.6,1.6);for(const e of[-1,1])B(x+e*.98,.1,.26,.3,.8,P,9.3);vano(x,12.6,1.1,1.35,'dark');corn(x,12.6,1.1,1.35,.24,P);vano(x,15.7,1.25,2.4,'dark');corn(x,15.7,1.25,2.4,.24,P);cima(x,18.35,1.35);RQ(x,20,.04,1.2,1.15,0,P);RQ(x,20.15,.07,.85,.85,0,'dark')}
 B(c,.14,L,.36,.25,P,21.35);for(let k=0,n=Math.round(L/.62);k<n;k++)B((k+.5)*L/n,.32,.24,.7,.7,P,21.7);B(c,.4,L+.2,.95,.25,P,22.4);
 apre(c,-.2,.14,4,5.5,2,P);apre(c,-.1,.2,2.9,4.9,1.45,'wood');B(c,.23,.06,.05,4.8,'pBruna',0);for(const e of[-1,1]){for(let j=0;j<8;j++)B(c+e*1.95,.15,j%2?.6:.85,.4,.56,P,j*.62);B(c+e*1.7,.45,.35,.8,.7,P,5.2)}B(c,.55,4.6,1.2,.22,P,5.9);ringh(c,6.12,4.4,1.1);
 const x=c;vano(x,6.2,1.5,3.8,'dark');corn(x,6.2,1.5,3.8,.28,P);cima(x,10.3,1.8);for(const e of[-1,1])CY(e<0?.25:L-.25,.12,.07,H-.4,.1,'pBruna');
+g=f5[1600];
 // casa al n. 5: in alto cinque nicchie con statue alternate a quattro tondi, tutto incorniciato di cotto
 const M=lato0([32.1,298],[27.3,284.3]);zoc(M,.34*M,3.3,.16,.9,'cotto');B(M/2,.12,M,.32,.22,'cotto',10.55);B(M/2,.2,M,.45,.12,'cotto',10.77);B(M/2,.14,M,.36,.3,'cotto',13.4);B(M/2,.24,M,.55,.2,'cotto',13.7);for(let k=0;k<30;k++)B((k+.5)*M/30,.2,.2,.42,.2,'cotto',13.2);
 for(let i=0;i<9;i++){const X=(.06+i*.11)*M;if(i%2){RQ(X,11,.03,1.3,2.15,0,'iAndr');tondo(X,12.1,.05,.52,'cotto');tondo(X,12.1,.07,.38,'dark')}else{RQ(X,10.9,.03,1.35,2.35,0,'cotto');apre(X,11,.06,.95,2.1,.47,'iVal');testa(X,11.05,1.75)}B(X+.055*M,.1,.22,.26,2.45,'cotto',10.9)}
 for(const r of[.09,.38,.53,.88]){const X=r*M;vano(X,6.3,1.1,2.3,'dark');corn(X,6.3,1.1,2.3,.2,'cotto');B(X,.14,1.75,.34,.25,'cotto',8.8);B(X,.24,2,.55,.16,'cotto',9.05)}for(const r of[.68,.89]){RQ(r*M,1.6,.05,1.15,2,0,'dark');corn(r*M,1.6,1.15,2,.12,'cotto');inf(r*M,1.6,1.15,2)}RQ(.1*M,1.8,.05,.8,1.5,0,'dark');inf(.1*M,1.8,.8,1.5);{const X=.34*M;apre(X,-.1,.05,3.3,4.2,1.65,'cotto');apre(X,-.1,.08,2.6,3.8,1.3,'pBruna');B(X,.11,.05,.05,3.7,'pNera',0)}FR=null}}
 // chiesa di Sant'Egidio: verde acqua e bianco, due ordini di paraste, cartiglio, volute e frontone curvo
-g=fr[1450];{const P='pEgi',V='vEgi',L=lato0([58.02,349.35],[61.35,360.2]),c=L/2,s=(x,y,z,a,b,d,m=P)=>ad(new T.SphereGeometry(1,10,8),m,x,y,z,0,[a,b,d]);
+g=nasce(60,370,1721);g.userData.case=1;S.add(g);minori.push(g);{const P='pEgi',V='vEgi',L=lato0([58.02,349.35],[61.35,360.2]),c=L/2,s=(x,y,z,a,b,d,m=P)=>ad(new T.SphereGeometry(1,10,8),m,x,y,z,0,[a,b,d]);
 const q=[[0,-1],[0,12.3]];for(let k=0;k<=8;k++){const t=k/8;q.push([.55+t*1.95,12.4+2.7*t*t])}q.push([2.5,15.7]);for(let k=0;k<=12;k++){const a=Math.PI*(.14+.72*k/12);q.push([c-Math.cos(a)*3.5,14.55+Math.sin(a)*3.1])}q.push([L-2.5,15.7]);for(let k=8;k>=0;k--){const t=k/8;q.push([L-.55-t*1.95,12.4+2.7*t*t])}q.push([L,12.3],[L,-1]);spes(q,.6,V,0,0,-.6);
 B(c,.12,L+.1,.4,1.5,P,-.4);const par=(x,w,y,h)=>{B(x,.14,w+.2,.4,.45,P,y);B(x,.1,w,.3,h,P,y);B(x,.16,w+.18,.42,.14,P,y+h-1.15);for(const k of[0,1])for(let e=-1;e<2;e++)s(x+e*w*.36,y+h-.75+k*.32,.3,.14,.2,.13);for(const e of[-1,1])ad(new T.TorusGeometry(.13,.06,5,8),P,x+e*w*.5,y+h-.2,.3);B(x,.18,w+.3,.48,.14,P,y+h-.05)};
 for(const e of[-1,1]){for(const d of[1.85,2.85])B(c+e*d,.2,.95,.55,1.9,P,1);B(c+e*2.35,.22,2,.6,.16,P,2.85);for(const d of[1.85,2.85,5.15])par(c+e*d,.72,d>5?1.1:3,d>5?7.7:5.8);
