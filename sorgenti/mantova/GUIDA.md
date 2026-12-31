@@ -135,3 +135,6 @@ Fluidita' (299): da lontano si saltano i pezzi piccoli (`gr`), sul telefono oltr
 
 ### Locali con una particolarita' (31 dicembre 2026)
 Ogni locale di oggi (`minori.loc`) riceve `an` (tema fra i 14 di `ANIME` in `294`, scelto perche' i vicini siano diversi) e `se` (seme: colori, clienti, sala specchiata). La sala si costruisce entrando (`loc<v>_<se>`), se ne tengono 5. `S5.userData.vive` anima trenino, pesci, pendolo. Prova: `prove/anime.py`.
+
+### Botteghe (31 dicembre 2026)
+`294c`: 24 tipi di negozio in cui si entra (categorie `minori.BOTT`, `minori.loc` con v = 100 + categoria). Le 28 voci OSM senza tipo diventano giocattoli, strumenti, antiquario o ceramiche. Prova: `prove/botteghe.py [6 17 312 ...]`.
