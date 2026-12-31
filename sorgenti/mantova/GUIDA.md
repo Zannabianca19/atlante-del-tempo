@@ -229,3 +229,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - `289j`: spezza le mesh del palazzo per anno. Un palazzo spezzato resta aperto sui lati: per le epoche di mezzo usare volumi semplici e far entrare il dettaglio quando e' completo.
 - Le ombre a terra delle epoche prima del 1700 seguono ora gli edifici di quell'epoca (`viePrima`, terzo argomento di `fai`).
 - Terreno sopra un'acqua che in quell'epoca non c'e': `piano([poligono],5,materiale con userData.lago===1,1/13000)` piu' l'attributo `aL` a zero.
+- Funzioni chiuse in un blocco (`q0`, `foro`, `raggi` di pezzi/030) si usano dagli altri pezzi con `const{q0,foro,raggi}=MN.K`. `foro` e simili guardano verso chi ha `a` a sinistra: se cornici e finestre finiscono dentro, scambiare i due estremi.
+- Se la mappa non parte, `viv.py` ora stampa l'errore della console (riga `CON`).

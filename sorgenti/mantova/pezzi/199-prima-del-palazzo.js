@@ -29,3 +29,5 @@ if(!tocca(R,vive)&&!tocca(R,fissi)&&!tocca(R,nuove)){let f=1600;for(const o of P
 // Santa Maria di Capo di Bove, dove poi sorse il Castello (documentata); forma e misure immaginate: navata, abside squadrata, campanile
 for(const[x,z,l,w,h]of[[507,-484,24,11,92],[521.5,-484,6,7,66],[492.5,-476,4.6,4.4,176]]){const u=[.96,-.28],P=(s,t)=>[x+u[0]*s-u[1]*t,z+u[1]*s+u[0]*t],R=[P(-l/2,-w/2),P(l/2,-w/2),P(l/2,w/2),P(-l/2,w/2)];EDI.push({t:1,q:11,c:3,y:1180,fi:1395,nu:1,p:[],h,b:base(R),...quad4(R,h>100?1:0)})}
 minori.primaD=nuove.length}
+// le case della mappa antica che cadono dove sta la Pescheria di ponente (pezzi/041) non ci sono: sul ponte resta la strada
+if(BASE.antiche)BASE.antiche.case=BASE.antiche.case.filter(b=>{const c=[0,1].map(i=>b.r[0].reduce((s,p)=>s+p[i],0)/b.r[0].length/10);return!inP(c[0],c[1],minori.pesW)});

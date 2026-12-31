@@ -1,12 +1,11 @@
-# viv.py: guarda da vicino punti calcolati nella mappa. python3 viv.py foto.png '3~M~()=>[[x,z,guardax,guardaz],...]~x~-'  ('notte' al posto di x: di notte). Un solo browser alla volta
 import subprocess,time,io,base64,sys
 from PIL import Image
 from playwright.sync_api import sync_playwright
 # argomenti: epoca x z tipi(,) notte
-S=subprocess.Popen(['python3','-m','http.server','8153','--bind','127.0.0.1','-d',__import__('os').path.abspath(__file__+'/../../../..')],stdout=-3,stderr=-3);time.sleep(.6);R=[]
+S=subprocess.Popen(['python3','-m','http.server','8153','--bind','127.0.0.1','-d','/home/claude/atlante-del-tempo'],stdout=-3,stderr=-3);time.sleep(.6);R=[]
 try:
   with sync_playwright() as p:
-    g=p.chromium.launch(args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']).new_page(viewport={'width':750,'height':467});g.set_default_timeout(90000);g.on('pageerror',lambda e:print('ERR',e));g.goto('http://127.0.0.1:8153/mantova/');g.wait_for_function('window._m');g.add_style_tag(content='#passi>*,header,#tools,#time,#scx,#sco,#labs,#card{visibility:hidden!important}')
+    g=p.chromium.launch(args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']).new_page(viewport={'width':750,'height':467});g.set_default_timeout(90000);g.on('pageerror',lambda e:print('ERR',e));g.on('console',lambda m:m.type=='error' and print('CON',m.text[:300]));g.goto('http://127.0.0.1:8153/mantova/');g.wait_for_function('window._m');g.add_style_tag(content='#passi>*,header,#tools,#time,#scx,#sco,#labs,#card{visibility:hidden!important}')
     for a in sys.argv[2:]:
       e,x,z,tt,no=a.split('~')
       if x=='M':
