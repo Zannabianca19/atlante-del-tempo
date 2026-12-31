@@ -1,6 +1,6 @@
 # Segreti di Mantova (pezzi/298-segreti.js)
 
-Trentacinque curiosità in punti precisi. Chi cammina vede una luce dorata; a 5 metri si apre la storia, che resta nel taccuino (solo nel browser di chi gioca). "Guarda" gira lo sguardo verso l'oggetto e lo avvicina se è lontano.
+Sessantotto curiosità in punti precisi. Chi cammina vede una luce dorata; a 5 metri si apre la storia, che resta nel taccuino (solo nel browser di chi gioca). "Guarda" gira lo sguardo verso l'oggetto e lo avvicina se è lontano.
 Regola: entra solo ciò che ha una fonte. Ciò che la fonte dà come racconto si scrive come racconto.
 
 | id | fonte | dubbi |
@@ -129,3 +129,9 @@ Da usare più avanti: edicola di Gazzetta, casa di Mario Equicola a Porto (M0230
 - Pallacorda: Finestre sull'Arte, "Alle origini del tennis" (cita Bazzotti, la cronaca di Luigi Gonzaga e Scaino 1555): edificio del 1502 vicino alle stalle di Francesco II, nella pianta di Bertazzolo 1628, demolito nel 1784; doppio di Carlo V fra luglio 1529 e aprile 1530; corda a meta' campo; tre palline a Palazzo Te. **Inventati**: punto sul prato, misure, finestre, sala, colori; in quale campo giocasse l'imperatore non si sa.
 - Zecca: Finestre sull'Arte, acquisto del ducato di Pio II (Dieta 1459-60, Andrea Begno, affitto a Bartolomeo Della Fera, iscrizioni, peso, limatura, Camera di Bacco dal 18 marzo 2026). **Inventati**: casa, porta, attrezzi, persone, figure al centro delle facce.
 - Arazzi: Lombardia Beni Culturali MN020-00082 (nove, 495 x 610 cm, Bruxelles, stemma del cardinale Ercole, bordure, Santa Barbara 1563-1773, palazzo 1776-1866, Schonbrunn 1866-1919). Per la Cappella Sistina: i cartoni di Raffaello (1514-16). **Inventati**: stanza, imballaggio, persone; disegni semplificati nostri. Porte su piazza Sordello inventate.
+
+## Muri vivi, pozzi e Madonne (290b, 294o; 31 dicembre 2026)
+- Pozzo di piazza Sant'Andrea: Baraldi, "I pozzi di Mantova", Accademia Nazionale Virgiliana (cita V.P. Bottoni, 1839): al centro della piazza "da secoli", chiuso di notte con portelle di legno a chiave, stemmi dei Gonzaga e del Comune e i Vasi. **Inventati**: forma, misure, marmo, ferro, persone; costruzione e demolizione non datate (si vede dal 1400 al 1870).
+- Pozzi ordinari: stesso testo (circa 3.000, fondi fino a 7-8 m, vere di mattoni o piu' di rado di Rosso Ammonitico). **Verosimili** posti e forme.
+- Sette Madonne: Wikivoyage, "Madonne di Mantova" (letta dai risultati di ricerca: la pagina non si e' aperta in automatico): posto, soggetto e tipo; data solo per la statua di via Govi (XV secolo), le altre si vedono solo nelle epoche dal 1950. **Immaginati** disegno, misure, altezza.
+- Torce, anelli, sedili, viti, insegne ed edicole del passato: forme generali, nessuna fonte mantovana, posizioni verosimili. Lanterne di vetro solo dal 1750 (prima dal 1190: anacronismo corretto); gas a Mantova dal 1864 (Politecnico, "Gas lighting in Italy").

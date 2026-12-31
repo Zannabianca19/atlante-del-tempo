@@ -1,14 +1,22 @@
 # Mantova in 3D: piano
 
 ## Punto della situazione (31 dicembre 2026)
-Online: v177 (31 dicembre), 66 segreti. **Novita' pronte ma non pubblicate: 0 su 5** (aggiornare qui; regola in GUIDA.md).
-**Fonti cliccabili**: tutti i 123 luoghi e i 66 segreti. Confermati solo in parte dalla pagina: poma (foto del 1928, pensilina), chiodi (vicolo Chiodare), gambulini (Giovanni dalle Bande Nere), ottobre. Da ricontrollare con una seconda fonte: martino (1697), canossa, borgo (1801 o 1808), triglifi, sgiorgio (la guida fortezza e la scheda ICCD10613188 non concordano), carmine (Dogana 1780 o 1783), bozzoli (Neolitico o eta' del Rame), piantata.
+Online: v178 (31 dicembre), 68 segreti. **Novita' pronte ma non pubblicate: 0 su 5** (aggiornare qui; regola in GUIDA.md).
+**Fonti cliccabili**: tutti i 123 luoghi e i 68 segreti. Confermati solo in parte dalla pagina: poma (foto del 1928, pensilina), chiodi (vicolo Chiodare), gambulini (Giovanni dalle Bande Nere), ottobre. Da ricontrollare con una seconda fonte: martino (1697), canossa, borgo (1801 o 1808), triglifi, sgiorgio (la guida fortezza e la scheda ICCD10613188 non concordano), carmine (Dogana 1780 o 1783), bozzoli (Neolitico o eta' del Rame), piantata.
 Desideri di Stefano: informazioni a 360 gradi mentre si cammina, cose particolari che fanno venire voglia di esplorare, locali tutti diversi, un giorno gli interni, massima fedelta', e che resti fluida.
 Prossime idee (agente, 31 dicembre, con le pagine): 1) ponte di San Giorgio coperto da un tetto dal primo Quattrocento al 1634, tagliato nel 1690, minato nel 1945 (guida Mantova fortezza): verificare che cosa c'e' gia'; 2) statue degli apostoli del ponte dei Mulini, attribuite a G. Tivani, lavori del 1744-47 (M0250-00814): ci sono gia' dal 1752; 3) Andreas Hofer nella Torre del Vaso, 5-20 febbraio 1810 (stessa guida); 4) senza risultati utili: Bucintoro, mongolfiera, animali vivi, tram, Burattini; non cercate: giostra in piazza Sordello, piene del Mincio, bombe del 1944; ferrovia (1851 o 1853, fonti discordi).
 In attesa di Stefano: foto delle vie di oggi (le fa lui e le manda poco per volta; hanno la precedenza sulle novita' inventate, vedi GUIDA.md), prova sul telefono vero (fluidita', Seguimi), foto dell'ospedale (non si pubblicano).
+Prossimo giro all'aperto: acciottolato a strisce su campo aperto vicino al lago nel 1328 (circa 521,-547); piani terra ancora lunghi e uguali; statue o cose nuove una zona alla volta.
 Imprecisioni note: Pescherie gia' presenti nel 1535 (sono del 1536); posizioni indicative dove la scheda lo dice.
 
 Regole di lavoro decise da Stefano: in cima a GUIDA.md (una sola chat costruisce, nessun traguardo finale, ricerche in parallelo, mai sovrascrivere `lavoro`, foto prima delle novita').
+
+## Domani: l'epoca futura (idea di Stefano, 31 dicembre 2026; ricerca fatta, costruzione DA DECIDERE CON LUI)
+Regola: solo progetti veri o proposte documentate, ognuno con la fonte, etichetta "ipotesi", separata dalle altre epoche. Nessuna fantascienza.
+- **La Mantova che poteva essere** (il materiale migliore): concorso nazionale per Fiera Catena, bando 1982, 13 progetti; vinse il gruppo di Emilio Battisti (Esposito, Mainati, Piantaniga): case a schiera fino al lago e una spina di edifici quadrati di 5 piani parallela a corso Garibaldi; mai realizzato (altramantova.it, news 33083, prima parte; cercare la seconda e i disegni).
+- **Mantova Hub** (Boeri, 2016, studio di fattibilita', 130.563 m2 fra citta' e lago Inferiore): piazze dell'Acqua, della Terra, del Pensiero, del Paesaggio; una parte e' gia' stata fatta (palestra, capannoni): distinguere fatto e non fatto.
+- **Progetti in corso**: via Virgilio e verde del lungolago, triennio 2026-28 (Gazzetta di Mantova, 19 maggio 2026); sottopassi e raddoppio ferroviario Piadena-Mantova (FS, labozzoliana.info); Piano del Verde 2025 (Comune, DGC 271/2025), con mappe da leggere.
+- **Clima**: la strategia ACE3T ha un capitolo 2.5.2 sul clima futuro, non ancora letto (pagina oltre i 100.000 caratteri): da li' i numeri. Tesi del Politecnico sul Rio riaperto (10589/250832, 247011): proposte di studenti, da dire cosi'.
 
 ## Difetti da sistemare (segnalati il 31 dicembre 2026; alla ripresa vengono per primi)
 - [x] (31 dicembre, nel ramo lavoro) **Visitatori degli interni del passato**: gli uomini sono vestiti quasi come oggi (`pezzi/290`, funzione `ospiti3`). Servono tunica, cintura e colletto.
@@ -25,7 +33,7 @@ Ricerche fatte da un agente il 31 dicembre 2026 (lette attraverso un riassunto a
 - Cantiere del ponte, 1190: FATTO (`293k`). **Errore della v175 corretto nel ramo lavoro**: i mulini c'erano gia' nel 1190 (lapide), la copertura dal 1250.
 - Corretto anche il segreto del cippo di Calvi, che aveva lo stesso nome interno (`liberta`) di un altro.
 
-Confronto: v174 = 80 minuti per 5 novita' (9:34-10:54), v175 = 44 minuti (11:36-12:20), pubblicazione compresa. Tempi: difetti 11:20-11:34; novita' 1, 2 e 3 insieme 11:36-11:48 (prima: 14-30 minuti a salvataggio, 1-2 novita'); novita' 4 e 5 insieme 11:51-12:12, compreso un difetto trovato e corretto (folle invisibili); v176 (5 novita', fonti comprese): 57 minuti; v177: 13:19-13:36 e 13:38-pubblicazione.
+Confronto: v174 = 80 minuti per 5 novita' (9:34-10:54), v175 = 44 minuti (11:36-12:20), pubblicazione compresa. Tempi: difetti 11:20-11:34; novita' 1, 2 e 3 insieme 11:36-11:48 (prima: 14-30 minuti a salvataggio, 1-2 novita'); novita' 4 e 5 insieme 11:51-12:12, compreso un difetto trovato e corretto (folle invisibili); v176 (5 novita', fonti comprese): 57 minuti; v177: 13:19-13:36 e 13:38-pubblicazione. v178 (citta' all'aperto): 14:06-pubblicazione.
 
 - Fatte: Scala Santa e Orfeo (`294l`). La gabbia del 1576 e il cortile di Mantegna c'erano gia'. Statue degli apostoli sui mulini: manca la data.
 
