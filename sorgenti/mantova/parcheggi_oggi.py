@@ -1,5 +1,6 @@
 # parcheggi_oggi.py osm.json : aggiunge a mantova/strade.json i parcheggi in superficie di OpenStreetMap (da lanciare dopo strade_oggi.py)
 # k: [tipo 0 piazzale / 1 lungo la strada, fondo (0 asfalto, 2 ciottoli, -1 non detto), contorno dm, posti [x dm, z dm, gradi della macchina]]
+# f: arredo di strada nelle posizioni di OpenStreetMap {tipo:[x dm, z dm, variante]}: fon fontanelle, pan panchine (1 senza schienale), ces cestini, pal paletti (1 blocchi), pos cassette postali, tel cabine, pic tavoli da picnic, gio giochi
 # Contorni veri; posti calcolati (2,5 x 5 m, corsie da 6 m) nel verso che ne fa stare di piu', o in quello indicato in VERSO guardando la foto aerea
 import json,sys,math
 E=json.load(open(sys.argv[1]))['elements'];F='../../mantova/strade.json';D=json.load(open(F));B=json.load(open('../../mantova/base.json'))['strade']
@@ -69,4 +70,13 @@ for e in E:
         Q=[posti(g,a,False,0) for a in AA];P=Q[1] if len(Q)>1 and len(Q[1])>1.7*len(Q[0]) else Q[0]# di regola le file seguono il lato lungo, come si vede nella foto
     f=t.get('surface');fo=0 if f in('asphalt','concrete') else 2 if f and 'cobble' in f else 3 if f in('dirt','compacted','gravel','grass_paver') else -1
     K.append([1 if st else 0,fo,[I(v) for p in g for v in p],[[I(x),I(z),round(math.degrees(a))%180] for x,z,a in P]])
+f={}
+for e in E:
+    t=e.get('tags',{})
+    if e['type']!='node' or 'lat' not in e:continue
+    a,b=t.get('amenity'),t.get('barrier');k={'drinking_water':'fon','bench':'pan','waste_basket':'ces','post_box':'pos','telephone':'tel'}.get(a) or('pal' if b in('bollard','block') else 'pic' if t.get('leisure')=='picnic_table' else 'gio' if t.get('leisure')=='playground' else None)
+    if k:f.setdefault(k,[]).append([I(X(e['lon'])),I(Z(e['lat'])),1 if t.get('backrest')=='no' or b=='block' else 0])
+for e in E:# parchi giochi disegnati come aree: il centro
+    if e['type']=='way' and e.get('tags',{}).get('leisure')=='playground':g=e['geometry'][:-1];f.setdefault('gio',[]).append([I(X(sum(p['lon'] for p in g)/len(g))),I(Z(sum(p['lat'] for p in g)/len(g))),0])
+D['f']=f;print({k:len(v) for k,v in f.items()})
 D['k']=K;json.dump(D,open(F,'w'),separators=(',',':'));print('parcheggi',len(K),'posti',sum(len(k[3]) for k in K))

@@ -243,3 +243,4 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - Dopo `strade_oggi.py` lanciare SEMPRE anche `python3 -I parcheggi_oggi.py osm.json` (aggiunge `k`, i parcheggi; senza, spariscono). Se una fila e' girata male rispetto alla foto: una voce in `VERSO`.
 - `minori.inPK(x,z)` dice se un punto sta in un parcheggio; `minori.RT` le rotonde. Le auto ferme si aggiungono in 162 e si sfoltiscono da lontano (`sfollaDopo`).
 - three r128: non c'e' `geometry.applyQuaternion`; se due InstancedMesh usano lo stesso materiale e solo una ha i colori (`setColorAt`), i colori spariscono: un materiale per ciascuna.
+- `parcheggi_oggi.py` scrive anche `f`, l'arredo di strada (pezzi/163, panchine in 140). `minori.arr` ha le posizioni per tipo.
