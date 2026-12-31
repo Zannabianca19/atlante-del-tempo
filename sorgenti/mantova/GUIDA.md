@@ -104,3 +104,8 @@ In `299-fluido.js`: mentre si cammina, per ogni grado si misura quanto in alto c
 ## Vestiti della gente per epoca
 
 `220-vita-di-strada`: quattro mode (`MODE`, `COL0..3`): 0 oggi, 1 fino al 1630, 2 il 1770 (marsina, tricorno, calze chiare, cuffie), 3 il 1866 (giacca lunga, cilindro, panciotto; un uomo su quattro in maniche di camicia e cappello di paglia; scialli e gonne ampie). Le stesse mesh cambiano forma: nel 1866 `cest`, `sacc` e `secc` sono cappello di paglia e due scialli. Fogge generali del tempo, non documentate per Mantova.
+
+### Periferia di oggi (pezzo 165)
+- Recinti, siepi e cancelli lungo le strade fuori da `CT`: stile per casa (chiave = riquadro della casa), posizione vera del marciapiede, tipo verosimile. Auto nei vialetti dietro alcuni cancelli. Fermano chi cammina (`griglia` alta 1,4).
+- Rotoli di fieno: 44 prati veri scelti dalla foto aerea AGEA (tinta uniforme verde o dorata, niente alberi, cemento o acqua), numero verosimile. Non mettere alberi o colture inventate: gli alberi veri vengono gia' da `chiome.json`.
+- `prove/ronda.py out.png 8 seme 9 fuori` guarda solo le vie lontane dal centro.
