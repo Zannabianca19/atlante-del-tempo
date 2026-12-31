@@ -109,3 +109,7 @@ In `299-fluido.js`: mentre si cammina, per ogni grado si misura quanto in alto c
 - Recinti, siepi e cancelli lungo le strade fuori da `CT`: stile per casa (chiave = riquadro della casa), posizione vera del marciapiede, tipo verosimile. Auto nei vialetti dietro alcuni cancelli. Fermano chi cammina (`griglia` alta 1,4).
 - Rotoli di fieno: 44 prati veri scelti dalla foto aerea AGEA (tinta uniforme verde o dorata, niente alberi, cemento o acqua), numero verosimile. Non mettere alberi o colture inventate: gli alberi veri vengono gia' da `chiome.json`.
 - `prove/ronda.py out.png 8 seme 9 fuori` guarda solo le vie lontane dal centro.
+
+### Fabbriche e capannoni di oggi
+- In `010` gli edifici fuori dal centro larghi piu' di 2400 m2 e bassi, e tutta la fabbrica della cartiera, diventano `t=2`, `cap=1`: muri ciechi e tetto piano, niente persiane. Il corpo sospeso di Nervi e' il pezzo `289e` (il palazzo della mappa e' tolto da `EDI`). I gruppi con `mesh` propri vanno creati dopo l'unione delle parti (pezzi dal 2xx in poi), altrimenti serve `userData.m`.
+- `online.sh --esito` dice ONLINE solo quando GitHub Pages ha pubblicato davvero quel commit (`--sito` per controllarlo da solo): il 30 dicembre 2026 una pubblicazione era fallita senza che ce ne accorgessimo.
