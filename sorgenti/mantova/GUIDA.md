@@ -245,3 +245,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - three r128: non c'e' `geometry.applyQuaternion`; se due InstancedMesh usano lo stesso materiale e solo una ha i colori (`setColorAt`), i colori spariscono: un materiale per ciascuna.
 - `parcheggi_oggi.py` scrive anche `f`, l'arredo di strada (pezzi/163, panchine in 140). `minori.arr` ha le posizioni per tipo.
 - Specchi (294x): `CubeCamera` aggiornata una volta sola per epoca/notte quando ci si avvicina (pochi millisecondi, nessun costo dopo). L'altezza degli occhi di chi cammina e' HT+1,85: serve per le illusioni che funzionano da un punto solo.
+- Alberi dei viali e dei giardini in centro: `prove/chiome_viali.py [scrivi]` li cerca nella foto aerea (macchie verdi scure; alberelli tondi isolati) e li aggiunge a `chiome.json` senza ripetere quelli gia' presenti: la seconda volta non trova quasi niente. Confronto dall'alto mappa/foto: `prove/confronto.py "[(x,z),...]" mezzolato` -> /tmp/cmp.png.
+- `minori.picc`: oggetti piccoli di oggi (auto ferme, arredo) che sopra i 520 m non si disegnano. Aggiungerli li' quando sono tanti.
