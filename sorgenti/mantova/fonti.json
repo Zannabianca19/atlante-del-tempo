@@ -1329,6 +1329,24 @@
     "Accademia Nazionale Virgiliana, la fuga di Orsini (PDF)",
     "https://www.accademianazionalevirgiliana.org/ANV23/images/Mariangela/Multimedia/COVID19/2022/BARALDI-ORSINI.pdf"
    ]
+  ],
+  "racchetta": [
+   [
+    "Finestre sull'Arte, alle origini del tennis",
+    "https://www.finestresullarte.info/opere-e-artisti/alle-origini-del-tennis-gioco-della-racchetta-nelle-opere-del-cinquecento"
+   ]
+  ],
+  "zecca": [
+   [
+    "Finestre sull'Arte, il ducato di Pio II",
+    "https://www.finestresullarte.info/musei/mantova-palazzo-ducale-acquisisce-un-esclusiva-moneta-d-oro-dello-stato-pontificio"
+   ]
+  ],
+  "arazzi": [
+   [
+    "Lombardia Beni Culturali, gli arazzi degli Apostoli",
+    "https://lombardiabeniculturali.it/opere-arte/schede-complete/MN020-00082"
+   ]
   ]
  },
  "stanze": {
@@ -1341,6 +1359,10 @@
   "locscalasanta": "nani",
   "locscalasantaoggi": "nani",
   "locorfeo": "orfeo",
-  "loccella": "cella"
+  "loccella": "cella",
+  "locracchetta": "racchetta",
+  "loczecca": "zecca",
+  "locarazzi": "arazzi",
+  "locarazzioggi": "arazzi"
  }
 }
