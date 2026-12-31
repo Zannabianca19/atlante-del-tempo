@@ -28,22 +28,22 @@ for(const[a,b]of[[[180.5,973],[187,973.5]],[[153.8,968.5],[159.5,970.5]]]){const
 for(const[x0,x1]of[[159.5,168.6],[171.4,180.5]])griglia([[[x0,963],[x1,963],[x1,983],[x0,983]]],10,1600,{f:1901});
 
 // ======== PONTE DEI MULINI: torre di Porta Mulina, galleria coperta e dodici mulini, fino ai bombardamenti del 1944
-{const PP=[[-391,-1019],[-397.8,-1051.4],[-442.5,-1250.6],[-499.5,-1536.2]],D=(s,o=0)=>{for(let k=1;k<4;k++){const a=PP[k-1],b=PP[k],l=Math.hypot(b[0]-a[0],b[1]-a[1]);if(s<=l||k===3){const x=(b[0]-a[0])/l,z=(b[1]-a[1])/l;return[a[0]+x*s-z*o,a[1]+z*s+x*o]}s-=l}},box4=(s0,s1,o0,o1)=>[[D(s0,o0),D(s1,o0),D(s1,o1),D(s0,o1)]],X={f:1944},N=12,LB=26,S0=62,Y=(s)=>{const p=D(s);return HT(p[0],p[1])};minori.dighe=(x,z)=>{for(let s=44;s<380;s+=6){const p=D(s,5);if(Math.hypot(p[0]-x,p[1]-z)<24)return true}return false};
+{const PP=[[-391,-1019],[-397.8,-1051.4],[-442.5,-1250.6],[-499.5,-1536.2]],D=(s,o=0)=>{for(let k=1;k<4;k++){const a=PP[k-1],b=PP[k],l=Math.hypot(b[0]-a[0],b[1]-a[1]);if(s<=l||k===3){const x=(b[0]-a[0])/l,z=(b[1]-a[1])/l;return[a[0]+x*s-z*o,a[1]+z*s+x*o]}s-=l}},box4=(s0,s1,o0,o1)=>[[D(s0,o0),D(s1,o0),D(s1,o1),D(s0,o1)]],X={f:1944},N=12,LB=26,S0=62,Y=(s)=>{const p=D(s);return HT(p[0],p[1])};minori.muliD=D;minori.dighe=(x,z)=>{for(let s=44;s<380;s+=6){const p=D(s,5);if(Math.hypot(p[0]-x,p[1]-z)<24)return true}return false};
 // torre
 {const p=D(56),q=Y(56);g=nasce(p[0],p[1],1190);g.userData.f=1900;for(const t of[0,1]){const L=t?fronte(D(61.5,5.5),D(61.5,-5.5),q):fronte(D(50.5,-5.5),D(50.5,5.5),q),c=L/2;arco(0,L,20,c,2,4,1.2,'luM',-1.2);spes(semi(c,4,2,2.5,0,Math.PI,14),.12,'cotto',0,0,0);merli(L,21.2,-.05,'luM',1.5,.9,1.6,.5);B(c,.12,L+.5,.5,1.2,'luM',20);for(let k=0;k<11;k++)B(L*(k+.5)/11,.1,.3,.4,.5,'cotto',19.5);for(let k=0;k<6;k++)apre(1.6+(L-3.2)*k/5,17.3,.04,.55,1,.27);B(c,.05,L-.8,.14,.2,'cotto',16.8);for(const e of[-1,1])RQ(c+e*1.5,8,.04,.3,4.5);apre(c,13.4,.04,.9,1.6,.45)}
 for(const e of[-1,1]){const L=e>0?fronte(D(50.5,5.5),D(61.5,5.5),q):fronte(D(61.5,-5.5),D(50.5,-5.5),q),c=L/2;B(c,-.6,L-.1,1.2,21.2,'luM',-1.2);B(c,.12,L+.5,.5,1.2,'luM',20);merli(L,21.2,-.05,'luM',1.5,.9,1.6,.5);for(let k=0;k<11;k++)B(L*(k+.5)/11,.1,.3,.4,.5,'cotto',19.5);for(let k=0;k<6;k++)apre(1.6+(L-3.2)*k/5,17.3,.04,.55,1,.27);B(c,.05,L-.8,.14,.2,'cotto',16.8);apre(c,13.4,.04,.9,1.6,.45)}
 {const L=fronte(D(50.5,-5.5),D(50.5,5.5),q);B(L/2,-5.5,L-1,10,.3,'wood',19.8);B(L/2,-5.5,L-2,9,.2,'wood',7)}fine();griglia(box4(50.5,61.5,-5.5,-2.1),20,1190,{f:1900});griglia(box4(50.5,61.5,2.1,5.5),20,1190,{f:1900})}
 // campate della galleria, una per mulino
 const paletta=new T.BoxGeometry(1.1,5,.12);
-for(let i=0;i<N;i++){const s0=S0+i*LB,s1=s0+LB,sm=s0+13,pm=D(sm),q=Y(sm);g=nasce(pm[0],pm[1],1190);g.userData.f=1944;const L=fronte(D(s0),D(s1),q),p=L/4;
+for(let i=0;i<N;i++){const s0=S0+i*LB,s1=s0+LB,sm=s0+13,pm=D(sm),q=Y(sm);g=nasce(pm[0],pm[1],1230);g.userData.f=1944;const L=fronte(D(s0),D(s1),q),p=L/4;
 for(let k=0;k<4;k++){const c=(k+.5)*p;for(const z of[-4.6,4.2]){arco(k*p,(k+1)*p,6.2,c,1.6,2.6,.4,'luS',z,-2,8);B(c,z+.2,3.2,.3,.95,'luS',0);B(c,z+.2,3.3,.45,.1,'stone',.95)}B(k*p+.1,0,.3,8.6,.36,'wood',5.7);B(c,0,.24,8.6,.3,'wood',5.75)}
 B(L/2,0,L+.1,10.4,.12,'wood',6.12);F(L/2,0,L+.2,10.6,2.7,6.2,0,'coppo');B(L/2,4.65,L,.2,.25,'cotto',5.7);B(L/2,-4.65,L,.2,.25,'cotto',5.7);
-griglia(box4(s0,s1,4,4.7),6,1190,X);griglia(box4(s0,s1,-4.7,-4),6,1190,X);
+griglia(box4(s0,s1,4,4.7),6,1230,X);griglia(box4(s0,s1,-4.7,-4),6,1230,X);
 // mulino verso il lago di Mezzo: arriva all'acqua, con la ruota sul fianco
 let d=8,w=null;for(;d<34;d++){const a=D(sm,d);if(inA(a[0],a[1]))break}d=Math.min(d+1.5,32);{const a=D(sm,d+2),k=AC.findIndex((r,j)=>inP(a[0],a[1],r[0]));w=k<0?q-3:BASE.liv[k]/10}
 const wd=12.5+hsh(i,2,9)*2,dp=d-4.7,h=7.6+hsh(i,5,9)*1.6,mz=4.7+dp/2,m=i%3===1?'pgI':'luS',x=L/2;B(x,mz,wd,dp,h+4,m,-4);B(x,mz,wd+1.1,dp+1.1,.14,'cotto',h-.08);F(x,mz,dp+1.2,wd+1.2,3.1,h,Math.PI/2,'coppo');
 for(const e of[-1,1])for(let k=0;k<Math.floor(dp/4);k++){const z=6.8+k*4;for(const[y,hh]of[[1.4,1.3],[4.9,1.4]]){RQ(x+e*(wd/2+.05),y,z,.95,hh,e*Math.PI/2);}}for(let k=0;k<4;k++){const xx=x+(k-1.5)*wd/4;vetro(xx,1.3,4.7+dp+.05,.95,1.4,2,2);vetro(xx,4.9,4.7+dp+.05,.95,1.4,2,2)}B(x,4.75+dp,wd+.1,.12,.2,'cotto',3.8);apre(x,h+.5,4.7+dp+.06,1,1.3,.5);
-griglia(box4(s0+x-wd/2,s0+x+wd/2,4.7,d),h,1190,X);
+griglia(box4(s0+x-wd/2,s0+x+wd/2,4.7,d),h,1230,X);
 const rx=x+wd/2+.95,rz=4.7+dp-1.6,ry=w+1.5-q;for(const e of[-.5,.5])ad(new T.TorusGeometry(2.45,.1,5,20),'wood',rx+e,ry,rz,Math.PI/2);for(let k=0;k<6;k++)ad(paletta.clone().rotateX(k*Math.PI/6),'wood',rx,ry,rz);ad(new T.CylinderGeometry(.18,.18,2.4,8).rotateZ(Math.PI/2),'pBruna',rx-.4,ry,rz);fine();
 // statua dell'apostolo in una nicchia, sul lato interno verso il lago Superiore (lavori del Settecento)
 g=nasce(pm[0],pm[1],1752);g.userData.f=1944;fronte(D(s0),D(s1),q);{const X0=x,z=-4.16;RQ(X0,1.1,z,1.7,3.9,0,'pgC');apre(X0,1.4,z+.03,1.2,3.1,.6,'dark');B(X0,z+.25,1.5,.6,.3,'stone',1.15);ad(new T.CylinderGeometry(.22,.36,1.55,9),'stone',X0,2.25,z+.3);ad(new T.SphereGeometry(.3,9,7),'stone',X0,2.95,z+.3,0,[1.15,.7,.8]);ad(new T.SphereGeometry(.17,9,7),'stone',X0,3.35,z+.32);B(X0+.3,z+.42,.12,.12,.8,'stone',2.1)}fine()}

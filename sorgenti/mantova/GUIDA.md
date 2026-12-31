@@ -205,3 +205,7 @@ Visitatori degli interni (`290`, `ospiti3`): fino al 1700 tunica, cintura, borsa
 5. Segnare in PIANO.md ora di inizio e fine di ogni novita'. Se con questo metodo aumentano i difetti, si torna indietro.
 
 Cortili e stanze (`294g`): una stanza a cielo aperto si fa con lo sfondo azzurro; testi diversi secondo il punto con `lug` + `zona(p)`. Per oggi la porta va in `minori.loc`, per il passato in `minori.portA`. Per guardare una stanza da un altro punto: sostituire `p:[...]` al volo con `g.route`, senza toccare i file.
+
+**Metodo di lavoro (Stefano, 31 dicembre 2026):** i metodi sicuri per andare piu' veloci si applicano senza chiedere, e glieli si comunica in poche parole. Sicuro = non toglie controlli prima di pubblicare, non toglie la verifica delle fonti, alla mappa mette mano uno solo. Piu' agenti costruttori sulla mappa: no; un agente per un pezzo staccato in un file suo: possibile, da provare su una stanza sola.
+Folle di figure ferme: usare una figura semplice (poche centinaia di punti), non `uomo` intero (circa 6000 punti l'uno).
+`299-fluido`: le folle dentro un gruppo spostato o ruotato non si sfoltiscono (le posizioni sarebbero sbagliate e la folla spariva camminando): `minori.fuoriPosto` le elenca.

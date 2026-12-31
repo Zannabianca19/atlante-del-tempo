@@ -1,9 +1,9 @@
 # Mantova in 3D: piano
 
 ## Punto della situazione (31 dicembre 2026)
-Online: v174 (31 dicembre), 52 segreti. **Novita' pronte ma non pubblicate: 3 su 5** (Cortile dei Cani, lapide del 1190, cippo di Calvi; 55 segreti nel ramo lavoro) (aggiornare qui; regola in GUIDA.md).
+Online: v175 (31 dicembre), 57 segreti. **Novita' pronte ma non pubblicate: 0 su 5** (aggiornare qui; regola in GUIDA.md).
 Desideri di Stefano: informazioni a 360 gradi mentre si cammina, cose particolari che fanno venire voglia di esplorare, locali tutti diversi, un giorno gli interni, massima fedelta', e che resti fluida.
-Prossime idee: 1) casa del boia a San Nicolo' (leggenda); 2) arco di Napoleone del 1805 sul corso (Marconi; fondazionebam.it); 3) festa di Virgilio del 21 marzo 1801 in piazza Virgiliana, busto sulla quadriga sotto un arco a tre fornici (SIRBeC M0230-00187). Poi: apertura piu' veloce, giro con ronda.py nelle epoche passate dentro la citta', altre vie piu' varie. Fonte di partenza per 1: mantovastoria.it, "5 luoghi per ritrovarsi in una Mantova oscura".
+Prossime idee: 1) mastio del ponte dei Mulini (guardare le immagini delle schede); 2) casa del boia a San Nicolo' (leggenda); poi apertura piu' veloce, giro con ronda.py nelle epoche passate dentro la citta', altre vie piu' varie.
 In attesa di Stefano: foto delle vie di oggi (le fa lui e le manda poco per volta; hanno la precedenza sulle novita' inventate, vedi GUIDA.md), prova sul telefono vero (fluidita', Seguimi), foto dell'ospedale (non si pubblicano).
 Imprecisioni note: Pescherie gia' presenti nel 1535 (sono del 1536); posizioni indicative dove la scheda lo dice.
 
@@ -19,11 +19,11 @@ Ricerche fatte da un agente il 31 dicembre 2026 (lette attraverso un riassunto a
 - **Mastio del ponte dei Mulini**: fortificava il "sorattore" (sfioratore fra lago Superiore e di Mezzo); 1544, rifatto nel 1743, demolito nel 1854 (guida "Mantova fortezza"). Quindi 1630 e 1770. Forma, altezza e distanza dalle mura non trovate: guardare il ponte dipinto nella Galleria dei Frutti (ICCD13695881) e la stampa del 1829 (lombardiabeniculturali.it/stampe/schede-complete/M0250-00010). Lapide del 1190 FATTA (`289i`): alla porta del ponte, sul muro di sinistra (100 x 200 cm, 29 esametri; al museo dal 1853; scheda M0250-00813).
 - **Calvi** (cippo FATTO, `289i`): scena non rappresentata (nessuna testimonianza trovata su ora, folla, patibolo). Il cippo di oggi si': marmo rosa, 2,40 m, base 1,14, colonna e bandiera con LIBERTA', vicino alla rocca di Sparafucile (scheda M0250-00769). Giorno: 4 luglio per guida e schede, 5 per la Treccani.
 
-- **Festa di Virgilio, 21 marzo 1801** (PROSSIMA NOVITA'): lombardiabeniculturali.it/stampe/schede-complete/M0230-00187 (arco effimero a tre fornici, quadriga con il busto di bronzo sotto, soldati francesi, palco delle autorita'; un bambino sotto il palco, due cani a sinistra), opere-arte M0260-00007 (dedica "Ai bravi della Liguria, di Marengo, del Mincio, dell'Arno"), stampe XA120-00001 (colonna con festoni). Busto su colonna smontato nel 1821. Misure e colori sconosciuti. Epoca piu' vicina: 1770 o 1866, da mostrare con una scena.
+- **Festa di Virgilio, 1801**: FATTA (`294h`), epoca 1770.
 - **Arco di Napoleone 1805**: nessuna fonte trovata, NON costruire.
-- Imprecisione da correggere: i mulini del ponte arrivano nel 1229-30 (scheda ICCD13695881), nella mappa ci sono gia' dal 1190.
+- Mulini del ponte dal 1230 e cantiere del 1190: FATTO (`293k`).
 
-Tempi: difetti 11:20-11:34; novita' 1, 2 e 3 insieme 11:36-11:48 (prima: 14-30 minuti a salvataggio, 1-2 novita').
+Tempi: difetti 11:20-11:34; novita' 1, 2 e 3 insieme 11:36-11:48 (prima: 14-30 minuti a salvataggio, 1-2 novita'); novita' 4 e 5 insieme 11:51-12:12, compreso un difetto trovato e corretto (folle invisibili).
 
 (Fonti indicate da Stefano: da leggere prima di costruire.)
 
