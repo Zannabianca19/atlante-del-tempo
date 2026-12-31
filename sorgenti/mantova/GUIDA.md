@@ -132,3 +132,6 @@ Fluidita' (299): da lontano si saltano i pezzi piccoli (`gr`), sul telefono oltr
 
 ### Edifici stimati (31 dicembre 2026)
 `prove/tetti_bordi.py scrivi` aggiunge a edifici.json gli edifici con `"st":1` dove i dati della Regione in mappa finiscono (z > 2100): un classificatore impara dagli edifici veri e legge i tetti nella foto. La quota `b` si calcola in `010`.
+
+### Locali con una particolarita' (31 dicembre 2026)
+Ogni locale di oggi (`minori.loc`) riceve `an` (tema fra i 14 di `ANIME` in `294`, scelto perche' i vicini siano diversi) e `se` (seme: colori, clienti, sala specchiata). La sala si costruisce entrando (`loc<v>_<se>`), se ne tengono 5. `S5.userData.vive` anima trenino, pesci, pendolo. Prova: `prove/anime.py`.
