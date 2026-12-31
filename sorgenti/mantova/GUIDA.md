@@ -231,3 +231,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - Terreno sopra un'acqua che in quell'epoca non c'e': `piano([poligono],5,materiale con userData.lago===1,1/13000)` piu' l'attributo `aL` a zero.
 - Funzioni chiuse in un blocco (`q0`, `foro`, `raggi` di pezzi/030) si usano dagli altri pezzi con `const{q0,foro,raggi}=MN.K`. `foro` e simili guardano verso chi ha `a` a sinistra: se cornici e finestre finiscono dentro, scambiare i due estremi.
 - Se la mappa non parte, `viv.py` ora stampa l'errore della console (riga `CON`).
+- Foto aerea contro pianta: `mantova/orto/orto-centro.jpg`, 2 punti al metro, origine (-960,-940). Attenzione: i tetti cadono verso sud di circa 0,45 m per metro d'altezza; prima di dire che un edificio e' spostato o piu' lungo togliere questa pendenza.
+- `minori.corteoR` ora vale anche per legna, botti e panni di strada (pezzi/220). Le scene nuove lo allungano con la loro zona.

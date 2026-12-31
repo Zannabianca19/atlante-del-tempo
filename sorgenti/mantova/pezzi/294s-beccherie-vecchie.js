@@ -1,0 +1,32 @@
+// ---- LE BECCHERIE VECCHIE: i banchi dei macellai in via Giustiziati, prima che Giulio Romano li portasse sul Rio. Fonti in SEGRETI.md
+// Documentati: il macello stava in via Giustiziati fino al 1536 (Lombardia Beni Culturali), "vicino al Ghetto" (Giulio Romano 1989). Immaginati: aspetto dei banchi, persone, animali, il punto preciso della via
+{const M=minori.mat3,uni3=minori.uni3,uomo=minori.uomo,mV=new T.MeshLambertMaterial({vertexColors:true,side:T.DoubleSide}),bx=(w,h,d)=>new T.BoxGeometry(w,h,d),cy=(a,b,h,n=8)=>new T.CylinderGeometry(a,b,h,n),sf=(r,n=8)=>new T.SphereGeometry(r,n,6),PI=Math.PI,Y0=1300,F0=1536,LE='#6f5034',L2='#8f6b45',CA='#a8503f',C2='#8f3f34',GR='#e8d6bd',
+U=[.7315,-.6818],V=[.6818,.7315],O=[121.5-V[0]*4.75,-177.5-V[1]*4.75],W=(x,z)=>[O[0]+U[0]*x+V[0]*z,O[1]+U[1]*x+V[1]*z],HB=HT(...W(8,1.5)),Y=(x,z)=>HT(...W(x,z))-HB,g=new T.Group();
+g.userData={y:Y0,f:F0};g.position.set(O[0],HB,O[1]);g.rotation.y=Math.atan2(V[0],V[1]);S.add(g);minori.push(g);
+const L=[],b=(q,c,...m)=>L.push([q,c,M(...m)]),P=4.1,TE=['#8c3a30','#b8a070','#5f6a4a','#94613a'];
+for(let i=0;i<4;i++){const x=i*P,y=Y(x+1.7,1.2);for(const e of[0,3.4]){b(cy(.06,.07,2.35),LE,x+e,y+1.15,2.1);b(cy(.06,.07,2.9),LE,x+e,y+1.4,.15)}
+b(bx(3.9,.05,2.75),TE[i],x+1.7,y+2.62,1.25,0,.235);b(bx(3.9,.3,.04),TE[i],x+1.7,y+2.14,2.58);for(let k=0;k<9;k++)b(bx(.2,.16,.045),k%2?TE[i]:'#d9cba8',x-.1+k*.45,y+1.93,2.59);
+b(bx(3.3,.1,.85),L2,x+1.7,y+.88,1.75);b(bx(3.3,.55,.05),LE,x+1.7,y+.56,2.12);for(const e of[.15,3.25])for(const z of[1.42,2.08])b(bx(.09,.86,.09),LE,x+e,y+.43,z);
+b(bx(3.4,.08,.08),LE,x+1.7,y+2.28,.75);
+// appesi: prosciutti, mezzene chiare, salsicce, polli
+for(let k=0;k<7;k++){const X=x+.25+k*.48,t=(k*3+i*2)%5;b(cy(.012,.012,.16,4),'#3a3a3c',X,y+2.18,.75);if(t<2){b(sf(.15),t?CA:'#b86a4c',X,y+1.82,.75,0,0,0,[.8,1.6,.62]);b(sf(.12),GR,X+.02,y+1.98,.78,0,0,0,[.7,1,.55]);b(cy(.035,.04,.14,6),GR,X,y+2.1,.75)}else if(t===2){for(let j=0;j<6;j++)b(sf(.055,6),j%2?'#a4483a':'#b4573f',X+Math.sin(j*1.1)*.07,y+2.04-j*.1,.75,0,0,.5,[1,1.5,1])}else if(t===3){b(bx(.3,.92,.1),CA,X,y+1.62,.75);b(bx(.3,.9,.03),GR,X,y+1.62,.81);for(let j=0;j<5;j++)b(bx(.27,.02,.035),C2,X,y+1.32+j*.15,.825)}else{b(sf(.12),'#e3c59a',X,y+1.88,.75,0,0,0,[.8,1.35,.8]);for(const e of[-.05,.05])b(cy(.018,.018,.18,5),'#d8a850',X+e,y+2.08,.75);b(cy(.03,.02,.2,6),'#e3c59a',X,y+1.66,.77)}}
+// sul banco
+for(let k=0;k<5;k++){const X=x+.45+k*.42;b(sf(.13),k%2?CA:C2,X,y+.99,1.72+(k%2)*.12,k,0,0,[1.35,.5,.85]);b(sf(.09),GR,X+.05,y+1.02,1.7+(k%2)*.12,k,0,0,[1.2,.4,.6])}
+b(cy(.02,.02,.42,5),'#4a4a4c',x+2.75,y+1.14,1.75);b(bx(.5,.02,.02),'#4a4a4c',x+2.75,y+1.34,1.75,0,0,.08);for(const e of[-.22,.22]){b(cy(.09,.07,.03,10),'#b08a4a',x+2.75+e,y+1.1+e*.08,1.75);b(cy(.004,.004,.22,3),'#4a4a4c',x+2.75+e,y+1.22+e*.08,1.75)}
+b(cy(.34,.38,.72,12),L2,x+3.0,y+.36,.75);b(cy(.33,.33,.02,12),'#c9a77a',x+3.0,y+.73,.75);
+griglia([[W(x-.1,.1),W(x+3.5,.1),W(x+3.5,2.2),W(x-.1,2.2)]],2.7,Y0,{f:F0})}
+// recinto con le pecore, abbeveratoio
+const RX=4*P+.4,ry=Y(RX+1.4,1.6);for(const[x,z]of[[0,.2],[1.5,.2],[3,.2],[0,2.6],[1.5,2.6],[3,2.6]])b(cy(.05,.06,1.1,6),LE,RX+x,ry+.5,z);for(const h of[.4,.85]){for(const z of[.2,2.6])b(bx(3.1,.08,.05),L2,RX+1.5,ry+h,z);for(const x of[0,3])b(bx(.05,.08,2.45),L2,RX+x,ry+h,1.4)}b(bx(1.2,.3,.4),LE,RX+.8,ry+.15,.5);b(bx(1.1,.03,.3),'#5f7f86',RX+.8,ry+.29,.5);
+griglia([[W(RX,.2),W(RX+3,.2),W(RX+3,2.6),W(RX,2.6)]],1.1,Y0,{f:F0});
+const pecora=(X,z,r,c)=>{const q=(e,k,m)=>L.push([e,k,M(X,ry,z,r).multiply(m)]);q(sf(.3,9),c,M(0,.55,0,0,0,0,[1,.85,1.5]));for(let i=0;i<9;i++)q(sf(.14,6),c,M(Math.cos(i*2.4)*.2,.6+Math.sin(i*1.9)*.13,-.36+i*.09));q(sf(.12),'#d8c9b0',M(0,.74,.5,0,.4,0,[.8,.9,1.35]));for(const e of[-1,1]){q(sf(.05,6),'#c9b8a0',M(e*.12,.78,.44,0,0,e*.5,[1.6,.6,.8]));for(const w of[-.26,.24])q(cy(.035,.03,.34,5),'#5a4a3c',M(e*.13,.17,w))}};pecora(RX+.8,1.5,.5,'#e8dfcc');pecora(RX+1.9,1.1,-1.1,'#ddd2ba');pecora(RX+2.2,1.95,2.2,'#e4dac4');
+// un cane che aspetta
+{const q=(e,k,m)=>L.push([e,k,M(6.1,Y(6.1,3.2),3.25,PI).multiply(m)]),c='#8a6238';q(sf(.17),c,M(0,.36,-.08,0,-.6,0,[.85,1.7,.95]));q(sf(.12),c,M(0,.74,.1));q(cy(.045,.06,.15,6),c,M(0,.72,.24,0,PI/2));q(sf(.025,5),'#1c1614',M(0,.74,.32));for(const e of[-1,1]){q(bx(.05,.12,.03),'#6a4828',M(e*.09,.82,.06,0,0,-e*.4));q(cy(.03,.03,.42,5),c,M(e*.07,.21,.12));q(sf(.09,6),c,M(e*.11,.12,-.16,0,0,0,[.7,.9,1.4]))}q(cy(.02,.03,.34,5),c,M(0,.1,-.4,0,PI/2-.3))}
+// persone
+const pos=(t,x,z,r)=>{const y=Y(x,z);for(const[e,c,k]of t){const m=M(x,y,z,r);L.push([e,c,k?m.multiply(k):m])}},GRE=[[bx(.36,.62,.03),'#e4dcc8',M(0,1.02,.16)],[bx(.4,.05,.24),'#cfc4aa',M(0,1.2,.05)]];
+pos(uomo({c:'#7a5a3a',k:'#4a4038',a:[-.9,-.5],o:[.05,.05],cap:'velo',cc:'#e6ddc8'}).concat(GRE),P+1.4,.95,0);pos(uomo({c:'#5a6a4a',k:'#4a3a30',a:[-1.2,-.2],o:[-.1,.1],cap:'berr',cc:'#7a2a22'}).concat(GRE),2*P+1.7,.95,.1);
+pos(uomo({v:1,c:'#6a4a5a',cap:'velo',a:[-.9,-.4],o:[0,.1]}).concat([[cy(.17,.13,.2,10),'#a5854a',M(.27,.88,.12)]]),P+1.3,3.05,PI+.1);pos(uomo({v:1,c:'#8a6a3a',cap:'velo',cc:'#d9cba8',a:[-.3,-1],o:[.05,0]}),2*P+2.2,3.1,PI-.2);pos(uomo({c:'#4a5f78',k:'#5a4a3a',a:[-.3,-.2],cap:'berr',cc:'#2f3a4a'}),3*P+1,3.2,PI+.3);pos(uomo({c:'#8a7048',k:'#4a4038',a:[-.7,-.7],cap:'paglia'}),RX+3.7,1.5,-PI/2);
+{const o=new T.Mesh(uni3(L),mV);o.castShadow=o.receiveShadow=true;g.add(o)}
+// due macellai che lavorano al ceppo
+const BR=[];for(const[i,c]of[[0,'#8a4a3a'],[3,'#6a5a48']]){const x=i*P+2.6,z=.42,y=Y(x,z),t=uomo({c,k:'#4a4038',a:[0,-.6],o:[0,-.05],cap:'velo',cc:'#e6ddc8'}).concat(GRE),k=t.findIndex(q=>q[2]&&q[2].elements[13]>1.4&&q[2].elements[12]<0);t.splice(k,2);const o=new T.Mesh(uni3(t),mV);o.position.set(x,y,z);o.rotation.y=.5;o.castShadow=true;g.add(o);const a=new T.Group();a.position.copy(o.position);a.rotation.y=.5;const m=new T.Mesh(uni3([[bx(.09,.55,.1),c,M(0,-.25,0)],[sf(.055),'#d9a882',M(0,-.56,0)],[cy(.018,.018,.16,5),LE,M(0,-.58,.1,0,PI/2)],[bx(.02,.13,.24),'#b9bcbe',M(0,-.62,.28)]]),mV);m.position.set(-.21,1.43,.02);a.add(m);g.add(a);BR.push(m)}
+minori.becchiV=W(P*1.5,4.6);minori.scene.push({g,c:W(9,1),R:small?70:110,f:t=>BR.forEach((m,i)=>{const s=((t*.0009+i*.43)%1+1)%1;m.rotation.x=s<.75?-1-1.2*(s/.75):-2.2+1.35*((s-.75)/.25)})});
+{const v=minori.corteoR;minori.corteoR=(x,z)=>annoV>=Y0&&annoV<F0&&(()=>{const u=(x-O[0])*U[0]+(z-O[1])*U[1],w=(x-O[0])*V[0]+(z-O[1])*V[1];return u>-1&&u<21&&w<4&&w>-1})()||(v?v(x,z):false)}}
