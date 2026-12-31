@@ -26,7 +26,9 @@ jobs:
           way["leisure"~"^(park|garden|pitch|stadium)$"]($B);relation["leisure"="park"]($B);
           way["landuse"~"^(grass|forest|cemetery)$"]($B);way["natural"~"^(wood|wetland|scrub)$"]($B);relation["natural"~"^(wood|wetland)$"]($B);
           way["barrier"="city_wall"]($B);way["place"="square"]($B);node["natural"="tree"]($B);
-          node["highway"~"^(crossing|traffic_signals|stop|give_way|bus_stop|mini_roundabout)$"]($B);node["amenity"~"^(bicycle_parking|bicycle_rental)$"]($B);way["amenity"="parking"]($B);way["area:highway"]($B);relation["route"="bicycle"]($B););
+          node["highway"~"^(crossing|traffic_signals|stop|give_way|bus_stop|mini_roundabout)$"]($B);node["amenity"~"^(bicycle_parking|bicycle_rental)$"]($B);way["amenity"="parking"]($B);way["area:highway"]($B);
+          node["barrier"~"^(bollard|block|lift_gate)$"]($B);node["amenity"~"^(bench|drinking_water|fountain|waste_basket|clock|post_box|telephone|recycling|charging_station|taxi|public_bookcase|vending_machine)$"]($B);
+          node["historic"]($B);way["historic"]($B);node["tourism"~"^(artwork|information|viewpoint)$"]($B);way["tourism"="artwork"]($B);node["man_made"~"^(flagpole|water_well|surveillance)$"]($B);node["emergency"="defibrillator"]($B);node["leisure"="picnic_table"]($B);node["highway"="street_lamp"]($B);way["leisure"="playground"]($B);node["leisure"="playground"]($B);relation["route"="bicycle"]($B););
           out geom;
           Q
           ok=0
