@@ -1,5 +1,5 @@
 # strade_oggi.py osm.json : dai dati OpenStreetMap completi (procedura GitHub "Mappa di Mantova da OpenStreetMap", ramo dati-mantova) a mantova/strade.json
-# v: per ogni strada di base.json (stesso ordine) {indice:[senso unico 0/1/-1, corsie, larghezza dm, fondo, rotonda]}
+# v: per ogni strada di base.json (stesso ordine) {indice:[senso unico 0/1/-1, corsie, larghezza dm, fondo, rotonda, limite km/h]}; s, p, y: semafori, stop, dare precedenza [x, z, verso 1/-1 rispetto alla linea, 0 non detto]
 # c: ciclabili [larghezza dm, fondo, tipo 0 solo bici / 1 bici e pedoni / 2 corsia sulla strada, ponte, linea]; a: attraversamenti [x,z,1 con strisce]; s: semafori; p: stop; r: rastrelliere
 import json,sys,re,math
 E=json.load(open(sys.argv[1]));T=E['osm3s']['timestamp_osm_base'][:10];E=E['elements']
@@ -35,10 +35,12 @@ for i,(w,k,d,l) in enumerate(B):
     if not t or k==1:continue
     o=t.get('oneway');u=-1 if o=='-1' else 1 if o=='yes' or t.get('junction')=='roundabout' else 0;c=int(num(t.get('lanes')));W=num(t.get('width'))
     if not W and k==0 and c:W=max(3.6,c*3.25+(.8 if c>1 else .9))
-    r=[u,c,I(W),FO(t),1 if t.get('junction')=='roundabout' else 0]
-    if r!=[0,0,0,-1,0]:V[i]=r
+    r=[u,c,I(W),FO(t),1 if t.get('junction')=='roundabout' else 0,int(num(t.get('maxspeed')))]
+    if r!=[0,0,0,-1,0,0]:V[i]=r
 P=lambda f:[[I(X(e['lon'])),I(Z(e['lat']))] for e in E if e['type']=='node' and f(e.get('tags',{}))]
+VE=lambda t:{'forward':1,'backward':-1}.get(t.get('direction') or t.get('traffic_signals:direction'),0)
+Q=lambda k:[[I(X(e['lon'])),I(Z(e['lat'])),VE(e['tags'])] for e in E if e['type']=='node' and e.get('tags',{}).get('highway')==k]
 att=[[I(X(e['lon'])),I(Z(e['lat'])),0 if e['tags'].get('crossing') in('no','unmarked') or e['tags'].get('crossing:markings')=='no' else 1] for e in E if e['type']=='node' and e.get('tags',{}).get('highway')=='crossing']
-D=dict(data=T,v=V,c=C,a=att,s=P(lambda t:t.get('highway')=='traffic_signals'),p=P(lambda t:t.get('highway')=='stop'),r=P(lambda t:t.get('amenity') in('bicycle_parking','bicycle_rental')))
+D=dict(data=T,v=V,c=C,a=att,s=Q('traffic_signals'),p=Q('stop'),y=Q('give_way'),r=P(lambda t:t.get('amenity') in('bicycle_parking','bicycle_rental')))
 json.dump(D,open('../../mantova/strade.json','w'),separators=(',',':'));km=lambda t:sum(math.dist(c[4][i:i+2],c[4][i+2:i+4]) for c in C if c[2]==t for i in range(0,len(c[4])-2,2))/10000
 print(T,'strade',len(V),'ciclabili',len(C),'km solo bici %.1f, con pedoni %.1f, corsie %.1f'%(km(0),km(1),km(2)),'attraversamenti',len(att),'con strisce',sum(a[2] for a in att),'semafori',len(D['s']),'stop',len(D['p']),'rastrelliere',len(D['r']))
