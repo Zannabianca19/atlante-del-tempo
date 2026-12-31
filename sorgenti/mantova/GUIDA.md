@@ -129,3 +129,6 @@ Gli alberi veri si disegnano tutti (prima solo entro 1500 m): lontano dal centro
 ### Forte di Pietole (31 dicembre 2026)
 `196` = `FORTE` (tracciato, `H(x,z,anno)` quota aggiunta al terreno, `fosso`, `zona`, porte `G`); `minori.alto` la somma, quindi si cammina sui terrapieni. `289h` disegna. In `010` il rilievo ora ha 8 maglie in piu' per lato che si addolciscono (`PR`, `RL0` = griglia di prima, usata dai campi).
 Fluidita' (299): da lontano si saltano i pezzi piccoli (`gr`), sul telefono oltre 700 m anche gli arredi di oggi (`og`); le tessere del terreno sono piu' grandi (700 m, 1100 sul telefono). Guardando la citta' da fuori: da 2796 a 1140 disegni.
+
+### Edifici stimati (31 dicembre 2026)
+`prove/tetti_bordi.py scrivi` aggiunge a edifici.json gli edifici con `"st":1` dove i dati della Regione in mappa finiscono (z > 2100): un classificatore impara dagli edifici veri e legge i tetti nella foto. La quota `b` si calcola in `010`.

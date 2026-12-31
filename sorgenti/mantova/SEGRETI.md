@@ -66,3 +66,7 @@ Da usare più avanti: edicola di Gazzetta, casa di Mario Equicola a Porto (M0230
 - Accademia Nazionale Virgiliana, "Virgilio e Pietole nel tempo" (Mantova 2023, pietole.pdf): 1802 Chasseloup-Laubat; ampliamento austriaco fino al 1834; esplosione del 28 aprile 1917 ore 22.30; abbandono 1983; al Comune nel 2014; Mons Virgilii collina sul Mincio, batterie nel 1702 e 1797.
 - Comune di Mantova, "Sulle tracce di Virgilio": Napoleone fece spianare il Mons Virgilii con la casa della tradizione. museionline.info: 1808, terrapieni su tre lati, quattro bastioni, fossato. wanderlog (testo descrittivo, da confermare con SIRBeC MN360-02327): corona asimmetrica, casematte 1840-45, due porte con ponte levatoio sulle cortine, polveriera 1862-63 dietro il bastione centrale.
 - Sasso con iscrizioni: Quotidiano Nazionale, Itinerari. **Forma, segni e punto del sasso, misure del forte, posto della polveriera e del monticello, casa: indicativi.** Posizione del forte e delle casematte: foto aerea AGEA.
+
+## La prima maglia rosa (pezzo 293e; 31 dicembre 2026)
+- Il Foglio 10/5/2021 e 12/2/2017; archivio.giroditalia.it 1931: Learco Guerra vince la Milano-Mantova del 10 maggio 1931 e veste la prima maglia rosa. SIRBeC p3010-00005: stadio 1947-49, pista in cemento dedicata a Guerra il 2 giugno 1963 (la lapide dice 8 giugno: nel testo solo l'anno). Tracciato della pista ricavato dallo spazio libero, corridore di fantasia.
+- Edifici `st` (Cerese, Pietole Vecchia, zona artigianale): ricavati dalla foto aerea con `prove/tetti_bordi.py`; posizione buona, forma e altezza stimate.
