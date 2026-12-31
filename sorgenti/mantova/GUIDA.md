@@ -220,6 +220,10 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 **Muri delle case antiche** (`290b`): edicole, torce, anelli, sedili, viti e insegne si mettono da soli fra una finestra e l'altra (`FACC`, punto k*l/n) vicino a chi cammina; per aggiungerne si allunga `TI`. Per appendere una cosa sola a un muro usare lo stesso metodo (vedi le Madonne in `294o`) e controllare che `f.b` sia vicino al terreno: alcuni pezzi di facciata cominciano al piano alto. Per guardare da vicino: `prove/viv.py`. Prima di mettere qualcosa in mezzo a una piazza: `passi.py` (le passeggiate guidate).
 
 **Mai costruita** (`298b`): i progetti mai realizzati si vedono solo oggi, uno alla volta, come plastici di carta. Per aggiungerne uno: una voce in `PR` (testo, cosa e' nostro, fonti, `alto`, `piedi`, `fai(k)` che disegna con `k.b` e restituisce le piante da non attraversare; `poly` se bisogna nascondere la citta' sotto). `libera` svuota quel pezzo di citta' e lo rimette com'era. Dopo ogni modifica: `python3 prove/mai.py` (la citta' deve tornare identica).
+
+**La piena** (`298c`): piano d'acqua a livello unico sul rilievo; metri sul mare = quota mappa + 11,2. Si comanda da prova con `minori.piena.set(metri)`; si chiude da sola cambiando epoca o camminando. E' un calcolo nostro, senza argini: il testo deve continuare a dirlo.
+
+**Foto del giro**: la prima foto di un'epoca puo' mostrare tetti sospesi: sono le case che si stanno ancora trasformando (2,6 s non bastano sulle macchine lente). Rifare la foto dallo stesso punto prima di cercare un difetto.
 **Selciato del passato**: `minori.viePrima` (200) lo mette solo dove in quell'epoca c'e' una casa vicina.
 
 **Anno delle facciate**: `python3 prove/primadi.py foto.png [da] [a]` mostra ogni luogo nell'epoca PRIMA della sua costruzione: non si deve vedere la facciata di dopo. Per correggere: cambiare l'anno nella voce di `strada(...)` e il gruppo `g=...[anno]` dei dettagli, poi aggiungere la riga con le stesse coordinate nell'elenco di `vecchia` in pezzi/170, altrimenti resta il muro vuoto.
