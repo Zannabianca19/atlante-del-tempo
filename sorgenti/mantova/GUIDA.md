@@ -119,3 +119,6 @@ In `299-fluido.js`: mentre si cammina, per ogni grado si misura quanto in alto c
 
 ### Borgo di San Giorgio (31 dicembre 2026)
 `195` prepara mura, strade e case (`BORGO`, usato anche da 200, 210, 220, 240, 291); `210` disegna mura e porte con `cinta`, il fossato e il terreno battuto; `289g` costruisce chiese, chiostro, palazzo, castello, orti, pozzo e mercato. Tutto sparisce nel 1808. Scheda `borgo`, segreto `borgo`. Se arrivera' la pianta dell'Archivio di Stato di Venezia (B. 99, dis. 14) si corregge `BORGO.P`.
+
+### Campagna (31 dicembre 2026)
+`210` tiene `minori.campo(x,z)` = [coltura, verso] e l'erba vicina prende forma di grano, prato, orto o terra arata; `minori.poiCampi` sono funzioni chiamate quando i campi sono pronti. `293d` mette mietitori, aratri, greggi e tabernacoli lungo le strade. Il terreno ora arriva a 9800 m dal centro (prima 6500: piu' in la' si vedeva bianco).
