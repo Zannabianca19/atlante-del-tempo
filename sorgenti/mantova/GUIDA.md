@@ -257,3 +257,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 **Corteo che cammina** (`295c`): anello percorso a lunghezza d'arco (`pos(s)`), ogni figura ha solo un distacco e un lato; si ferma se il visitatore e' davanti. Per provarlo: `minori.paliiG.d` (posizione) e `minori.paliiG.pos(s)`. Riusabile per processioni.
 
 **Un albero antico in mezzo a una cosa nuova**: sta nella lista `trees`; si toglie nel filtro di `210-alberi.js` (riga `for(let i=trees.length;i--;)if(...`), non spostando la cosa. Per sapere quale: `_m.trees.filter(...)`. **Muri con bocche ad arco e acqua che cade**: vedi `muro` e la caduta in `295e`.
+
+**Cittadella** (`209` la pianta, `295f` le mura): gli angoli stanno in `AN`; `minori.cit.libero(x,z)` tiene lontani campi, alberi e strade di campagna. **Piante antiche**: si guardano nelle schede pubbliche con il browser nel cloud, si prendono le coordinate sull'immagine e si calcola rotazione e scala su due punti veri; un terzo punto fa da prova. L'immagine non si pubblica.
