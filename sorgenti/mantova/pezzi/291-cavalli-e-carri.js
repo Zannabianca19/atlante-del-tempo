@@ -31,7 +31,7 @@ const cavA=fondiL(aCav([.24,.34,.5],[.8,.74,.62],0)),cavB=fondiL(aCav([.16,.18,.
 const mCav=im(gCav,NC*2),mCos=im(gCos,NC*8),mSt=im(gStin,NC*8),mRu=im(gRuo,NC*4),CAR=[fieno,botti,sacchi,carro,cavA,cavB].map(g=>im(g,NC)),TUT=[mCav,mCos,mSt,mRu,...CAR];
 const MAN=['#5b3a24','#6e4527','#3a2a20','#8c6844','#2a2320','#cfc7bb','#7a4a2a','#a58a6c'].map(col),FL=[];for(let i=0;i<NC;i++)FL.push({k:i,v:0,s:null});
 // tratti di via abbastanza larghi per un carro, calcolati una volta per epoca e per via
-let AE=null,TR=null;const vieta=(x,z)=>occ(x,z,1.9)||mercato.visible&&mercato.children.some(b=>Math.hypot(b.position.x+mercato.position.x-x,b.position.z+mercato.position.z-z)<5.5)||annoV>=1190&&annoV<1770&&minori.ACQ.some(a=>inP(x,z,a))||annoV>=1450&&inP(x,z,minori.SDP),
+let AE=null,TR=null;const vieta=(x,z)=>occ(x,z,1.9)||minori.corteoR&&minori.corteoR(x,z)||mercato.visible&&mercato.children.some(b=>Math.hypot(b.position.x+mercato.position.x-x,b.position.z+mercato.position.z-z)<5.5)||annoV>=1190&&annoV<1770&&minori.ACQ.some(a=>inP(x,z,a))||annoV>=1450&&inP(x,z,minori.SDP),
 tratti=c=>{let r=TR.get(c);if(r)return r;r=[];let a=null;for(let d=0;d<=c.L;d+=3){const q=su(c,Math.min(d,c.L-.05),0),ok=!vieta(q[0],q[1]);if(ok&&a===null)a=d;if((!ok||d+3>c.L)&&a!==null){if(d-a>48)r.push([a+5,d-3]);a=null}}TR.set(c,r);return r},
 tipo=k=>{const h=hsh(k,3,61);return era<4?(h<.55?k%3:4):era<6?(h<.6?k%3:4):era===6?(h<.45?k%3:h<.7?3:5):h<.42?k%3:h<.88?3:5};
 // piazza Sordello, piazza Virgiliana e il viale di Palazzo Te, dove non passano vie disegnate

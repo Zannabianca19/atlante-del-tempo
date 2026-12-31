@@ -169,3 +169,6 @@ Pezzi 293g e 293f: devono stare dopo 293 (usano `minori.mat3`, `uni3`, `uomo`, `
 ### Volto Oscuro (31 dicembre 2026)
 `293h`: soldati di corsa lungo `PP` (due pose per tipo, scambiate a ogni passo), solo nel 1630; `minori.volto.metti(d)` li porta al metro d del percorso. `minori.scosta` toglie i passanti dalla piazza durante il saccheggio.
 Attrezzi nuovi: `film.py file` (righe "epoca | javascript | attesa": scene in movimento, senza pulsanti; `UI=1` per vederli) e `occ.py x0 x1 z0 z1 epoca passo` (pianta di dove si puo' camminare, con le quote: usarla prima di tracciare un percorso). Chiudere prima `occhiod.py`.
+
+### Corteo del 1574 (31 dicembre 2026)
+`293i`: arco, drappi alle finestre (`minori.drappi`), folla e corteo; `minori.corteo.metti(d)` porta la testa al metro d (il re e' `dR` metri piu' indietro, l'arco al metro `DA`). Se chi guarda sta davanti al cavallo il corteo si ferma. `minori.corteoR(x,z)` tiene passanti e carri fuori dal percorso. Le pose della gente che cammina si scambiano fra piu' InstancedMesh: riempirne solo `count` posti (mai istanze a scala zero: costano come le altre).

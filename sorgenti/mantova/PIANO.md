@@ -1,9 +1,9 @@
 # Mantova in 3D: piano
 
 ## Punto della situazione (31 dicembre 2026)
-Online: v173, 48 segreti. **Novita' pronte ma non pubblicate: 1 su 5** (1 Volto Oscuro) (aggiornare qui; regola in GUIDA.md).
+Online: v173, 48 segreti. **Novita' pronte ma non pubblicate: 2 su 5** (1 Volto Oscuro; 2 arco di San Silvestro e corteo di Enrico III) (aggiornare qui; regola in GUIDA.md).
 Desideri di Stefano: informazioni a 360 gradi mentre si cammina, cose particolari che fanno venire voglia di esplorare, locali tutti diversi, un giorno gli interni, massima fedelta', e che resti fluida.
-Prossime idee: 1) arco di San Silvestro per Enrico III, 2 agosto 1574, presso il ponte di San Silvestro sul Rio (SIRBeC M0060-00120: due ordini di semicolonne ionico/corinzio, Vittoria in cima, Religione, Prudenza, Liberalita', Clemenza); 2) alchimia alla Rustica e frate Zenobio Bocchi; 3) Bartolomeo Stefani, cuoco dei Gonzaga (1662); 4) casa del boia a San Nicolo' (leggenda); 5) arco di Napoleone del 1805 sul corso (Marconi; fondazionebam.it); 6) festa di Virgilio del 21 marzo 1801 in piazza Virgiliana, busto sulla quadriga sotto un arco a tre fornici (SIRBeC M0230-00187). Poi: apertura piu' veloce, giro con ronda.py nelle epoche passate dentro la citta', altre vie piu' varie. Fonte di partenza per 2 e 4: mantovastoria.it, "5 luoghi per ritrovarsi in una Mantova oscura".
+Prossime idee: 1) alchimia alla Rustica e frate Zenobio Bocchi; 2) Bartolomeo Stefani, cuoco dei Gonzaga (1662); 3) casa del boia a San Nicolo' (leggenda); 4) arco di Napoleone del 1805 sul corso (Marconi; fondazionebam.it); 5) festa di Virgilio del 21 marzo 1801 in piazza Virgiliana, busto sulla quadriga sotto un arco a tre fornici (SIRBeC M0230-00187). Poi: apertura piu' veloce, giro con ronda.py nelle epoche passate dentro la citta', altre vie piu' varie. Fonte di partenza per 1 e 3: mantovastoria.it, "5 luoghi per ritrovarsi in una Mantova oscura".
 In attesa di Stefano: foto delle vie di oggi (le manda piano piano, vedi GUIDA.md), prova sul telefono vero (fluidita', Seguimi), foto dell'ospedale (non si pubblicano).
 Imprecisioni note: Pescherie gia' presenti nel 1535 (sono del 1536); posizioni indicative dove la scheda lo dice.
 
