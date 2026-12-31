@@ -172,3 +172,6 @@ Attrezzi nuovi: `film.py file` (righe "epoca | javascript | attesa": scene in mo
 
 ### Corteo del 1574 (31 dicembre 2026)
 `293i`: arco, drappi alle finestre (`minori.drappi`), folla e corteo; `minori.corteo.metti(d)` porta la testa al metro d (il re e' `dR` metri piu' indietro, l'arco al metro `DA`). Se chi guarda sta davanti al cavallo il corteo si ferma. `minori.corteoR(x,z)` tiene passanti e carri fuori dal percorso. Le pose della gente che cammina si scambiano fra piu' InstancedMesh: riempirne solo `count` posti (mai istanze a scala zero: costano come le altre).
+
+### Stanze fatte a mano (31 dicembre 2026)
+`294e`: `galleria()` e `antro()`, agganciate a `minori.salaAnt`; e' il modello da copiare per una stanza singola (`fine(...)` crea luci, testo e zone dove si cammina; `mov` = animazioni). `osp:-1` in `SALE` = nessun visitatore in piu'. Prova: `prove/antichi.py meraviglie alchimia`; la tenda si apre dopo circa 5 secondi e si richiude (giro di 22).
