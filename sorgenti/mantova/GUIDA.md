@@ -196,3 +196,12 @@ Attrezzi nuovi: `film.py file` (righe "epoca | javascript | attesa": scene in mo
 Dal 1190 al 1900: strada dalle mura alla torre sul tracciato di via dei Mulini, ponticello a tre archi (si cammina: `minori.ponteM`, letto da `suP` in `200`, quota in `minori.alto`), porta nelle mura 1450-1800 (varco [-377.5,-931.6,10.4] in `110`; nel muro basso dell'Ottocento la larghezza e' in `288`) e toppa d'erba dove il prato lasciava vedere il cielo. **Verosimili, non documentati**: forma della porta, ponticello e tracciato esatto.
 Visitatori degli interni (`290`, `ospiti3`): fino al 1700 tunica, cintura, borsa, colletto, berretto; Settecento falde e tricorno; Ottocento falde e cilindro.
 `passi.py` prova i 7 percorsi guidati (non i periodi).
+
+## Andare piu' veloci (31 dicembre 2026, richiesta di Stefano: dimezzare il tempo)
+1. Le ricerche della novita' successiva le fa l'agente mentre si costruisce quella attuale; le schede usate si ricontrollano.
+2. Controlli lunghi (`passi.py`, `cielo.py`, `segreti.py`) in sottofondo, mentre si prepara il pezzo dopo; si guarda l'esito prima di salvare.
+3. Durante la costruzione si guardano solo le epoche toccate, con tutte le viste in un solo lancio di `occhio.py` (ogni apertura costa 35-40 s). Tutte le epoche si guardano prima di pubblicare: li' i controlli restano completi.
+4. Novita' vicine fra loro o simili si costruiscono insieme.
+5. Segnare in PIANO.md ora di inizio e fine di ogni novita'. Se con questo metodo aumentano i difetti, si torna indietro.
+
+Cortili e stanze (`294g`): una stanza a cielo aperto si fa con lo sfondo azzurro; testi diversi secondo il punto con `lug` + `zona(p)`. Per oggi la porta va in `minori.loc`, per il passato in `minori.portA`. Per guardare una stanza da un altro punto: sostituire `p:[...]` al volo con `g.route`, senza toccare i file.
