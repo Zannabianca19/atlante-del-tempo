@@ -233,3 +233,4 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - Se la mappa non parte, `viv.py` ora stampa l'errore della console (riga `CON`).
 - Foto aerea contro pianta: `mantova/orto/orto-centro.jpg`, 2 punti al metro, origine (-960,-940). Attenzione: i tetti cadono verso sud di circa 0,45 m per metro d'altezza; prima di dire che un edificio e' spostato o piu' lungo togliere questa pendenza.
 - `minori.corteoR` ora vale anche per legna, botti e panni di strada (pezzi/220). Le scene nuove lo allungano con la loro zona.
+- `prove/davanti_mappa.py`: per ogni luogo dice in quali epoche una casa copre la facciata (percentuale). Da lanciare dalla cartella prove dopo aver toccato le case antiche. Alcuni valori sono normali (luoghi non ancora nati, viste dall'alto).
