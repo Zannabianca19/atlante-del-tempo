@@ -11,6 +11,19 @@ Da leggere all'inizio di ogni sessione che tocca `mantova/`. Le cose da fare sta
 5. Raggruppare piu' migliorie, poi `prove/online.sh "Mantova 3D vNNN: ..."`: controlli veloci, commit, invio al ramo `prova`. GitHub fa le prove lunghe (computer, telefono, passeggiate, giro dei 40 punti) mentre si continua a lavorare. `prove/online.sh --esito` aspetta l'esito e, **solo se tutto passa**, mette online quella versione; il foglio dei 40 punti arriva in `/tmp/giro/` (due epoche per foglio) e va guardato.
 6. Aggiornare la copia su Claude (artifact `52c5a3f5-3bce-4826-8723-5caa387c9cfa`: mappa.js e i file cambiati) e `PIANO.md`.
 
+## Regola delle 5 novita' (Stefano, 31 dicembre 2026)
+
+**Si pubblica solo quando sono pronte 5 novita'**, non a ogni modifica. Fra una e l'altra: commit normale e copia di sicurezza con `git push -f origin HEAD:lavoro` (non mette online niente e non fa partire prove). Alla quinta: `prove/online.sh "..."`, `prove/online.sh --esito`, poi artifact. Il conto si tiene in cima a `PIANO.md`. Una correzione di un errore visibile non conta come novita' e viaggia con le altre.
+
+## Attrezzi (`prove/attrezzi/`)
+
+Si copiano in /tmp all'inizio: `cp prove/attrezzi/* /tmp/`. Se il progetto non sta in `/home/claude/atlante-del-tempo`, correggere i percorsi. Serve playwright con chromium.
+- `W=52 bash /tmp/v.sh "4:-366,-121,-376,-127" ...`: apre la mappa, scatta le viste (stesso formato di occhio.py) in /tmp/f.png; poi **sempre** `bash /tmp/kv.sh`. Guardare sempre l'immagine.
+- `q.py`: valuta /tmp/q.js nella pagina. `pc4.py "[[epoca,x,z,cx,cz]]"`: chiamate di disegno e triangoli in formato telefono (riferimento: circa 190 chiamate, 600-1000 mila triangoli).
+- `seg2.py` (`Q=[('chiave',epoca)]`): schermate di un segreto. `sch.py`: una scheda. `scena.py`: esempio di scena animata, anche di notte. `loctel.py`: interni sul telefono. `prof.py`: tempi di apertura (12,4 s in totale, nessuna voce dominante). `rid.py`: ciclista del velodromo.
+- Prima di pubblicare: `cd prove; python3 passi.py` (0-6 devono dare `[0, []]`), `python3 cielo.py` ("CIELI OK").
+- Artifact: con `publish_files`, base_version presa da `get_artifact`. Al 31 dicembre la copia e' la v173 (mappa.js e dati.js).
+
 ## Coordinate e regole del codice
 
 - x = (lon - 10.7935) * 78500, z = -(lat - 45.1565) * 111200, in metri; z cresce verso sud. `HT(x,z)` e' il terreno. In edifici.json, vie.json e case_antiche.json le misure sono in decimetri.
@@ -141,3 +154,6 @@ Ogni locale di oggi (`minori.loc`) riceve `an` (tema fra i 14 di `ANIME` in `294
 
 ### Mestieri del passato (31 dicembre 2026)
 `294d`: 16 tipi di sala (`ME`), porte generate lungo le vie dentro le mura (`minori.portA` con v = 'm_' + mestiere). `minori.portaG` (in `294b`) disegna la porta con l'insegna. Prova: `prove/mestieri.py m_sarto ...`.
+
+### Palazzo del Diavolo e oche (31 dicembre 2026)
+Pezzi 293g e 293f: devono stare dopo 293 (usano `minori.mat3`, `uni3`, `uomo`, `scene`) e prima di 298. Tre facciate su tela (nuova, sbiadita, rovinata) secondo l'epoca. Una "scomparsa" nuova chiede: riga in `dati.js`, anno in `FINE` (240), giudizio in `C1` (296), fonti in SEGRETI.md. Le superfici di piazza Virgiliana stanno circa 0,3 m sopra `HT`.
