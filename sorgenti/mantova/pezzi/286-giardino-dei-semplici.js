@@ -14,4 +14,4 @@ g=nasce(X,Z,y);if(f)g.userData.f=f;mt.giard.quattro(X,Z,A,9.7,9.7,7.6,7.6);mt.gi
 const G14=new Map(),G=gruppo(1603,1775);gruppo(1950);
 const gh=piano([[[W(-24,-24),W(24,-24),W(24,24),W(-24,24)]]],5,lay(M('#c2b291'),9),.05);S.remove(gh);G.add(gh)
 // prima e dopo, un prato
-for(const[y,f]of[[1300,1603],[1775,1950]]){const p=piano([[[W(-24,-24),W(24,-24),W(24,24),W(-24,24)]]],5,lay(M('#7f9a4d'),9),.05),q=new T.Group();S.remove(p);q.userData={y,f};q.add(p);S.add(q);minori.push(q)}}
+for(const[y,f]of[[1480,1603],[1775,1950]]){const p=piano([[[W(-24,-24),W(24,-24),W(24,24),W(-24,24)]]],5,lay(M('#7f9a4d'),9),.05),q=new T.Group();S.remove(p);q.userData={y,f};q.add(p);S.add(q);minori.push(q)}}
