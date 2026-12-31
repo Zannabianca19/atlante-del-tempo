@@ -138,3 +138,6 @@ Ogni locale di oggi (`minori.loc`) riceve `an` (tema fra i 14 di `ANIME` in `294
 
 ### Botteghe (31 dicembre 2026)
 `294c`: 24 tipi di negozio in cui si entra (categorie `minori.BOTT`, `minori.loc` con v = 100 + categoria). Le 28 voci OSM senza tipo diventano giocattoli, strumenti, antiquario o ceramiche. Prova: `prove/botteghe.py [6 17 312 ...]`.
+
+### Mestieri del passato (31 dicembre 2026)
+`294d`: 16 tipi di sala (`ME`), porte generate lungo le vie dentro le mura (`minori.portA` con v = 'm_' + mestiere). `minori.portaG` (in `294b`) disegna la porta con l'insegna. Prova: `prove/mestieri.py m_sarto ...`.

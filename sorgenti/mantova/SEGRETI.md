@@ -70,3 +70,7 @@ Da usare più avanti: edicola di Gazzetta, casa di Mario Equicola a Porto (M0230
 ## La prima maglia rosa (pezzo 293e; 31 dicembre 2026)
 - Il Foglio 10/5/2021 e 12/2/2017; archivio.giroditalia.it 1931: Learco Guerra vince la Milano-Mantova del 10 maggio 1931 e veste la prima maglia rosa. SIRBeC p3010-00005: stadio 1947-49, pista in cemento dedicata a Guerra il 2 giugno 1963 (la lapide dice 8 giugno: nel testo solo l'anno). Tracciato della pista ricavato dallo spazio libero, corridore di fantasia.
 - Edifici `st` (Cerese, Pietole Vecchia, zona artigianale): ricavati dalla foto aerea con `prove/tetti_bordi.py`; posizione buona, forma e altezza stimate.
+
+## Mestieri del passato (pezzo 294d; 31 dicembre 2026)
+- Berrettai: C.M. Belfanti, "Le calze a maglia" (sisenet.it): Arte delle berrette autonoma dal 1513; testimonianza del 1494 su "tre millia putti et piu'". Arazzi: Comunicato e guida della mostra "Gli arazzi dei Gonzaga" (Palazzo Te 2010): Karcher ottobre 1539 - ottobre 1545; Erudit RACAR 1988 (Puttini di Giulio Romano, "probably"). Via Orefici, vicolo Chiodare (chiodi per stendere la lana), via Gelso: italia.it, La citta' che lavora.
+- Gli altri mestieri sono quelli comuni di ogni citta'. **Posti, persone, arredi: di fantasia.** Una novantina di porte (meta' sul telefono), solo dove la casa esiste in quell'epoca.
