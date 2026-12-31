@@ -223,3 +223,9 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 **Selciato del passato**: `minori.viePrima` (200) lo mette solo dove in quell'epoca c'e' una casa vicina.
 
 **Anno delle facciate**: `python3 prove/primadi.py foto.png [da] [a]` mostra ogni luogo nell'epoca PRIMA della sua costruzione: non si deve vedere la facciata di dopo. Per correggere: cambiare l'anno nella voce di `strada(...)` e il gruppo `g=...[anno]` dei dettagli, poi aggiungere la riga con le stesse coordinate nell'elenco di `vecchia` in pezzi/170, altrimenti resta il muro vuoto.
+
+## Edifici che crescono nei secoli (31 dicembre 2026)
+- `199-prima-del-palazzo.js`: tabella `FA` dei corpi del Ducale con l'anno (`minori.corpiD`, `o.a5`). Case d'epoca in `EDI`: servono `c` (numero intero, senno' muri neri), pianta in senso positivo, `s` e `f` per il tetto (funzione `quad4`), e la coppia `y`/`q`/`fi` deve avere una riga in `GRP` (pezzi/200), altrimenti la casa fa ombra ma non si vede. I gruppi con `q>10` disegnano sempre i muri.
+- `289j`: spezza le mesh del palazzo per anno. Un palazzo spezzato resta aperto sui lati: per le epoche di mezzo usare volumi semplici e far entrare il dettaglio quando e' completo.
+- Le ombre a terra delle epoche prima del 1700 seguono ora gli edifici di quell'epoca (`viePrima`, terzo argomento di `fai`).
+- Terreno sopra un'acqua che in quell'epoca non c'e': `piano([poligono],5,materiale con userData.lago===1,1/13000)` piu' l'attributo `aL` a zero.
