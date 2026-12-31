@@ -165,3 +165,7 @@ Ogni locale di oggi (`minori.loc`) riceve `an` (tema fra i 14 di `ANIME` in `294
 
 ### Palazzo del Diavolo e oche (31 dicembre 2026)
 Pezzi 293g e 293f: devono stare dopo 293 (usano `minori.mat3`, `uni3`, `uomo`, `scene`) e prima di 298. Tre facciate su tela (nuova, sbiadita, rovinata) secondo l'epoca. Una "scomparsa" nuova chiede: riga in `dati.js`, anno in `FINE` (240), giudizio in `C1` (296), fonti in SEGRETI.md. Le superfici di piazza Virgiliana stanno circa 0,3 m sopra `HT`.
+
+### Volto Oscuro (31 dicembre 2026)
+`293h`: soldati di corsa lungo `PP` (due pose per tipo, scambiate a ogni passo), solo nel 1630; `minori.volto.metti(d)` li porta al metro d del percorso. `minori.scosta` toglie i passanti dalla piazza durante il saccheggio.
+Attrezzi nuovi: `film.py file` (righe "epoca | javascript | attesa": scene in movimento, senza pulsanti; `UI=1` per vederli) e `occ.py x0 x1 z0 z1 epoca passo` (pianta di dove si puo' camminare, con le quote: usarla prima di tracciare un percorso). Chiudere prima `occhiod.py`.
