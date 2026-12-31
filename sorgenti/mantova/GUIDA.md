@@ -235,3 +235,8 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - `minori.corteoR` ora vale anche per legna, botti e panni di strada (pezzi/220). Le scene nuove lo allungano con la loro zona.
 - `prove/davanti_mappa.py`: per ogni luogo dice in quali epoche una casa copre la facciata (percentuale). Da lanciare dalla cartella prove dopo aver toccato le case antiche. Alcuni valori sono normali (luoghi non ancora nati, viste dall'alto).
 - Foto aerea ritoccata il 31 dicembre 2026: in via Trento il tetto turchese di Palazzo Cavriani cadeva sulla strada (pendenza dei tetti) e il terreno diventava erba turchese; quella striscia e' ora colore strada in `orto-centro` e `orto-centro-s`. Se si riscaricano le foto va rifatto. Salvare sempre con le tabelle JPEG originali, senno' il file cresce del 40%.
+
+## Strade di oggi (31 dicembre 2026)
+- Aggiornare: `gh workflow run mantova-osm.yml --ref lavoro`, poi dal ramo `dati-mantova` prendere `osm.json.gz`, scompattarlo e lanciare `python3 -I strade_oggi.py osm.json` da questa cartella: scrive `mantova/strade.json`. Le strade si abbinano a quelle di `base.json` dai due estremi: se si rifa' `base.json`, rifare subito dopo anche questo.
+- `BASE.oggi` = strade.json. Nei pezzi: `VI[i].u` senso unico (1 nel verso della linea, -1 contro), `.cor` corsie, `.rot` rotonda; `minori.cicli` le ciclabili. Auto e autobus rispettano i sensi unici; le bici girano sulle ciclabili vere.
+- `strade.json` e' un file nuovo: va mandato anche alla copia su Claude.
