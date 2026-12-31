@@ -1,0 +1,744 @@
+{
+ "luoghi": {
+  "orologio": [
+   [
+    "Lombardia Beni Culturali, la torre",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01029"
+   ],
+   [
+    "Google Arts & Culture, l'orologio astronomico",
+    "https://artsandculture.google.com/story/6gVBWtWOEnnSIw?hl=it"
+   ]
+  ],
+  "ducale": [
+   [
+    "Turismo Mantova, Palazzo Ducale",
+    "https://www.turismo.mantova.it/en_GB/risorse-turistiche/758"
+   ],
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "castello": [
+   [
+    "Lombardia Beni Culturali, Castello di San Giorgio",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-00997"
+   ],
+   [
+    "Turismo Mantova, Castello di San Giorgio",
+    "https://www.turismo.mantova.it/en_GB/risorse-turistiche/1124"
+   ]
+  ],
+  "duomo": [
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ],
+   [
+    "Turismo Mantova, Duomo",
+    "https://www.turismo.mantova.it/en_GB/risorse-turistiche/32"
+   ]
+  ],
+  "gabbia": [
+   [
+    "Museionline, Torre della Gabbia",
+    "https://museionline.info/mantova-musei-e-monumenti/torre-della-gabbia"
+   ],
+   [
+    "Turismo Mantova, Torre della Gabbia",
+    "https://turismo.mantova.it/en_GB/risorse-turistiche/1116/torre-della-gabbia"
+   ]
+  ],
+  "podesta": [
+   [
+    "Lombardia Beni Culturali, Torre civica e Palazzo del Podestà",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01030"
+   ],
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "andrea": [
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "ragione": [
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "rotonda": [
+   [
+    "Google Arts & Culture, Rotonda di San Lorenzo",
+    "https://artsandculture.google.com/story/rotonda-di-san-lorenzo-mantova-museo-urbano-diffuso/iAVx3Rb5d4R9KQ"
+   ],
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "barbara": [
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ],
+   [
+    "Google Arts & Culture, chiese di Mantova",
+    "https://artsandculture.google.com/story/FQVBzPlEtHpaIw"
+   ]
+  ],
+  "virgiliana": [
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ],
+   [
+    "Lombardia Beni Culturali, Monumento a Virgilio",
+    "https://lombardiabeniculturali.it/opere-arte/schede-complete/M0250-00795"
+   ]
+  ],
+  "arco": [
+   [
+    "Turismo Mantova, Palazzo d'Arco",
+    "https://www.turismo.mantova.it/en_GB/risorse-turistiche/131"
+   ],
+   [
+    "Comune di Mantova, guida Mantova fortezza",
+    "https://archivio.comune.mantova.it/area-documentale/turismo-allegati/3333-guida-mantova-fortezza-ita"
+   ]
+  ],
+  "francesco": [
+   [
+    "Google Arts & Culture, chiese di Mantova",
+    "https://artsandculture.google.com/story/FQVBzPlEtHpaIw"
+   ]
+  ],
+  "sociale": [
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "norsa": [
+   [
+    "Turismo Mantova, Sinagoga Norsa Torrazzo",
+    "https://www.turismo.mantova.it/en_GB/risorse-turistiche/562/sinagoga-norsa-torrazzo-di-mantova"
+   ]
+  ],
+  "giulio": [
+   [
+    "Turismo Mantova, Casa di Giulio Romano",
+    "https://turismo.mantova.it/en_GB/risorse-turistiche/1115/casa-di-giulio-romano"
+   ],
+   [
+    "Google Arts & Culture, palazzi di Mantova",
+    "https://artsandculture.google.com/story/PgVBufxshB5bJQ"
+   ]
+  ],
+  "sebastiano": [
+   [
+    "Comune di Mantova, guida Mantova fortezza",
+    "https://archivio.comune.mantova.it/area-documentale/turismo-allegati/3333-guida-mantova-fortezza-ita"
+   ]
+  ],
+  "te": [
+   [
+    "Turismo Mantova, Palazzo Te",
+    "https://www.turismo.mantova.it/en_GB/risorse-turistiche/879"
+   ],
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "belfiore": [
+   [
+    "Comune di Mantova, guida Mantova fortezza",
+    "https://archivio.comune.mantova.it/area-documentale/turismo-allegati/3333-guida-mantova-fortezza-ita"
+   ]
+  ],
+  "mulini": [
+   [
+    "Comune di Mantova, guida Mantova fortezza",
+    "https://archivio.comune.mantova.it/area-documentale/turismo-allegati/3333-guida-mantova-fortezza-ita"
+   ]
+  ],
+  "guerrieri": [
+   [
+    "Museionline, Torre della Gabbia e palazzo Guerrieri",
+    "https://museionline.info/mantova-musei-e-monumenti/torre-della-gabbia"
+   ]
+  ],
+  "canossa": [
+   [
+    "Italia.it, Piazza Canossa",
+    "https://www.italia.it/it/lombardia/mantova/piazza-canossa"
+   ],
+   [
+    "Google Arts & Culture, palazzi di Mantova",
+    "https://artsandculture.google.com/story/PgVBufxshB5bJQ"
+   ]
+  ],
+  "egidio": [
+   [
+    "Turismo Mantova, Chiesa di Sant'Egidio",
+    "https://www.turismo.mantova.it/en_GB/risorse-turistiche/601/chiesa-di-sant-egidio"
+   ]
+  ],
+  "andreasi": [
+   [
+    "Turismo Mantova, Casa della Beata Osanna Andreasi",
+    "https://www.turismo.mantova.it/en_GB/risorse-turistiche/133"
+   ],
+   [
+    "Google Arts & Culture, palazzi di Mantova",
+    "https://artsandculture.google.com/story/PgVBufxshB5bJQ"
+   ]
+  ],
+  "valenti": [
+   [
+    "Google Arts & Culture, palazzi di Mantova",
+    "https://artsandculture.google.com/story/PgVBufxshB5bJQ"
+   ]
+  ],
+  "sordi": [
+   [
+    "Lombardia Beni Culturali, Palazzo Sordi",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01093"
+   ],
+   [
+    "Google Arts & Culture, palazzi di Mantova",
+    "https://artsandculture.google.com/story/PgVBufxshB5bJQ"
+   ]
+  ],
+  "martino": [
+   [
+    "Wikipedia (inglese), San Martino",
+    "https://en.wikipedia.org/wiki/San_Martino,_Mantua"
+   ]
+  ],
+  "caterina": [
+   [
+    "Turismo Mantova, Chiesa di Santa Caterina",
+    "https://turismo.mantova.it/en_GB/risorse-turistiche/2229"
+   ]
+  ],
+  "psebastiano": [
+   [
+    "Lombardia Beni Culturali, Palazzo San Sebastiano",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01016"
+   ],
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "mercante": [
+   [
+    "Turismo Mantova, Casa del Mercante",
+    "https://turismo.mantova.it/en_GB/risorse-turistiche/957"
+   ],
+   [
+    "Google Arts & Culture, palazzi di Mantova",
+    "https://artsandculture.google.com/story/PgVBufxshB5bJQ"
+   ]
+  ],
+  "bronzetti": [
+   [
+    "Lombardia Beni Culturali, ritratto di Narciso Bronzetti",
+    "https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-2s010-0001984"
+   ]
+  ],
+  "virgilio": [
+   [
+    "Lombardia Beni Culturali, Monumento a Virgilio",
+    "https://lombardiabeniculturali.it/opere-arte/schede-complete/M0250-00795"
+   ]
+  ],
+  "diocesano": [
+   [
+    "Turismo Mantova, Museo diocesano Francesco Gonzaga",
+    "https://www.turismo.mantova.it/en_GB/risorse-turistiche/192"
+   ]
+  ],
+  "ognissanti": [
+   [
+    "Turismo Mantova, Chiesa di Ognissanti",
+    "https://www.turismo.mantova.it/en_GB/risorse-turistiche/584/chiesa-di-ognissanti"
+   ]
+  ],
+  "barnaba": [
+   [
+    "Google Arts & Culture, chiese di Mantova",
+    "https://artsandculture.google.com/story/FQVBzPlEtHpaIw"
+   ]
+  ],
+  "pgiulia": [
+   [
+    "Comune di Mantova, guida Mantova fortezza",
+    "https://archivio.comune.mantova.it/area-documentale/turismo-allegati/3333-guida-mantova-fortezza-ita"
+   ],
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "pradella": [
+   [
+    "Lombardia Beni Culturali, Porta Pradella, fotografia del 1937",
+    "https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-2s020-0002686"
+   ]
+  ],
+  "cerese": [
+   [
+    "Lombardia Beni Culturali, Porta Cerese, fotografia",
+    "https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-2s020-0001921"
+   ]
+  ],
+  "pusterla": [
+   [
+    "Lombardia Beni Culturali, Palazzo San Sebastiano e porta Pusterla",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01016"
+   ]
+  ],
+  "vescovile": [
+   [
+    "Turismo Mantova, Palazzo Bianchi",
+    "https://turismo.mantova.it/en_GB/risorse-turistiche/2227/palazzo-bianchi"
+   ]
+  ],
+  "giustizia": [
+   [
+    "Wikipedia (inglese), Mantua Courthouse",
+    "https://en.wikipedia.org/wiki/Mantua_Courthouse"
+   ],
+   [
+    "Google Arts & Culture, palazzi di Mantova",
+    "https://artsandculture.google.com/story/PgVBufxshB5bJQ"
+   ]
+  ],
+  "arrivabene": [
+   [
+    "Google Arts & Culture, palazzi di Mantova",
+    "https://artsandculture.google.com/story/PgVBufxshB5bJQ"
+   ]
+  ],
+  "stazione": [
+   [
+    "Wikipedia (inglese), Mantua railway station",
+    "https://en.wikipedia.org/wiki/Mantua_railway_station"
+   ],
+   [
+    "Comune di Mantova, guida Mantova fortezza",
+    "https://archivio.comune.mantova.it/area-documentale/turismo-allegati/3333-guida-mantova-fortezza-ita"
+   ]
+  ],
+  "vittoria": [
+   [
+    "Turismo Mantova, Madonna della Vittoria",
+    "https://www.turismo.mantova.it/en_GB/risorse-turistiche/597"
+   ]
+  ],
+  "simone": [
+   [
+    "Turismo Mantova, Santi Simone e Giuda",
+    "https://turismo.mantova.it/en_GB/risorse-turistiche/175/chiesa-dei-santi-simone-e-giuda"
+   ]
+  ],
+  "maurizio": [
+   [
+    "Turismo Mantova, Chiesa di San Maurizio",
+    "https://www.turismo.mantova.it/en_GB/risorse-turistiche/535/chiesa-di-san-maurizio"
+   ]
+  ],
+  "nuvolari": [
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "spirito": [
+   [
+    "Turismo Mantova, Chiesa di Santo Spirito",
+    "https://turismo.mantova.it/en_GB/risorse-turistiche/543/chiesa-di-santo-spirito"
+   ],
+   [
+    "Google Arts & Culture, chiese di Mantova",
+    "https://artsandculture.google.com/story/FQVBzPlEtHpaIw"
+   ]
+  ]
+ },
+ "segreti": {
+  "oriana": [
+   [
+    "Catalogo generale dei Beni Culturali, la lapide",
+    "https://sigecweb.beniculturali.it/sigec/item/print/ICCD13095722"
+   ],
+   [
+    "Catalogo generale dei Beni Culturali, il cortile",
+    "https://sigecweb.beniculturali.it/sigec/item/print/ICCD13079755"
+   ]
+  ],
+  "versi": [
+   [
+    "Lombardia Beni Culturali, la lapide del 1190",
+    "https://lombardiabeniculturali.it/opere-arte/schede-complete/M0250-00813"
+   ]
+  ],
+  "cippocalvi": [
+   [
+    "Lombardia Beni Culturali, il cippo di Calvi",
+    "https://lombardiabeniculturali.it/opere-arte/schede-complete/M0250-00769"
+   ],
+   [
+    "Comune di Mantova, Mantova fortezza",
+    "https://archivio.comune.mantova.it/area-documentale/turismo-allegati/3333-guida-mantova-fortezza-ita"
+   ]
+  ],
+  "bustov": [
+   [
+    "Lombardia Beni Culturali, la stampa della festa",
+    "https://lombardiabeniculturali.it/stampe/schede-complete/M0230-00187"
+   ],
+   [
+    "Lombardia Beni Culturali, l'acquaforte",
+    "https://lombardiabeniculturali.it/opere-arte/schede-complete/M0260-00007"
+   ]
+  ],
+  "cantiere": [
+   [
+    "Lombardia Beni Culturali, la lapide del 1190",
+    "https://lombardiabeniculturali.it/opere-arte/schede-complete/M0250-00813"
+   ],
+   [
+    "Catalogo generale dei Beni Culturali, il dipinto",
+    "https://sigecweb.beniculturali.it/sigec/item/print/ICCD13695881"
+   ]
+  ],
+  "macchina": [
+   [
+    "Google Arts & Culture, l'orologio astronomico",
+    "https://artsandculture.google.com/story/6gVBWtWOEnnSIw?hl=it"
+   ],
+   [
+    "Lombardia Beni Culturali, la torre",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01029"
+   ]
+  ],
+  "naumachia": [
+   [
+    "Catalogo generale dei Beni Culturali, l'incisione",
+    "https://sigecweb.beniculturali.it/sigec/item/print/ICCD8548330"
+   ],
+   [
+    "Università di Torino, Gabriele Bertazzolo (PDF)",
+    "https://iris.unito.it/retrieve/2c6b0e75-083d-4d67-bc7b-d6d28531d612/La%20Gonzaga%20-%20Gabriele%20Bertazzolo.pdf"
+   ]
+  ],
+  "misure": [
+   [
+    "Lombardia Beni Culturali, la pietra delle misure",
+    "https://www.lombardiabeniculturali.it/opere-arte/schede-complete/M0230-00331/"
+   ]
+  ],
+  "testa": [
+   [
+    "Mantovastoria, 5 particolari con il naso all'insù",
+    "https://mantovastoria.it/2017/09/24/5-particolari-da-osservare-con-il-naso-allinsu/"
+   ]
+  ],
+  "ladro": [
+   [
+    "Mantovastoria, 5 particolari con il naso all'insù",
+    "https://mantovastoria.it/2017/09/24/5-particolari-da-osservare-con-il-naso-allinsu/"
+   ]
+  ],
+  "corda": [
+   [
+    "Mantovastoria, 5 particolari con il naso all'insù",
+    "https://mantovastoria.it/2017/09/24/5-particolari-da-osservare-con-il-naso-allinsu/"
+   ]
+  ],
+  "ginori": [
+   [
+    "Mantovastoria, 5 particolari con il naso all'insù",
+    "https://mantovastoria.it/2017/09/24/5-particolari-da-osservare-con-il-naso-allinsu/"
+   ]
+  ],
+  "merci": [
+   [
+    "Mantovastoria, 5 particolari con il naso all'insù",
+    "https://mantovastoria.it/2017/09/24/5-particolari-da-osservare-con-il-naso-allinsu/"
+   ]
+  ],
+  "confini1": [
+   [
+    "Lombardia Beni Culturali, targa Confines platearum",
+    "https://www.lombardiabeniculturali.it/opere-arte/schede-complete/M0230-00320/"
+   ],
+   [
+    "Comune di Mantova, guida Virgilio (PDF)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/virgilio_it_2026_low.pdf"
+   ]
+  ],
+  "confini2": [
+   [
+    "Comune di Mantova, guida Virgilio (PDF)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/virgilio_it_2026_low.pdf"
+   ],
+   [
+    "Lombardia Beni Culturali, targa Confines platearum",
+    "https://www.lombardiabeniculturali.it/opere-arte/schede-complete/M0230-00320/"
+   ]
+  ],
+  "fame": [
+   [
+    "Lombardia Beni Culturali, lapide della carestia del 1442",
+    "https://www.lombardiabeniculturali.it/opere-arte/schede-complete/M0330-00012/"
+   ]
+  ],
+  "passaggio": [
+   [
+    "Mantovastoria, 5 facciate da osservare",
+    "https://mantovastoria.it/2017/06/18/5-facciate-da-osservare-a-mantova-tra-cani-diamanti-e-candelabri/"
+   ]
+  ],
+  "portale": [
+   [
+    "Mantovastoria, 5 facciate da osservare",
+    "https://mantovastoria.it/2017/06/18/5-facciate-da-osservare-a-mantova-tra-cani-diamanti-e-candelabri/"
+   ]
+  ],
+  "aquila": [
+   [
+    "Mantovastoria, 5 facciate da osservare",
+    "https://mantovastoria.it/2017/06/18/5-facciate-da-osservare-a-mantova-tra-cani-diamanti-e-candelabri/"
+   ]
+  ],
+  "cannone": [
+   [
+    "Comune di Mantova, guida Virgilio (PDF)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/virgilio_it_2026_low.pdf"
+   ]
+  ],
+  "arlecchino": [
+   [
+    "Lombardia Beni Culturali, lapide di Arlecchino",
+    "https://www.lombardiabeniculturali.it/opere-arte/schede-complete/M0250-00828/"
+   ]
+  ],
+  "lavandaie": [
+   [
+    "Lombardia Beni Culturali, il Rio e vicolo Sottoriva",
+    "https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-SW2s1-0001649"
+   ]
+  ],
+  "pesce": [
+   [
+    "Lombardia Beni Culturali, Pescherie di Giulio Romano",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01091"
+   ]
+  ],
+  "rosone": [
+   [
+    "Mantovastoria, 5 esempi di indigestione urbana",
+    "https://mantovastoria.it/2017/04/09/mantova2017-5-esempi-di-indigestione-urbana-tra-chiese-palazzi-e-vicoli-2/"
+   ]
+  ],
+  "abside": [
+   [
+    "Mantovastoria, 5 esempi di indigestione urbana",
+    "https://mantovastoria.it/2017/04/09/mantova2017-5-esempi-di-indigestione-urbana-tra-chiese-palazzi-e-vicoli-2/"
+   ]
+  ],
+  "coda": [
+   [
+    "Mantovastoria, 5 esempi di indigestione urbana",
+    "https://mantovastoria.it/2017/04/09/mantova2017-5-esempi-di-indigestione-urbana-tra-chiese-palazzi-e-vicoli-2/"
+   ]
+  ],
+  "nido": [
+   [
+    "Mantovastoria, 5 balconi angolari",
+    "https://mantovastoria.it/2017/07/16/5-balconi-angolari/"
+   ]
+  ],
+  "finestre": [
+   [
+    "Mantovastoria, 5 palazzi con panchine",
+    "https://mantovastoria.it/2017/02/19/mantova2017-5-palazzi-con-panchine-incorporate-tra-vescovi-alberghi-e-marchesi/"
+   ]
+  ],
+  "ghiaccio": [
+   [
+    "Mantovastoria, 5 palazzi con panchine",
+    "https://mantovastoria.it/2017/02/19/mantova2017-5-palazzi-con-panchine-incorporate-tra-vescovi-alberghi-e-marchesi/"
+   ]
+  ],
+  "mantello": [
+   [
+    "Mantovastoria, 5 porti della città vecchia",
+    "https://mantovastoria.it/2016/09/18/mantova2016-5-porti-della-citta-vecchia-tra-ponti-catene-e-torri/"
+   ]
+  ],
+  "catena2": [
+   [
+    "Mantovastoria, 5 porti della città vecchia",
+    "https://mantovastoria.it/2016/09/18/mantova2016-5-porti-della-citta-vecchia-tra-ponti-catene-e-torri/"
+   ]
+  ],
+  "fuga": [
+   [
+    "Mantovastoria, 5 scorci guardando in basso",
+    "https://mantovastoria.it/2017/10/08/5-scorci-da-osservare-a-mantova-guardando-in-basso/"
+   ]
+  ],
+  "diamanti": [
+   [
+    "Mantovastoria, 5 scorci guardando in basso",
+    "https://mantovastoria.it/2017/10/08/5-scorci-da-osservare-a-mantova-guardando-in-basso/"
+   ],
+   [
+    "Mantovastoria, 5 facciate da osservare",
+    "https://mantovastoria.it/2017/06/18/5-facciate-da-osservare-a-mantova-tra-cani-diamanti-e-candelabri/"
+   ]
+  ],
+  "carro": [
+   [
+    "Lombardia Beni Culturali, il portone di Palazzo Scalori",
+    "https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-2s010-0002273"
+   ]
+  ],
+  "triglifi": [
+   [
+    "Wikipedia, Palazzo Te",
+    "https://it.wikipedia.org/wiki/Palazzo_Te"
+   ]
+  ],
+  "purgo": [
+   [
+    "Italia.it, Piazza Marconi",
+    "https://www.italia.it/it/lombardia/mantova/piazza-marconi"
+   ]
+  ],
+  "dipinte": [
+   [
+    "Mantova Museo Urbano Diffuso, Facciate dipinte",
+    "https://artsandculture.google.com/story/pwVBFJIh27E1LA?hl=it"
+   ]
+  ],
+  "gatto": [
+   [
+    "Mantovastoria, 5 gatti a Mantova",
+    "https://mantovastoria.it/2017/07/02/5-gatti-o-particolari-felini-a-mantova/"
+   ]
+  ],
+  "liberta": [
+   [
+    "Lombardia Beni Culturali, inaugurazione di corso della Libertà",
+    "https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-SW2s1-0001622"
+   ]
+  ],
+  "agnese": [
+   [
+    "Wikipedia (in inglese), Agnese Visconti",
+    "https://en.wikipedia.org/wiki/Agnese_Visconti"
+   ]
+  ],
+  "mozart": [
+   [
+    "King's College London, Mozart a Mantova",
+    "https://mmc.kdl.kcl.ac.uk/entities/place/mantua"
+   ]
+  ],
+  "clavicembalo": [
+   [
+    "King's College London, Mozart a Mantova",
+    "https://mmc.kdl.kcl.ac.uk/entities/place/mantua"
+   ]
+  ],
+  "loto": [
+   [
+    "Idealista, 6 curiosità su Mantova",
+    "https://www.idealista.it/news/node/220830"
+   ]
+  ],
+  "hofer": [
+   [
+    "Comune di Mantova, guida Mantova fortezza (PDF)",
+    "https://archivio.comune.mantova.it/area-documentale/turismo-allegati/3333-guida-mantova-fortezza-ita"
+   ]
+  ],
+  "borgo": [
+   [
+    "Comune di Mantova, guida Mantova fortezza (PDF)",
+    "https://archivio.comune.mantova.it/area-documentale/turismo-allegati/3333-guida-mantova-fortezza-ita"
+   ]
+  ],
+  "sasso": [
+   [
+    "Comune di Mantova, guida Virgilio (PDF)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/virgilio_it_2026_low.pdf"
+   ]
+  ],
+  "rosa": [
+   [
+    "Lombardia Beni Culturali, stadio Martelli",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/p3010-00005"
+   ]
+  ],
+  "diavolo": [
+   [
+    "Mantovastoria, 5 luoghi in una Mantova oscura",
+    "https://mantovastoria.it/2017/08/13/5-luoghi-per-ritrovarsi-in-una-mantova-oscura/"
+   ],
+   [
+    "C. Dickens, Pictures from Italy (Project Gutenberg)",
+    "https://www.gutenberg.org/files/650/650-h/650-h.htm"
+   ]
+  ],
+  "oche": [
+   [
+    "C. Dickens, Pictures from Italy (Project Gutenberg)",
+    "https://www.gutenberg.org/files/650/650-h/650-h.htm"
+   ]
+  ],
+  "volto": [
+   [
+    "Mantovastoria, 5 luoghi in una Mantova oscura",
+    "https://mantovastoria.it/2017/08/13/5-luoghi-per-ritrovarsi-in-una-mantova-oscura/"
+   ]
+  ],
+  "valois": [
+   [
+    "Lombardia Beni Culturali, arco di San Silvestro",
+    "https://lombardiabeniculturali.it/opere-arte/schede-complete/M0060-00120"
+   ]
+  ],
+  "passerino": [
+   [
+    "Wikipedia, Rinaldo dei Bonacolsi",
+    "https://it.wikipedia.org/wiki/Rinaldo_dei_Bonacolsi"
+   ]
+  ],
+  "fragole": [
+   [
+    "Catalogo generale dei Beni Culturali, la Camera delle Virtù",
+    "https://sigecweb.beniculturali.it/sigec/item/print/ICCD12347438"
+   ]
+  ]
+ },
+ "stanze": {
+  "loccani": "oriana",
+  "loccanioggi": "oriana",
+  "locmacchina": "macchina",
+  "locmacchinaoggi": "macchina",
+  "locmeraviglie": "passerino",
+  "locbanchetto": "fragole"
+ }
+}

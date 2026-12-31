@@ -25,7 +25,7 @@ sito/index.html       pagina principale (generata, non modificare a mano)
 sito/voce/*.html      una pagina per ogni data (generate)
 sito/en/voce/*.html   le voci tradotte in inglese (generate)
 sito/img/             118 immagini del compendio (webp); sito/img/c/ immagini da Commons
-mantova/              Mantova in 3D: pagina autonoma, non passa da build.py. PRIMA di toccarla leggere sorgenti/mantova/GUIDA.md (come si lavora) e PIANO.md (cosa fare). `mantova/mappa.js` e' GENERATO: si modificano i pezzi in sorgenti/mantova/pezzi/ e si lancia monta.py. Restano sempre le attribuzioni (Regione, OpenStreetMap, AGEA), il link a crediti.html e il noindex; foto e planimetrie mandate da Stefano non si pubblicano
+mantova/              Mantova in 3D: pagina autonoma, non passa da build.py. PRIMA di toccarla leggere sorgenti/mantova/GUIDA.md (come si lavora) e PIANO.md (cosa fare). `mantova/mappa.js` e' GENERATO: si modificano i pezzi in sorgenti/mantova/pezzi/ e si lancia monta.py. Restano sempre le attribuzioni (Regione, OpenStreetMap, AGEA), il link a crediti.html e a fonti.html (generata da `sorgenti/mantova/fonti.json`) e il noindex; foto e planimetrie mandate da Stefano non si pubblicano
 sorgenti/             tutto ciò che genera il sito
 ROADMAP.md            lavori fatti, in corso, da fare
 LICENSE               licenza MIT del codice

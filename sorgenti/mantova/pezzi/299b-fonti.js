@@ -1,0 +1,11 @@
+// ---- FONTI: sotto ogni testo i collegamenti alle pagine che lo confermano. I dati stanno in sorgenti/mantova/fonti.json (li inserisce monta.py); elenco completo in mantova/fonti.html
+{const F=/*FONTI*/null,pro=(k,ks)=>{for(const q of ks){const v=F[q]&&F[q][k];if(v&&v.length)return v}return null};
+const st=document.createElement('style');st.textContent='.fonti{margin:10px 0 0!important;padding:8px 0 0!important;border-top:1px solid #2b1a1426;font-size:15px!important;line-height:1.35!important;background:none!important}.fonti a{display:inline-block;color:var(--brick);text-underline-offset:3px;padding:7px 0;margin-right:14px;overflow-wrap:anywhere}.fonti b{display:block;font-size:14px;color:var(--ink)!important}#pas-s.corta .fonti{display:none}';document.head.append(st);
+const scrivi=(el,v)=>{el.textContent='';el.hidden=false;const b=document.createElement('b');b.textContent=v?v.length>1?'Fonti, per approfondire':'Fonte, per approfondire':'';if(!v){el.textContent='Fonte non ancora collegata: la stiamo cercando.';return}el.append(b);for(const[n,u]of v){const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener noreferrer';a.textContent=n;a.setAttribute('aria-label',n+' (si apre in una nuova scheda)');el.append(a)}};
+const nuovoP=(id,dopo)=>{const p=document.createElement('p');p.className='fonti';p.id=id;p.hidden=true;dopo.after(p);return p},c1=nuovoP('cx-f',$('cx')),c2=nuovoP('ps-f',$('ps-x'));
+const vedi=(el,fn)=>new MutationObserver(fn).observe(el,{childList:true,characterData:true,subtree:true});
+vedi($('cx'),()=>{const t=$('ct').textContent;if(mode==='camera'){const k=sala||'castello';scrivi(c1,pro(k,['stanze','luoghi']));if(!pro(k,['stanze','luoghi']))c1.hidden=true;return}const l=LUOGHI.find(l=>l[1]===t);if(!l){c1.hidden=true;return}scrivi(c1,pro(l[0],['luoghi']))});
+vedi($('ps-x'),()=>{const l=LUOGHI.find(l=>l[1]===$('ps-t').textContent);if(!l){c2.hidden=true;return}scrivi(c2,pro(l[0],['luoghi']))});
+// segreti: al posto del nome della fonte, il collegamento
+{const m=document.querySelector('#pas-segr small'),h=document.querySelector('#pas-segr h2');vedi(m,()=>{if(m.querySelector('a'))return;const s=minori.segretiL.find(s=>s[1]===h.textContent),v=s&&F.segreti[s[0]];m.className=v?'fonti':'';if(v)scrivi(m,v)})}
+minori.fonti=F}

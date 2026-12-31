@@ -1,8 +1,8 @@
 # Mantova in 3D: piano
 
 ## Punto della situazione (31 dicembre 2026)
-Online: v175 (31 dicembre), 57 segreti. **Novita' pronte ma non pubblicate: 2 su 5** (macchina dell'orologio, battaglia navale del 1608; 59 segreti nel ramo lavoro).
-**PRIORITA' (Stefano, 31 dicembre):** fonti cliccabili per ogni informazione: schede dei luoghi, segreti, stanze. Conta come novita' 3.
+Online: v175 (31 dicembre), 57 segreti. **Novita' pronte ma non pubblicate: 3 su 5** (macchina dell'orologio, battaglia navale del 1608, fonti cliccabili; 59 segreti nel ramo lavoro).
+**PRIORITA' (Stefano, 31 dicembre):** fonti cliccabili ovunque. Fatti 48 luoghi su 123 e 53 segreti su 59 (`fonti.json`; elenco di cio' che manca: confrontare gli id di `dati.js`). Segreti senza pagina: sale, capanne, chiodi, ottobre, ascensione, piantata. Da ricontrollare con una seconda fonte: martino (rilievo del 1697), canossa (1659-1675), data della demolizione del borgo (1801 o 1808), triglifi (uno ogni tre).
 Desideri di Stefano: informazioni a 360 gradi mentre si cammina, cose particolari che fanno venire voglia di esplorare, locali tutti diversi, un giorno gli interni, massima fedelta', e che resti fluida.
 Prossime idee: 1) mastio del ponte dei Mulini (guardare le immagini delle schede); 2) casa del boia a San Nicolo' (leggenda); poi apertura piu' veloce, giro con ronda.py nelle epoche passate dentro la citta', altre vie piu' varie.
 In attesa di Stefano: foto delle vie di oggi (le fa lui e le manda poco per volta; hanno la precedenza sulle novita' inventate, vedi GUIDA.md), prova sul telefono vero (fluidita', Seguimi), foto dell'ospedale (non si pubblicano).

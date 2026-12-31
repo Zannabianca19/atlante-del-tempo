@@ -18,9 +18,29 @@ if '--dividi' in sys.argv:
     for i,(t,c) in enumerate(B):open(f'{P}/{(i+1)*10:03d}-{slug(t)}.js','w').write('\n'.join(c)+('\n' if i<len(B)-1 else ''))
     print(len(B),'pezzi')
 s=''.join(open(f).read() for f in sorted(glob.glob(P+'/*.js')))
-if '--prova' in sys.argv:print('identico' if s==open(M).read() else 'DIVERSO');sys.exit(s!=open(M).read())
 I=re.findall(r"^\['([A-Za-z0-9_]+)','",open(glob.glob(P+'/298-*.js')[0]).read(),re.M);D=sorted({k for k in I if I.count(k)>1})
 if D:print('SEGRETI CON LO STESSO NOME:',D);sys.exit(1)
+# fonti: dati per i collegamenti sotto i testi e pagina con l'elenco completo
+import json,html
+J=json.load(open(Q+'/fonti.json'))
+for k,v in J['stanze'].items():
+    if isinstance(v,str):J['stanze'][k]=J['segreti'].get(v) or J['luoghi'].get(v) or []
+for g in J.values():
+    for k,v in g.items():
+        for n,u in v:
+            if not re.match(r'https?://[^\s"<>]+$',u):print('INDIRIZZO SBAGLIATO:',k,u);sys.exit(1)
+if '/*FONTI*/null' in s:s=s.replace('/*FONTI*/null',json.dumps(J,ensure_ascii=False,separators=(',',':')))
+if '--prova' in sys.argv:print('identico' if s==open(M).read() else 'DIVERSO');sys.exit(s!=open(M).read())
+def pagina():
+    d=open(Q+'/../../mantova/dati.js').read();N=dict(re.findall(r'^\["([a-zA-Z0-9]+)","([^"]*)"',d,re.M))
+    x=open(glob.glob(P+'/298-*.js')[0]).read();T={a:b.replace("\\'","'") for a,b in re.findall(r"^\['([A-Za-z0-9_]+)','((?:[^'\\]|\\.)*)'",x,re.M)}
+    e=html.escape;R=lambda t,v:'<li><b>%s</b>%s</li>'%(e(t),'<br>'.join('<a href="%s" target="_blank" rel="noopener noreferrer">%s</a>'%(e(u),e(n)) for n,u in v))
+    c=open(Q+'/../../mantova/crediti.html').read();st=c[c.index('<style>'):c.index('</style>')+8]
+    L=sorted((N[k],v) for k,v in J['luoghi'].items() if k in N and v);G=[(T[k],v) for k,v in J['segreti'].items() if k in T and v]
+    manca=[k for k in list(J['luoghi']) if k not in N]+[k for k in J['segreti'] if k not in T]
+    if manca:print('FONTI SENZA TESTO:',manca)
+    h='<!DOCTYPE html>\n<html lang="it"><head><meta charset="utf-8">\n<title>Fonti · Mantova in 3D</title>\n<meta name="robots" content="noindex">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n'+st+'<style>summary{min-height:44px;display:flex;align-items:center;font-weight:700;cursor:pointer}li a{display:inline-block;padding:6px 0}</style></head><body><main>\n<a class="torna" href="./">Torna alla mappa</a>\n<h1>Da dove vengono le storie</h1>\n<p>Per ogni luogo, qui trovi le pagine da cui abbiamo preso o controllato i fatti. Sono siti di altri: puoi aprirli e leggere di più. Dove una fonte manca ancora, la stiamo cercando.</p>\n<p>Le parti ricostruite o immaginate sono segnalate dentro la mappa.</p>\n<h2>I luoghi (%d su %d)</h2><ul>%s</ul>\n<h2>I segreti (%d su %d)</h2><p>Attenzione: i titoli svelano le storie ancora da trovare.</p><details><summary>Mostra le fonti dei segreti</summary><ul>%s</ul></details>\n<p><a href="crediti.html">Crediti e licenze di dati, foto e immagini</a></p>\n</main></body></html>\n'%(len(L),len(N),''.join(R(*q) for q in L),len(G),len(T),''.join(R(*q) for q in G))
+    open(Q+'/../../mantova/fonti.html','w').write(h);print('fonti: luoghi',len(L),'su',len(N),'- segreti',len(G),'su',len(T))
 open(M+'.nuovo','w').write(s)
 r=subprocess.run(['node','--check','--input-type=commonjs','-'],input=s,text=True,capture_output=True)
 if r.returncode:
@@ -33,4 +53,4 @@ if r.returncode:
             if n<=k+1:print('->',os.path.basename(f),'riga',n);break
             n-=k
     os.remove(M+'.nuovo');sys.exit(1)
-os.replace(M+'.nuovo',M);print('mappa.js',len(s)//1024,'kB')
+os.replace(M+'.nuovo',M);pagina();print('mappa.js',len(s)//1024,'kB')

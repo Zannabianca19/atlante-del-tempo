@@ -102,3 +102,4 @@ Tutte le altre: rilette, senza errori evidenti, ma non confrontate con una fonte
 - 31 dicembre 2026: casatorre 1280 confermata (Wikipedia en, Palazzo Bonacolsi). Nuove schede borgo e pietole, fonti in SEGRETI.md.
 - 31 dicembre 2026: chiosand 1994 confermato (SIRBeC MN360-01019: passaggio fra piazza Mantegna e piazza Alberti creato per la mostra sull'Alberti). Nessuna scheda resta da verificare fra quelle dell'elenco.
 - diavolo: fondazionebam.it "Sede" (Pordenone, Vasari, Ridolfi 1648, Scaramuccia 1674, demolizione 1892, frammento con Diana); SIRBeC MN360-01156. Data di inizio non trovata: "inizi del Cinquecento".
+- 31 dicembre 2026, collegando le fonti: vittoria (1495-96), norsa (gia' nel 1480; ricostruita 1899-1902), virgilio (marmo botticino, M0250-00795), vescovile (Settecento), ognissanti (chiesa ricordata nel 1159), lavandaie, sasso (scritta PIETV) e borgo corretti nel testo.
