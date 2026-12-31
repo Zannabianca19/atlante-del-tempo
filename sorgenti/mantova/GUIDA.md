@@ -255,3 +255,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - Semafori: `minori.sem` (stato `s`: 0 rosso, 1 giallo, 2 verde), avanzati da `minori.semUp(dt)` dentro il traffico; `minori.stop5` gli stop; `VI[i].ms` e l'arco `e.ms` il limite in km/h. Prova: far girare `minori.traffico(.05,false)` migliaia di volte e contare chi passa col rosso e le sovrapposizioni.
 
 **Corteo che cammina** (`295c`): anello percorso a lunghezza d'arco (`pos(s)`), ogni figura ha solo un distacco e un lato; si ferma se il visitatore e' davanti. Per provarlo: `minori.paliiG.d` (posizione) e `minori.paliiG.pos(s)`. Riusabile per processioni.
+
+**Un albero antico in mezzo a una cosa nuova**: sta nella lista `trees`; si toglie nel filtro di `210-alberi.js` (riga `for(let i=trees.length;i--;)if(...`), non spostando la cosa. Per sapere quale: `_m.trees.filter(...)`. **Muri con bocche ad arco e acqua che cade**: vedi `muro` e la caduta in `295e`.
