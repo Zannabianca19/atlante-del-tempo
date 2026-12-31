@@ -19,6 +19,8 @@ if '--dividi' in sys.argv:
     print(len(B),'pezzi')
 s=''.join(open(f).read() for f in sorted(glob.glob(P+'/*.js')))
 if '--prova' in sys.argv:print('identico' if s==open(M).read() else 'DIVERSO');sys.exit(s!=open(M).read())
+I=re.findall(r"^\['([A-Za-z0-9_]+)','",open(glob.glob(P+'/298-*.js')[0]).read(),re.M);D=sorted({k for k in I if I.count(k)>1})
+if D:print('SEGRETI CON LO STESSO NOME:',D);sys.exit(1)
 open(M+'.nuovo','w').write(s)
 r=subprocess.run(['node','--check','--input-type=commonjs','-'],input=s,text=True,capture_output=True)
 if r.returncode:
