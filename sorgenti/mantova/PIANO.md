@@ -1,8 +1,8 @@
 # Mantova in 3D: piano
 
 ## Punto della situazione (31 dicembre 2026)
-Online: v175 (31 dicembre), 57 segreti. **Novita' pronte ma non pubblicate: 3 su 5** (macchina dell'orologio, battaglia navale del 1608, fonti cliccabili; 59 segreti nel ramo lavoro).
-**PRIORITA' (Stefano, 31 dicembre):** fonti cliccabili ovunque. Fatti 48 luoghi su 123 e 53 segreti su 59 (`fonti.json`; elenco di cio' che manca: confrontare gli id di `dati.js`). Segreti senza pagina: sale, capanne, chiodi, ottobre, ascensione, piantata. Da ricontrollare con una seconda fonte: martino (rilievo del 1697), canossa (1659-1675), data della demolizione del borgo (1801 o 1808), triglifi (uno ogni tre).
+Online: v176 (31 dicembre), 61 segreti. **Novita' pronte ma non pubblicate: 0 su 5** (aggiornare qui; regola in GUIDA.md).
+**Fonti cliccabili**: 119 luoghi su 123 e 59 segreti su 61. Mancano: gambulini, davide, capitelli, poma; chiodi, ottobre. Da ricontrollare con una seconda fonte: martino (1697), canossa, borgo (1801 o 1808), triglifi, sgiorgio (la guida fortezza e la scheda ICCD10613188 non concordano), carmine (Dogana 1780 o 1783), bozzoli (Neolitico o eta' del Rame), piantata.
 Desideri di Stefano: informazioni a 360 gradi mentre si cammina, cose particolari che fanno venire voglia di esplorare, locali tutti diversi, un giorno gli interni, massima fedelta', e che resti fluida.
 Prossime idee: 1) mastio del ponte dei Mulini (guardare le immagini delle schede); 2) casa del boia a San Nicolo' (leggenda); poi apertura piu' veloce, giro con ronda.py nelle epoche passate dentro la citta', altre vie piu' varie.
 In attesa di Stefano: foto delle vie di oggi (le fa lui e le manda poco per volta; hanno la precedenza sulle novita' inventate, vedi GUIDA.md), prova sul telefono vero (fluidita', Seguimi), foto dell'ospedale (non si pubblicano).
@@ -25,9 +25,9 @@ Ricerche fatte da un agente il 31 dicembre 2026 (lette attraverso un riassunto a
 - Cantiere del ponte, 1190: FATTO (`293k`). **Errore della v175 corretto nel ramo lavoro**: i mulini c'erano gia' nel 1190 (lapide), la copertura dal 1250.
 - Corretto anche il segreto del cippo di Calvi, che aveva lo stesso nome interno (`liberta`) di un altro.
 
-Confronto: v174 = 80 minuti per 5 novita' (9:34-10:54), v175 = 44 minuti (11:36-12:20), pubblicazione compresa. Tempi: difetti 11:20-11:34; novita' 1, 2 e 3 insieme 11:36-11:48 (prima: 14-30 minuti a salvataggio, 1-2 novita'); novita' 4 e 5 insieme 11:51-12:12, compreso un difetto trovato e corretto (folle invisibili).
+Confronto: v174 = 80 minuti per 5 novita' (9:34-10:54), v175 = 44 minuti (11:36-12:20), pubblicazione compresa. Tempi: difetti 11:20-11:34; novita' 1, 2 e 3 insieme 11:36-11:48 (prima: 14-30 minuti a salvataggio, 1-2 novita'); novita' 4 e 5 insieme 11:51-12:12, compreso un difetto trovato e corretto (folle invisibili); v176 (5 novita', fonti comprese): 12:21-12:48 e 12:50-pubblicazione.
 
-- Altre idee pronte (agente, 31 dicembre): **Scala Santa** del 1614-15 scambiata per la casa dei nani (ICCD11712995; epoca 1630); **casa del Mantegna** cerchio nel quadrato (MN360-00730; dal 1535, non nel 1474); **gabbia di ferro** 1576 (turismo.mantova.it 1116; epoche 1630 e 1770); **Orfeo** del 24 febbraio 1607 (solo Wikipedia; stanza sconosciuta). Statue degli apostoli sui mulini: manca la data.
+- Fatte: Scala Santa e Orfeo (`294l`). La gabbia del 1576 e il cortile di Mantegna c'erano gia'. Statue degli apostoli sui mulini: manca la data.
 
 (Fonti indicate da Stefano: da leggere prima di costruire.)
 

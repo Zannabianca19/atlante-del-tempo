@@ -199,7 +199,7 @@ Visitatori degli interni (`290`, `ospiti3`): fino al 1700 tunica, cintura, borsa
 
 ## Andare piu' veloci (31 dicembre 2026, richiesta di Stefano: dimezzare il tempo)
 1. Le ricerche della novita' successiva le fa l'agente mentre si costruisce quella attuale; le schede usate si ricontrollano.
-2. Controlli lunghi (`passi.py`, `cielo.py`, `segreti.py`) in sottofondo, mentre si prepara il pezzo dopo; si guarda l'esito prima di salvare.
+2. Controlli lunghi (`passi.py`, `cielo.py`, `segreti.py`) uno alla volta: due browser insieme finiscono la memoria (31 dicembre, prova fallita). Mentre girano si scrive il pezzo dopo.
 3. Durante la costruzione si guardano solo le epoche toccate, con tutte le viste in un solo lancio di `occhio.py` (ogni apertura costa 35-40 s). Tutte le epoche si guardano prima di pubblicare: li' i controlli restano completi.
 4. Novita' vicine fra loro o simili si costruiscono insieme.
 5. Segnare in PIANO.md ora di inizio e fine di ogni novita'. Se con questo metodo aumentano i difetti, si torna indietro.
@@ -214,3 +214,4 @@ Folle di figure ferme: usare una figura semplice (poche centinaia di punti), non
 ## Fonti cliccabili (richiesta di Stefano, 31 dicembre 2026)
 Ogni testo deve avere sotto il collegamento alla pagina che lo conferma. **Un luogo, un segreto o una stanza nuovi non sono finiti senza la loro riga in `fonti.json`** (`luoghi`, `segreti`: `id: [[nome breve, indirizzo], ...]`; `stanze`: id della stanza -> id del segreto o del luogo). `monta.py` li mette nella mappa (`pezzi/299b-fonti.js`: scheda, scheda a piedi, riquadro del segreto) e genera `mantova/fonti.html` con l'elenco e il conto di quelli che mancano (non modificarla a mano; ha il noindex).
 Regole: l'indirizzo si accetta solo se la pagina e' stata aperta e parla di quel fatto; prima enti pubblici, musei, universita'; Wikipedia per ultima. Se la pagina contraddice il testo, si corregge il testo. Senza fonte la scheda dice "Fonte non ancora collegata". `monta.py` si ferma se due segreti hanno lo stesso nome interno.
+Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegnata. Portare la porta in fuori (0,2-0,4 m) e spostarla lungo il muro lontano da finestre, portoni e altre porte; guardarla sempre dalla strada.

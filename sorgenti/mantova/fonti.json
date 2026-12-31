@@ -371,6 +371,512 @@
     "Google Arts & Culture, chiese di Mantova",
     "https://artsandculture.google.com/story/FQVBzPlEtHpaIw"
    ]
+  ],
+  "bonacolsi": [
+   [
+    "Wikipedia (inglese), Palazzo Bonacolsi",
+    "https://en.wikipedia.org/wiki/Palazzo_Bonacolsi"
+   ]
+  ],
+  "rigoletto": [
+   [
+    "Italia.it, Casa di Rigoletto",
+    "https://www.italia.it/it/lombardia/mantova/casa-di-rigoletto"
+   ]
+  ],
+  "bibiena": [
+   [
+    "Google Arts & Culture, Teatro Bibiena",
+    "https://artsandculture.google.com/story/pAURHh4CYwDkIg"
+   ],
+   [
+    "King's College London, Mozart a Mantova",
+    "https://mmc.kdl.kcl.ac.uk/entities/place/mantua"
+   ]
+  ],
+  "pescherie": [
+   [
+    "Lombardia Beni Culturali, Pescherie di Giulio Romano",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01091"
+   ],
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "mantegna": [
+   [
+    "Lombardia Beni Culturali, Casa del Mantegna",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-00730/"
+   ],
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "gradaro": [
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ],
+   [
+    "Catalogo generale dei Beni Culturali, Santa Maria del Gradaro",
+    "https://sigecweb.beniculturali.it/sigec/item/print/ICCD11423631"
+   ]
+  ],
+  "sgiorgio": [
+   [
+    "Catalogo generale dei Beni Culturali, Ponte di San Giorgio",
+    "https://sigecweb.beniculturali.it/sigec/item/print/ICCD10613188"
+   ],
+   [
+    "Comune di Mantova, guida Mantova fortezza",
+    "https://archivio.comune.mantova.it/area-documentale/turismo-allegati/3333-guida-mantova-fortezza-ita"
+   ]
+  ],
+  "terremoto": [
+   [
+    "Italia.it, Madonna del Terremoto",
+    "https://www.italia.it/it/lombardia/mantova/chiesa-della-madonna-del-terremoto"
+   ],
+   [
+    "Google Arts & Culture, chiese di Mantova",
+    "https://artsandculture.google.com/story/FQVBzPlEtHpaIw"
+   ]
+  ],
+  "frattini5": [
+   [
+    "Lombardia Beni Culturali, le statue di via Frattini 5",
+    "https://lombardiabeniculturali.it/opere-arte/schede-complete/M0230-00085"
+   ]
+  ],
+  "baratta": [
+   [
+    "Festivaletteratura, Biblioteca Baratta",
+    "https://www.festivaletteratura.it/2025/luoghi/biblioteca-baratta"
+   ]
+  ],
+  "municipio": [
+   [
+    "G. Rossi, studio sui municipi mantovani (PDF)",
+    "https://edizionicaracol.it/wordpress/wp-content/uploads/2024/12/Nazione-Giovane_nord8_Rossi.pdf"
+   ]
+  ],
+  "bertani": [
+   [
+    "Turismo Mantova, Casa del Bertani",
+    "https://www.turismo.mantova.it/en_GB/risorse-turistiche/2388/casa-del-bertani"
+   ],
+   [
+    "Google Arts & Culture, palazzi di Mantova",
+    "https://artsandculture.google.com/story/PgVBufxshB5bJQ"
+   ]
+  ],
+  "catena": [
+   [
+    "Mantova Tours, le origini di Porto Catena",
+    "https://www.mantovatours.com/it/news/le-origini-di-porto-catena"
+   ]
+  ],
+  "pontecatena": [
+   [
+    "Il Giorno, il ponte di Porto Catena",
+    "https://www.ilgiorno.it/mantova/cronaca/ponte-porta-catena-0737df14"
+   ]
+  ],
+  "chiostro": [
+   [
+    "Catalogo generale dei Beni Culturali, Santa Maria del Gradaro",
+    "https://sigecweb.beniculturali.it/sigec/item/print/ICCD11423631"
+   ],
+   [
+    "Lombardia Beni Culturali, la difesa del 9 settembre 1943",
+    "https://lombardiabeniculturali.it/opere-arte/schede-complete/M0250-00792"
+   ]
+  ],
+  "teresa": [
+   [
+    "Lombardia Beni Culturali, il portale di Santa Teresa",
+    "https://lombardiabeniculturali.it/opere-arte/schede-complete/MN040-00873"
+   ]
+  ],
+  "leonardo": [
+   [
+    "Catalogo generale dei Beni Culturali, San Leonardo",
+    "https://sigecweb.beniculturali.it/sigec/item/print/ICCD10562853"
+   ]
+  ],
+  "rocca": [
+   [
+    "Lombardia Beni Culturali, Rocchetta di Sparafucile",
+    "https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-2s010-0000016"
+   ],
+   [
+    "Comune di Mantova, guida Mantova fortezza",
+    "https://archivio.comune.mantova.it/area-documentale/turismo-allegati/3333-guida-mantova-fortezza-ita"
+   ]
+  ],
+  "arlotto": [
+   [
+    "Lombardia Beni Culturali, impianto idrovoro Ponte Arlotto",
+    "https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-SW3x1-0000096"
+   ]
+  ],
+  "fossa": [
+   [
+    "Comune di Mantova, guida Mantova fortezza",
+    "https://archivio.comune.mantova.it/area-documentale/turismo-allegati/3333-guida-mantova-fortezza-ita"
+   ]
+  ],
+  "cavriani": [
+   [
+    "Giardini dei Gonzaga, palazzo e giardino Cavriani",
+    "https://giardinigonzaga.comune.mantova.it/index.php/gardens/gardens-locations/palazzo-gonzaga-spolverini-later-cavriani-garden"
+   ]
+  ],
+  "andreani": [
+   [
+    "Lombardia Beni Culturali, Palazzo della Camera di Commercio",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-00977"
+   ]
+  ],
+  "studi": [
+   [
+    "Festivaletteratura, Palazzo degli Studi",
+    "https://www.festivaletteratura.it/en/2023/places/palazzo-degli-studi-liceo-classico-virgilio"
+   ],
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "laghi": [
+   [
+    "Comune di Mantova, guida Mantova fortezza",
+    "https://archivio.comune.mantova.it/area-documentale/turismo-allegati/3333-guida-mantova-fortezza-ita"
+   ],
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "orsola": [
+   [
+    "Google Arts & Culture, chiese di Mantova",
+    "https://artsandculture.google.com/story/FQVBzPlEtHpaIw"
+   ]
+  ],
+  "apollonia": [
+   [
+    "Turismo Mantova, Chiesa di Sant'Apollonia",
+    "https://turismo.mantova.it/en_GB/risorse-turistiche/537/chiesa-di-santa-apollonia"
+   ]
+  ],
+  "paola": [
+   [
+    "Lombardia Beni Culturali, Chiesa e convento di Santa Paola",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01106"
+   ]
+  ],
+  "carmine": [
+   [
+    "Google Arts & Culture, palazzi di Mantova",
+    "https://artsandculture.google.com/story/PgVBufxshB5bJQ"
+   ]
+  ],
+  "bagno": [
+   [
+    "Lombardia Beni Culturali, Palazzo di Bagno",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01023"
+   ]
+  ],
+  "carita": [
+   [
+    "Turismo Mantova, Santa Maria della Carità",
+    "https://turismo.mantova.it/en_GB/risorse-turistiche/322/chiesa-di-santa-maria-della-carita"
+   ]
+  ],
+  "seminario": [
+   [
+    "Lombardia Beni Culturali, Seminario vescovile",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01014"
+   ]
+  ],
+  "antimaco": [
+   [
+    "Lombardia Beni Culturali, Casa di Antimaco",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01094"
+   ]
+  ],
+  "zuccaro": [
+   [
+    "Lombardia Beni Culturali, Torre degli Zuccaro",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01034"
+   ]
+  ],
+  "salaro": [
+   [
+    "Turismo Mantova, Casa del Mercante e Torre del Salaro",
+    "https://turismo.mantova.it/en_GB/risorse-turistiche/957"
+   ]
+  ],
+  "alo": [
+   [
+    "Lombardia Beni Culturali, Torre di Sant'Alò",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/1A060-00453"
+   ]
+  ],
+  "stadio": [
+   [
+    "Lombardia Beni Culturali, stadio Martelli",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/p3010-00005"
+   ]
+  ],
+  "bosco": [
+   [
+    "FAI, Bosco Virgiliano",
+    "https://fondoambiente.it/luoghi/bosco-virgiliano"
+   ]
+  ],
+  "bandiera": [
+   [
+    "Google Arts & Culture, Facciate dipinte",
+    "https://artsandculture.google.com/story/pwVBFJIh27E1LA?hl=it"
+   ]
+  ],
+  "massari": [
+   [
+    "Google Arts & Culture, Facciate dipinte",
+    "https://artsandculture.google.com/story/pwVBFJIh27E1LA?hl=it"
+   ]
+  ],
+  "talarico": [
+   [
+    "Google Arts & Culture, Facciate dipinte",
+    "https://artsandculture.google.com/story/pwVBFJIh27E1LA?hl=it"
+   ]
+  ],
+  "boldrini": [
+   [
+    "Google Arts & Culture, Facciate dipinte",
+    "https://artsandculture.google.com/story/pwVBFJIh27E1LA?hl=it"
+   ]
+  ],
+  "degrado": [
+   [
+    "Google Arts & Culture, Facciate dipinte",
+    "https://artsandculture.google.com/story/pwVBFJIh27E1LA?hl=it"
+   ]
+  ],
+  "boateri": [
+   [
+    "Lombardia Beni Culturali, Torre dei Boateri",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-00776"
+   ]
+  ],
+  "lunetta": [
+   [
+    "Arte.it, Without Frontiers a Lunetta",
+    "https://www.arte.it/calendario-arte/mantova/mostra-without-frontiers-lunetta-a-colori-v-edizione-70531"
+   ]
+  ],
+  "rionascosto": [
+   [
+    "Lombardia Beni Culturali, inaugurazione di corso della Libertà",
+    "https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-SW2s1-0001622"
+   ]
+  ],
+  "voltone": [
+   [
+    "Italia.it, Piazza Sordello",
+    "https://www.italia.it/it/lombardia/mantova/piazza-sordello"
+   ]
+  ],
+  "uberti": [
+   [
+    "Italia.it, Piazza Sordello",
+    "https://www.italia.it/it/lombardia/mantova/piazza-sordello"
+   ]
+  ],
+  "teresiana": [
+   [
+    "Google Arts & Culture, Biblioteca Teresiana",
+    "https://artsandculture.google.com/story/jwXRwRQV1EbSIw"
+   ],
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "cavalli": [
+   [
+    "Lombardia Beni Culturali, affresco di un cavallo a Palazzo Te",
+    "https://lombardiabeniculturali.it/opere-arte/schede-complete/M0230-00274"
+   ],
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "pensile": [
+   [
+    "Comune di Mantova, Palazzo Ducale (in inglese)",
+    "https://www.comune.mantova.it/70-da-organizzare/1486-mantova-palazzo-ducale-eng"
+   ]
+  ],
+  "semplici": [
+   [
+    "Comune di Mantova, Palazzo Ducale (in inglese)",
+    "https://www.comune.mantova.it/70-da-organizzare/1486-mantova-palazzo-ducale-eng"
+   ]
+  ],
+  "rabbino": [
+   [
+    "Google Arts & Culture, palazzi di Mantova",
+    "https://artsandculture.google.com/story/PgVBufxshB5bJQ"
+   ],
+   [
+    "Comune di Mantova, Mantova ebraica (PDF)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/mantovaebraica_2025_rid.pdf"
+   ]
+  ],
+  "aldegatti": [
+   [
+    "Turismo Mantova, Palazzo Aldegatti",
+    "https://turismo.mantova.it/en_GB/risorse-turistiche/2407"
+   ],
+   [
+    "Mantovastoria, 5 gatti a Mantova",
+    "https://mantovastoria.it/2017/07/02/5-gatti-o-particolari-felini-a-mantova/"
+   ]
+  ],
+  "acerbi": [
+   [
+    "Lombardia Beni Culturali, Palazzo Acerbi",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-00975"
+   ]
+  ],
+  "franchetti": [
+   [
+    "Google Arts & Culture, palazzi di Mantova",
+    "https://artsandculture.google.com/story/PgVBufxshB5bJQ"
+   ]
+  ],
+  "casatorre": [
+   [
+    "Wikipedia (inglese), Palazzo Bonacolsi",
+    "https://en.wikipedia.org/wiki/Palazzo_Bonacolsi"
+   ]
+  ],
+  "bozzoli": [
+   [
+    "Ministero della Cultura, Museo Archeologico Nazionale",
+    "https://cultura.gov.it/luogo/museo-archeologico-nazionale-di-mantova"
+   ],
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "chiosand": [
+   [
+    "Lombardia Beni Culturali, chiostro di Sant'Andrea",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01019"
+   ]
+  ],
+  "delfini": [
+   [
+    "Lombardia Beni Culturali, Fontana dei tre delfini",
+    "https://lombardiabeniculturali.it/opere-arte/schede-complete/M0250-00812"
+   ]
+  ],
+  "paleologa": [
+   [
+    "Lombardia Beni Culturali, fotografia del 1898",
+    "https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-2s020-0001907"
+   ],
+   [
+    "Comune di Mantova, Palazzo Ducale (in inglese)",
+    "https://www.comune.mantova.it/70-da-organizzare/1486-mantova-palazzo-ducale-eng"
+   ]
+  ],
+  "arcate": [
+   [
+    "Lombardia Beni Culturali, demolizione delle arcate, 1901",
+    "https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-2s020-0001902"
+   ]
+  ],
+  "ancona": [
+   [
+    "Mantovastoria, 5 porti della città vecchia",
+    "https://mantovastoria.it/2016/09/18/mantova2016-5-porti-della-citta-vecchia-tra-ponti-catene-e-torri/"
+   ],
+   [
+    "Comune di Mantova, guida Virgilio (PDF)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/virgilio_it_2026_low.pdf"
+   ]
+  ],
+  "sdomenico": [
+   [
+    "Lombardia Beni Culturali, torre di San Domenico",
+    "https://lombardiabeniculturali.it/fotografie/schede-complete/IMM-SW2s1-0001635"
+   ]
+  ],
+  "beccherie": [
+   [
+    "Lombardia Beni Culturali, Pescherie e beccherie",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01091"
+   ]
+  ],
+  "diavolo": [
+   [
+    "Lombardia Beni Culturali, casa sul posto di Palazzo Ceresara",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/MN360-01156"
+   ]
+  ],
+  "cortile": [
+   [
+    "Comune di Mantova, Mantova ebraica (PDF)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/mantovaebraica_2025_rid.pdf"
+   ]
+  ],
+  "ghetto": [
+   [
+    "Comune di Mantova, Mantova ebraica (PDF)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/mantovaebraica_2025_rid.pdf"
+   ]
+  ],
+  "cartiera": [
+   [
+    "Ministero della Cultura, Atlante architettura contemporanea",
+    "https://atlantearchitetturacontemporanea.cultura.gov.it/?p=458"
+   ]
+  ],
+  "raffineria": [
+   [
+    "Ministero dell'Ambiente, documento sulla raffineria",
+    "https://va.mite.gov.it/File/Documento/2692"
+   ],
+   [
+    "Digital Refining, da raffineria a deposito (in inglese)",
+    "https://www.digitalrefining.com/news/1002433/mol-transforms-mantova-refinery-into-a-products-logistics-hub"
+   ]
+  ],
+  "borgo": [
+   [
+    "Comune di Mantova, guida Mantova fortezza",
+    "https://archivio.comune.mantova.it/area-documentale/turismo-allegati/3333-guida-mantova-fortezza-ita"
+   ]
+  ],
+  "pietole": [
+   [
+    "Comune di Mantova, guida Mantova fortezza",
+    "https://archivio.comune.mantova.it/area-documentale/turismo-allegati/3333-guida-mantova-fortezza-ita"
+   ],
+   [
+    "Comune di Mantova, guida Virgilio (PDF)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/virgilio_it_2026_low.pdf"
+   ]
   ]
  },
  "segreti": {
@@ -731,6 +1237,46 @@
     "Catalogo generale dei Beni Culturali, la Camera delle Virtù",
     "https://sigecweb.beniculturali.it/sigec/item/print/ICCD12347438"
    ]
+  ],
+  "nani": [
+   [
+    "Catalogo generale dei Beni Culturali, la Scala Santa",
+    "https://sigecweb.beniculturali.it/sigec/item/print/ICCD11712995"
+   ]
+  ],
+  "orfeo": [
+   [
+    "Treccani, Claudio Monteverdi",
+    "https://www.treccani.it/enciclopedia/claudio-gian-antonio-monteverdi_(Dizionario-Biografico)/"
+   ],
+   [
+    "Comune di Mantova, Mantova meravigliosa (2026)",
+    "https://cloud.municipiumapp.it/s3/3824/allegati/turismo/libretti-2026/libretti-aggiornati-230726/it_mantova-meravigliosa_2026_low.pdf"
+   ]
+  ],
+  "sale": [
+   [
+    "Lombardia Beni Culturali, Torre dello Zuccaro",
+    "https://lombardiabeniculturali.it/architetture/schede-complete/1A060-00452"
+   ]
+  ],
+  "capanne": [
+   [
+    "Arte.it, mostra La città nascosta",
+    "https://www.arte.it/calendario-arte/mantova/mostra-la-citt%C3%A0-nascosta-archeologia-urbana-a-mantova-76927"
+   ]
+  ],
+  "ascensione": [
+   [
+    "Museo Francesco Gonzaga, I tondi di Sant'Andrea",
+    "https://museofrancescogonzaga.it/it/esplora/qr-code/i-tondi-di-santandrea"
+   ]
+  ],
+  "piantata": [
+   [
+    "Istituto Geografico Militare, tavola 142 (PDF)",
+    "https://igmi.org/italia-atlante-dei-tipi-geografici/++theme++igm/atlante_tipi_geografici/pdf/142.pdf"
+   ]
   ]
  },
  "stanze": {
@@ -739,6 +1285,9 @@
   "locmacchina": "macchina",
   "locmacchinaoggi": "macchina",
   "locmeraviglie": "passerino",
-  "locbanchetto": "fragole"
+  "locbanchetto": "fragole",
+  "locscalasanta": "nani",
+  "locscalasantaoggi": "nani",
+  "locorfeo": "orfeo"
  }
 }
