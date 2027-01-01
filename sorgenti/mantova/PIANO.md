@@ -1,7 +1,7 @@
 # Mantova in 3D: piano
 
 ## Adesso (si aggiorna a ogni passo)
-**Online: v196 (1 gennaio 2027, commit 6555fee; copia su Claude versione 1798812622-9927). v197: 5 novita' pronte, in pubblicazione. Prossimo pezzo: 295zzi.**
+**Online: v197 (1 gennaio 2027, commit 85db4b7; copia su Claude versione 1798815776-1a01). Verso la v198: 0 novita' su 5. Qui sotto, le 5 della v197. Prossimo pezzo: 295zzi.**
 1. Piazza Broletto (1 gennaio, 15:12-15:35; 295zzf): palazzo col balcone, casa dell'arengario, due case a nord, edificio ai piedi della torre, tavoli e ombrelloni. Le facciate di prima finiscono nel 1950 (050).
 Nella v196: San Francesco dalla piazza (040, 295zzb); portici di piazza Concordia (295zzc); piazza Mantegna (295zzd); giardino di piazza Lega Lombarda (295zze); apertura piu' leggera (edifici-l.json, preload, calcoli; 0,55 MB in meno).
 **Velocita' di apertura**: Stefano, prima della v196, 25 s dal telefono con l'hotspot acceso per il computer. Gli e' stato chiesto di rimisurare prima e seconda apertura con la v196. Se resta sopra i 15 s e' la prima cosa da fare (idee: pezzi di facciata costruiti solo quando ci si avvicina; chiome.json e base.json alleggeriti come edifici-l.json).
