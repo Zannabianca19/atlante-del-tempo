@@ -23,4 +23,5 @@ grep -q noindex mantova/index.html||{ echo "MANCA noindex";exit 1; }
 if grep -rnE "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.(it|com|net)" mantova/*.{js,html,md} >/dev/null;then echo "C'E' UN INDIRIZZO EMAIL";exit 1;fi
 git add -A;git commit -qm "$1
 
-Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>";git pull -q --rebase;git push -q -f origin HEAD:prova 2>/dev/null;git log --oneline|head -1
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>${SESSIONE:+
+Claude-Session: $SESSIONE}";git pull -q --rebase;git push -q -f origin HEAD:prova 2>/dev/null;git log --oneline|head -1

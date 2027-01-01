@@ -342,3 +342,6 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - **Gruppi in attesa**: i gruppi con `userData.f<=1950` restano fuori dalla scena finche' `minori.unisci(anno)` non li chiama; chi ne ha bisogno subito mette `userData.subito=1`.
 - **Nome delle categorie su Commons**: l'elenco giusto e' in `Category:Urban_squares_in_Mantua` (piazza Virgiliana e' senza "(Mantua)").
 - **Riscrivere un pezzo di piu' righe**: controllare che la vecchia riga finale non resti sotto la nuova; `monta.py` in quel caso non aggiorna mappa.js e le viste mostrano la versione di prima.
+- **`prove/occhiolibero.py`** (1 gennaio 2027): un solo browser che resta aperto e fa tutto: viste a piedi, camera libera con quota di chi guarda, di notte (`-n`), ricarica dopo monta.py (`-r`) e "che cosa c'e' in quel punto" (`?`). Spegnere prima `occhiod.py`. Una vista in piu' costa pochi secondi.
+- **Tavolini all'aperto**: una voce in `minori.dehors` (220) mette tavolo, sedie e clienti; l'ombrellone lo disegna 295zzt.
+- **Foto da Commons** (1 gennaio 2027, sera): anche il file originale rispondeva 429 e `thumb.wikimedia.org` non e' raggiungibile da qui. Non insistere: scegliere novita' che non chiedono foto nuove e riprovare in un'altra chat.
