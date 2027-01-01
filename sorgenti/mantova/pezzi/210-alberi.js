@@ -9,6 +9,8 @@ for(let i=trees.length;i--;)if(trees[i][6]===1900&&!minori.cit.libero(trees[i][0
 minori.vir=(a,o)=>[68+a*.715+o*.7,-650-a*.7+o*.715];minori.virOk=(x,z,m)=>!casa(x,z,m)&&inP(x,z,CM)&&line(x,z,[...CM,CM[0]])>9&&!TUTTE.some(([p,q])=>!(p[0]>-20&&p[0]<200&&p[1]>-790&&p[1]<-600&&q[0]>-20&&q[0]<200&&q[1]>-790&&q[1]<-600)&&seg(x,z,p,q)<m+3);
 // viale alberato davanti a Palazzo Te nell'Ottocento (litografia di Moro, 1852, scheda M0230-00210); numero e posto degli alberi verosimili
 minori.te0=(u,v)=>[-538.8+u*.938-v*.346,995.8+u*.346+v*.938];
+// via Madonna dell'Orto: due file di alberi (foto del 2012; distanza verosimile; dove la foto aerea ne ha gia' messo uno non si aggiunge)
+minori.orto=[];for(const[x0,z0]of[[-215,199.6],[-222.5,207.9]])for(let k=0;k<9;k++){const x=x0+k*6.9,z=z0+k*3.28;if(!trees.some(t=>t[3]>=1900&&Math.hypot(t[0]-x,t[1]-z)<3.6)){trees.push([x,z,HT(x,z),1950,.7+hsh(k,x0,232)*.16,false]);minori.orto.push([x,z])}}
 trees.push([-152.3,-445.6,HT(-152.3,-445.6)+1.2,1950,1.05,false]);// olivo dietro il muro di via Monteverdi (dalla foto; posto verosimile)
 // Lunetta, via Lombardia: gli alberi alti accanto alla piazzetta (dalle foto; posti verosimili)
 {for(let k=0;k<9;k++){const x=2371+k*5.6+hsh(k,1,110)*1.5,z=-531+k*2.5+hsh(k,2,110)*1.5;if(!casa(x,z,2))trees.push([x,z,HT(x,z),1950,1.5+hsh(k,3,110)*.45,false])}}
