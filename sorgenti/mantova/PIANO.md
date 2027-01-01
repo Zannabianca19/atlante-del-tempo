@@ -1,10 +1,11 @@
 # Mantova in 3D: piano
 
 ## Adesso (si aggiorna a ogni passo)
-**Verso la v196: 3 novita' su 5. Prossimo pezzo: 295zze.**
+**Verso la v196: 4 novita' su 5. Prossimo pezzo: 295zzf.**
 1. San Francesco dalla piazza (1 gennaio, 12:45-14:00): facciata di 040 rifatta con le proporzioni della foto (gronda a 16,3 m, colmo a 21,9, mattone bruno `cotF`, portale a fasce, rosone, finestroni), 295zzb: porticina col tettuccio, alberelli, paracarri, ghiaia al posto delle macchie verdi, siepe, casa ocra.
 2. Piazza Concordia, i portici davanti alla Rotonda (1 gennaio, 13:50-14:15; 295zzc): casa arancio, casa macchiata con l'arco murato, casa giallina, colonne di marmo, fermata, piante. Le facciate di prima (050) finiscono nel 1950.
 3. Piazza Mantegna, lato di fronte a Sant'Andrea (1 gennaio, 14:07-14:30; 295zzd): palazzo di mattoni, casa macchiata, casa bianca con l'altana, casa arancio d'angolo con le colonne. Le facciate di prima finiscono nel 1950 (050). Resta da fare la casa bassa rosa accanto alla Casa del Mercante (8146) e la testata di via Verdi con le persiane verdi (5790; foto 2).
+4. Piazza Lega Lombarda (1 gennaio, 14:21-14:45; 295zze): giardino rifatto sui vialetti di OpenStreetMap e sulle foto: magnolia al centro, cinque prati con siepi, tassi potati, due busti, cippo, ghiaia. Alberi alti spostati fuori dalle siepi (210).
 
 **Ordine proposto a Stefano (1 gennaio): prima le piazze centrali, poi le vie intorno.** Suo compito consigliato: provare la mappa sul telefono; foto di via Cavour e del mezzo di via Corridoni.
 
@@ -12,7 +13,7 @@
 
 **Foto delle piazze su Commons (categoria "Urban squares in Mantua"), viste o da vedere:**
 - Piazza Mantegna: FATTA (295zzd).
-- Piazza Lega Lombarda (piazza Pallone): "Piazza Pallone - panoramio (1).jpg" (Stefano Mazzone, 2012, CC BY-SA 3.0): prati bordati da siepi basse, tassi a cono, una magnolia, ghiaia, alberi alti. Nella mappa c'e' erba con chiazze di selciato: PROSSIMA, buon guadagno.
+- Piazza Lega Lombarda: FATTA (295zze).
 - Piazza Marconi: "Mantova 073.JPG", "Casa del Cappellaio" (civico 14), "Casa del Mercato" (6 foto). La fila al sole c'e' gia' in 050 con i colori giusti.
 - Piazza Cavallotti: una foto con la neve (Teatro Sociale). Piazza Canossa 6, Castello 37, Broletto 11, Virgiliana 9, Sordello 65 (da guardare).
 
