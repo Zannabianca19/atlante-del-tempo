@@ -87,11 +87,11 @@ for(const[a,b]of[[[-449.6,-355.7],[-415.3,-398.3]],[[-428.9,-408.9],[-461.6,-368
 {const L=fronte([-435.8,-354],[-415.5,-379.9],7.8),n=6,p=L/n;for(let k=0;k<n;k++)lancia((k+.5)*p,2.6,2.7,.7);for(let k=1;k<n;k++){B(k*p,.25,.8,.6,7,K,-.8);B(k*p,.28,.9,.72,.2,'rosso',6.2)}denti(.4,L-.4,7)}
 FR=null}
 // ======== BIBLIOTECA TERESIANA: facciata sobria accanto al collegio, senza botteghe; disegno verosimile
-{const q=7.3,A='stA',C='stC',a=[310.9,-156.5],b=[289.6,-171.8],n=7;prima(a,b,q,14,n,'priA',1310,1763,3.5*26.2/7);g=nasce(300.25,-164.15,1763);const L=fronte(a,b,q),p=L/n,xp=3.5*p;piano(L,-1.2,17.4,.12,A);piano(L,-1.2,1.1,.16,'stB');
+{const q=7.3,A='stA',C='vtC',a=[310.9,-156.5],b=[289.6,-171.8],n=7;prima(a,b,q,14,n,'priA',1310,1763,3.5*26.2/7);g=nasce(300.25,-164.15,1763);const L=fronte(a,b,q),p=L/n,xp=3.5*p;piano(L,-1.2,17.4,.12,A);piano(L,-1.2,1.1,.16,'stB');
 for(let k=0;k<n;k++){const x=(k+.5)*p;if(k!==3){quadro(x,2,.13,1.5,2.5,C,'dark',.2);vetro(x,2.2,.17,1.15,2.1,3,5);B(x,.22,1.75,.32,.14,C,1.88);for(let e=-2;e<3;e++)B(x+e*.24,.3,.035,.035,2.3,'iron',2.1)}
 quadro(x,7.2,.13,1.6,3.1,C,'dark',.2);vetro(x,7.4,.17,1.22,2.7,2,4,'cvC');B(x,.22,1.85,.32,.16,C,7.08);B(x,.22,1.9,.34,.16,C,10.5);quadro(x,13,.13,1.45,2,C,'dark',.16);vetro(x,13.16,.17,1.12,1.68,2,3,'cvC');B(x,.2,1.65,.3,.12,C,12.9)}
 B(L/2,.17,L+.05,.28,.24,C,5.9);B(L/2,.14,L,.2,.16,C,11.9);for(const e of[-1,1])B(L/2+e*(L/2-.35),.14,.7,.22,15.8,C,.9);B(L/2,.24,L+.2,.46,.26,C,16.6);B(L/2,.42,L+.6,.86,.26,C,17.1);
-quadro(xp,-.1,.13,1.9,3.7,C,'pBruna',.32);for(const e of[-1,1]){for(const y of[.3,1.5,2.7])quadro(xp+e*.47,y,.2,.66,.9,'dark','wood',.07);B(xp+e*1.12,.26,.3,.4,3.9,C,0)}B(xp,.4,2.9,.7,.22,C,3.95);RQ(xp,4.3,.2,2.3,.62,0,'stone');B(xp,.24,1.5,.06,.34,'stC',4.44);fine()}
+quadro(xp,-.1,.13,1.9,3.7,C,'pBruna',.32);for(const e of[-1,1]){for(const y of[.3,1.5,2.7])quadro(xp+e*.47,y,.2,.66,.9,'dark','wood',.07);B(xp+e*1.12,.26,.3,.4,3.9,C,0)}B(xp,.4,2.9,.7,.22,C,3.95);RQ(xp,4.3,.2,2.3,.62,0,'stone');B(xp,.24,1.5,.06,.34,'vtC',4.44);fine()}
 // ======== PALAZZO ANDREANI: la Camera di Commercio e la Loggia dei Mercanti, 1911-1914
 {const q=8.5,W=[46.1,-97.2],Sd=[62.5,-79.8],l0=Math.hypot(16.4,17.4),u=[16.4/l0,17.4/l0],nn=[u[1],-u[0]],D0=30.9,mv=(p,x,d)=>[p[0]+u[0]*x+nn[0]*d,p[1]+u[1]*x+nn[1]*d],E=mv(Sd,0,D0),N=mv(W,0,D0),LX=14.5,LD=19.2,H=14.6,P='anP',C='anC',M='anM',O='anO';
 // prima del 1912: case qualsiasi al suo posto

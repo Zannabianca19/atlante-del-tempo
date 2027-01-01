@@ -289,3 +289,8 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 **Trovare gli edifici di una foto**: `prove/pianta_foto.py x0 z0 x1 z1` (esce in /tmp/or.png) disegna sulla foto aerea i contorni di `edifici.json` con indice, altezza e numeri civici; si confrontano altezze, angoli smussati, corpi bassi e la strada che continua in fondo. `295p` ha un vocabolario per le scuole e i palazzi pubblici del primo Novecento: `ala`, `pilastro`, `croci`, `festone`, `cornic`, `base`.
 
 **Attrezzi per le case di oggi** (`minori.ATT`, nati in `295q`): `int` (intonaco), `muroC`, `fin` (finestre con persiane, cornici, fiori), `grata`, `arco`, `cima`, `plu`, `fas`, `balcone`, `paraFila`. Per una facciata rovinata conviene una tela sola grande quanto il muro, 40 px al metro (`295r`, `buco`). Lo zoccolo va interrotto davanti ai portoni.
+
+- **Nomi di colore unici**: `nuovo('xx',...)` con un nome gia' usato ridipinge anche gli edifici precedenti (cosi' il Palazzo di Giustizia era diventato azzurro). Prima di salvare: `python3 prove/colori_doppi.py` (resta solo `iTerra`, due terre quasi uguali).
+- **Casa di citta' pronta**: `minori.ATT.casa(a,b,H,{K,n,c,p,po,y1,y2,...})` (295s): pianterreno con grate, portone, persiane, fasce, cornicione, pluviali, balcone, comignoli. `S` = posizioni delle finestre, `cod` = aggiunte.
+- **Facciate vecchie di una via che cambiano oggi**: metterle in una `strada(...)` separata e dare `userData.f=1950` ai gruppi nati (vedi via Pomponazzo in 060).
+- **Alberi solo di oggi**: `trees.push([x,z,HT(x,z),1950,taglia,false])` in 210 (4o = anno di nascita, 7o = anno della fine).

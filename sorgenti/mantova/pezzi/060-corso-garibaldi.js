@@ -96,10 +96,12 @@ for(const e of[-1,1]){for(let k=0;k<=24;k++){const t=-3.6+k*.3;B(c+t,e*3.6,.035,
 griglia([[[219.4,710.7],[226.8,710.7],[226.8,718.1],[219.4,718.1]]],1.2,1900,{})}FR=null;g.userData.case=1;S.add(g);minori.push(g);
 // ---- via Pomponazzo: Palazzo Sordi, chiesa di San Martino e case vicine, guardando foto libere di Wikimedia Commons
 for(const[n,c]of[['iSor','#dccfb4'],['pSor','#cfc6b4'],['iMar','#dfc0a8'],['pMar','#efe5d8']])nuovo(n,c,1);nuovo('pLeg','#8a5a3c');
-const pom=strada(255,45,[
+// lato di fronte a Palazzo Sordi: queste facciate finiscono nel 1950, per oggi ci sono quelle viste in foto (295t)
+{const n0=minori.length;strada(262,2,[
 [[261.4,-0.6],[271,-18.4],19.9,1190,[ca(10,'iOcra','pVerdeS','sfp',4,12.4,'c',{cam:[.4]}),ca(10.2,'iTort','pBruna','psf',4,12.4,'a')]],
 [[271,-18.4],[274,-23.9],23.2,1190,[ca(6.3,'iRosa','pVerdeS','ps',2,15.8,'c')]],
-[[254.8,24.9],[260.5,7.8],20.8,1310,[ca(9,'iCrema','pVerdeS','fps',3,13.4,'a',{b:[[.5,5.25,1.9]]}),ca(9,'iMatC','pBruna','spf',3,13.4,'c',{cam:[.6]})]],
+[[254.8,24.9],[260.5,7.8],20.8,1310,[ca(9,'iCrema','pVerdeS','fps',3,13.4,'a',{b:[[.5,5.25,1.9]]}),ca(9,'iMatC','pBruna','spf',3,13.4,'c',{cam:[.6]})]]]);for(const G of minori.slice(n0))if(!(G.userData.f<1950))G.userData.f=1950}
+const pom=strada(255,45,[
 [[240.2,89.1],[241.3,74.8],20.8,1190,[ca(14.3,'iTort','pVerdeS','fspsf',5,13.4,'c',{cam:[.3]})]],
 [[240.1,97.9],[240.2,89.1],20.8,1190,[ca(8.8,'iGiallo','pVerdeS','fp',3,13.4,'a')]],
 [[236,109.6],[240.1,97.9],24.2,1697,[{w:12.4,c:'iMar',p:'pBruna',f:[]}]],
