@@ -271,3 +271,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 **Arsenale** (`295j`): si entra dall'arco sull'acqua (+z locale = est) o dalla porta in fondo; lo spazio e' tolto agli orti in `210-alberi.js` (riquadro 357-404, 215-247).
 
 **Portici di oggi**: in `200-case.js` i muri sotto i portici hanno la vetrina anche se il portico e' basso (`pt<12&&b.o`); soffitto chiaro con `giu`; `minori.portici` li ricorda e `236-sotto-i-portici.js` mette lastre scure e lampade. La pietra delle strade e' la tela `lastroni` (010).
+
+**Marciapiedi del centro** (`150`, prima di `pieno`): per le vie lastricate (`k===2`, almeno 4,4 m) `LA` riempie fra strada e cordolo con la stessa pietra; il tipo viene da `BASE.tipoV`, la tela da `BASE.pietre` (esportati da 010). Davanti ai portici (`minori.portici`) solo il cordolo.
