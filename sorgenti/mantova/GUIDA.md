@@ -267,3 +267,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 **Porto della Catena** (`295h`): muro come `mb` (scatole con trama in metri), torri `torre`, trave che gira da sola quando `luce==='notte'` (9 secondi). Da prova: `minori.trave.k` (0 aperta, 1 chiusa).
 
 **Colonna di Longino e campanile del Gradaro** (`295i`): il campanile (1450-1775) copre la lanterna bianca di oggi; la campana dondola da sola.
+
+**Arsenale** (`295j`): si entra dall'arco sull'acqua (+z locale = est) o dalla porta in fondo; lo spazio e' tolto agli orti in `210-alberi.js` (riquadro 357-404, 215-247).
