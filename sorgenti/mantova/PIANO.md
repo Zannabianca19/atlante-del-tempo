@@ -1,13 +1,15 @@
 # Mantova in 3D: piano
 
 ## Adesso (si aggiorna a ogni passo)
-**Online: v196 (1 gennaio 2027, commit 6555fee; copia su Claude versione 1798812622-9927). Verso la v197: 2 novita' su 5. Prossimo pezzo: 295zzh.**
+**Online: v196 (1 gennaio 2027, commit 6555fee; copia su Claude versione 1798812622-9927). Verso la v197: 3 novita' su 5. Prossimo pezzo: 295zzh.**
 1. Piazza Broletto (1 gennaio, 15:12-15:35; 295zzf): palazzo col balcone, casa dell'arengario, due case a nord, edificio ai piedi della torre, tavoli e ombrelloni. Le facciate di prima finiscono nel 1950 (050).
 Nella v196: San Francesco dalla piazza (040, 295zzb); portici di piazza Concordia (295zzc); piazza Mantegna (295zzd); giardino di piazza Lega Lombarda (295zze); apertura piu' leggera (edifici-l.json, preload, calcoli; 0,55 MB in meno).
 **Velocita' di apertura**: Stefano, prima della v196, 25 s dal telefono con l'hotspot acceso per il computer. Gli e' stato chiesto di rimisurare prima e seconda apertura con la v196. Se resta sopra i 15 s e' la prima cosa da fare (idee: pezzi di facciata costruiti solo quando ci si avvicina; chiome.json e base.json alleggeriti come edifici-l.json).
 2. I portici di via Broletto davanti alla piazza (1 gennaio, 15:22-15:45; 295zzg): casa bianca scrostata, sabbia, rosata, gialla, beige, messe dove le calcola la foto del 2022 (prima erano 15 m piu' a sud, coperte dalla torre); poi tre case verosimili fino a piazza Erbe.
 
-Prossime, piazze centrali: arengario e Palazzo del Podesta' da confrontare con "Corner of Piazza Broletto (Mantua).jpg" (2026: finestre con le nicchie ad arco, camini alti, arcone a conci bianchi e rossi, biciclette), casa rosa bassa accanto alla Casa del Mercante e testata di via Verdi in piazza Mantegna, piazza Sordello e piazza Castello (elenco foto da guardare), piazza Marconi.
+3. Palazzo del Podesta' e arengario (1 gennaio, 15:34-15:50; dentro 040, non un pezzo nuovo): finestre di cotto col cappello, archi murati, grandi arcate chiuse a terra, coronamento ad archetti, gronda di legno, pluviali, camini alti, trifore nell'arco tondo. Vale per tutte le epoche (anno delle singole parti non verificato). L'edicola di Virgilio e' quella di prima: nella foto e' di mattoni col tettuccio e la statua bianca, da rifare.
+
+Prossime, piazze centrali: casa rosa bassa accanto alla Casa del Mercante e testata di via Verdi in piazza Mantegna, piazza Sordello e piazza Castello (elenco foto da guardare), piazza Marconi.
 
 **Ordine proposto a Stefano (1 gennaio): prima le piazze centrali, poi le vie intorno.** Suo compito consigliato: provare la mappa sul telefono; foto di via Cavour e del mezzo di via Corridoni.
 
