@@ -1,8 +1,17 @@
 # Mantova in 3D: piano
 
 ## Adesso (si aggiorna a ogni passo)
-**Verso la v196: 1 novita' su 5. Prossimo pezzo: 295zzc.**
+**Verso la v196: 2 novita' su 5. Prossimo pezzo: 295zzd.**
 1. San Francesco dalla piazza (1 gennaio, 12:45-14:00): facciata di 040 rifatta con le proporzioni della foto (gronda a 16,3 m, colmo a 21,9, mattone bruno `cotF`, portale a fasce, rosone, finestroni), 295zzb: porticina col tettuccio, alberelli, paracarri, ghiaia al posto delle macchie verdi, siepe, casa ocra.
+2. Piazza Concordia, i portici davanti alla Rotonda (1 gennaio, 13:50-14:15; 295zzc): casa arancio, casa macchiata con l'arco murato, casa giallina, colonne di marmo, fermata, piante. Le facciate di prima (050) finiscono nel 1950.
+
+**Domanda a Stefano (1 gennaio, 14:01):** vuole un archivio privato delle SUE foto su Claude, diviso per via? Ha chiesto se le foto le teniamo; risposto: no, delle foto di rete restano solo crediti e link, le sue non vanno nel repository (e' pubblico). Aspettare il suo si' prima di crearlo.
+
+**Foto delle piazze su Commons (categoria "Urban squares in Mantua"), viste o da vedere:**
+- Piazza Mantegna: "Mantova Piazza Andrea Mantegna 1/2/3.jpg" (Zairon, 2 ottobre 2018, CC BY-SA 4.0). Nella 3: palazzo di mattoni, casa macchiata con due archi, casa bianca con balconcini e altana, casa arancio con le colonne all'angolo di una via in discesa. In 050 le case ci sono, ma con colori e dettagli diversi: PROSSIMA (confrontare prima la testata di piazza Marconi, lati [24.9,-205.8]-[17.1,-219.7] e [34.1,-205]-[20,-193.2]).
+- Piazza Lega Lombarda (piazza Pallone): "Piazza Pallone - panoramio (1).jpg" (Stefano Mazzone, 2012, CC BY-SA 3.0): prati bordati da siepi basse, tassi a cono, una magnolia, ghiaia, alberi alti. Nella mappa c'e' erba con chiazze di selciato: PROSSIMA, buon guadagno.
+- Piazza Marconi: "Mantova 073.JPG", "Casa del Cappellaio" (civico 14), "Casa del Mercato" (6 foto). La fila al sole c'e' gia' in 050 con i colori giusti.
+- Piazza Cavallotti: una foto con la neve (Teatro Sociale). Piazza Canossa 6, Castello 37, Broletto 11, Virgiliana 9, Sordello 65 (da guardare).
 
 Foto gia' viste e da usare: "46100 Mantua ... panoramio (36)" (`/e/e0/`): il Rio da un ponte, casa gialla coi balconi sul muro alto a sinistra, casa bianca con l'intonaco caduto e sponda di ghiaia a destra; ponte da riconoscere. "panoramio (32)" (`/f/fa/`): interno di San Francesco (pilastri di mattoni, archi a sesto acuto, travi, lampadari di ferro): per migliorare la sala `francesco`.
 Lavoro in autonomia: a fine passo `send_later` di 1 minuto.

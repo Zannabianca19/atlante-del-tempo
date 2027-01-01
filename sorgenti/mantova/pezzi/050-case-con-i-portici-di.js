@@ -39,12 +39,12 @@ via([58.7,-229.4],[63.9,-224.3],25.5,[{w:7.3,c:'iOcra',p:tp,f:[...riga(3,6.2,1.1
 via([68.8,-189.7],[62.3,-200.3],23.3,[{w:12.4,c:'iRosa',n:3,p:'pBruna',f:[...riga(4,5.7,1.1,2,'a'),...riga(4,8.9,1.1,2,'a'),...riga(4,12.2,1.05,1.6,'a')],cam:[.2]}]);
 via([62.3,-200.3],[59.4,-203.7],23.3,[{w:4.5,c:'iRosa',n:1,p:'pBruna',f:[...riga(1,5.7,1.1,2,'a'),...riga(1,8.9,1.1,2,'a'),...riga(1,12.2,1.05,1.6,'a')]}]);
 via([59.4,-203.7],[57,-207.1],21.8,[{w:4.5,c:'iBianco',n:1,piatto:1,p:'pBruna',f:[[.32,5.6,1.2,2.6,'c'],[.27,9.1,.95,1.7,'c'],[.76,9.1,.95,1.7,'c'],[.27,11.9,.95,1.2,'c'],[.76,11.9,.95,1.2,'c']],b:[[.36,5.55,2.9]]}]);
-// di fronte alla Rotonda
-via([86,-156.9],[72.2,-178.8],21.5,[
+// di fronte alla Rotonda: queste facciate finiscono nel 1950, per oggi ci sono quelle viste in foto (295zzc)
+{const gP=g;g=new T.Group();g.position.copy(gP.position);g.userData.y=1190;g.userData.case=1;via([86,-156.9],[72.2,-178.8],21.5,[
 {w:7.7,c:'iOro',n:2,p:'pBruna',f:[...riga(3,5.7,.95,1.9,'c'),...riga(3,8.6,.95,1.7,'a'),...riga(3,11.2,.85,1.1,'')],cam:[.5]},
 {w:7.2,c:'iGiallo',n:2,p:'pBruna',f:[...riga(3,5.6,.95,2.1,'c'),...riga(3,8.7,.95,1.6,'c'),...riga(3,11.2,.85,1.1,'')],b:[[.5,5.55,2]]},
 {w:4.8,c:'iGrigio',n:1,p:'pGrigia',f:[...riga(2,5.6,1,2.2,'c'),...riga(2,8.8,1,1.7,'a'),...riga(2,11.2,.9,1.2,'a')],b:[[.5,5.55,4]],cam:[.3]},
-{w:6.2,c:'iMatt',n:1,p:'pChiara',f:[...riga(2,5.7,1.1,2,'c'),...riga(2,8.6,1.1,1.8,'c'),...riga(2,11.2,1,1.3,'c')],cam:[.6]}]);
+{w:6.2,c:'iMatt',n:1,p:'pChiara',f:[...riga(2,5.7,1.1,2,'c'),...riga(2,8.6,1.1,1.8,'c'),...riga(2,11.2,1,1.3,'c')],cam:[.6]}]);g.userData.f=1950;{const k=balG.get(g);if(k)k.userData.f=1950}S.add(g);minori.push(g);g=gP}
 via([88.4,-153.1],[86,-156.9],26.5,[{w:4.5,c:'iOro',n:1,p:'pBruna',f:[5.7,8.7,11.7,14.7].flatMap(y=>riga(2,y,.85,1.7,'c'))}]);
 // ---- piazza Broletto e via Broletto
 {const fg=(k,t)=>Array.from({length:k},(_,i)=>[(i+.5)/k,.05,1.9,2.9,t||'']);

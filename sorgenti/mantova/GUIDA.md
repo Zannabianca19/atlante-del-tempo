@@ -315,3 +315,4 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - `prove/gu.sh viste...`: accende da solo `occhiod.py` se e' spento e scatta in /tmp/m.png.
 - **Direzione di `muro(a,b)`**: il davanti e' dalla parte (dz,-dx); guardando la facciata da fuori, `a` sta a destra e `b` a sinistra. Se una facciata nuova non si vede e i comignoli galleggiano, scambiare `a` e `b`.
 - `prove/pianta_foto.py` fa vedere anche come sono fatte le piazze (siepi, auto, ghiaia): guardarla prima di rifare un pavimento.
+- **Portici con colonne di marmo** (`295zzc`): `par(s0,s1,H,mat,A,o0,d,u,z0)` fa una parete con archi a piacere; `z0`=2,78 ferma il muro sopra le colonne, `col(s,h)` mette la colonna. `UM(...)` fa l'intonaco macchiato. Foto grande nel browser: `https://commons.wikimedia.org/wiki/Special:FilePath/NOME?width=1280`; autore e licenza: `index.php?title=File:NOME&action=raw`.
