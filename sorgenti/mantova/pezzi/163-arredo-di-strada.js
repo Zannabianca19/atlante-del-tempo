@@ -9,7 +9,7 @@ blo:[un([[cy(.24,.3,.5,0,0,0,14),PI],[new T.SphereGeometry(.24,14,6,0,6.3,0,1.57
 pos:[un([[bx(.46,.62,.3,0,.75),'#b52a22'],[bx(.5,.05,.34,0,1.37),'#8f1f19'],[bx(.3,.025,.02,0,1.2,.155),'#1c1412'],[bx(.24,.16,.012,0,.92,.153),'#efeae0'],[cy(.04,.04,.75),GR]]),.35],
 tel:[un([[bx(.05,2.1,.05,-.42,0,-.3),GR],[bx(.05,2.1,.05,.42,0,-.3),GR],[bx(.92,.1,.75,0,2.1,0),'#c23a2e'],[bx(.84,1.3,.03,0,.65,-.31),'#aebfc4'],[bx(.34,.5,.2,0,1.05,-.2),'#3b4145'],[bx(.2,.09,.02,0,1.36,-.09),'#b9c7a0'],[bx(.05,.24,.06,-.13,1.1,-.08),'#1b1d1f']]),.5],
 pic:[un([...[-.3,-.1,.1,.3].map(z=>[bx(1.8,.045,.18,0,.72,z),LE]),...[-1,1].flatMap(e=>[[bx(1.8,.045,.13,0,.43,e*.72),LE],[bx(1.8,.045,.13,0,.43,e*.58),LE],[bx(.09,.06,1.55,e*.62,.37,0),'#6e5234'],[bx(.09,.72,.09,e*.62,0,.42).rotateX(0),'#6e5234'],[bx(.09,.72,.09,e*.62,0,-.42),'#6e5234']])]),1.1]};
-const S5={};for(const k in F){if(k==='pan')continue;for(const[a,b,t]of F[k]){const q=k==='pal'&&t?'blo':k;let x=a/10,z=b/10;if(Math.hypot(x,z)>(small?1600:2700)||inA(x,z))continue;
+const S5={};for(const k in F){if(k==='pan')continue;for(const[a,b,t]of F[k]){const q=k==='pal'&&t?'blo':k;let x=a/10,z=b/10;if(Math.hypot(x,z)>(small?1600:2700)||inA(x,z)||rotZ(x,z))continue;/* rotZ: cortile della Rotonda */
 // se il punto cade dentro un muro si sposta appena fuori, altrimenti si salta
 if(q!=='gio'&&casa(x,z,G[q][1])){let ok=0;for(let d=.4;d<2.6&&!ok;d+=.3)for(let i=0;i<12&&!ok;i++){const X=x+Math.cos(i*.5236)*d,Z=z+Math.sin(i*.5236)*d;if(!casa(X,Z,G[q][1])){x=X;z=Z;ok=1}}if(!ok)continue}
 if(q!=='pal'&&q!=='blo'&&altra(x,z,-1,.1)){let ok=0;for(let d=.6;d<5&&!ok;d+=.4)for(let i=0;i<12&&!ok;i++){const X=x+Math.cos(i*.5236)*d,Z=z+Math.sin(i*.5236)*d;if(!casa(X,Z,.4)&&!altra(X,Z,-1,.2)&&!inA(X,Z)){x=X;z=Z;ok=1}}if(!ok)continue}

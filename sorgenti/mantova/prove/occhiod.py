@@ -22,7 +22,7 @@ with sync_playwright() as p:
       if m!=ver:ver=None;apri();ver=m
       ta=time.time()-t;V=q['v']
       # giro 8 = la Mantova di oggi: cinque vie rifatte dalle foto (si possono cambiare)
-      if V[0]=='--giro' and len(V)>1 and V[1]=='8':V=['8:-752,-226,-775,-252','8:-130,-20,-144,-26','8:-141,-4,-126,-3','8:-154,6,-176,30','8:-184,70,-171,76','8:-196,96,-198,125']
+      if V[0]=='--giro' and len(V)>1 and V[1]=='8':V=['8:66,-206,88,-186','8:79,-196,90,-183','8:-231,409,-229,424','8:-252,452,-238,442','8:204,-222,218,-210','8:-430,-352,-440,-362']
       elif V[0]=='--giro':V=[f'{e}#{k}' for e in (range(8) if len(V)<2 else map(int,V[1])) for k in range(5)]
       for v in V:
         e,a=v.split('#') if '#' in v else v.split(':');e=int(e)
