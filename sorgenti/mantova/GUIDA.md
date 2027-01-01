@@ -275,3 +275,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 **Marciapiedi del centro** (`150`, prima di `pieno`): per le vie lastricate (`k===2`, almeno 4,4 m) `LA` riempie fra strada e cordolo con la stessa pietra; il tipo viene da `BASE.tipoV`, la tela da `BASE.pietre` (esportati da 010). Davanti ai portici (`minori.portici`) solo il cordolo.
 
 **Facciate di oggi da foto** (`295k`): si mettono 34 cm davanti al muro della mappa, con anno 1950, cosi' le epoche passate non cambiano e non serve `MIEI`. `muro(a,b)` da' `p` (pezzo colorato) e `m` (pezzo con tela) in metri lungo la via; l'esterno del muro e' dalla parte (dz,-dx) andando da a verso b. Attrezzi pronti: `fin`, `lastra`, `giallo`, `negozi`.
+
+**Kit per le facciate di oggi** (`minori.facciate(Y)`, nasce in `295k`): da' `muro`, `lastra`, `fin`, `tela`, `macchie`, `chiudi`; `295l` aggiunge `balc`, `porta`, `tenda`, `gronda`. Per trovare il punto di una foto: numeri civici (`vie.json`, campo `c`), campanili in fondo, altezze delle case in fila (`edifici.json`, h).
