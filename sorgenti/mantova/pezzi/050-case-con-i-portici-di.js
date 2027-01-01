@@ -1,7 +1,7 @@
 // ---- case con i portici di piazza Erbe, una per una, guardando foto libere di Wikimedia Commons
 {const cT=document.createElement('canvas');cT.width=cT.height=256;{const q=cT.getContext('2d');q.fillStyle='#f4efe8';q.fillRect(0,0,256,256);let s=7;const r=()=>(s=(s*16807)%2147483647)/2147483647;for(let i=0;i<900;i++){q.fillStyle=r()<.5?'#6b503012':'#ffffff22';q.fillRect(r()*256,r()*256,4+r()*34,3+r()*22)}for(let i=0;i<120;i++){q.fillStyle='#5a40200e';q.fillRect(r()*256,r()*256,1+r()*2,12+r()*50)}}
 const iT=new T.CanvasTexture(cT);iT.wrapS=iT.wrapT=T.RepeatWrapping;const nuovo=(n,c,t)=>{mt[n]=M(c);if(t){mt[n].map=iT;mt[n].needsUpdate=true}};
-for(const[n,c]of[['iOcra','#dba95c'],['iPagl','#ead29c'],['iBianco','#f2ede2'],['iAranc','#cf8b34'],['iCrema','#ecdfbd'],['iGiallo','#e6d08c'],['iSabbia','#dfc68c'],['iRosa','#dcb99f'],['iGrigio','#dcd9cb'],['iMatt','#cf6d3b'],['iOro','#dcab55']])nuovo(n,c,1);
+for(const[n,c]of[['iOcra','#dfb981'],['iPagl','#ead29c'],['iBianco','#f2ede2'],['iAranc','#cf8b34'],['iCrema','#ecdfbd'],['iGiallo','#e6d08c'],['iSabbia','#dfc68c'],['iRosa','#dcb99f'],['iGrigio','#dcd9cb'],['iMatt','#cf6d3b'],['iOro','#dcab55']])nuovo(n,c,1);
 nuovo('pBruna','#5b4032');nuovo('pRossa','#7a3527');nuovo('pGrigia','#575450');nuovo('pChiara','#b9ab92');nuovo('tVerde','#1f8a72');nuovo('tBruna','#8a4a3a');nuovo('cornice','#e9dcc2');nuovo('bBlu','#2b4f9e');nuovo('bVerde','#2f8a4c');nuovo('bBianca','#f4f2ec');nuovo('bRossa','#c23a34');
 let nf=0;
 // tipo: 'a' ante aperte, 'c' ante chiuse, 't' tapparella a meta', '' solo vetro; 'o' occhio tondo
