@@ -5,7 +5,7 @@
 1. San Francesco dalla piazza (1 gennaio, 12:45-14:00): facciata di 040 rifatta con le proporzioni della foto (gronda a 16,3 m, colmo a 21,9, mattone bruno `cotF`, portale a fasce, rosone, finestroni), 295zzb: porticina col tettuccio, alberelli, paracarri, ghiaia al posto delle macchie verdi, siepe, casa ocra.
 2. Piazza Concordia, i portici davanti alla Rotonda (1 gennaio, 13:50-14:15; 295zzc): casa arancio, casa macchiata con l'arco murato, casa giallina, colonne di marmo, fermata, piante. Le facciate di prima (050) finiscono nel 1950.
 
-**Domanda a Stefano (1 gennaio, 14:01):** vuole un archivio privato delle SUE foto su Claude, diviso per via? Ha chiesto se le foto le teniamo; risposto: no, delle foto di rete restano solo crediti e link, le sue non vanno nel repository (e' pubblico). Aspettare il suo si' prima di crearlo.
+**Deciso da Stefano (1 gennaio, 14:05): nessun archivio delle foto.** Delle foto di rete restano solo crediti e link; le sue si usano nella chat in cui le manda e non vanno nel repository.
 
 **Foto delle piazze su Commons (categoria "Urban squares in Mantua"), viste o da vedere:**
 - Piazza Mantegna: "Mantova Piazza Andrea Mantegna 1/2/3.jpg" (Zairon, 2 ottobre 2018, CC BY-SA 4.0). Nella 3: palazzo di mattoni, casa macchiata con due archi, casa bianca con balconcini e altana, casa arancio con le colonne all'angolo di una via in discesa. In 050 le case ci sono, ma con colori e dettagli diversi: PROSSIMA (confrontare prima la testata di piazza Marconi, lati [24.9,-205.8]-[17.1,-219.7] e [34.1,-205]-[20,-193.2]).
