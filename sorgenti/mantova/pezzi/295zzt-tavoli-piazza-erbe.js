@@ -5,7 +5,7 @@ p=(g,c,x,y,z,r=0,rx=0,rz=0)=>l.push([g,c,M(x,y,z,r,rx,rz)]),q=(x,z,s,d)=>[x+u[0]
 for(const[x,z,r]of minori.dehors){const y=HT(x,z)+.08,W=3.2;
 p(new T.CylinderGeometry(.035,.04,2.85,8),FE,x,y+1.42,z);p(bx(.62,.1,.62),'#a9a59c',x,y+.05,z,r);p(new T.CylinderGeometry(.06,.06,.3,8),FE,x,y+.25,z);
 const g=new T.ConeGeometry(W*Math.SQRT1_2,.62,4,3,true).rotateY(PI/4);p(g,PN,x,y+2.86,z,r);p(new T.ConeGeometry(W*Math.SQRT1_2-.03,.6,4,1,true).rotateY(PI/4).scale(-1,1,1),PL,x,y+2.83,z,r);/* faccia di sotto */
-p(new T.ConeGeometry(.2,.2,4).rotateY(PI/4),PN,x,y+3.22,z,r);p(new T.SphereGeometry(.045,7,6),FE,x,y+3.34,z);
+p(new T.CylinderGeometry(.06,.11,.16,10),'#f2ecd8',x+.16,y+2.42,z);p(new T.ConeGeometry(.2,.2,4).rotateY(PI/4),PN,x,y+3.22,z,r);p(new T.SphereGeometry(.045,7,6),FE,x,y+3.34,z);
 for(const[a,b]of[[0,1],[0,-1],[1,0],[-1,0]]){const[X,Z]=q(x,z,a*W/2,b*W/2);p(bx(a?.02:W,.2,a?W:.02),PN,X,y+2.46,Z,r)}
 for(const[a,b]of[[1,1],[1,-1],[-1,1],[-1,-1]]){/* stecche */const[X,Z]=q(x,z,a*W/4,b*W/4),L=Math.hypot(W/2,W/2);p(bx(L,.025,.025),FE,X,y+2.8,Z,Math.atan2(-(u[1]*a+n[1]*b),u[0]*a+n[0]*b),0,-.27)}
 griglia([[q(x,z,-1.3,-.65),q(x,z,1.3,-.65),q(x,z,1.3,.65),q(x,z,-1.3,.65)]],1.1,1950,{})}

@@ -87,6 +87,7 @@ const ombr=(()=>{const c=new T.ConeGeometry(.56,.26,10,1,true).translate(0,2.12,
 const fL=new T.DataTexture(new Uint8Array(4),1,1,T.RGBAFormat);MEt.fL={value:fL};let luciOk=false;
 const creaLuci=()=>{luciOk=true;const N=1024,d=new Uint8Array(N*N*4),f=new Float32Array(N*N*3),px=v=>v/2;const metti=(x,z,c,R,k)=>{const X=px(x+960),Z=px(z+940),r=R/2;for(let j=Math.max(0,Math.ceil(Z-r));j<=Math.min(N-1,Z+r);j++)for(let i=Math.max(0,Math.ceil(X-r));i<=Math.min(N-1,X+r);i++){const e=Math.hypot(i-X,j-Z)*2;if(e<R){const o=(j*N+i)*3+c;f[o]+=k*Math.pow(1-e/R,2)/(1+e*e/14)}}};
 for(const p of lp)metti(p[0],p[1],0,15,1);const co=minori.strade&&minori.strade.conta;if(co&&co.PL)for(const[x,z,r]of co.PL)metti(x+Math.sin(r)*1.6,z+Math.cos(r)*1.6,2,21,1);
+/* lampioni, lanterne e lampade dei portici di oggi: 295zzu e 236 */for(const[x,y,z,R,k]of minori.lumi)metti(x,z,2,R,k);for(const[x,z]of minori.lumP||[])metti(x,z,1,6.5,.55);
 for(const l of FACC.values())for(const o of l){if(o.pt!==10&&o.pt!==11||o.fi)continue;for(let t=1.6;t<o.l-.8;t+=3.2)metti(o.x+o.ux*t+o.uz*1.3,o.z+o.uz*t-o.ux*1.3,1,7.5,.75)}
 let h0=0;for(let j=0;j<N;j++)for(let i=0;i<N;i++){const o=j*N+i;if(i%4===0)h0=Math.max(0,Math.min(255,HT(i*2-960,j*2-940)*8));for(let c=0;c<3;c++)d[o*4+c]=Math.min(255,f[o*3+c]*235);d[o*4+3]=h0}
 const t=new T.DataTexture(d,N,N,T.RGBAFormat);t.magFilter=T.LinearFilter;t.minFilter=T.LinearFilter;t.needsUpdate=true;MEt.fL.value=t};
