@@ -52,14 +52,8 @@ for(let k=0;k<12;k++){const x=4.9+k*4.3,p=k===4||k===6;if(p){for(const e of[-1,1
 fin2(x,7.15,z+.02,1.35,3.05,S,'pSalvia');B(x,z+.18,2.3,.42,.2,S,10.75);for(const e of[-1,1])B(x+e*.95,z+.14,.2,.3,.5,S,10.28);ad(new T.CylinderGeometry(.5,.5,.12,14,1,false,-Math.PI/2,Math.PI).rotateX(-Math.PI/2),S,x,10.95,z+.2);fin2(x,13.1,z+.02,1.2,1.95,S,'pSalvia')}
 B(L/2,z+.08,L+.1,.3,.35,S,16.5);dent(0,L,16.95,z+.35,.75,S);B(L/2,z+.4,L+.6,1.1,.22,S,17.2);B(L/2,z+.45,L+.8,1.25,.2,S,17.42);B(L/2,z-.1,L,.4,.6,A,17.6);fine()}
 
-// ======== SEMINARIO VESCOVILE: zoccolo chiaro, fascia rossa con finestre ad arco, piano giallo (Ottocento)
+// ======== SEMINARIO VESCOVILE: la facciata dell'Ottocento e' nel pezzo 295n
 vecchia([201,-532.9],[262.2,-485.7],8.1,12.5,1000,1825,'iCrema',1.05);
-g=nasce(231.6,-509.3,1825);{const L=fronte([201,-532.9],[262.2,-485.7],8.1),S='bgC',z=.45,n=17,p=L/n;pann(0,L,-1.4,7.6,z,.4,'smR');pann(0,L,7.6,15.7,z-.05,.4,'smG');pann(0,L,-1.4,2.2,z+.12,.4,'smB');B(L/2,z+.12,L,.3,.14,'iBianco',2.2);B(L/2,z+.08,L+.05,.3,.3,'iBianco',7.5);
-const bay=(x,t,k)=>{if(k===8){for(const e of[-1,1])B(x+e*1.3,z+.24,.45,.5,5,'stone',.2);RQ(x,.3,z+.29,2.2,4.9,0,'smB');apre(x,.3,z+.31,2.1,4.6,1.05,'pBruna');B(x,z+.33,.06,.05,4.4,'dark',.4);for(const e of[-1,1])for(let r=0;r<3;r++)quadro(x+e*.52,.5+r*1.15,z+.32,.85,1,'dark','wood');B(x,z+.26,3.3,.6,.4,'stone',5.2)}else{apre(x,2.75,z+.03,1.75,3.6,.87,'iBianco');apre(x,2.95,z+.06,1.3,3.2,.65,'dark');for(let j=1;j<5;j++)B(x-.65+j*.26,z+.09,.03,.03,2.7,'iron',2.95);for(let j=1;j<6;j++)B(x,z+.09,1.3,.03,.03,'iron',2.95+j*.5);quadro(x,.55,z+.13,1.2,.75,'iBianco','dark')}
-fin2(x,8.7,z-.03,1.25,2.6,'iBianco');if(t)fr3(x,11.5,2,.55,z-.05,'iBianco');else B(x,z+.08,1.9,.34,.2,'iBianco',11.55);quadro(x,13,z-.03,1.2,.95,'iBianco','dark')};for(let k=0;k<n;k++)if(k!==7&&k!==8)bay((k+.5)*p,k<4||k>n-5,k);
-// corpo centrale che sporge, con il portone
-{const c=36.5,h=5.85,d=.62;FR[0]+=Math.sin(FR[2])*d;FR[1]+=Math.cos(FR[2])*d;pann(c-h,c+h,-1.4,7.6,z,1,'smR');pann(c-h,c+h,7.6,15.7,z-.05,1,'smG');pann(c-h,c+h,-1.4,2.2,z+.12,1,'smB');B(c,z+.08,2*h+.1,.3,.3,'iBianco',7.5);B(c,z+.12,2*h,.3,.14,'iBianco',2.2);bay(c,1,8);bay(c-3.8,1,0);bay(c+3.8,1,0);for(const e of[-1,1])for(const q of[1.9,5.4])lesena(c+e*q,.6,7.8,7,z-.02,'iBianco');B(c,z+.06,2*h+.1,.4,.4,'iBianco',14.7);dent(c-h,c+h,15.1,z+.18,.55,'iBianco');B(c,z+.3,2*h+.5,1,.24,'iBianco',15.28);B(c,z+.35,2*h+.7,1.15,.12,'coppo',15.52);FR[0]-=Math.sin(FR[2])*d;FR[1]-=Math.cos(FR[2])*d}
-for(const x of[0,1,2,3,4,n-4,n-3,n-2,n-1,n])lesena(Math.max(.35,Math.min(L-.35,x*p)),.6,7.8,7,z-.02,'iBianco');B(L/2,z+.06,L+.1,.4,.4,'iBianco',14.7);dent(0,L,15.1,z+.18,.55,'iBianco');B(L/2,z+.3,L+.5,1,.24,'iBianco',15.28);B(L/2,z+.35,L+.7,1.15,.12,'coppo',15.52);fine()}
 
 // ======== SANTA MARIA DELLA CARITA': muri rosa attorno al sagrato chiuso dalla cancellata, lapidi e due portali
 {const a=[45.7,20.8],b=[32.8,15],d=[36,8.2],f=[52.3,15.7],q=8.4,A='caP',C='caC';
