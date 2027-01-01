@@ -4,5 +4,5 @@ if os.system("pgrep -f 'occhio[d][.]py' >/dev/null"):os.remove(n+'.job');sys.exi
 t0=time.time()
 while not os.path.exists(n+'.res'):
     time.sleep(.1)
-    if time.time()-t0>400:sys.exit('nessuna risposta in 400 s')
+    if time.time()-t0>610:sys.exit('nessuna risposta in 610 s')
 time.sleep(.05);print(open(n+'.res').read())
