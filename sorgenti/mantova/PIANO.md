@@ -1,7 +1,7 @@
 # Mantova in 3D: piano
 
 ## Adesso (si aggiorna a ogni passo)
-**Online: v198 (1 gennaio 2027, commit 4529ca2; copia su Claude versione 1798820303-a2db). v199: 5 novita' pronte, in pubblicazione. Prossimo pezzo: 295zzr.**
+**Online: v199 (1 gennaio 2027, commit 25cac23; copia su Claude versione 1798826148-a9ed). Verso la v200: 0 novita' su 5. Prossimo passo: MISURARE L'APERTURA (prove/attrezzi/prof.py) contro la v196: le v197-v199 hanno aggiunto molte facciate e le viste di prova si aprono in 60-100 s (macchina rumorosa). Se e' peggiorata, alleggerire prima di aggiungere altro. Prossimo pezzo: 295zzr. Qui sotto, le 5 della v199.**
 V199-1. Selciati (1 gennaio): acciottolato delle piazze ridisegnato coi sassi di fiume di tanti colori (`lastre` in 010; vale dal 1800 a oggi), piazza Marconi a lastre larghe beige e rosate (295zzo, foto di Martin Stiburek, 2013; verosimili misura e verso).
 V199-2. Dentro i portici di piazza Castello (1 gennaio; `volte` in 040 e 295zzp): volte a crociera, catene, lesene bugnate, finestroni con la grata, porte, cancello del Castello; di oggi telo rosso, dissuasori, colonnina, pennone, panca. Foto di Sailko (2017) e Galeotti (2014). Verosimili: ordine di porte e finestre sui lati non visibili, posto dell'arredo.
 V199-3. Parco di piazza Virgiliana (1 gennaio; 295zzq e 090): cedri coi rami che ricadono, pioppi cipressini, carpini a colonna, lampioni col globo, cordoli bianchi, panchine verdi, ghiaia e prato dal colore piu' vero, acqua delle fontane sopra il prato (prima l'erba la copriva), tolta un'auto ferma davanti al monumento (240). Foto di Vitold Muratov (2013) e FranzK (CC0). Verosimili: numero e posto di alberi e lampioni.
