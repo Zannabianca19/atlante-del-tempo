@@ -1,4 +1,4 @@
-// ---- VIA GUERRIERI GONZAGA verso San Barnaba, guardando una foto libera su Commons: Tournasol7 (4 novembre 2023, CC BY 4.0)
+// ---- VIA GUERRIERI GONZAGA verso Sant'Egidio, guardando una foto libera su Commons: Tournasol7 (4 novembre 2023, CC BY 4.0)
 // Veri: a sinistra la lunga casa gialla e rosa con le grate e lo zoccolo bianco scrostato, il muretto rosa con la porta, la casa di mattoni a vista; a destra il muro arancio del giardino coi coppi e il cancello ad arco (prima c'era un prato aperto), la casa arancio coi conci agli angoli; gli archetti bianchi e neri. Verosimili: misure, posto esatto del cancello, le case prima della foto
 {const K=minori.facciate(7,1),{PI,bx,muro,tela,macchie,l,M}=K,{int,muroC,fin,grata,arco,ar,cima,plu,fas,casa}=minori.ATT,CO='#e6dcc8',NE='#3a3633',MA='#8c4a3a',GN=int('#8d867a','#79736a','#a29b8e',.3,200),
 ZB=tela(1024,256,(q,W,h)=>{q.fillStyle='#d6d0c4';q.fillRect(0,0,W,h);macchie(q,W,h,['#c2b8a8','#e6e1d6','#b3a48f'],190,.3)}),
