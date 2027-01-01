@@ -326,4 +326,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - **Fronti che fanno un angolo leggero**: la linea fra due spigoli lontani puo' restare dentro il muro. Usare un `faccia`/`muro` per ogni lato della pianta; `tratto(a,b,n)` (295zzg) rifa' le campate uguali ai portici misurati (n = 1 se il lato e' sotto 6,6 m, altrimenti lunghezza/3,9 arrotondata).
 - **Archi ribassati in 040**: `apre` con un raggio piu' piccolo di meta' larghezza fa una punta al centro; usare `rib(x,y,z,w,h,r,mat)`, che disegna mezza ellisse alta r.
 - **Colonne che toccano terra**: il piano del fronte (`q0`) e' fisso ma il terreno no. Per ogni colonna si legge `HT(...mondo(x,z))-quota` e si parte da li' (vedi `gr` in `porticato`, 040): niente plinti finti.
+- **Oggetti appoggiati sull'acciottolato**: in piazza Sordello e piazza Castello il suolo disegnato sta circa 20 cm sopra `HT`: panche e paracarri partono da `HT(x,z)+.2`, altrimenti affondano.
 - **Riscrivere un pezzo di piu' righe**: controllare che la vecchia riga finale non resti sotto la nuova; `monta.py` in quel caso non aggiorna mappa.js e le viste mostrano la versione di prima.

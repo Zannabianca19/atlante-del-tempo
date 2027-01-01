@@ -1,8 +1,9 @@
 # Mantova in 3D: piano
 
 ## Adesso (si aggiorna a ogni passo)
-**Online: v197 (1 gennaio 2027, commit 85db4b7; copia su Claude versione 1798815776-1a01). Verso la v198: 1 novita' su 5. Prossimo pezzo: 295zzi.**
+**Online: v197 (1 gennaio 2027, commit 85db4b7; copia su Claude versione 1798815776-1a01). Verso la v198: 2 novita' su 5. Prossimo pezzo: 295zzl.**
 V198-1. Piazza Castello (1 gennaio; dentro 040, vale per tutte le epoche): due colonne di marmo sotto un architrave corto fra un arco e l'altro, intonaco ocra e bianco, portico di cotto, quattro arcate nell'esedra, casa semplice senza portico verso piazza Sordello, piano bianco basso sopra il lato di Santa Barbara. Foto di Giorgio Galeotti, 2014. Verosimili: posto delle singole finestre, passaggio d'ingresso. Da fare ancora: finestre ad arco e bugnato sul muro in fondo ai portici, cancello e insegna al Castello.
+V198-2. Piazza Sordello (1 gennaio; 295zzi e 020): mattoni piu' chiari e veri su Palazzo del Capitano (`capM`) e Bonacolsi (`bonM`), colonne di marmo rosato (`rosV`), lampioni a pastorale, paracarri, panche di pietra, marciapiede di lastre, bandiere. Foto di Paolo Bean, 2012. Verosimili: numero e posto dell'arredo. I lampioni nuovi di notte non fanno ancora luce. Da confrontare ancora: acciottolato (nella foto piu' scuro e bruno), casa dei canonici accanto al vescovado (nella foto crema con macchie, qui bianca).
 Qui sotto, le 5 della v197.
 1. Piazza Broletto (1 gennaio, 15:12-15:35; 295zzf): palazzo col balcone, casa dell'arengario, due case a nord, edificio ai piedi della torre, tavoli e ombrelloni. Le facciate di prima finiscono nel 1950 (050).
 Nella v196: San Francesco dalla piazza (040, 295zzb); portici di piazza Concordia (295zzc); piazza Mantegna (295zzd); giardino di piazza Lega Lombarda (295zze); apertura piu' leggera (edifici-l.json, preload, calcoli; 0,55 MB in meno).
@@ -13,7 +14,7 @@ Nella v196: San Francesco dalla piazza (040, 295zzb); portici di piazza Concordi
 4. Edicola di Virgilio in piazza Broletto (1 gennaio; dentro 040, dopo il Podesta'): tettuccio di pietra, arco acuto con le formelle, colonne bianche e colonne rosse a spirale, poeta seduto col leggio, lastra (senza testo). Foto di FranzK, 2011. Tolte anche le punte dagli archi bassi del Podesta' (funzione `rib`).
 5. Testata di via Verdi in piazza Mantegna (1 gennaio; 295zzh): due case gialle col balcone lungo, persiane verdi e grigie, attico, tende. Foto di Zairon, 2018. Verosimili le misure e l'arco a sinistra. La casa di prima finisce nel 1950 (050).
 
-Prossime, piazze centrali: piazza Sordello, casa rosa bassa accanto alla Casa del Mercante, piazza Marconi.
+Prossime, piazze centrali: casa rosa bassa accanto alla Casa del Mercante, piazza Marconi.
 
 **Ordine proposto a Stefano (1 gennaio): prima le piazze centrali, poi le vie intorno.** Suo compito consigliato: provare la mappa sul telefono; foto di via Cavour e del mezzo di via Corridoni.
 
