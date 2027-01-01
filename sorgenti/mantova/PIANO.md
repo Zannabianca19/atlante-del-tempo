@@ -1,7 +1,9 @@
 # Mantova in 3D: piano
 
 ## Adesso (si aggiorna a ogni passo)
-**Online: v198 (1 gennaio 2027, commit 4529ca2; copia su Claude versione 1798820303-a2db). Verso la v199: 0 novita' su 5. Prossimo pezzo: 295zzo. Qui sotto, le 5 della v198.**
+**Online: v198 (1 gennaio 2027, commit 4529ca2; copia su Claude versione 1798820303-a2db). Verso la v199: 1 novita' su 5. Prossimo pezzo: 295zzp.**
+V199-1. Selciati (1 gennaio): acciottolato delle piazze ridisegnato coi sassi di fiume di tanti colori (`lastre` in 010; vale dal 1800 a oggi), piazza Marconi a lastre larghe beige e rosate (295zzo, foto di Martin Stiburek, 2013; verosimili misura e verso).
+Qui sotto, le 5 della v198.
 V198-1. Piazza Castello (1 gennaio; dentro 040, vale per tutte le epoche): due colonne di marmo sotto un architrave corto fra un arco e l'altro, intonaco ocra e bianco, portico di cotto, quattro arcate nell'esedra, casa semplice senza portico verso piazza Sordello, piano bianco basso sopra il lato di Santa Barbara. Foto di Giorgio Galeotti, 2014. Verosimili: posto delle singole finestre, passaggio d'ingresso. Da fare ancora: finestre ad arco e bugnato sul muro in fondo ai portici, cancello e insegna al Castello.
 V198-2. Piazza Sordello (1 gennaio; 295zzi e 020): mattoni piu' chiari e veri su Palazzo del Capitano (`capM`) e Bonacolsi (`bonM`), colonne di marmo rosato (`rosV`), lampioni a pastorale, paracarri, panche di pietra, marciapiede di lastre, bandiere. Foto di Paolo Bean, 2012. Verosimili: numero e posto dell'arredo. I lampioni nuovi di notte non fanno ancora luce. Da confrontare ancora: acciottolato (nella foto piu' scuro e bruno), casa dei canonici accanto al vescovado (nella foto crema con macchie, qui bianca).
 V198-3. Piazza Marconi, fila dei portici al sole (1 gennaio; 295zzl): otto case coi colori, le persiane, le ringhierine e le colonne della foto di Martin Stiburek, 2013. Le facciate di prima finiscono nel 1950 (050). Verosimili: misure, piani alti delle due case verso piazza Mantegna. Da fare: il lato di fronte (ocra coi pilastri, nessuna foto ancora) e il selciato di lastre larghe beige e rosate che si vede nella foto.
@@ -17,7 +19,7 @@ Nella v196: San Francesco dalla piazza (040, 295zzb); portici di piazza Concordi
 4. Edicola di Virgilio in piazza Broletto (1 gennaio; dentro 040, dopo il Podesta'): tettuccio di pietra, arco acuto con le formelle, colonne bianche e colonne rosse a spirale, poeta seduto col leggio, lastra (senza testo). Foto di FranzK, 2011. Tolte anche le punte dagli archi bassi del Podesta' (funzione `rib`).
 5. Testata di via Verdi in piazza Mantegna (1 gennaio; 295zzh): due case gialle col balcone lungo, persiane verdi e grigie, attico, tende. Foto di Zairon, 2018. Verosimili le misure e l'arco a sinistra. La casa di prima finisce nel 1950 (050).
 
-Prossime, piazze centrali: casa rosa bassa accanto alla Casa del Mercante, selciato e lato all'ombra di piazza Marconi.
+Prossime, piazze centrali: casa rosa bassa accanto alla Casa del Mercante, lato all'ombra di piazza Marconi (serve una foto).
 
 **Ordine proposto a Stefano (1 gennaio): prima le piazze centrali, poi le vie intorno.** Suo compito consigliato: provare la mappa sul telefono; foto di via Cavour e del mezzo di via Corridoni.
 
