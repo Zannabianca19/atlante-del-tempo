@@ -48,12 +48,14 @@ via([59.4,-203.7],[57,-207.1],21.8,[{w:4.5,c:'iBianco',n:1,piatto:1,p:'pBruna',f
 via([88.4,-153.1],[86,-156.9],26.5,[{w:4.5,c:'iOro',n:1,p:'pBruna',f:[5.7,8.7,11.7,14.7].flatMap(y=>riga(2,y,.85,1.7,'c'))}]);
 // ---- piazza Broletto e via Broletto
 {const fg=(k,t)=>Array.from({length:k},(_,i)=>[(i+.5)/k,.05,1.9,2.9,t||'']);
+{const gP=g;g=new T.Group();g.position.copy(gP.position);g.userData.y=1190;g.userData.case=1;/* fino al 1950: per oggi 295zzg */
 via([119.8,-262.3],[142,-280.7],22.1,[
 {w:7,c:'iOcra',n:2,p:'pBruna',f:[...riga(3,5.6,1,2,'c'),...riga(3,8.8,1,1.8,'a'),...riga(3,11.6,.9,1.2,'')]},
 {w:4.4,c:'iAranc',n:1,p:'pRossa',f:[...riga(2,5.6,1,2.1,'c'),...riga(2,8.9,1,1.8,'c')],b:[[.5,5.55,3]]},
 {w:6,c:'iRosa',n:1,p:'tVerde',dent:1,f:[...riga(3,5.6,.95,2,'c'),...riga(3,9.2,.95,1.7,'')],b:[[.5,5.55,4.6]]},
 {w:6.4,c:'iSabbia',n:1,p:'pChiara',f:[...riga(2,5.6,1.1,2.3,'c'),...riga(2,9.4,1.1,2,'')],b:[[.72,5.55,2]],cam:[.4]},
 {w:5,c:'iBianco',n:1,p:'pGrigia',f:[...riga(1,5.6,1.3,2.6,''),...riga(1,9.6,1.2,1.9,'')],b:[[.5,5.55,2.2]]}]);
+g.userData.f=1950;{const k=balG.get(g);if(k)k.userData.f=1950}S.add(g);minori.push(g);g=gP}
 // edificio basso ai piedi della torre: da qui al lato nord le facciate finiscono nel 1950, per oggi 295zzf
 {const gP=g;g=new T.Group();g.position.copy(gP.position);g.userData.y=1190;g.userData.case=1;
 via([155.4,-269.4],[148,-276.8],17.4,[{w:10.5,c:'iCrema',p:'pBruna',f:[...riga(4,4.5,1.1,1.9,''),...riga(4,7.6,.9,.8,''),...fg(3)]}]);
