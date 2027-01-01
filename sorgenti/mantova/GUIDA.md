@@ -273,3 +273,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 **Portici di oggi**: in `200-case.js` i muri sotto i portici hanno la vetrina anche se il portico e' basso (`pt<12&&b.o`); soffitto chiaro con `giu`; `minori.portici` li ricorda e `236-sotto-i-portici.js` mette lastre scure e lampade. La pietra delle strade e' la tela `lastroni` (010).
 
 **Marciapiedi del centro** (`150`, prima di `pieno`): per le vie lastricate (`k===2`, almeno 4,4 m) `LA` riempie fra strada e cordolo con la stessa pietra; il tipo viene da `BASE.tipoV`, la tela da `BASE.pietre` (esportati da 010). Davanti ai portici (`minori.portici`) solo il cordolo.
+
+**Facciate di oggi da foto** (`295k`): si mettono 34 cm davanti al muro della mappa, con anno 1950, cosi' le epoche passate non cambiano e non serve `MIEI`. `muro(a,b)` da' `p` (pezzo colorato) e `m` (pezzo con tela) in metri lungo la via; l'esterno del muro e' dalla parte (dz,-dx) andando da a verso b. Attrezzi pronti: `fin`, `lastra`, `giallo`, `negozi`.
