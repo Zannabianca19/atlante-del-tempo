@@ -50,7 +50,7 @@ grana2=(c,l,n,num=4200,s0=1,s1=2.6)=>{const m=new T.MeshLambertMaterial({map:cv(
 const CL=24,GS=new Map();VI.forEach((o,i)=>{for(let k=1;k<o.l.length;k++){const a=o.l[k-1],b=o.l[k],n=Math.max(1,Math.ceil(Math.hypot(b[0]-a[0],b[1]-a[1])/CL)),fa=new Set();for(let j=0;j<=n;j++){const x=a[0]+(b[0]-a[0])*j/n,z=a[1]+(b[1]-a[1])*j/n;for(let u=-1;u<2;u++)for(let v=-1;v<2;v++)fa.add((Math.floor(x/CL)+u)*4096+Math.floor(z/CL)+v)}for(const q of fa)GS.has(q)?GS.get(q).push([i,a,b]):GS.set(q,[[i,a,b]])}});
 const dSeg=(x,z,a,b)=>{const dx=b[0]-a[0],dz=b[1]-a[1],t=Math.max(0,Math.min(1,((x-a[0])*dx+(z-a[1])*dz)/(dx*dx+dz*dz||1)));return Math.hypot(a[0]+dx*t-x,a[1]+dz*t-z)},
 altra=(x,z,io,m=0,k0)=>{const c=GS.get(Math.floor(x/CL)*4096+Math.floor(z/CL));if(c)for(const[i,a,b]of c)if(i!==io&&!(k0&&VI[i].k)&&dSeg(x,z,a,b)<VI[i].w/2+m)return true;return false};
-minori.strade={VI,altra,dSeg};
+minori.strade={VI,altra,dSeg,lontano,grana2};
 // un punto lungo la strada: posizione e direzione
 const passi=(l,passo,f)=>{let r=passo/2,tot=0;for(let k=1;k<l.length;k++){const a=l[k-1],b=l[k],L=Math.hypot(b[0]-a[0],b[1]-a[1]);if(L<.01)continue;const u=[(b[0]-a[0])/L,(b[1]-a[1])/L];while(r<=L){f(a[0]+u[0]*r,a[1]+u[1]*r,u,tot+r);r+=passo}r-=L;tot+=L}};
 
@@ -133,7 +133,7 @@ minori.contaC=[SI.length,CA.length,minori.cicli.length]}
 // tombini
 {const l=[];VI.forEach((o,i)=>{if(o.k||!o.d)return;passi(o.l,31,(x,z,u,s)=>{const t=(hsh(i,s,73)-.5)*o.w*.5,X=x-u[1]*t,Z=z+u[0]*t;l.push([[[X-u[0]*.32,Z-u[1]*.32],[X+u[0]*.32,Z+u[1]*.32]],.64])})});if(l.length)inOggi(nastro(l,lay(lontano(grana2('#59585a',['#47464a','#6c6a6b'],74,900,4,6)),11)))}
 // cartelli
-{const p=[];for(const[x,z,u,w]of ZE)for(const e of[1,-1]){const t=w/2+.75,X=x-u[1]*e*t-u[0]*e*1.8,Z=z+u[0]*e*t-u[1]*e*1.8;if(!casa(X,Z,.25)&&!altra(X,Z,-1,.1))p.push([X,Z,Math.atan2(u[0],u[1])])}
+{const p=[];for(const[x,z,u,w]of ZE)for(const e of[1,-1]){const t=w/2+.75,X=x-u[1]*e*t-u[0]*e*1.8,Z=z+u[0]*e*t-u[1]*e*1.8;if(!(minori.noCart&&minori.noCart(X,Z))&&!casa(X,Z,.25)&&!altra(X,Z,-1,.1))p.push([X,Z,Math.atan2(u[0],u[1])])}
 const t=cv(128,128,(q,w)=>{q.fillStyle='#fff';q.fillRect(0,0,w,w);q.fillStyle='#1c4fa0';q.fillRect(5,5,w-10,w-10);q.fillStyle='#fff';q.beginPath();q.moveTo(64,18);q.lineTo(112,106);q.lineTo(16,106);q.fill();q.strokeStyle=q.fillStyle='#111';q.lineCap='round';q.lineWidth=7;q.beginPath();q.arc(65,46,6,0,7);q.fill();q.beginPath();q.moveTo(65,56);q.lineTo(63,76);q.lineTo(53,94);q.moveTo(63,76);q.lineTo(76,94);q.moveTo(65,60);q.lineTo(52,70);q.moveTo(65,60);q.lineTo(77,70);q.stroke()}),K=new T.Object3D(),n=Math.max(1,p.length),
 a=new T.InstancedMesh(new T.CylinderGeometry(.035,.035,2.9,6),new T.MeshLambertMaterial({color:'#9a9d9e'}),n),b=new T.InstancedMesh(new T.PlaneGeometry(.62,.62),new T.MeshLambertMaterial({map:t,side:T.DoubleSide}),n);p.forEach(([x,z,r],i)=>{K.rotation.y=r;K.position.set(x,HT(x,z)+1.45,z);K.updateMatrix();a.setMatrixAt(i,K.matrix);K.position.set(x+Math.sin(r)*.05,HT(x,z)+2.5,z+Math.cos(r)*.05);K.updateMatrix();b.setMatrixAt(i,K.matrix)});for(const o of[a,b]){o.count=p.length;o.frustumCulled=false;inOggi(o)}
 // ======== LAMPIONI STRADALI alti sulle strade asfaltate fuori dalle vie gia' illuminate; posizioni verosimili
