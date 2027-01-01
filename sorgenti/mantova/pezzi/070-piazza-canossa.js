@@ -72,8 +72,10 @@ for(const o of[.9,8.8,16.7]){B(o,4.2,.6,1.6,.5,'cotto',0);for(let k=0;k<3;k++)ad
 FR=null;}
 // ---- via Cavour: Palazzo Guerrieri Gonzaga e tre palazzi guardando foto e cartoline d'epoca; le altre case sono verosimili, i negozi stanno dove li segna OpenStreetMap
 nuovo('iGue','#cfc2a6',1);nuovo('iPalC','#d8c49a',1);nuovo('iPalB','#c9b48c',1);nuovo('iPalA','#dccaa8',1);
+// casa d'angolo con via Broletto: questa facciata finisce nel 1950, per oggi c'e' quella vista in foto (295x)
+{const n0=minori.length;strada(178,-325,[
+[[182.4,-321.4],[174.8,-328.9],24.1,1190,[{w:10.7,c:'iPagl',p:'pVerdeS',n:3,f:f3(4,16.1,'c'),cam:[.4]}]]]);for(const G of minori.slice(n0))if(!(G.userData.f<1950))G.userData.f=1950}
 const cvA=strada(120,-376,[
-[[182.4,-321.4],[174.8,-328.9],24.1,1190,[{w:10.7,c:'iPagl',p:'pVerdeS',n:3,f:f3(4,16.1,'c'),cam:[.4]}]],
 [[174.8,-328.9],[162.3,-339.5],24.1,1190,[{w:6.8,c:'iPagl',p:'pVerdeS',n:2,f:f3(3,16.1,'c')},ca(9.6,'iMatC','pBruna','sps',4,16.1,'c',{b:[[.375,5.25,1.9]],cam:[.6]})]],
 [[162.3,-339.5],[149.1,-350.7],18.8,1000,[ca(8.6,'iCrema','pVerdeS','sps',3,10.7,'c',{t:'tEcru'}),ca(8.7,'iTerra','pVerdeS','ssp',3,10.7,'a',{cam:[.5]})]],
 [[149.1,-350.7],[136.3,-361.9],20.1,1000,[ca(8.5,'iOcra','pVerdeS','sps',3,12,'c',{t:'tRossa'}),ca(8.5,'iAvor','pBruna','spf',3,12,'c',{cam:[.3]})]],

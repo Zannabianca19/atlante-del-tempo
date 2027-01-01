@@ -296,3 +296,4 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - **Alberi solo di oggi**: `trees.push([x,z,HT(x,z),1950,taglia,false])` in 210 (4o = anno di nascita, 7o = anno della fine).
 - **Quota delle facciate**: `minori.facciate(Y)` usa Y come quota assoluta del piede (i muri affondano se il terreno sale). Nelle vie in pendenza o lunghe usare `minori.facciate(Y,1)`: ogni muro parte dal terreno che ha davanti.
 - **Palazzi con tanti lati** (295w): `lati(x,z,f)` trova il palazzo da un vertice e chiama `f(a,b,L,nx,nz)` per ogni lato libero, gia' nel verso giusto per `muro`. In `muro` la x locale va al contrario di s: le estrusioni ruotate di -90 gradi partono da s=0.
+- **Case di oggi sopra un portico** (295x): `portico1(w,L,H,tela,{s0,s1,ch,co,gh})` mette una pelle sottile coi fori uguali agli archi di `portico()` (020); serve `muro(a,b,.06)` (terzo numero = distanza dal muro della mappa). `ch` campate chiuse, `co` colonne tonde.
