@@ -301,3 +301,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - I file per la copia su Claude si copiano in /home/claude/pub: da /tmp non partono.
 - **Lati di una via**: `python3 prove/lati_via.py "Via Tazzoli"` stampa i lati degli edifici lungo la via, in ordine e gia' nel verso per `muro(a,b)`, con altezza, lunghezza e portico. Molto piu' veloce della pianta a mano.
 - **Giro 8 = la Mantova di oggi** (1 gennaio 2027): prima il giro copriva solo le epoche 0-7. Le cinque viste di oggi sono scritte in `occhiod.py`: aggiornarle con le vie appena rifatte. Nella prova GitHub un giro che scade in silenzio ora viene ritentato una volta (prima il secondo tentativo non partiva).
+
+**Prima di rifare una facciata di oggi**: cercare le sue coordinate in tutti i pezzi (`grep "79.1,146" pezzi/*.js`) e in `minori.madonne` / 298-segreti: edicole, lapidi e fregi dipinti sono appoggiati al muro vecchio, e una parete nuova a D=.34 li seppellisce. In quei punti usare `muro(a,b,.03)` e togliere le finestre che li coprono.
