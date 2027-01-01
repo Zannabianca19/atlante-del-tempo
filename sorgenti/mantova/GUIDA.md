@@ -294,3 +294,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - **Casa di citta' pronta**: `minori.ATT.casa(a,b,H,{K,n,c,p,po,y1,y2,...})` (295s): pianterreno con grate, portone, persiane, fasce, cornicione, pluviali, balcone, comignoli. `S` = posizioni delle finestre, `cod` = aggiunte.
 - **Facciate vecchie di una via che cambiano oggi**: metterle in una `strada(...)` separata e dare `userData.f=1950` ai gruppi nati (vedi via Pomponazzo in 060).
 - **Alberi solo di oggi**: `trees.push([x,z,HT(x,z),1950,taglia,false])` in 210 (4o = anno di nascita, 7o = anno della fine).
+- **Quota delle facciate**: `minori.facciate(Y)` usa Y come quota assoluta del piede (i muri affondano se il terreno sale). Nelle vie in pendenza o lunghe usare `minori.facciate(Y,1)`: ogni muro parte dal terreno che ha davanti.
+- **Palazzi con tanti lati** (295w): `lati(x,z,f)` trova il palazzo da un vertice e chiama `f(a,b,L,nx,nz)` per ogni lato libero, gia' nel verso giusto per `muro`. In `muro` la x locale va al contrario di s: le estrusioni ruotate di -90 gradi partono da s=0.

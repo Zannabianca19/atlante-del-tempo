@@ -9,6 +9,8 @@ for(let i=trees.length;i--;)if(trees[i][6]===1900&&!minori.cit.libero(trees[i][0
 minori.vir=(a,o)=>[68+a*.715+o*.7,-650-a*.7+o*.715];minori.virOk=(x,z,m)=>!casa(x,z,m)&&inP(x,z,CM)&&line(x,z,[...CM,CM[0]])>9&&!TUTTE.some(([p,q])=>!(p[0]>-20&&p[0]<200&&p[1]>-790&&p[1]<-600&&q[0]>-20&&q[0]<200&&q[1]>-790&&q[1]<-600)&&seg(x,z,p,q)<m+3);
 // viale alberato davanti a Palazzo Te nell'Ottocento (litografia di Moro, 1852, scheda M0230-00210); numero e posto degli alberi verosimili
 minori.te0=(u,v)=>[-538.8+u*.938-v*.346,995.8+u*.346+v*.938];
+// Lunetta, via Lombardia: gli alberi alti accanto alla piazzetta (dalle foto; posti verosimili)
+{for(let k=0;k<9;k++){const x=2371+k*5.6+hsh(k,1,110)*1.5,z=-531+k*2.5+hsh(k,2,110)*1.5;if(!casa(x,z,2))trees.push([x,z,HT(x,z),1950,1.5+hsh(k,3,110)*.45,false])}}
 // via Poma: il filare di tigli sull'aiuola fra le due corsie, posizioni lette sulla foto aerea
 {const P=[[-416,310.6],[-411,313],[-405.5,315.8],[-399.5,318.7],[-391,322.9],[-386,325.4],[-381,327.8],[-376,330.3],[-371,332.7],[-366,335.2],[-361,337.7],[-355.5,340.4],[-350,343.1],[-344.5,345.8],[-339,348.5],[-333.8,351]];for(let i=trees.length;i--;)if(P.some(p=>Math.hypot(p[0]-trees[i][0],p[1]-trees[i][1])<6))trees.splice(i,1);P.forEach(([x,z],i)=>trees.push([x,z,HT(x,z),1950,1.3+hsh(i,1,78)*.3,false]))}
 for(const[u0,v0,du,dv,n]of[[-46,-58,0,-9,6],[-54,-54,0,-9,6],[-18,-58,0,-9,6],[-10,-54,0,-9,6],[-64,-52,-8.5,0,3],[0,-52,8.5,0,3]])for(let k=0;k<n;k++){const[x,z]=minori.te0(u0+du*k+hsh(k,u0,8)*2-1,v0+dv*k+hsh(k,u0,9)*2-1);if(!casa(x,z,4))trees.push([x,z,HT(x,z),1800,1.15+hsh(k,u0,10)*.5,false,1920])}
