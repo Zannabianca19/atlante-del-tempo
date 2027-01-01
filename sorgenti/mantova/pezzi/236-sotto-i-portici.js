@@ -1,5 +1,5 @@
 // ---- SOTTO I PORTICI DI OGGI: pavimento a lastre scure e lampade appese al soffitto, guardando una foto libera dei portici di corso Umberto (ho visto nina volare, 2008, CC BY-SA 2.0). Portici veri dalla mappa; passo delle lampade verosimile
-{const PO=(minori.portici||[]).filter(p=>p.s0<7),area=r=>Math.abs(r.reduce((s,p,i)=>{const q=r[(i+1)%r.length];return s+p[0]*q[1]-q[0]*p[1]},0))/2,Pv=[];
+{const PO=(minori.portici||[]).filter(p=>p.s0<7||p.pil&&p.s0>7),area=r=>Math.abs(r.reduce((s,p,i)=>{const q=r[(i+1)%r.length];return s+p[0]*q[1]-q[0]*p[1]},0))/2,Pv=[];
 // pavimento: solo in citta', dove c'e' la pietra anche in strada
 for(const p of PO)for(const g of p.P){const c=ctr2(g[0]);if(Math.hypot(c[0]+60,c[1]+60)<620&&area(g[0])>6)Pv.push(g)}
 if(Pv.length){const m=lay(new T.MeshLambertMaterial({map:lastroni,color:'#d6d2cc'}),14);inOggi(piano(Pv,5,m,.36))}
