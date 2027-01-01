@@ -21,7 +21,7 @@ g=id('podesta');mat('stuF','#c3b596',tInt);mat('legF','#3b2b22',0);mat('vetP','#
 // finestra incorniciata di cotto col cappello sporgente
 const fp=(x,y,w,h)=>{RQ(x,y-.16,.05,w+.5,h+.42,0,'rosF');RQ(x,y-.05,.08,w+.16,h+.1,0,'cotF');RQ(x,y,.1,w,h,0,'vetP');RQ(x,y,.12,.05,h,0,'legF');for(let k=1;k<3;k++)RQ(x,y+h*k/3,.12,w,.04,0,'legF');B(x,.14,w+.8,.3,.15,'rosF',y+h+.27);B(x,.1,w+.62,.22,.1,'rosF',y+h+.17);B(x,.1,w+.6,.22,.13,'rosF',y-.28)},
 // arco murato: ghiera di mattoni e fondo d'intonaco
-nicchia=(x,y,w,h,r=w/2,t=.26)=>{apre(x,y,.03,w+2*t,h+t,r+t,'rosF');apre(x,y,.045,w,h,r,'stuF')};
+rib=(x,y,z,w,h,r,m)=>ad(new T.ShapeGeometry(sago([[-w/2,0],...Array.from({length:13},(_,k)=>{const q=Math.PI*(1-k/12);return[Math.cos(q)*w/2,h-r+Math.sin(q)*r]}),[w/2,0]])),m,x,y,z),nicchia=(x,y,w,h,r=w/2,t=.26)=>{rib(x,y,.03,w+2*t,h+t,r+t*.6,'rosF');rib(x,y,.045,w,h,r,'stuF')};
 for(const x of[1.6,5.6,9.7,14.2,21.8]){fp(x,5.15,1.1,1.85);fp(x,8.6,1.1,2);fp(x,16,1.05,1.75)}
 for(const x of[1.6,5.6,9.7,21.8])fp(x,12.1,1.15,2.3);
 for(const[x,y,w,h]of[[2.95,8.9,.75,1.7],[8.05,9,.6,1.6]])nicchia(x,y,w,h,.3,.12);nicchia(12.3,9,1.25,1.7,.2,.14);
@@ -30,7 +30,7 @@ for(const x of[4.95,9.05]){nicchia(x,12.3,1.9,3,.95)}nicchia(14.2,11.9,2.1,4.1,1
 for(const[x,w]of[[5.6,2.6],[9.7,2.9],[14.2,3],[21.8,2.6]]){nicchia(x,-.2,w,3.95,.55,.24);RQ(x+.25,1.7,.07,1.15,1.65,0,'dark');for(let k=0;k<5;k++)B(x-.22+k*.235,.12,.03,.03,1.7,'iron',1.68);for(let k=0;k<5;k++)B(x+.25,.12,1.15,.03,.03,'iron',1.85+k*.34);RQ(x+.25,.1,.07,1.2,.75,0,'dark');for(let k=0;k<7;k++)B(x-.27+k*.17,.1,.025,.025,.75,'iron',.1)}
 RQ(1.6,-.1,.05,1.75,3.8,0,'stone');RQ(1.6,-.1,.08,1.05,2.35,0,'legF');RQ(1.6,2.6,.08,1.05,.75,0,'dark');B(1.6,.1,1.9,.24,.16,'stone',3.7);RQ(7.55,2.5,.05,1,1.35,0,'stone');
 // coronamento: pilastrini con archetti, sfondati d'intonaco, qualche finestrella ad arco
-const np=13,pp=(L-.5)/np;B(L/2,.06,L,.14,.1,'rosF',17.95);for(let k=0;k<np;k++){const x=.25+(k+.5)*pp;apre(x,18.05,.04,pp-.5,2.5,(pp-.5)/2,'stuF');ghiera(x,20.55-(pp-.5)/2,.05,pp-.5,(pp-.5)/2,.26,6,'rosF');if(k%2===1&&k!==9){const c=k<5;apre(x,18.15,.06,.95,1.15,.3,c?'cotF':'rosF');apre(x,18.2,.08,.8,.95,.25,c?'stuF':'dark')}}
+const np=13,pp=(L-.5)/np;B(L/2,.06,L,.14,.1,'rosF',17.95);for(let k=0;k<np;k++){const x=.25+(k+.5)*pp;apre(x,18.05,.04,pp-.5,2.5,(pp-.5)/2,'stuF');ghiera(x,20.55-(pp-.5)/2,.05,pp-.5,(pp-.5)/2,.26,6,'rosF');if(k%2===1&&k!==9){const c=k<5;rib(x,18.15,.06,.95,1.15,.3,c?'cotF':'rosF');rib(x,18.2,.08,.8,.95,.25,c?'stuF':'dark')}}
 for(let k=0;k<=np;k++){const x=Math.min(L-.25,Math.max(.25,.25+k*pp));B(x,.1,.42,.24,1.7,'cotF',18.05);B(x,.14,.5,.3,.12,'rosF',19.7)}
 // gronda larga di legno con i puntoni
 for(let k=0;k<11;k++){const x=.6+k*(L-1.2)/10;B(x,.5,.3,1.1,.28,'legF',21.15);B(x,.32,.28,.7,.26,'legF',20.9)}B(L/2,.55,L+.5,1.9,.14,'legF',21.42);for(let k=0;k<36;k++)B((k+.5)*L/36,.62,.12,1.75,.12,'legF',21.3);B(L/2,.58,L+.6,2,.12,'coppo',21.56);ad(new T.CylinderGeometry(.09,.09,L+.4,8).rotateZ(Math.PI/2),'iron',L/2,21.5,1.58);
@@ -38,7 +38,20 @@ for(const x of[3.55,11.45]){CY(x,.16,.075,20.6,.1,'iron');ad(new T.CylinderGeome
 // camini alti di mattoni con la cuspide
 for(const[x,h]of[[1.2,2],[4.6,3.6],[8.4,4.4],[15.4,4],[21,3.4]]){B(x,-1.6,1,1,h,'cotF',21.6);B(x,-1.6,1.16,1.16,.14,'rosF',21.6+h*.62);B(x,-1.6,1.22,1.22,.55,'cotF',21.6+h);for(const e of[-.38,0,.38])RQ(x+e,21.68+h,-.98,.2,.36,0,'dark');HP(x,-1.6,1.25,1.25,22.15+h,'rosF')}}
 {g=id('podesta');let L=q0([166.8,-250],[149.8,-267.3],7.9);
-{const x=18;B(x,.35,2.7,.9,.4,'stone',6.6);for(const e of[-.6,.6])B(x+e,.3,.3,.6,.7,'stone',5.9);RQ(x,7,.08,2.3,4.1,0,'ombra');for(const e of[-1.15,1.15])CY(x+e,.55,.12,3.4,7,'stone');B(x,.4,2.8,.9,.35,'stone',10.4);tim(x,10.75,3,1.4,.05,.75);tim(x,10.95,1.9,.85,.81,.05,'ombra');B(x,.35,1.5,.6,1.1,'stone',7);B(x,.12,1.3,.16,2,'stone',7.6);ad(new T.CylinderGeometry(.3,.48,1.15,9),'stone',x,8.55,.5);B(x,.62,.95,.55,.42,'stone',7.95);ad(new T.SphereGeometry(.2,10,8),'stone',x,9.35,.5);ad(new T.CylinderGeometry(.25,.25,.17,10),'stone',x,9.55,.5);B(x,.95,1.1,.4,.1,'stone',8.45);RQ(x,5.2,.08,1.7,.6,0,'stone')}
+// edicola di Virgilio in cattedra, guardando una foto libera su Commons (FranzK, 29 ottobre 2011, CC BY-SA 3.0): tettuccio di pietra, arco acuto di cotto, colonne bianche e colonne rosse a spirale, il poeta seduto col leggio, lastra incisa (qui senza testo)
+apre(18.7,8.7,.03,1.05,1.85,.52,'rosF');apre(18.7,8.75,.045,.62,1.5,.31,'stuF');
+{const x=16.45,R2=(a,b)=>a+b;RQ(x,3.75,.07,1.95,.78,0,'stone');for(let k=0;k<5;k++)RQ(x,3.84+k*.13,.085,1.7,.018,0,'stuF');
+B(x,.25,2.05,.6,.14,'stone',4.55);B(x,.3,1.3,.72,.13,'stone',4.66);RQ(x,4.75,.05,2,2.9,0,'rosF');RQ(x,4.75,.07,1.1,2.55,0,'rosaF');RQ(x,4.8,.085,.78,1.95,0,'stone');
+for(const e of[-1,1]){/* colonna rossa a spirale e colonna bianca con l'anello */const a=x+e*.88,b=x+e*.62;for(let k=0;k<16;k++)ad(new T.CylinderGeometry(.1,.1,.17,6).rotateZ(.22).rotateY(k*.55),'rosF',a,5+k*.145,.2);B(a,.2,.3,.3,.12,'rosF',4.82);B(a,.2,.3,.3,.14,'rosF',7.25);
+B(b,.34,.3,.34,.16,'stone',4.8);CY(b,.34,.1,2.05,4.95,'stone');B(b,.34,.33,.33,.12,'stone',5.72);ad(new T.CylinderGeometry(.19,.11,.34,8),'stone',b,7.12,.34);B(x+e*.77,.28,.66,.56,.08,'stone',7.3);
+B(x+e*.75,.28,.68,.6,.56,'rosF',7.38);B(x+e*.75,.31,.54,.6,.38,'cotF',7.47);B(x+e*.75,.3,.74,.66,.07,'rosF',7.9)}
+B(x,.12,.84,.24,.45,'rosF',7.3);for(const e of[-.2,.2])B(x+e,.16,.34,.24,.3,'cotF',7.38);RQ(x,7.75,.1,.84,.45,0,'ombra');
+// arco acuto con le formelle e la lunetta
+const ac=(w,h)=>{const q=[];for(let k=0;k<=8;k++){const t=k/8;q.push([-w/2+w/2*(1-Math.cos(t*1.25))/(1-Math.cos(1.25)),h*Math.sin(t*1.25)/Math.sin(1.25)])}return[...q,...q.slice(0,-1).reverse().map(p=>[-p[0],p[1]])]};spes([[-.98,0],...ac(1.96,1.28),[.98,0]],.42,'rosF',x,7.97,.02);ad(new T.ShapeGeometry(sago([[-.5,0],...ac(1,.78),[.5,0]])),'cotF',x,7.97,.47);for(let k=0;k<13;k++){const a=.16+k*.235;ad(new T.BoxGeometry(.26,.1,.07).rotateZ(a),'cotF',x+Math.cos(a)*.72,8.0+Math.sin(a)*.9,.46)}
+// tettuccio di lastre di pietra
+for(const e of[-1,1]){const l=1.95,t=Math.atan2(1.55,1.24);ad(new T.BoxGeometry(l,.1,.95).rotateZ(-e*t),'stone',x+e*.62,9.33,.46);ad(new T.BoxGeometry(l,.05,.85).rotateZ(-e*t),'ombra',x+e*.6,9.25,.44)}B(x,.48,.17,.95,.17,'stone',10.08);
+// il poeta: veste, ginocchia, leggio, braccia, volto con la berretta
+const p=(g,m,X,y,z)=>ad(g,m,x+X,y,z);B(x,.22,.78,.3,1.9,'stone',4.79);p(new T.CylinderGeometry(.27,.37,.95,10).scale(1,1,.72),'stone',0,5.28,.45);for(const e of[-1,1]){p(new T.SphereGeometry(.17,10,8).scale(1,1,1.3),'stone',e*.17,5.68,.52);p(new T.CylinderGeometry(.13,.15,.62,8),'stone',e*.18,5.33,.6);p(new T.BoxGeometry(.14,.16,.24),'stone',e*.14,4.85,.68);p(new T.SphereGeometry(.14,9,8).scale(1,1.1,1),'stone',e*.27,6.25,.4);p(new T.CylinderGeometry(.085,.1,.42,8).rotateX(.9).rotateZ(e*.5),'stone',e*.25,6.03,.52);p(new T.SphereGeometry(.065,7,6),'stone',e*.09,5.93,.7)}p(new T.CylinderGeometry(.24,.29,.62,11).scale(1,1,.72),'stone',0,6.05,.4);B(x,.58,.84,.36,.07,'stone',5.82);p(new T.CylinderGeometry(.075,.09,.14,8),'stone',0,6.42,.42);p(new T.SphereGeometry(.15,12,10).scale(.88,1.15,1),'stone',0,6.6,.44);for(const e of[-1,1])p(new T.SphereGeometry(.07,7,6).scale(.9,1.6,1),'stone',e*.14,6.55,.38);p(new T.CylinderGeometry(.145,.155,.13,12),'stone',0,6.75,.43);p(new T.ConeGeometry(.025,.08,5),'stone',0,6.58,.6)}
 // il fusto della torre fino a terra
 prisma(bordo([[139.6,-268.6],[145.3,-274.1],[150.9,-268.4],[145.2,-262.8]],-.04),6.9-g.position.y,27-g.position.y,'antico');
 // arengario: grande arco, due trifore e loggetta

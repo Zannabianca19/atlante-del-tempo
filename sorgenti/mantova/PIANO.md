@@ -1,15 +1,17 @@
 # Mantova in 3D: piano
 
 ## Adesso (si aggiorna a ogni passo)
-**Online: v196 (1 gennaio 2027, commit 6555fee; copia su Claude versione 1798812622-9927). Verso la v197: 3 novita' su 5. Prossimo pezzo: 295zzh.**
+**Online: v196 (1 gennaio 2027, commit 6555fee; copia su Claude versione 1798812622-9927). v197: 5 novita' pronte, in pubblicazione. Prossimo pezzo: 295zzi.**
 1. Piazza Broletto (1 gennaio, 15:12-15:35; 295zzf): palazzo col balcone, casa dell'arengario, due case a nord, edificio ai piedi della torre, tavoli e ombrelloni. Le facciate di prima finiscono nel 1950 (050).
 Nella v196: San Francesco dalla piazza (040, 295zzb); portici di piazza Concordia (295zzc); piazza Mantegna (295zzd); giardino di piazza Lega Lombarda (295zze); apertura piu' leggera (edifici-l.json, preload, calcoli; 0,55 MB in meno).
 **Velocita' di apertura**: Stefano, prima della v196, 25 s dal telefono con l'hotspot acceso per il computer. Gli e' stato chiesto di rimisurare prima e seconda apertura con la v196. Se resta sopra i 15 s e' la prima cosa da fare (idee: pezzi di facciata costruiti solo quando ci si avvicina; chiome.json e base.json alleggeriti come edifici-l.json).
 2. I portici di via Broletto davanti alla piazza (1 gennaio, 15:22-15:45; 295zzg): casa bianca scrostata, sabbia, rosata, gialla, beige, messe dove le calcola la foto del 2022 (prima erano 15 m piu' a sud, coperte dalla torre); poi tre case verosimili fino a piazza Erbe.
 
-3. Palazzo del Podesta' e arengario (1 gennaio, 15:34-15:50; dentro 040, non un pezzo nuovo): finestre di cotto col cappello, archi murati, grandi arcate chiuse a terra, coronamento ad archetti, gronda di legno, pluviali, camini alti, trifore nell'arco tondo. Vale per tutte le epoche (anno delle singole parti non verificato). L'edicola di Virgilio e' quella di prima: nella foto e' di mattoni col tettuccio e la statua bianca, da rifare.
+3. Palazzo del Podesta' e arengario (1 gennaio, 15:34-15:50; dentro 040, non un pezzo nuovo): finestre di cotto col cappello, archi murati, grandi arcate chiuse a terra, coronamento ad archetti, gronda di legno, pluviali, camini alti, trifore nell'arco tondo. Vale per tutte le epoche (anno delle singole parti non verificato).
+4. Edicola di Virgilio in piazza Broletto (1 gennaio; dentro 040, dopo il Podesta'): tettuccio di pietra, arco acuto con le formelle, colonne bianche e colonne rosse a spirale, poeta seduto col leggio, lastra (senza testo). Foto di FranzK, 2011. Tolte anche le punte dagli archi bassi del Podesta' (funzione `rib`).
+5. Testata di via Verdi in piazza Mantegna (1 gennaio; 295zzh): due case gialle col balcone lungo, persiane verdi e grigie, attico, tende. Foto di Zairon, 2018. Verosimili le misure e l'arco a sinistra. La casa di prima finisce nel 1950 (050).
 
-Prossime, piazze centrali: casa rosa bassa accanto alla Casa del Mercante e testata di via Verdi in piazza Mantegna, piazza Sordello e piazza Castello (elenco foto da guardare), piazza Marconi.
+Prossime, piazze centrali: piazza Castello (centro circa 445,-451; foto "Piazza Castello - Mantova, Italy - July 21, 2014 01.jpg", autore e licenza da leggere: colonne di marmo SINGOLE, non binate; archi tondi in fascia ocra consumata, pavimento del portico rosso, acciottolato con strisce chiare; codice in 040), piazza Sordello, casa rosa bassa accanto alla Casa del Mercante, piazza Marconi.
 
 **Ordine proposto a Stefano (1 gennaio): prima le piazze centrali, poi le vie intorno.** Suo compito consigliato: provare la mappa sul telefono; foto di via Cavour e del mezzo di via Corridoni.
 
