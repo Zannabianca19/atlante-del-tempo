@@ -37,3 +37,14 @@ for i,v in own.items():
     if N[j]['callFrame']['functionName']=='start':C[(N[prev]['callFrame']['functionName'],N[prev]['callFrame']['lineNumber']+1) if prev else ('start',0)]+=v
     else:C['fuori']+=v
 print('figli di start');[print(round(v),k) for k,v in C.most_common(30)]
+# chi chiama le funzioni piu' costose
+for fn in('inP','casa','(garbage collector)','seg','uni','','quadrati','t','mn','Ce','p'):
+    Q=collections.Counter()
+    for i,v in own.items():
+        if N[i]['callFrame']['functionName']!=fn or v<1:continue
+        a=i;k=[]
+        for _ in range(3):
+            if a not in par:break
+            a=par[a];k.append(N[a]['callFrame']['functionName']+':'+str(N[a]['callFrame']['lineNumber']+1))
+        Q[(N[i]['callFrame']['lineNumber']+1,' < '.join(k))]+=v
+    print('##',fn or 'anonime');[print('  ',round(v),k) for k,v in Q.most_common(7)]

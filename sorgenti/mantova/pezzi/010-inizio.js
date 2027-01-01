@@ -2,14 +2,14 @@ Math.hypot=(a,b=0,c=0)=>Math.sqrt(a*a+b*b+c*c);
 {
 const $=i=>document.getElementById(i),T=window.THREE;
 const X=o=>(o-10.7935)*78500,Z=a=>-(a-45.1565)*111200,P=a=>a.map(([o,l])=>[X(o),Z(l)]);
-const FAS=new WeakMap(),inP=(x,z,p)=>{const L=p.length;if(L>40){let f=FAS.get(p);if(!f||f.L!==L){f={L,m:new Map()};for(let i=0,j=L-1;i<L;j=i++){const b=p[i][1],e=p[j][1];if(b===e)continue;const q=Math.floor(Math.max(b,e)/16);for(let k=Math.floor(Math.min(b,e)/16);k<=q;k++){const l=f.m.get(k);l?l.push(p[i][0],b,p[j][0],e):f.m.set(k,[p[i][0],b,p[j][0],e])}}FAS.set(p,f)}const l=f.m.get(Math.floor(z/16));let c=false;if(l)for(let i=0;i<l.length;i+=4){const b=l[i+1],e=l[i+3];if((b>z)!=(e>z)&&x<(l[i+2]-l[i])*(z-b)/(e-b)+l[i])c=!c}return c}let c=false;for(let i=0,j=p.length-1;i<p.length;j=i++){const[a,b]=p[i],[d,e]=p[j];if((b>z)!=(e>z)&&x<(d-a)*(z-b)/(e-b)+a)c=!c}return c};
+const FAS=new WeakMap(),inP=(x,z,p)=>{const L=p.length;if(L>40){let f=FAS.get(p);if(!f||f.L!==L){f={L,m:new Map()};for(let i=0,j=L-1;i<L;j=i++){const b=p[i][1],e=p[j][1];if(b===e)continue;const q=Math.floor(Math.max(b,e)/16);for(let k=Math.floor(Math.min(b,e)/16);k<=q;k++){const l=f.m.get(k);l?l.push(p[i][0],b,p[j][0],e):f.m.set(k,[p[i][0],b,p[j][0],e])}}FAS.set(p,f)}const l=f.m.get(Math.floor(z/16));let c=false;if(l)for(let i=0;i<l.length;i+=4){const b=l[i+1],e=l[i+3];if((b>z)!=(e>z)&&x<(l[i+2]-l[i])*(z-b)/(e-b)+l[i])c=!c}return c}let c=false,q=p[L-1];for(let i=0;i<L;i++){const r=p[i],b=r[1],e=q[1];if((b>z)!==(e>z)&&x<(q[0]-r[0])*(z-b)/(e-b)+r[0])c=!c;q=r}return c};
 const seg=(x,z,a,b)=>{const dx=b[0]-a[0],dz=b[1]-a[1],t=Math.max(0,Math.min(1,((x-a[0])*dx+(z-a[1])*dz)/(dx*dx+dz*dz)));return Math.hypot(x-a[0]-t*dx,z-a[1]-t*dz)};
 const line=(x,z,p)=>{let m=1e9;for(let i=1;i<p.length;i++)m=Math.min(m,seg(x,z,p[i-1],p[i]));return m};
 let sd=11;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;
 const hsh=(a,b,c)=>{const v=Math.sin(a*127.1+b*311.7+c*74.7)*43758.5453;return v-Math.floor(v)};
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches,small=Math.min(innerWidth,innerHeight)<500;
 
-const start=(BASE,EDI,MONU,VIE,PASS,CHI=[])=>{
+const start=((BASE,EDI,MONU,VIE,PASS,CHI=[])=>{/* fra parentesi: il browser la compila una volta sola */
 // isolato nuovo fra via Bertani e via Scuola Grande: palazzi del Novecento, al posto delle case del ghetto demolite (foto IMM-2s020-0002781 e 0002784 di Lombardia Beni Culturali)
 for(const b of EDI){const p=b.r[0][0];if([[969,-567],[1067,-754],[1195,-778],[1101,-875],[1110,-744]].some(q=>q[0]===p[0]&&q[1]===p[1])){b.y=1950;b.nv=1}}
 // le case alte e strette del ghetto attorno a due cortili: piante verosimili sull'isolato di oggi

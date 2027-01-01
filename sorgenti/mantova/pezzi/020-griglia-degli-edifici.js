@@ -1,6 +1,6 @@
 // ---- griglia degli edifici, per camminare senza attraversare i muri
 const GC=16,GR=new Map(),PO=[];const griglia=(r,h,y,x)=>{const b=bb(r[0]),o={r,h,y,b,...x},i=PO.push(o)-1;for(let a=Math.floor((b[0]-1)/GC);a<=Math.floor((b[2]+1)/GC);a++)for(let c=Math.floor((b[1]-1)/GC);c<=Math.floor((b[3]+1)/GC);c++){const k=a*4096+c;GR.has(k)?GR.get(k).push(i):GR.set(k,[i])}};
-let annoV=2026;const casa=(x,z,m=0)=>{const l=GR.get(Math.floor(x/GC)*4096+Math.floor(z/GC));if(l)for(const i of l){const o=PO[i],b=o.b;if(o.y>annoV||annoV>=o.f||x<b[0]-m||x>b[2]+m||z<b[1]-m||z>b[3]+m)continue;if(inP(x,z,o.r[0])&&!o.r.slice(1).some(h=>inP(x,z,h)))return o;if(m)for(const a of o.r)for(let j=0;j<a.length;j++)if(seg(x,z,a[j],a[(j+1)%a.length])<m)return o}return null};
+let annoV=2026;const casa=(x,z,m=0)=>{const l=GR.get(Math.floor(x/GC)*4096+Math.floor(z/GC));if(l)for(const i of l){const o=PO[i],b=o.b;if(o.y>annoV||annoV>=o.f||x<b[0]-m||x>b[2]+m||z<b[1]-m||z>b[3]+m)continue;if(inP(x,z,o.r[0])){let k=1;while(k<o.r.length&&!inP(x,z,o.r[k]))k++;if(k>=o.r.length)return o}if(m)for(const a of o.r)for(let j=0;j<a.length;j++)if(seg(x,z,a[j],a[(j+1)%a.length])<m)return o}return null};
 // ---- geometrie di base e unione per monumento
 const box=new T.BoxGeometry(1,1,1);box.translate(0,.5,0);
 const pg=new T.BufferGeometry();{const a=[-.5,0,.5],b=[.5,0,.5],c=[.5,0,-.5],d=[-.5,0,-.5],e=[-.5,1,0],f=[.5,1,0];pg.setAttribute('position',new T.Float32BufferAttribute([a,b,f,a,f,e,c,d,e,c,e,f,b,c,f,d,a,e].flat(),3));pg.computeVertexNormals()}

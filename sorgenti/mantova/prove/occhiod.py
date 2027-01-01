@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 from PIL import Image
 D=BASE_;os.makedirs('/tmp/oc',exist_ok=True)
 S=subprocess.Popen(['python3','-m','http.server','8140','--bind','127.0.0.1','-d',D],stdout=-3,stderr=-3);time.sleep(.6)
-F=[D+'/mantova/'+f for f in('mappa.js','dati.js','index.html','case_antiche.json','edifici.json','passeggiate.json')]
+F=[D+'/mantova/'+f for f in('mappa.js','dati.js','index.html','case_antiche.json','edifici-l.json','passeggiate.json')]
 with sync_playwright() as p:
   b=None;ver=None;er=None;E=[]
   def apri():
