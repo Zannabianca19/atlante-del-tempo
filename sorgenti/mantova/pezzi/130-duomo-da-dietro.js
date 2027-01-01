@@ -70,21 +70,21 @@ ad(new T.BoxGeometry(L+.9,.2,5.75).rotateX(t),'coppo',L/2+.05,8.75,-2.4);griglia
 for(let k=0;k<12;k++)B(c,-.7-k*.33,2.1,.34,.25*(k+1),'stone',0);for(let k=-5;k<6;k++)B(c+k*.18,-.1,.035,.035,2.7,'iron',.05);for(const y of[.25,1.4,2.55])B(c,-.1,2.05,.05,.06,'iron',y)}
 FR=null}
 // ======== SAN FRANCESCO, fianco est: torre merlata con bifore, cappella col rosone e i pinnacoli, finestre gotiche della navata; piante e altezze vere, disegno da foto libere di Wikimedia Commons (agosto 2026), misure delle aperture indicative
-g=id('francesco');{const K='cotL',lancia=(x,y,h,w=.8)=>{apre(x,y-.15,.04,w+.5,h+.4,(w+.5)*.85,'rosso');apre(x,y,.07,w,h,w*.85);RQ(x,y,.09,.05,h*.92,0,'iron');B(x,.1,w+.5,.24,.12,'stone',y-.2)},
-denti=(x0,x1,y)=>{for(let x=x0+.3;x<x1;x+=.62)apre(x,y,.05,.36,.7,.18,'rosso');B((x0+x1)/2,.08,x1-x0,.26,.16,'rosso',y+.78)},
-guglia=(x,z,y)=>{B(x,z,1.35,1.35,.4,'rosso',y);ad(new T.CylinderGeometry(.5,.5,2.6,8),K,x,y+1.7,z);ad(new T.CylinderGeometry(.66,.66,.22,8),'rosso',x,y+3.05,z);ad(new T.CylinderGeometry(.38,.38,1.1,8),'stone',x,y+3.7,z);ad(new T.CylinderGeometry(.52,.52,.18,8),'rosso',x,y+4.3,z);ad(new T.ConeGeometry(.48,2.1,8),'rosso',x,y+5.4,z)};
+g=id('francesco');{const K='cotF',lancia=(x,y,h,w=.8)=>{apre(x,y-.15,.04,w+.5,h+.4,(w+.5)*.85,'rosF');apre(x,y,.07,w,h,w*.85);RQ(x,y,.09,.05,h*.92,0,'iron');B(x,.1,w+.5,.24,.12,'stone',y-.2)},
+denti=(x0,x1,y)=>{for(let x=x0+.3;x<x1;x+=.62)apre(x,y,.05,.36,.7,.18,'rosF');B((x0+x1)/2,.08,x1-x0,.26,.16,'rosF',y+.78)},
+guglia=(x,z,y)=>{B(x,z,1.35,1.35,.4,'rosF',y);ad(new T.CylinderGeometry(.5,.5,2.6,8),K,x,y+1.7,z);ad(new T.CylinderGeometry(.66,.66,.22,8),'rosF',x,y+3.05,z);ad(new T.CylinderGeometry(.38,.38,1.1,8),'stone',x,y+3.7,z);ad(new T.CylinderGeometry(.52,.52,.18,8),'rosF',x,y+4.3,z);ad(new T.ConeGeometry(.48,2.1,8),'rosF',x,y+5.4,z)};
 {const r=[[[-410.8,-389.4],[-408.2,-392.7],[-407.3,-392],[-407.6,-391.6],[-406.4,-390.6],[-408.8,-387.7]]];MN.fraQ=[{r,H:9,B:8}];pianta('fraQ',9,{m:K,tm:'coppo',k:.3,cap:1.2,file:[[3.2,2.4,3,'a',.2]]});griglia(r,9,1369,{i:g.userData.i})}
 // torre
 for(const M0 of MN.fraT)for(const r of M0.r)for(let i=0;i<r.length;i++){const A=r[i],E=r[(i+1)%r.length],L=lato0(E,A),c=L/2;FR[3]=M0.B-g.position.y;for(const x of[.36,L-.36])B(x,.06,.76,.22,29.1,K);denti(.7,L-.7,20.1);denti(.7,L-.7,27.6);denti(.7,L-.7,13.2);
-apre(c,21.9,.04,3.2,4.9,1.6,'rosso');apre(c,21.9,.06,2.7,4.6,1.35,K);for(const e of[-.62,.62])apre(c+e,21.95,.08,1.02,3.3,.51);tondo(c,25.5,.08,.27);B(c,.14,.16,.16,2.4,'stone',21.95);B(c,.16,.3,.3,.2,'stone',24.3);B(c,.14,3.2,.34,.18,'stone',21.72);RQ(c,16,.05,.34,1.5);
-B(c,.08,L+.4,.4,.25,'rosso',29.1);for(let k=0;k<4;k++){const x=.42+k*(L-.84)/3;B(x,-.18,.78,.42,1.05,K,29.3);B(x,-.18,.88,.52,.12,'rosso',30.35)}}
+apre(c,21.9,.04,3.2,4.9,1.6,'rosF');apre(c,21.9,.06,2.7,4.6,1.35,K);for(const e of[-.62,.62])apre(c+e,21.95,.08,1.02,3.3,.51);tondo(c,25.5,.08,.27);B(c,.14,.16,.16,2.4,'stone',21.95);B(c,.16,.3,.3,.2,'stone',24.3);B(c,.14,3.2,.34,.18,'stone',21.72);RQ(c,16,.05,.34,1.5);
+B(c,.08,L+.4,.4,.25,'rosF',29.1);for(let k=0;k<4;k++){const x=.42+k*(L-.84)/3;B(x,-.18,.78,.42,1.05,K,29.3);B(x,-.18,.88,.52,.12,'rosF',30.35)}}
 // cappella col rosone
-{const L=fronte([-410.1,-376.6],[-404.4,-383.5],7.9),c=L/2,H=14.9;spes([[0,H-1],[0,H+.1],[c,H+3.5],[L,H+.1],[L,H-1]],.55,K,0,0,-.5);for(const s of[-1,1]){const l=Math.hypot(c,3.4),t=Math.atan2(3.4,c);ad(new T.BoxGeometry(l+.3,.28,.95).rotateZ(-s*t),'rosso',c+s*c/2,H+1.95,-.2);for(let k=0;k<9;k++){const q=(k+.5)/9;apre(c+s*q*c,H+3.5-q*3.4-1.05,.08,.34,.68,.17,'rosso')}guglia(c+s*(c-.1),-.35,H-.4)}
-const y=10.4;tondo(c,y,.05,1.75,'rosso');tondo(c,y,.07,1.5,'stone');tondo(c,y,.09,1.25);for(let k=0;k<8;k++)ad(new T.BoxGeometry(.95,.1,.1).translate(.68,0,0).rotateZ(k*Math.PI/4),'stone',c,y,.12);ad(new T.TorusGeometry(.26,.07,6,14),'stone',c,y,.12);for(const e of[-2.75,2.75])lancia(c+e,3.4,6.6,.95)}
+{const L=fronte([-410.1,-376.6],[-404.4,-383.5],7.9),c=L/2,H=14.9;spes([[0,H-1],[0,H+.1],[c,H+3.5],[L,H+.1],[L,H-1]],.55,K,0,0,-.5);for(const s of[-1,1]){const l=Math.hypot(c,3.4),t=Math.atan2(3.4,c);ad(new T.BoxGeometry(l+.3,.28,.95).rotateZ(-s*t),'rosF',c+s*c/2,H+1.95,-.2);for(let k=0;k<9;k++){const q=(k+.5)/9;apre(c+s*q*c,H+3.5-q*3.4-1.05,.08,.34,.68,.17,'rosF')}guglia(c+s*(c-.1),-.35,H-.4)}
+const y=10.4;tondo(c,y,.05,1.75,'rosF');tondo(c,y,.07,1.5,'stone');tondo(c,y,.09,1.25);for(let k=0;k<8;k++)ad(new T.BoxGeometry(.95,.1,.1).translate(.68,0,0).rotateZ(k*Math.PI/4),'stone',c,y,.12);ad(new T.TorusGeometry(.26,.07,6,14),'stone',c,y,.12);for(const e of[-2.75,2.75])lancia(c+e,3.4,6.6,.95)}
 // navata: finestre alte sopra il tetto della navatella
 for(const[a,b]of[[[-449.6,-355.7],[-415.3,-398.3]],[[-428.9,-408.9],[-461.6,-368.3]]]){const L=fronte(a,b,7.8),n=9,p=L/n;for(let k=0;k<n;k++)if(L>40)lancia((k+.5)*p,13.3,3.5,.75);for(let k=1;k<n;k++)B(k*p,.1,.75,.26,7.6,K,11.4);denti(.5,L-.5,18.1)}
 // navatella est
-{const L=fronte([-435.8,-354],[-415.5,-379.9],7.8),n=6,p=L/n;for(let k=0;k<n;k++)lancia((k+.5)*p,2.6,2.7,.7);for(let k=1;k<n;k++){B(k*p,.25,.8,.6,7,K,-.8);B(k*p,.28,.9,.72,.2,'rosso',6.2)}denti(.4,L-.4,7)}
+{const L=fronte([-435.8,-354],[-415.5,-379.9],7.8),n=6,p=L/n;for(let k=0;k<n;k++)lancia((k+.5)*p,2.6,2.7,.7);for(let k=1;k<n;k++){B(k*p,.25,.8,.6,7,K,-.8);B(k*p,.28,.9,.72,.2,'rosF',6.2)}denti(.4,L-.4,7)}
 FR=null}
 // ======== BIBLIOTECA TERESIANA: facciata sobria accanto al collegio, senza botteghe; disegno verosimile
 {const q=7.3,A='stA',C='vtC',a=[310.9,-156.5],b=[289.6,-171.8],n=7;prima(a,b,q,14,n,'priA',1310,1763,3.5*26.2/7);g=nasce(300.25,-164.15,1763);const L=fronte(a,b,q),p=L/n,xp=3.5*p;piano(L,-1.2,17.4,.12,A);piano(L,-1.2,1.1,.16,'stB');
