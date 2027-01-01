@@ -269,3 +269,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 **Colonna di Longino e campanile del Gradaro** (`295i`): il campanile (1450-1775) copre la lanterna bianca di oggi; la campana dondola da sola.
 
 **Arsenale** (`295j`): si entra dall'arco sull'acqua (+z locale = est) o dalla porta in fondo; lo spazio e' tolto agli orti in `210-alberi.js` (riquadro 357-404, 215-247).
+
+**Portici di oggi**: in `200-case.js` i muri sotto i portici hanno la vetrina anche se il portico e' basso (`pt<12&&b.o`); soffitto chiaro con `giu`; `minori.portici` li ricorda e `236-sotto-i-portici.js` mette lastre scure e lampade. La pietra delle strade e' la tela `lastroni` (010).
