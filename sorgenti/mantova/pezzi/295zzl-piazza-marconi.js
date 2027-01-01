@@ -31,4 +31,5 @@ for(const s of[1.15,3.3]){for(const y of[5.7,9.1])w.fin(s,y,.9,2,'c','#5b4436','
 for(const y of[5.15,8.35,11.75]){fas(w,a,b,y,'#6d655e',.3,.34);fas(w,a,b,y+.3,'#817970',.12,.2)}for(const s of[a+1.25,b-1.25]){for(const y of[6,9.1]){w.fin(s,y,.9,1.95,'v','','#a59d92',{le:'#4b3a2e'});w.p(bx(.95,.18,.22),'#8d5a42',s,y+.06,.3);for(let k=0;k<8;k++)w.p(new T.IcosahedronGeometry(.09,0),k%2?'#c8433a':'#587a3c',s-.4+k*.11,y+.22,.33)}}
 /* fregio dipinto sotto la gronda: riquadri e tondi azzurrini */for(let k=0;k<6;k++){const s=a+.4+k*.8;w.p(bx(.68,1.7,.04),'#5d6b76',s,13.3,.06);w.p(new T.CylinderGeometry(.22,.22,.04,12).rotateX(PI/2),'#a9a79c',s,13.45,.09);w.p(bx(.5,.07,.03),'#a9a79c',s,12.85,.09);w.p(bx(.5,.07,.03),'#a9a79c',s,14,.09)}cima(w,a,b,H-.2,'#6d655e',FE);
 for(const y of[5.7,9])w.fin(b+1.05,y,.85,2.1,'v','','#dccfc5',{le:'#4b3a2e'}),w.fin(L-.75,y,.7,2.1,'v','','#dccfc5',{le:'#4b3a2e'});for(const s of[b+1.05,L-.75])w.fin(s,12.4,.7,1.2,'v','','#dccfc5',{le:'#4b3a2e'});cima(w,b,L,H-.1,'#cbb9ad',FE);plu(w,b,H,'#26282b',3);plu(w,a,H-1,'#26282b',3);cam(w,b+1.5,H-.1,'#cbbfb2')}
+minori.porV={portico,pf,lungo,lam,cam};/* serve anche a 295zzr */
 K.chiudi()}

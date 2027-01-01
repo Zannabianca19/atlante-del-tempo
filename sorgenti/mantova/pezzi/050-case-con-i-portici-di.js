@@ -23,14 +23,16 @@ const via=(a,b,quota,l)=>{const L=lato0(a,b),H=quota-g.position.y-FR[3],tot=l.re
 modErbe.position.set(70,HT(70,-215),-215);g=new T.Group();g.position.set(78,HT(78,-215),-215);g.userData.y=1190;
 // lato ovest: palazzo d'angolo ocra, poi sette case fino a via Broletto
 const tp='tBruna';via([67.7,-221.1],[82.9,-232.6],22.1,[{w:19.1,c:'iOcra',n:3,tenda:'tBruna',p:tp,f:[[.1,6.2,1.25,2,''],[.32,6.2,1.25,2,''],[.555,6,1.2,2.4,'t'],[.765,6.2,1.25,2,'t'],[.905,6.2,1.25,2,'t'],[.24,10.5,1.2,1.9,'t'],[.36,10.5,1.2,1.9,'t'],[.465,10.5,1.2,1.9,'t'],[.57,10.5,1.2,1.9,'t'],[.765,10.5,1.2,1.9,'t'],[.905,10.5,1.2,1.9,'t']],b:[[.555,5.95,1.9]]}]);
+{const gP=g;g=new T.Group();g.position.copy(gP.position);g.userData.y=1190;g.userData.case=1;/* fino al 1950: per oggi 295zzr */
 via([82.9,-232.6],[119.8,-262.3],22.1,[
-{w:5.1,c:'iPagl',n:1,tenda:'tVerde',p:'pRossa',f:[...riga(2,6.1,1.05,2.2,'a'),...riga(2,10,1.05,2,'a')],cam:[.7]},
-{w:9.9,c:'iBianco',n:2,tenda:'tVerde',p:'pGrigia',dent:1,f:[...riga(4,6.1,1,1.9,'c'),...riga(4,9.4,1,1.8,'c'),...riga(4,12.6,.8,.8,'o')],cam:[.3,.75]},
-{w:4.6,c:'iAranc',n:1,tenda:'tVerde',p:'pBruna',f:[...riga(2,5.5,1,2.2,'c'),...riga(2,9.1,1,1.7,'c'),...riga(2,12.1,.9,.9,'')],b:[[.5,5.45,4]]},
-{w:4.6,c:'iCrema',n:1,tenda:'tVerde',p:'pChiara',f:[...riga(2,5.7,.95,2.2,'c'),...riga(2,9.2,.95,1.7,'c'),...riga(2,12.1,.8,.8,'')],b:[[.75,5.65,1.6]],cam:[.5]},
-{w:9.6,c:'iGiallo',n:2,tenda:'tVerde',p:'pRossa',f:[...riga(4,6.1,1,1.8,'c'),...riga(4,9,1,1.7,'c'),...riga(4,11.7,.95,1.6,'')],b:[[.25,11.65,3.6]]},
+{w:5.1,c:'iPagl',n:1,p:'pRossa',f:[...riga(2,6.1,1.05,2.2,'a'),...riga(2,10,1.05,2,'a')],cam:[.7]},
+{w:9.9,c:'iBianco',n:2,p:'pGrigia',dent:1,f:[...riga(4,6.1,1,1.9,'c'),...riga(4,9.4,1,1.8,'c'),...riga(4,12.6,.8,.8,'o')],cam:[.3,.75]},
+{w:4.6,c:'iAranc',n:1,p:'pBruna',f:[...riga(2,5.5,1,2.2,'c'),...riga(2,9.1,1,1.7,'c'),...riga(2,12.1,.9,.9,'')],b:[[.5,5.45,4]]},
+{w:4.6,c:'iCrema',n:1,p:'pChiara',f:[...riga(2,5.7,.95,2.2,'c'),...riga(2,9.2,.95,1.7,'c'),...riga(2,12.1,.8,.8,'')],b:[[.75,5.65,1.6]],cam:[.5]},
+{w:9.6,c:'iGiallo',n:2,p:'pRossa',f:[...riga(4,6.1,1,1.8,'c'),...riga(4,9,1,1.7,'c'),...riga(4,11.7,.95,1.6,'')],b:[[.25,11.65,3.6]]},
 {w:5,c:'iSabbia',n:1,p:'pBruna',f:[...riga(2,5.6,1,2.2,'c'),...riga(2,9.1,1,1.7,'c'),...riga(2,12,.9,1,'')],b:[[.5,5.55,4]]},
 {w:8.6,c:'iBianco',n:2,p:'pChiara',f:[...riga(3,5.6,1.05,2.3,'c'),...riga(3,9.2,1,1.8,'a'),...riga(3,12.1,.9,1,'c')],b:[[.166,5.55,1.7],[.5,5.55,1.7],[.834,5.55,1.7]],cam:[.2,.8]}]);
+g.userData.f=1950;{const k=balG.get(g);if(k)k.userData.f=1950}S.add(g);minori.push(g);g=gP}
 // fianco verso piazza Mantegna
 via([63.9,-224.3],[67.7,-221.1],22.1,[{w:5,c:'iOcra',n:1,p:tp,f:[...riga(1,6.2,1.25,2,''),...riga(2,10.5,1.1,1.9,'t')]}]);
 via([58.7,-229.4],[63.9,-224.3],25.5,[{w:7.3,c:'iOcra',p:tp,f:[...riga(3,6.2,1.1,2,'c'),...riga(3,9.8,1.1,1.9,''),...riga(3,13.6,1,1.6,'t')],b:[[.5,9.75,1.8]]}]);
