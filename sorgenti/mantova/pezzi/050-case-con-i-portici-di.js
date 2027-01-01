@@ -54,7 +54,8 @@ via([119.8,-262.3],[142,-280.7],22.1,[
 {w:6,c:'iRosa',n:1,p:'tVerde',dent:1,f:[...riga(3,5.6,.95,2,'c'),...riga(3,9.2,.95,1.7,'')],b:[[.5,5.55,4.6]]},
 {w:6.4,c:'iSabbia',n:1,p:'pChiara',f:[...riga(2,5.6,1.1,2.3,'c'),...riga(2,9.4,1.1,2,'')],b:[[.72,5.55,2]],cam:[.4]},
 {w:5,c:'iBianco',n:1,p:'pGrigia',f:[...riga(1,5.6,1.3,2.6,''),...riga(1,9.6,1.2,1.9,'')],b:[[.5,5.55,2.2]]}]);
-// edificio basso ai piedi della torre
+// edificio basso ai piedi della torre: da qui al lato nord le facciate finiscono nel 1950, per oggi 295zzf
+{const gP=g;g=new T.Group();g.position.copy(gP.position);g.userData.y=1190;g.userData.case=1;
 via([155.4,-269.4],[148,-276.8],17.4,[{w:10.5,c:'iCrema',p:'pBruna',f:[...riga(4,4.5,1.1,1.9,''),...riga(4,7.6,.9,.8,''),...fg(3)]}]);
 via([151.6,-265.6],[155.4,-269.4],17.4,[{w:5.4,c:'iCrema',p:'pBruna',f:[...riga(2,4.5,1.1,1.9,''),...riga(2,7.6,.9,.8,'')]}]);
 via([148,-276.8],[145.3,-274.1],17.4,[{w:3.8,c:'iCrema',p:'pBruna',f:[...riga(1,4.5,1.1,1.9,''),...riga(1,7.6,.9,.8,'')]}]);
@@ -66,6 +67,7 @@ via([170.6,-259.3],[173.8,-255.9],20.6,[{w:4.7,c:'iPagl',p:'pBruna',f:[...riga(1
 // lato nord
 via([172.9,-302],[185.2,-291.2],21.8,[{w:16.4,c:'iPagl',p:'pBruna',dent:1,f:[...riga(4,9.2,1,1.8,'a'),...riga(4,5.4,1,1.9,'c'),[.2,.05,1.8,2.8,''],[.78,.05,1.3,2.9,'']],cam:[.3,.75]}]);
 via([185.2,-291.2],[193,-284.4],19.5,[{w:10.4,c:'iOro',p:'pBruna',f:[...riga(4,8.2,.95,1.6,'c'),...riga(4,5,.95,1.7,'c'),[.25,.05,1.4,2.8,''],[.7,.05,1.8,2.8,'']],cam:[.35,.8]}]);
+g.userData.f=1950;{const k=balG.get(g);if(k)k.userData.f=1950}S.add(g);minori.push(g);g=gP}
 // fontana (solo oggi)
 {const g0=g;g=modErbe;const x=168,z=-279,y=HT(x,z)-g.position.y;FR=[x,z,0,y];nuovo('fdR','#d8b79f',1);nuovo('fdB','#e4d9c6',1);
 CY(0,0,1.95,.16,-.02,'fdB');CY(0,0,1.45,.16,.14,'fdB');CY(0,0,.36,.12,.3,'fdB');CY(0,0,.29,.1,.42,'fdR');

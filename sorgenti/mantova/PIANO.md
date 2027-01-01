@@ -1,10 +1,11 @@
 # Mantova in 3D: piano
 
 ## Adesso (si aggiorna a ogni passo)
-**Online: v196 (1 gennaio 2027, commit 6555fee; copia su Claude versione 1798812622-9927). Verso la v197: 0 novita' su 5. Prossimo pezzo: 295zzf.**
+**Online: v196 (1 gennaio 2027, commit 6555fee; copia su Claude versione 1798812622-9927). Verso la v197: 1 novita' su 5. Prossimo pezzo: 295zzg.**
+1. Piazza Broletto (1 gennaio, 15:12-15:35; 295zzf): palazzo col balcone, casa dell'arengario, due case a nord, edificio ai piedi della torre, tavoli e ombrelloni. Le facciate di prima finiscono nel 1950 (050).
 Nella v196: San Francesco dalla piazza (040, 295zzb); portici di piazza Concordia (295zzc); piazza Mantegna (295zzd); giardino di piazza Lega Lombarda (295zze); apertura piu' leggera (edifici-l.json, preload, calcoli; 0,55 MB in meno).
 **Velocita' di apertura**: Stefano, prima della v196, 25 s dal telefono con l'hotspot acceso per il computer. Gli e' stato chiesto di rimisurare prima e seconda apertura con la v196. Se resta sopra i 15 s e' la prima cosa da fare (idee: pezzi di facciata costruiti solo quando ci si avvicina; chiome.json e base.json alleggeriti come edifici-l.json).
-Prossime, piazze centrali: piazza Broletto (foto: "2022 Mantova Piazza Broletto.jpg", "MantovaPiazzaBroletto.jpg", "3466MantovaPzaBroletto.jpg"), casa rosa bassa accanto alla Casa del Mercante e testata di via Verdi in piazza Mantegna, piazza Sordello e piazza Castello (elenco foto da guardare), piazza Marconi.
+Prossime, piazze centrali: lato di via Broletto verso piazza Erbe ([119.8,-262.3]-[142,-280.7], foto 2022 di Qasinka: casa beige, gialla, rosata con persiane verdi, sabbia, bianca; oggi e' semplice, in 050), casa rosa bassa accanto alla Casa del Mercante e testata di via Verdi in piazza Mantegna, piazza Sordello e piazza Castello (elenco foto da guardare), piazza Marconi.
 
 **Ordine proposto a Stefano (1 gennaio): prima le piazze centrali, poi le vie intorno.** Suo compito consigliato: provare la mappa sul telefono; foto di via Cavour e del mezzo di via Corridoni.
 
