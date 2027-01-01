@@ -1,4 +1,4 @@
-# fregi.py foto.png "[['gov',dx,dy,dz],...]" : guarda da vicino i fregi dipinti (minori.fregiV: govi, gov, bro) da un punto qualsiasi
+# fregi.py foto.png "[['gov',dx,dy,dz],[x,y,z,guardax,guarday,guardaz],...]" : camera libera nella Mantova di oggi: i fregi dipinti (minori.fregiV: govi, gov, bro) o un punto qualsiasi, anche in alto (y dal terreno)
 import subprocess,time,io,base64,sys
 from PIL import Image
 from playwright.sync_api import sync_playwright
@@ -11,7 +11,7 @@ try:
     g.evaluate("e=>{const r=document.getElementById('yr');r.value=e;r.dispatchEvent(new Event('input',{bubbles:true}))}",8);g.wait_for_timeout(2600)
     g.evaluate("()=>{const o=_m.R.render.bind(_m.R);window._r=o;_m.R.render=(s,c)=>{if(s.isScene&&s.children.length>20)window._s=s;return o(s,c)}}");g.evaluate("_m.vai(150,175,140,178)");g.wait_for_timeout(2500);print(g.evaluate("!!window._s"))
     for q in eval(sys.argv[2]):
-      u=g.evaluate("q=>{const f=_m.minori.fregiV[q[0]];_m.vai(f[0]+q[1],f[2]+q[3],f[0],f[2]);return new Promise(ok=>setTimeout(()=>{const s=window._s,C=_m.C;C.fov=60;C.updateProjectionMatrix();C.position.set(f[0]+q[1],f[1]+q[2],f[2]+q[3]);C.lookAt(f[0],f[1],f[2]);C.updateMatrixWorld();window._r(s,C);ok(_m.R.domElement.toDataURL('image/jpeg',.9))},1500))}",q);R.append(Image.open(io.BytesIO(base64.b64decode(u.split(',')[1]))).convert('RGB'))
+      u=g.evaluate("q=>{if(typeof q[0]==='number'){const[x,y,z,a,b,c]=q,Y=_m.HT(x,z);_m.minori.fregiV.lib=[a,Y+b,c];q=['lib',x-a,y-b,z-c]}const f=_m.minori.fregiV[q[0]];_m.vai(f[0]+q[1],f[2]+q[3],f[0],f[2]);return new Promise(ok=>setTimeout(()=>{const s=window._s,C=_m.C;C.fov=60;C.updateProjectionMatrix();C.position.set(f[0]+q[1],f[1]+q[2],f[2]+q[3]);C.lookAt(f[0],f[1],f[2]);C.updateMatrixWorld();window._r(s,C);ok(_m.R.domElement.toDataURL('image/jpeg',.9))},1500))}",q);R.append(Image.open(io.BytesIO(base64.b64decode(u.split(',')[1]))).convert('RGB'))
   w,h=R[0].size;I=Image.new('RGB',(2*w,h*((len(R)+1)//2)))
   for i,x in enumerate(R):I.paste(x,(i%2*w,i//2*h))
   I.save(sys.argv[1])
