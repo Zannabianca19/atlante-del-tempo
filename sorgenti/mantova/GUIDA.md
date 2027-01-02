@@ -354,3 +354,9 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - **Memoria**: dopo due o tre ricariche (`-r`) il browser di `occhiolibero.py` puo' essere chiuso dal sistema e la prova resta in attesa: spegnere `occhiolibero.py` e chromium e ripartire.
 - **Lavoro dopo l'apertura** (300, `resto`): la scritta "Costruisco" sparisce quando la citta' e' pronta; marciapiedi, traffico, auto ferme e ombre a terra si fanno subito dopo, uno per fotogramma, sempre con `annoV` di oggi. `window._m` nasce alla fine, quindi le prove aspettano tutto; `prove/ab.py` misura invece quando la mappa si vede. Chi aggiunge qualcosa a `minori.avvia` non conti di averlo gia' al primo fotogramma.
 - **Oggetti ripetuti nati dopo l'apertura**: `minori.registra()` (299) va chiamato quando esistono tutti, altrimenti non vengono sfoltiti da lontano (nella prima prova della v202: 4 milioni di triangoli in piu' in ogni vista, e il giro 8 su GitHub scadeva senza errori). Dopo ogni modifica all'apertura: `prove/tempi.py` sulla versione vecchia e sulla nuova, triangoli compresi.
+
+### Citta' di oggi fuori dal centro (v203)
+- `295zzzb`: fasce d'asfalto ai lati delle strade asfaltate dentro `CT` (fuori il terreno e' gia' quello della foto aerea). Lo shader scarta i punti dove la foto e' verde: li' resta il prato. `minori.strade.asfC` e' l'asfalto delle vie del centro; `o.inPz` dice se un vialetto attraversa una piazza.
+- Shader `foto` in 010: da vicino il chiaro della foto aerea e' compresso (`lg`, `q0`), altrimenti piazzali e tetti sembrano neve. Colori di riferimento misurati sulla foto del 2024: laghi #324339, chiome #4a6634.
+- `235b`: capannoni (`b.cap`), una sola InstancedMesh di blocchetti, sfoltita da lontano. `295zzzc`: strade con limite da 70 km/h in su (`BASE.oggi.v[ix][5]`).
+- In 210 gli alberi finiti sulla carreggiata si spostano sul bordo prima di creare il bosco: chi aggiunge alberi dopo quel punto controlli da solo.
