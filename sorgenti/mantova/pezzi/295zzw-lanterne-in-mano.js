@@ -11,6 +11,6 @@ minori.lanterne=(L,t,alto)=>{const k=Math.min(1,now.win/1.5),on=era<8&&k>.15&&!a
 for(const i of L){if(n>=N)break;const p=G2[i],e=PERS[i];if(e.s<.85||i%og!==1)continue;const fermo=!p.c,l=fermo&&i%2?-1:1,ph=fermo?0:t*Math.abs(p.v)*3.7/e.s+i*1.7+(l>0?Math.PI:0),s=Math.sin(ph)*.24,y=HT(p.X,p.Z);
 J.position.set(p.X,y+.1,p.Z);J.rotation.set(0,p.rr,0);J.scale.setScalar(e.s);J.updateMatrix();
 // la mano: in fondo al braccio che oscilla; la lanterna resta quasi a piombo
-K.copy(J.matrix).multiply(A.makeTranslation(l*.29,1.425-.66*Math.cos(s),-.66*Math.sin(s)+.02)).multiply(A.makeRotationX(s*.35));ferro.setMatrixAt(n,K);vetro.setMatrixAt(n,K);P.set(0,-.18,0).applyMatrix4(K);a.setXYZ(n,P.x,P.y,P.z);
-const f=1+.05*Math.sin(t*9+i)+.04*Math.sin(t*23+i*3);J.position.set(P.x,y+.27,P.z);J.rotation.set(0,i,0);J.scale.setScalar(f);J.updateMatrix();luceP.setMatrixAt(n,J.matrix);n++}
+K.copy(J.matrix).multiply(A.makeTranslation(l*(e.d?era===7?.52:era===6?.46:.4:.29),1.425-.66*Math.cos(s),-.66*Math.sin(s)+.02)).multiply(A.makeRotationX(s*.35));ferro.setMatrixAt(n,K);vetro.setMatrixAt(n,K);P.set(0,-.18,0).applyMatrix4(K);a.setXYZ(n,P.x,P.y,P.z);
+const f=1+.05*Math.sin(t*9+i)+.04*Math.sin(t*23+i*3);J.position.set(P.x,y+.15,P.z);J.rotation.set(0,i,0);J.scale.setScalar(f);J.updateMatrix();luceP.setMatrixAt(n,J.matrix);n++}
 for(const o of[ferro,vetro,luceP]){o.count=n;o.instanceMatrix.needsUpdate=true}bg.setDrawRange(0,n);a.needsUpdate=true;fiam.material.opacity=k*(.8+.06*Math.sin(t*13));luceP.material.opacity=k*.62}}
