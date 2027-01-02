@@ -362,3 +362,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - In 210 gli alberi finiti sulla carreggiata si spostano sul bordo prima di creare il bosco: chi aggiunge alberi dopo quel punto controlli da solo.
 - Prove (v204): `_m` nasce alla fine, ma `minori.strade.conta` (lampioni, strisce) arriva solo con `minori.marcia`, cioe' dopo i pezzi 295: chi ne ha bisogno lo legge piu' tardi (vedi 295zzx). Dopo 8-10 viste il browser di prova finisce la memoria ("Target crashed"): chiuderlo e riaprirlo.
 - `orto/orto-largo.jpg` (2 m per punto, x = px*2-3500, z = py*2-1900) fa vedere campi, filari, piscine e piazzali: e' una fonte buona quando Commons non risponde.
+- Prove: `occhiolibero.py` lascia acceso il suo server (porta 8161) quando viene chiuso con pkill; se poi si lavora in un'altra copia del progetto, le foto arrivano dalla copia vecchia. Prima di ripartire: `pkill -f 'http.server 81'`.
+- I balconcini delle case moderne sono DIPINTI nella tavola delle facciate (file 8-9, stile 4): per toglierli da un piano si cambia il disegno del piano (`h0`, `pt` in 200), non i blocchetti di 210.
