@@ -1,0 +1,15 @@
+// ---- TANGENZIALI E STRADE VELOCI DI OGGI: righe bianche ai bordi, guardrail di lamiera e delineatori. Quali strade hanno 70 o 90 km/h e quante corsie lo dice OpenStreetMap; dove comincia e dove finisce il guardrail e' verosimile
+if(BASE.oggi){const{altra,lontano,grana2}=minori.strade,RI=[],GU=[],PI=[],DE=[],R9=small?2400:4600;
+BASE.strade.forEach(([w0,k,d,p],ix)=>{const v=BASE.oggi.v[ix];if(k||!v||!(v[5]>=70))return;const l=dm(p),w=w0/10;if(!l.some(q=>Math.hypot(q[0],q[1])<R9))return;const gr=v[0]&&w>=7||v[5]>=90,io=minori.strade.VI.findIndex(o=>!o.k&&o.l.length===l.length&&o.l[0][0]===l[0][0]&&o.l[0][1]===l[0][1]&&o.l[1][0]===l[1][0]&&o.l[1][1]===l[1][1]);
+for(const e of[1,-1]){let acc=0;for(let i=1;i<l.length;i++){const a=l[i-1],b=l[i],L=Math.hypot(b[0]-a[0],b[1]-a[1]);if(L<.5)continue;const u=[(b[0]-a[0])/L,(b[1]-a[1])/L],n=[-u[1]*e,u[0]*e],m=Math.max(1,Math.round(L/4)),q=L/m;
+for(let j=0;j<m;j++){const P=(t,o)=>[a[0]+u[0]*t+n[0]*o,a[1]+u[1]*t+n[1]*o],t0=j*q,t1=t0+q,c=P(t0+q/2,w/2+.9);acc+=q;if(altra(c[0],c[1],io,.7)||inA(c[0],c[1])&&!minori.sg(c[0],c[1],2026))continue;
+if(w>=5.6)RI.push([[P(t0,w/2-.22),P(t1,w/2-.22)],.15]);const g0=P(t0,w/2+.75),g1=P(t1,w/2+.75);if(casa(c[0],c[1],1.2)||inA(...g0)||inA(...g1))continue;if(gr){GU.push([g0,g1,n]);PI.push([P(t0,w/2+.86),u])}else if(Math.floor(acc/48)!==Math.floor((acc-q)/48))DE.push([c,u])}}}});
+if(RI.length)inOggi(nastro(RI,lay(lontano(grana2('#e4e2db',['#d2d0c8','#f2f0ea','#c9c6bd'],781,900,2,5)),11)));
+const M4=new T.Matrix4(),X=new T.Vector3(),Y=new T.Vector3(),Z=new T.Vector3(),met=(geo,mat,l,f)=>{if(!l.length)return;const o=new T.InstancedMesh(geo,mat,l.length);l.forEach((q,i)=>{f(q);o.setMatrixAt(i,M4)});o.frustumCulled=false;o.receiveShadow=true;inOggi(o);(minori.sfollaDopo=minori.sfollaDopo||[]).push([o,small?300:700])};
+// la lamiera a doppia onda
+const pr=[[0,.44],[.07,.49],[.07,.55],[.01,.6],[.07,.65],[.07,.71],[0,.76]],v=[],FA=(a,b,c,d)=>v.push(...a,...b,...c,...a,...c,...d);for(let i=1;i<pr.length;i++){const[a,h]=pr[i-1],[b,g]=pr[i];FA([0,h,a],[1,h,a],[1,g,b],[0,g,b])}const ge=new T.BufferGeometry();ge.setAttribute('position',new T.Float32BufferAttribute(v,3));ge.computeVertexNormals();
+const zin=new T.MeshLambertMaterial({color:'#b9bfc1',side:T.DoubleSide});
+met(ge,zin,GU,([a,b,n])=>{const ya=HT(...a),yb=HT(...b);X.set(b[0]-a[0],yb-ya,b[1]-a[1]);Y.set(0,1,0);Z.set(-n[0],0,-n[1]);M4.makeBasis(X,Y,Z);M4.setPosition(a[0],ya,a[1])});
+met(new T.BoxGeometry(.1,.95,.12).translate(0,.3,0),zin,PI,([c,u])=>{X.set(u[0],0,u[1]);Y.set(0,1,0);Z.set(-u[1],0,u[0]);M4.makeBasis(X,Y,Z);M4.setPosition(c[0],HT(...c),c[1])});
+for(const[g,c]of[[new T.BoxGeometry(.11,1,.11).translate(0,.5,0),'#eceae4'],[new T.BoxGeometry(.115,.22,.115).translate(0,.82,0),'#26282a'],[new T.BoxGeometry(.12,.11,.06).translate(0,.83,0),'#e0862a']])met(g,new T.MeshLambertMaterial({color:c}),DE,([c,u])=>{X.set(-u[1],0,u[0]);Y.set(0,1,0);Z.set(u[0],0,u[1]);M4.makeBasis(X,Y,Z);M4.setPosition(c[0],HT(...c),c[1])});
+minori.veloci=[RI.length,GU.length,DE.length]}
