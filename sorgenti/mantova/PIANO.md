@@ -1,9 +1,9 @@
 # Mantova in 3D: piano
 
 ## Adesso (si aggiorna a ogni passo)
-**In corso: una chat, iniziata il 2 gennaio 2027 alle 09:05 (ora italiana)** (chi comincia scrive qui data e ora e salva subito; chi finisce rimette "nessuna chat").
+**In corso: nessuna chat** (chi comincia scrive qui data e ora e salva subito; chi finisce rimette "nessuna chat").
 **Ordini di Stefano**: prima di ogni pubblicazione un agente separato cerca solo difetti e non modifica file (1 gennaio). "Continua sempre, senza chiedermelo" (2 gennaio, 2027): il lavoro riparte da solo con un'attivita' programmata che si ripete ogni 4 ore e apre una chat nuova; dalle chat non si creano altre attivita' ne' promemoria. Una sola chat alla volta costruisce la mappa.
-**Online: v201 (2 gennaio 2027, commit 7e3faaf; copia su Claude slug 52c5a3f5-3bce-4826-8723-5caa387c9cfa, versione 1798849502-0c36). Verso la v202: 5 novita' su 5 (qui sotto), da controllare e pubblicare. Prossimo pezzo: 295zzx.**
+**Online: v202 (2 gennaio 2027, commit 8b502dd; copia su Claude slug 52c5a3f5-3bce-4826-8723-5caa387c9cfa, versione 1798886881-f87f). Verso la v203: 0 novita' su 5. Prossimo pezzo: 295zzx. Qui sotto, le 5 della v202.**
 V202-1. Auto di oggi rifatte (2 gennaio; 150 `AU`, `telo`): una scocca sola con passaruota, montanti, vetri che riflettono il cielo, fari sull'angolo, cerchi a razze; tre forme generiche, nessuna marca. Anche le auto ferme alla stazione usano questi modelli. Circa 2200 triangoli l'una (prima 1380).
 V202-2. Marciapiedi e asfalto (2 gennaio; 150 `scivolo`, `UC`, `vissuto`): i marciapiedi finiscono con uno scivolo invece che con una lama sospesa, cordolo di pietra a pezzi con le giunte, asfalto con toppe e crepe, lastre fino al muro anche agli incroci. Verosimili: posto di toppe e crepe. Tolta la toppa di ciottoli fra corso Umberto I e via Battisti.
 V202-3. Fari di notte (2 gennaio; 160 `fariN`): fascio sulla strada, bagliore bianco davanti e rosso dietro per auto, furgoni e autobus in movimento; le auto ferme hanno i fari spenti.
