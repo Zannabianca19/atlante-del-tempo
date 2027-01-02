@@ -1,7 +1,7 @@
 # Mantova in 3D: piano
 
 ## Adesso (si aggiorna a ogni passo)
-**In corso: nessuna chat** (l'ultima ha lavorato il 2 gennaio 2027 dalle 11:51 alle 15:30 circa, ora italiana) (chi comincia scrive qui data e ora e salva subito; chi finisce rimette "nessuna chat").
+**In corso: una chat, ripresa il 2 gennaio 2027 alle 15:00 (ora italiana), continua senza orario di fine** (chi comincia scrive qui data e ora e salva subito; chi finisce rimette "nessuna chat").
 **Ordini di Stefano**: prima di ogni pubblicazione un agente separato cerca solo difetti e non modifica file (1 gennaio). "Continua sempre, senza chiedermelo" (2 gennaio, 2027): il lavoro riparte da solo con un'attivita' programmata che si ripete ogni 4 ore e apre una chat nuova; dalle chat non si creano altre attivita' ne' promemoria. Una sola chat alla volta costruisce la mappa. **2 gennaio, 12:45: "continua a migliorare il modello graficamente intanto che aspettiamo le foto reali, migliora tutto cio' che si puo' migliorare"; in particolare le cose piccole ma importanti: bar, ristoranti e negozi non devono sembrare etichette attaccate ai muri, niente balconi al piano terra.**
 **Online: v205 (2 gennaio 2027 ore 15, commit 42023c7; copia su Claude slug 52c5a3f5-3bce-4826-8723-5caa387c9cfa, versione 1798897540-83c7). Verso la v206: 2 novita' su 5 (salvate su lavoro, non online). Le voci V205 qui sotto sono gia' online. Da guardare: telaio bianco alto sopra un cancello nel foglio giro-8 (quarta vista), fili d'erba sui ciottoli. Prossimo pezzo: 295zzz.**
 V206-2. Fili d'erba solo sul verde pieno nel centro (2 gennaio; 210): ai bordi sfumati dei prati finivano sui ciottoli (-262,458). Da fare: il cancello isolato con un solo pilastro in (-245,447), senza muro attaccato.
