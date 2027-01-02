@@ -360,3 +360,5 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - Shader `foto` in 010: da vicino il chiaro della foto aerea e' compresso (`lg`, `q0`), altrimenti piazzali e tetti sembrano neve. Colori di riferimento misurati sulla foto del 2024: laghi #324339, chiome #4a6634.
 - `235b`: capannoni (`b.cap`), una sola InstancedMesh di blocchetti, sfoltita da lontano. `295zzzc`: strade con limite da 70 km/h in su (`BASE.oggi.v[ix][5]`).
 - In 210 gli alberi finiti sulla carreggiata si spostano sul bordo prima di creare il bosco: chi aggiunge alberi dopo quel punto controlli da solo.
+- Prove (v204): `_m` nasce alla fine, ma `minori.strade.conta` (lampioni, strisce) arriva solo con `minori.marcia`, cioe' dopo i pezzi 295: chi ne ha bisogno lo legge piu' tardi (vedi 295zzx). Dopo 8-10 viste il browser di prova finisce la memoria ("Target crashed"): chiuderlo e riaprirlo.
+- `orto/orto-largo.jpg` (2 m per punto, x = px*2-3500, z = py*2-1900) fa vedere campi, filari, piscine e piazzali: e' una fonte buona quando Commons non risponde.
