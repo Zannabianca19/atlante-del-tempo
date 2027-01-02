@@ -1,7 +1,7 @@
 // ---- SOTTO I PORTICI DI OGGI: pavimento a lastre scure e lampade appese al soffitto, guardando una foto libera dei portici di corso Umberto (ho visto nina volare, 2008, CC BY-SA 2.0). Portici veri dalla mappa; passo delle lampade verosimile
 {const PO=(minori.portici||[]).filter(p=>p.s0<7||p.pil&&p.s0>7),area=r=>Math.abs(r.reduce((s,p,i)=>{const q=r[(i+1)%r.length];return s+p[0]*q[1]-q[0]*p[1]},0))/2,Pv=[];
 // pavimento: solo in citta', dove c'e' la pietra anche in strada
-for(const p of PO)for(const g of p.P){const c=ctr2(g[0]);if(Math.hypot(c[0]+60,c[1]+60)<620&&area(g[0])>6)Pv.push(g)}
+for(const p of PO)for(const g of p.P){const c=ctr2(g[0]);if(Math.hypot(c[0]+60,c[1]+60)<620&&area(g[0])>6)Pv.push(Math.hypot(c[0]-178,c[1]+307)>12?g:g.map(r=>r.map(q=>{/* piazza Broletto: il pavimento arrivava a filo del muro di testa e da lontano lo passava da parte a parte */const d=(q[0]-185.2)*.6597+(q[1]+291.2)*-.7515;return d<2.4?[q[0]+.6597*(2.4-d),q[1]-.7515*(2.4-d)]:q})))}
 if(Pv.length){const m=lay(new T.MeshLambertMaterial({map:lastroni,color:'#d6d2cc'}),14);inOggi(piano(Pv,5,m,.36))}
 // lampade: lungo l'asse del portico
 const L=[];for(const p of PO)for(const g of p.P){const r=g[0];if(area(r)<14)continue;let m=0,A,E;for(let i=0;i<r.length;i++){const a=r[i],b=r[(i+1)%r.length],l=Math.hypot(b[0]-a[0],b[1]-a[1]);if(l>m){m=l;A=a;E=b}}if(m<4)continue;const u=[(E[0]-A[0])/m,(E[1]-A[1])/m],w=Math.min(6,area(r)/m),k=Math.max(1,Math.round(m/6.5));for(const s of[1,-1]){const C0=[(A[0]+E[0])/2-u[1]*s*w/2,(A[1]+E[1])/2+u[0]*s*w/2];if(!inP(C0[0],C0[1],r))continue;for(let i=0;i<k;i++){const t=(i+.5)*m/k,x=A[0]+u[0]*t-u[1]*s*w/2,z=A[1]+u[1]*t+u[0]*s*w/2;if(inP(x,z,r))L.push([x,p.B0+p.s0,z])}break}}

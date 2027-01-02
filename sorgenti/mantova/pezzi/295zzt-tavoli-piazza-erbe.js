@@ -12,4 +12,6 @@ griglia([[q(x,z,-1.3,-.65),q(x,z,1.3,-.65),q(x,z,1.3,.65),q(x,z,-1.3,.65)]],1.1,
 // fioriere ai due capi della fila e agli angoli dell'isola
 const fio=(x,z,r)=>{const y=HT(x,z)+.08;p(bx(1.15,.5,.42),'#57504a',x,y+.25,z,r);p(bx(1.2,.06,.47),'#6b635b',x,y+.5,z,r);for(let k=0;k<7;k++){const s=-.45+k*.15,h=hsh(k,x|0,751);p(new T.SphereGeometry(.16+h*.07,7,6),['#4f7040','#5f8149','#456337'][k%3],x+Math.cos(r)*s,y+.62+h*.1,z-Math.sin(r)*s);if(k%2)p(new T.SphereGeometry(.055,6,5),['#d8dbe0','#c9566a'][(h*2)|0],x+Math.cos(r)*s+.06,y+.84,z-Math.sin(r)*s+.07)}griglia([[q(x,z,-.5,-.5),q(x,z,.5,-.5),q(x,z,.5,.5),q(x,z,-.5,.5)]],.9,1950,{})},R=Math.atan2(-u[1],u[0]);
 for(const s of[7.1,24.2,27.6,36.5])fio(...q(103.8,-197.6,s,5.4),R+PI/2);for(const[a,b]of[[-2.2,-3.9],[2.2,-3.9]])fio(...q(123.6,-232,a,b),R);
+// chi si era fermato a chiacchierare dove oggi ci sono i tavoli (coppie messe in 220) si sposta: lontano da tutti, poi `crocchi` lo riporta in un posto libero
+for(let i=3;i<G2.length;i+=5){const a=G2[i],b=G2[i+1];if(b&&[a,b].some(p=>p.x!==undefined&&!p.c&&minori.dehors.some(o=>Math.hypot(o[0]-p.x,o[1]-p.z)<3.2))){a.x=b.x=9000;a.z=b.z=9000;b.x+=.95}}
 K.chiudi()}

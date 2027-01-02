@@ -1,5 +1,6 @@
 # occhiolibero.py &            tiene aperta la mappa (un browser solo: spegnere occhiod.py)
 # occhiolibero.py foto.png [-r] [-n] "epoca:x,z,guardax,guardaz" "epoca:x,y,z,guardax,guarday,guardaz" "?epoca:x,z,gx,gz:u,v;u,v"
+#   "=()=>espressione" = valuta nella pagina (_m, _s)
 #   4 numeri = a piedi; 6 numeri = camera libera (y dal terreno di quel punto); "?" = che cosa c'e' in quei punti della vista (u,v da 0 a 1); -r ricarica la mappa dopo monta.py; -n di notte
 import sys,os,time,json,io,base64,subprocess
 J='/tmp/ol.job';E='/tmp/ol.res'
@@ -23,7 +24,7 @@ def apri(g,c):
     g.evaluate("()=>{const o=_m.R.render.bind(_m.R);window._r=o;_m.R.render=(s,c)=>{if(s.isScene&&s.children.length>20)window._s=s;return o(s,c)}}");c['e']=None;c['n']=False
 try:
   with sync_playwright() as p:
-    g=p.chromium.launch(args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']).new_page(viewport={'width':832,'height':518});g.set_default_timeout(200000);O=[];g.on('pageerror',lambda e:O.append('ERR '+str(e)[:400]));g.on('console',lambda m:m.type=='error' and O.append('CON '+m.text[:300]));c={};apri(g,c)
+    g=p.chromium.launch(args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']).new_page(viewport={'width':832,'height':518});g.set_default_timeout(200000);O=[];g.context.new_cdp_session(g).send('Network.setCacheDisabled',{'cacheDisabled':True});g.on('pageerror',lambda e:O.append('ERR '+str(e)[:400]));g.on('console',lambda m:m.type=='error' and O.append('CON '+m.text[:300]));c={};apri(g,c)
     while 1:
       if not os.path.exists(J):g.wait_for_timeout(150);continue
       a=json.load(open(J));os.remove(J);f=a.pop(0);I=[];t0=time.time()
@@ -34,6 +35,7 @@ try:
         if n!=c['n']:
           g.evaluate("k=>_m.setLuce(k)",'notte' if n else 'giorno');c['n']=n;g.wait_for_timeout(3500)
         for v in a:
+          if v[0]=='=':O.append(str(g.evaluate(v[1:])));continue
           q=v[0]=='?';v=v.lstrip('?').split(':');e=v[0];n=[float(x) for x in v[1].split(',')]
           if e!=c['e']:
             g.evaluate("e=>{const r=document.getElementById('yr');r.value=e;r.dispatchEvent(new Event('input',{bubbles:true}))}",e);g.wait_for_timeout(4500);c['e']=e
