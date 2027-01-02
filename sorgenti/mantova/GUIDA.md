@@ -364,3 +364,13 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - `orto/orto-largo.jpg` (2 m per punto, x = px*2-3500, z = py*2-1900) fa vedere campi, filari, piscine e piazzali: e' una fonte buona quando Commons non risponde.
 - Prove: `occhiolibero.py` lascia acceso il suo server (porta 8161) quando viene chiuso con pkill; se poi si lavora in un'altra copia del progetto, le foto arrivano dalla copia vecchia. Prima di ripartire: `pkill -f 'http.server 81'`.
 - I balconcini delle case moderne sono DIPINTI nella tavola delle facciate (file 8-9, stile 4): per toglierli da un piano si cambia il disegno del piano (`h0`, `pt` in 200), non i blocchetti di 210.
+
+## Lezioni del 2 gennaio 2027 (v205-v207)
+- Prima di aggiungere un arredo controllare che non ci sia gia': rastrelliere e parcheggi in 162, fontanelle/cestini/paletti/giochi in 163, panchine in 140, tavolini in 220/230. `grep -n "minori.NOME=" pezzi/*.js` prima di usare un nome nuovo in `minori`.
+- Una striscia chiara in cielo o un tetto visto da sotto vuol dire quasi sempre che il punto di vista e' dentro un edificio (i muri visti da dietro non si disegnano): spostare l'occhio prima di cercare un difetto. La sonda "?" del visore si ferma sulle chiome (anche dove sono trasparenti).
+- Ferrovia e strade: in OpenStreetMap (ramo dati-mantova, osm.json.gz) non ci sono passaggi a livello; via Cremona passa sopra i binari (bridge=yes), le altre strade passano sotto (tunnel, gia' escluse). In 150 il binario si interrompe sotto carreggiate e ciclabili. Il ponte rialzato non e' modellato.
+- Asfalto: `userData.asf=1` sul materiale lo tiene grigio sotto la tinta della foto aerea (`foto` in 010).
+- Lampioni (240): quelli in carreggiata vanno a 70 cm dal muro; tutti si allineano al confine tra due campate (`FACC`) e stanno di fianco alle vetrine dei negozi veri (`minori.nego.POS`). I pali alti (150) non stanno nelle ciclabili.
+- Erba: chiedere verde anche nei punti vicini toglie i fili dai prati piccoli del centro: non rifarlo cosi'.
+- Il visore e le prove insieme finiscono la memoria: un solo browser alla volta, e mentre lavora l'agente controllore non lanciare viste.
+
