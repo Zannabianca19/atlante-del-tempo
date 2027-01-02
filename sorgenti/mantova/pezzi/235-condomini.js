@@ -1,6 +1,6 @@
 // ---- CONDOMINI fuori dal centro: marcapiani, balconi continui, telai di cemento e fasce colorate sotto le finestre. Case, altezze e piani vengono dalla mappa; lo stile di ogni casa e' verosimile, scelto a caso ma sempre uguale
 {const B=[],V=[],R9=small?1700:3000,CB=['#e9e5db','#dcd6c8','#cfd3d2','#e4d8c4','#c9c4ba'],CF=['#b8694a','#8fa3a0','#c9a25a','#7f8f9c','#a85a48','#d8c9a4','#93a07c'],ca=new Map();
-for(const f of[...FACC.values()].flat()){if(f.a<1950&&!f.mod||f.t-f.b<9.5||f.l<4||!f.nf||!f.s||Math.hypot(f.x,f.z)>R9||!f.mod&&inP(f.x,f.z,CT))continue;const c=ca.get(f.k)||[];c.push(f);ca.set(f.k,c)}
+for(const f of[...FACC.values()].flat()){if(f.fi||f.a>2026/* facciate di case che oggi non ci sono piu': le loro fasce restavano sospese in aria */||f.a<1950&&!f.mod||f.t-f.b<9.5||f.l<4||!f.nf||!f.s||Math.hypot(f.x,f.z)>R9||!f.mod&&inP(f.x,f.z,CT))continue;const c=ca.get(f.k)||[];c.push(f);ca.set(f.k,c)}
 for(const[k,l]of ca){const st=hsh(k,3,171);if(st<.2)continue;const n0=hsh(k,4,171),cb=col(CB[Math.floor(n0*5)]),cf=col(CF[Math.floor(hsh(k,5,171)*7)]),lu=Math.max(...l.map(f=>f.l));
 for(const f of l){const nx=f.uz,nz=-f.ux,mx=f.x+f.ux*f.l/2,mz=f.z+f.uz*f.l/2,r=Math.atan2(-f.uz,f.ux),box=(t,len,y,h,d,p,c,L=B)=>L.push([f.x+f.ux*t+nx*d,y,f.z+f.uz*t+nz*d,r,len,h,p,c]);
 const Y=f.y,n=f.nf;if(st<.5||st>=.72)for(let i=0;i<n;i++)box(f.l/2,f.l+.1,Y+i*f.s-.02,.24,0,.16,cb);
