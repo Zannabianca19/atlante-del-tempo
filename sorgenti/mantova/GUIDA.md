@@ -298,7 +298,7 @@ Porte nuove (`cercaMuro`): il muro trovato sta spesso dietro la facciata disegna
 - **Palazzi con tanti lati** (295w): `lati(x,z,f)` trova il palazzo da un vertice e chiama `f(a,b,L,nx,nz)` per ogni lato libero, gia' nel verso giusto per `muro`. In `muro` la x locale va al contrario di s: le estrusioni ruotate di -90 gradi partono da s=0.
 - **Case di oggi sopra un portico** (295x): `portico1(w,L,H,tela,{s0,s1,ch,co,gh})` mette una pelle sottile coi fori uguali agli archi di `portico()` (020); serve `muro(a,b,.06)` (terzo numero = distanza dal muro della mappa). `ch` campate chiuse, `co` colonne tonde.
 - **Prova GitHub fallita senza errori nel registro** (un giro che scade a 400 s senza stampare niente): provare lo stesso giro qui (`monta.py --prova`, `occhiod.py &`, `occhio.py /tmp/x.jpg --giro N`, poi `monta.py`); se qui passa, `gh run rerun ID --failed` e di nuovo `online.sh --esito`. I controlli non si allentano.
-- I file per la copia su Claude si copiano in /home/claude/pub: da /tmp non partono.
+- I file per la copia su Claude partono direttamente da `mantova/` nel repository (dal 2 gennaio 2027 /home/claude/pub viene rifiutata; da /tmp non partono).
 - **Lati di una via**: `python3 prove/lati_via.py "Via Tazzoli"` stampa i lati degli edifici lungo la via, in ordine e gia' nel verso per `muro(a,b)`, con altezza, lunghezza e portico. Molto piu' veloce della pianta a mano.
 - **Giro 8 = la Mantova di oggi** (1 gennaio 2027): prima il giro copriva solo le epoche 0-7. Le cinque viste di oggi sono scritte in `occhiod.py`: aggiornarle con le vie appena rifatte. Nella prova GitHub un giro che scade in silenzio ora viene ritentato una volta (prima il secondo tentativo non partiva).
 
